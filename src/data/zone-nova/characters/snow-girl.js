@@ -188,7 +188,7 @@ export const snowGirlData = {
       cooldown: "5.0s",
       description: "Heals all allied units, restoring 33.9% Attack + 78 HP",
       template: "Heals all allied units, restoring {0} Attack + {1} HP",
-      levelValues: [["24.5%", "78"], ["25.2%", "78"], ["25.9%", "78"], ["26.7%", "78"], ["27.4%", "78"], ["28.1%", "78"], ["28.8%", "78"], ["29.6%", "78"], ["30.3%", "78"], ["31%", "155"], ["31.7%", "78"], ["32.4%", "78"], ["33.2%", "78"], ["33.9%", "78"]],
+      levelValues: [["24.5%", "78"], ["25.2%", "87"], ["25.9%", "95"], ["26.7%", "104"], ["27.4%", "112"], ["28.1%", "121"], ["28.8%", "129"], ["29.6%", "138"], ["30.3%", "146"], ["31%", "155"], ["31.7%", "164"], ["32.4%", "172"], ["33.2%", "181"], ["33.9%", "189"]],
     },
     ultimate:     {
       name: "Frozen Sanctuary",
@@ -196,13 +196,13 @@ export const snowGirlData = {
       cooldown: "1.0s",
       description: "Heals all allied units, restoring 47.8% Attack + 78 HP",
       template: "Heals all allied units, restoring {0} Attack + {1} HP",
-      levelValues: [["29%", "78"], ["30.4%", "78"], ["31.9%", "78"], ["33.3%", "78"], ["34.8%", "78"], ["36.2%", "78"], ["37.7%", "78"], ["39.1%", "78"], ["40.6%", "78"], ["42%", "155"], ["43.4%", "78"], ["44.9%", "78"], ["46.3%", "78"], ["47.8%", "78"]],
+      levelValues: [["29%", "78"], ["30.4%", "87"], ["31.9%", "95"], ["33.3%", "104"], ["34.8%", "112"], ["36.2%", "121"], ["37.7%", "129"], ["39.1%", "138"], ["40.6%", "146"], ["42%", "155"], ["43.4%", "164"], ["44.9%", "172"], ["46.3%", "181"], ["47.8%", "189"]],
     },
     passive:     {
       name: "Frost Blessing",
-      description: "ULT healing applies a 5-second continuous healing effect to the target, restoring 5% Yuki-onna's Attack + 16 HP per second",
+      description: "ULT healing applies a 5-second continuous healing effect to the target, restoring 5% Yuki-onna's Attack + 38 HP per second",
       template: "ULT healing applies a 5-second continuous healing effect to the target, restoring {0} Yuki-onna's Attack + {1} HP per second",
-      levelValues: [["3.7%", "16"], ["3.8%", "16"], ["3.9%", "16"], ["4%", "16"], ["4.1%", "16"], ["4.2%", "16"], ["4.3%", "16"], ["4.4%", "16"], ["4.5%", "16"], ["4.6%", "31"], ["4.7%", "16"], ["4.8%", "16"], ["4.9%", "16"], ["5%", "16"]],
+      levelValues: [["3.7%", "16"], ["3.8%", "18"], ["3.9%", "19"], ["4%", "21"], ["4.1%", "23"], ["4.2%", "24"], ["4.3%", "26"], ["4.4%", "28"], ["4.5%", "29"], ["4.6%", "31"], ["4.7%", "33"], ["4.8%", "34"], ["4.9%", "36"], ["5%", "38"]],
     },
   },
 

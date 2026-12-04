@@ -182,7 +182,7 @@ export const medusaData = {
       cooldown: "11.0s",
       description: "Unleash [Azure Mirror] for 8 seconds. Each second, all allies recover 43.9% + 350 of Medusa's attack power as HP. Each time this skill is used, all allies gain 1 stack of [Rock Scale], up to a maximum of 5 stacks. [Rock Scale]: Increases defense by 15% and reduces damage taken by 10%.",
       template: "Unleash [Azure Mirror] for 8 seconds. Each second, all allies recover {0} + {1} of Medusa's attack power as HP. Each time this skill is used, all allies gain 1 stack of [Rock Scale], up to a maximum of 5 stacks. [Rock Scale]: Increases defense by 15% and reduces damage taken by 10%.",
-      levelValues: [["15%", "350"], ["17.2%", "350"], ["19.4%", "350"], ["21.7%", "350"], ["23.9%", "350"], ["26.1%", "350"], ["28.3%", "350"], ["30.6%", "350"], ["32.8%", "350"], ["35%", "450"], ["37.2%", "350"], ["39.4%", "350"], ["41.7%", "350"], ["43.9%", "350"]],
+      levelValues: [["15%", "350"], ["17.2%", "361"], ["19.4%", "372"], ["21.7%", "383"], ["23.9%", "394"], ["26.1%", "406"], ["28.3%", "417"], ["30.6%", "428"], ["32.8%", "439"], ["35%", "450"], ["37.2%", "461"], ["39.4%", "472"], ["41.7%", "483"], ["43.9%", "494"]],
     },
     ultimate:     {
       name: "Medusa's Kiss",
@@ -190,7 +190,7 @@ export const medusaData = {
       cooldown: "5.0s",
       description: "Medusa enters [Stone Princess] form for 5 seconds. Her normal attacks are enhanced, and all allies recover 5% of their own HP per second for 5 seconds, gaining a shield equal to 30% of their own HP. Simultaneously, all allies gain [Medusa's Kiss], up to 1 stack. [Medusa's Kiss]: While active, healing received is increased by 73.3%. When attacked, if HP is below 50%, immediately recovers Medusa's attack power 733.3% + 1800 HP. Triggering this effect consumes [Medusa's Kiss].",
       template: "Medusa enters [Stone Princess] form for 5 seconds. Her normal attacks are enhanced, and all allies recover 5% of their own HP per second for 5 seconds, gaining a shield equal to 30% of their own HP. Simultaneously, all allies gain [Medusa's Kiss], up to 1 stack. [Medusa's Kiss]: While active, healing received is increased by {0}. When attacked, if HP is below 50%, immediately recovers Medusa's attack power {1} + {2} HP. Triggering this effect consumes [Medusa's Kiss].",
-      levelValues: [["30%", "300%", "1800"], ["33.3%", "333.3%", "1800"], ["36.7%", "366.7%", "1800"], ["40%", "400%", "1800"], ["43.3%", "433.3%", "1800"], ["46.7%", "466.7%", "1800"], ["50%", "500%", "1800"], ["53.3%", "533.3%", "1800"], ["56.7%", "566.7%", "1800"], ["60%", "600%", "3600"], ["63.3%", "633.3%", "1800"], ["66.7%", "666.7%", "1800"], ["70%", "700%", "1800"], ["73.3%", "733.3%", "1800"]],
+      levelValues: [["30%", "300%", "1800"], ["33.3%", "333.3%", "2000"], ["36.7%", "366.7%", "2200"], ["40%", "400%", "2400"], ["43.3%", "433.3%", "2600"], ["46.7%", "466.7%", "2800"], ["50%", "500%", "3000"], ["53.3%", "533.3%", "3200"], ["56.7%", "566.7%", "3400"], ["60%", "600%", "3600"], ["63.3%", "633.3%", "3800"], ["66.7%", "666.7%", "4000"], ["70%", "700%", "4200"], ["73.3%", "733.3%", "4400"]],
     },
     passive:     {
       name: "Resurrect, my love.",

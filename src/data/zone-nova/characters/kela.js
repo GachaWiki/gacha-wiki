@@ -187,7 +187,7 @@ export const kelaData = {
       cooldown: "5.0s",
       description: "Heals the allied unit with the lowest HP percentage, restoring 69% Attack + 140 HP",
       template: "Heals the allied unit with the lowest HP percentage, restoring {0} Attack + {1} HP",
-      levelValues: [["49.5%", "140"], ["51%", "140"], ["52.5%", "140"], ["54%", "140"], ["55.5%", "140"], ["57%", "140"], ["58.5%", "140"], ["60%", "140"], ["61.5%", "140"], ["63%", "280"], ["64.5%", "140"], ["66%", "140"], ["67.5%", "140"], ["69%", "140"]],
+      levelValues: [["49.5%", "140"], ["51%", "156"], ["52.5%", "171"], ["54%", "187"], ["55.5%", "202"], ["57%", "218"], ["58.5%", "233"], ["60%", "249"], ["61.5%", "264"], ["63%", "280"], ["64.5%", "296"], ["66%", "311"], ["67.5%", "327"], ["69%", "342"]],
     },
     ultimate:     {
       name: "Elder Sister's Care",
@@ -195,7 +195,7 @@ export const kelaData = {
       cooldown: "1.0s",
       description: "Heals the allied unit with the lowest HP percentage, restoring 128% Attack + 279 HP",
       template: "Heals the allied unit with the lowest HP percentage, restoring {0} Attack + {1} HP",
-      levelValues: [["102%", "279"], ["104%", "279"], ["106%", "279"], ["108%", "279"], ["110%", "279"], ["112%", "279"], ["114%", "279"], ["116%", "279"], ["118%", "279"], ["120%", "558"], ["122%", "279"], ["124%", "279"], ["126%", "279"], ["128%", "279"]],
+      levelValues: [["102%", "279"], ["104%", "310"], ["106%", "341"], ["108%", "372"], ["110%", "403"], ["112%", "434"], ["114%", "465"], ["116%", "496"], ["118%", "527"], ["120%", "558"], ["122%", "589"], ["124%", "620"], ["126%", "651"], ["128%", "682"]],
     },
     passive:     {
       name: "Jack-of-All-Trades Power",

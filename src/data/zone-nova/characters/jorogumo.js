@@ -188,7 +188,7 @@ export const jorogumoData = {
       cooldown: "3.0s",
       description: "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 21.6% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance. ",
       template: "The friendly unit with the lowest current health percentage gains a continuous health regeneration of {0} + {1} of its own attack power for 3 seconds; during the continuous regeneration, gain {2} all resistance. ",
-      levelValues: [["10%", "180", "10%"], ["10.9%", "180", "10%"], ["11.8%", "180", "10%"], ["12.7%", "180", "10%"], ["13.6%", "180", "10%"], ["14.4%", "180", "10%"], ["15.3%", "180", "10%"], ["16.2%", "180", "10%"], ["17.1%", "180", "10%"], ["18%", "360", "10%"], ["18.9%", "180", "10%"], ["19.8%", "180", "10%"], ["20.7%", "180", "10%"], ["21.6%", "180", "10%"]],
+      levelValues: [["10%", "180", "10%"], ["10.9%", "200", "10%"], ["11.8%", "220", "10%"], ["12.7%", "240", "10%"], ["13.6%", "260", "10%"], ["14.4%", "280", "10%"], ["15.3%", "300", "10%"], ["16.2%", "320", "10%"], ["17.1%", "340", "10%"], ["18%", "360", "10%"], ["18.9%", "380", "10%"], ["19.8%", "400", "10%"], ["20.7%", "420", "10%"], ["21.6%", "440", "10%"]],
     },
     ultimate:     {
       name: "Umbrella Blossom",
@@ -196,7 +196,7 @@ export const jorogumoData = {
       cooldown: "1.0s",
       description: "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 46% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
       template: "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by {0} + {1} HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
-      levelValues: [["20%", "100", "0.6%", "0.3%"], ["22%", "100", "0.6%", "0.3%"], ["24%", "100", "0.6%", "0.3%"], ["26%", "100", "0.6%", "0.3%"], ["28%", "100", "0.6%", "0.3%"], ["30%", "100", "0.6%", "0.3%"], ["32%", "100", "0.6%", "0.3%"], ["34%", "100", "0.6%", "0.3%"], ["36%", "100", "0.6%", "0.3%"], ["38%", "200", "0.6%", "0.3%"], ["40%", "100", "0.6%", "0.3%"], ["42%", "100", "0.6%", "0.3%"], ["44%", "100", "0.6%", "0.3%"], ["46%", "100", "0.6%", "0.3%"]],
+      levelValues: [["20%", "100", "0.6%", "0.3%"], ["22%", "111", "0.6%", "0.3%"], ["24%", "122", "0.6%", "0.3%"], ["26%", "133", "0.6%", "0.3%"], ["28%", "144", "0.6%", "0.3%"], ["30%", "156", "0.6%", "0.3%"], ["32%", "167", "0.6%", "0.3%"], ["34%", "178", "0.6%", "0.3%"], ["36%", "189", "0.6%", "0.3%"], ["38%", "200", "0.6%", "0.3%"], ["40%", "211", "0.6%", "0.3%"], ["42%", "222", "0.6%", "0.3%"], ["44%", "233", "0.6%", "0.3%"], ["46%", "244", "0.6%", "0.3%"]],
     },
     passive:     {
       name: "Umbrella Heal",

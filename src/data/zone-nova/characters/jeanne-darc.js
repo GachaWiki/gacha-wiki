@@ -188,7 +188,7 @@ export const jeanneDArcData = {
       cooldown: "8.0s",
       description: "After a brief cast, heals the allied unit with the lowest HP percentage, restoring 81.2% Attack + 185 HP, 3 times consecutively",
       template: "After a brief cast, heals the allied unit with the lowest HP percentage, restoring {0} Attack + {1} HP, 3 times consecutively",
-      levelValues: [["61%", "185"], ["62.6%", "185"], ["64.1%", "185"], ["65.7%", "185"], ["67.2%", "185"], ["68.8%", "185"], ["70.3%", "185"], ["71.9%", "185"], ["73.4%", "185"], ["75%", "370"], ["76.6%", "185"], ["78.1%", "185"], ["79.7%", "185"], ["81.2%", "185"]],
+      levelValues: [["61%", "185"], ["62.6%", "206"], ["64.1%", "226"], ["65.7%", "247"], ["67.2%", "267"], ["68.8%", "288"], ["70.3%", "308"], ["71.9%", "329"], ["73.4%", "349"], ["75%", "370"], ["76.6%", "391"], ["78.1%", "411"], ["79.7%", "432"], ["81.2%", "452"]],
     },
     ultimate:     {
       name: "Divine Heavenly Revelation",
@@ -196,13 +196,13 @@ export const jeanneDArcData = {
       cooldown: "1.0s",
       description: "Restores 91.7% Attack + 278 HP to all allied units And adds 3 stacks of [holy Healing] to self, up to 4 stacks",
       template: "Restores {0} Attack + {1} HP to all allied units And adds 3 stacks of [holy Healing] to self, up to 4 stacks",
-      levelValues: [["70%", "278"], ["71.7%", "278"], ["73.3%", "278"], ["75%", "278"], ["76.7%", "278"], ["78.3%", "278"], ["80%", "278"], ["81.7%", "278"], ["83.3%", "278"], ["85%", "555"], ["86.7%", "278"], ["88.3%", "278"], ["90%", "278"], ["91.7%", "278"]],
+      levelValues: [["70%", "278"], ["71.7%", "309"], ["73.3%", "340"], ["75%", "370"], ["76.7%", "401"], ["78.3%", "432"], ["80%", "463"], ["81.7%", "493"], ["83.3%", "524"], ["85%", "555"], ["86.7%", "586"], ["88.3%", "617"], ["90%", "647"], ["91.7%", "678"]],
     },
     passive:     {
       name: "Holy Blood Healing",
-      description: "When an allied unit is attacked, consumes 1 stack of [holy Healing] to restore 119.8% Attack + 185 HP to that unit, with a 1-second cooldown per unit\nWhen an allied unit enters a dying state, revives them after 5 seconds, restoring 286.7% Attack + 1110 HP, once per battle",
+      description: "When an allied unit is attacked, consumes 1 stack of [holy Healing] to restore 119.8% Attack + 452 HP to that unit, with a 1-second cooldown per unit\nWhen an allied unit enters a dying state, revives them after 5 seconds, restoring 286.7% Attack + 2713 HP, once per battle",
       template: "When an allied unit is attacked, consumes 1 stack of [holy Healing] to restore {0} Attack + {1} HP to that unit, with a 1-second cooldown per unit\nWhen an allied unit enters a dying state, revives them after 5 seconds, restoring {2} Attack + {3} HP, once per battle",
-      levelValues: [["88%", "185", "135%", "1110"], ["90.4%", "185", "146.7%", "1110"], ["92.9%", "185", "158.3%", "1110"], ["95.3%", "185", "170%", "1110"], ["97.8%", "185", "181.7%", "1110"], ["100.2%", "185", "193.3%", "1110"], ["102.7%", "185", "205%", "1110"], ["105.1%", "185", "216.7%", "1110"], ["107.6%", "185", "228.3%", "1110"], ["110%", "370", "240%", "2220"], ["112.4%", "185", "251.7%", "1110"], ["114.9%", "185", "263.3%", "1110"], ["117.3%", "185", "275%", "1110"], ["119.8%", "185", "286.7%", "1110"]],
+      levelValues: [["88%", "185", "135%", "1110"], ["90.4%", "206", "146.7%", "1233"], ["92.9%", "226", "158.3%", "1357"], ["95.3%", "247", "170%", "1480"], ["97.8%", "267", "181.7%", "1603"], ["100.2%", "288", "193.3%", "1727"], ["102.7%", "308", "205%", "1850"], ["105.1%", "329", "216.7%", "1973"], ["107.6%", "349", "228.3%", "2097"], ["110%", "370", "240%", "2220"], ["112.4%", "391", "251.7%", "2343"], ["114.9%", "411", "263.3%", "2467"], ["117.3%", "432", "275%", "2590"], ["119.8%", "452", "286.7%", "2713"]],
     },
   },
 

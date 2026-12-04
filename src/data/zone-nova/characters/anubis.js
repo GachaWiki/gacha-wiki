@@ -196,13 +196,13 @@ export const anubisData = {
       cooldown: "1.0s",
       description: "Restores 113.7% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 113.7% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
       template: "Restores {0} Attack + {1} HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores {2} Attack + {3} HP to all allied units And reduces their damage taken by 10% for 10 seconds",
-      levelValues: [["85.5%", "278", "85.5%", "278"], ["87.7%", "278", "87.7%", "278"], ["89.8%", "278", "89.8%", "278"], ["92%", "278", "92%", "278"], ["94.2%", "278", "94.2%", "278"], ["96.3%", "278", "96.3%", "278"], ["98.5%", "278", "98.5%", "278"], ["100.7%", "278", "100.7%", "278"], ["102.8%", "278", "102.8%", "278"], ["105%", "555", "105%", "555"], ["107.2%", "278", "107.2%", "278"], ["109.3%", "278", "109.3%", "278"], ["111.5%", "278", "111.5%", "278"], ["113.7%", "278", "113.7%", "278"]],
+      levelValues: [["85.5%", "278", "85.5%", "278"], ["87.7%", "309", "87.7%", "309"], ["89.8%", "340", "89.8%", "340"], ["92%", "370", "92%", "370"], ["94.2%", "401", "94.2%", "401"], ["96.3%", "432", "96.3%", "432"], ["98.5%", "463", "98.5%", "463"], ["100.7%", "493", "100.7%", "493"], ["102.8%", "524", "102.8%", "524"], ["105%", "555", "105%", "555"], ["107.2%", "586", "107.2%", "586"], ["109.3%", "617", "109.3%", "617"], ["111.5%", "647", "111.5%", "647"], ["113.7%", "678", "113.7%", "678"]],
     },
     passive:     {
       name: "Soul Siphon",
-      description: "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 97.8% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+      description: "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 97.8% Attack + 452 HP And enables one [Enhanced ULT] within 8 seconds",
       template: "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring {0} Attack + {1} HP And enables one [Enhanced ULT] within 8 seconds",
-      levelValues: [["72.5%", "185"], ["74.4%", "185"], ["76.4%", "185"], ["78.3%", "185"], ["80.3%", "185"], ["82.2%", "185"], ["84.2%", "185"], ["86.1%", "185"], ["88.1%", "185"], ["90%", "370"], ["91.9%", "185"], ["93.9%", "185"], ["95.8%", "185"], ["97.8%", "185"]],
+      levelValues: [["72.5%", "185"], ["74.4%", "206"], ["76.4%", "226"], ["78.3%", "247"], ["80.3%", "267"], ["82.2%", "288"], ["84.2%", "308"], ["86.1%", "329"], ["88.1%", "349"], ["90%", "370"], ["91.9%", "391"], ["93.9%", "411"], ["95.8%", "432"], ["97.8%", "452"]],
     },
   },
 
