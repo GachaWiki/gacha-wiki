@@ -27,10 +27,12 @@ export const zoneNovaConfig = {
   timers: {
     'ero-labs': {
       maintenance: {
-        startDate: '2025-10-28T06:00:00Z', // October 28, 14:00 UTC+8
-        endDate: '2025-10-28T08:00:00Z', // October 28, 16:00 UTC+8
+        // Next patch by the game's biweekly cadence (every second Tuesday 14:00 UTC+8); the
+        // current limited banners, Rift Surge and Trial of Bravery all end that morning.
+        startDate: '2026-12-08T06:00:00Z', // December 8, 14:00 UTC+8
+        endDate: '2026-12-08T08:00:00Z', // December 8, 16:00 UTC+8
         duration: 2,
-        subtitle: 'Scheduled October 28, 14:00-16:00 UTC+8',
+        subtitle: 'Expected December 8, 14:00-16:00 UTC+8',
       },
       rifts: [
         { name: 'Rift Surge VII', endDate: '2025-08-18T20:00:00Z' }, // August 18, 20:00 UTC (from rifts data)
