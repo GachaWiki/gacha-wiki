@@ -1,0 +1,16 @@
+---
+import CharacterIndividualLayout from '../../../../layouts/zone-nova/CharacterIndividualLayout.astro';
+import CharacterPageTemplate from '../../../../templates/zone-nova/CharacterPageTemplate.astro';
+import { paimonData, paimonSEO } from '../../../../data/zone-nova/characters/paimon.js';
+
+export const prerender = true;
+---
+
+<CharacterIndividualLayout
+  title={paimonSEO.title}
+  description={paimonSEO.description}
+  gameTitle={paimonData.name}
+  character={paimonData}
+>
+  <CharacterPageTemplate characterData={paimonData} />
+</CharacterIndividualLayout>

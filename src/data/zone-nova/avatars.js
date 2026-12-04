@@ -31,6 +31,7 @@ export const CUTE_AVATARS = {
   'nina': 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/avatars/4039-cute.png',
   'odin': 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/avatars/4020-cute.png',
   'ootakemaru': 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/avatars/4060-cute.png',
+  'paimon': 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/avatars/4063-cute.png',
   'poseidon': 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/avatars/4056-cute.png',
   'pride-lucifer': 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/avatars/4034-cute.png',
   'set': 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/avatars/4052-cute.png',

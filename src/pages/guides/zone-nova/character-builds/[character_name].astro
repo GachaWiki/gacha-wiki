@@ -15,6 +15,7 @@ import { ootakemaruData } from '../../../../data/zone-nova/characters/ootakemaru
 import { suzukagozenData } from '../../../../data/zone-nova/characters/suzuka-gozen.js';
 import { milaData } from '../../../../data/zone-nova/characters/mila.js';
 import { nahemaData } from '../../../../data/zone-nova/characters/nahema.js';
+import { paimonData } from '../../../../data/zone-nova/characters/paimon.js';
 import { naiyaData } from '../../../../data/zone-nova/characters/naiya.js';
 import { pennyData } from '../../../../data/zone-nova/characters/penny.js';
 import { apolloData } from '../../../../data/zone-nova/characters/apollo.js';
@@ -128,6 +129,8 @@ const characterData =
                                        ? milaData
                                        : finalCharacter.slug === 'nahema'
                                          ? nahemaData
+                                         : finalCharacter.slug === 'paimon'
+                                           ? paimonData
                                    : finalCharacter.slug === 'hiyori'
                                      ? hiyoriData
                                      : null;

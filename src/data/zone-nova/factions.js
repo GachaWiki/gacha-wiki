@@ -77,6 +77,7 @@ export const ZONE_NOVA_FACTIONS = {
       'Pride-Lucifer',
       'Wrath-Samael',
       'Nahema',
+      'Paimon',
     ],
     color: '#673ab7',
     description: 'The Bikta faction with demonic influences',

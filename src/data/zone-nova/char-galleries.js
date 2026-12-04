@@ -262,6 +262,12 @@ export const CHAR_GALLERIES = {
     { label: 'Event 20 Banner', title: '[Snowfield Journey: The Chase Between Demons, Celestial Maidens, and Bandits] Part 1', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/gallery/campaign/campaign-39.webp', w: 433, h: 212 },
     { label: 'Gacha Banner', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/gallery/gacha/ootakemaru.webp', w: 433, h: 212 },
   ],
+  'paimon': [
+    { label: 'Awakened', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/gallery/awaken/paimon.webp', w: 256, h: 256 },
+    { label: 'Event 21', title: '[Moonlit Revelry: A Rebellious Dance and Sweet Dreams] Part 2', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/events/event-21-b.webp', w: 1024, h: 512 },
+    { label: 'Event 21 Banner', title: '[Moonlit Revelry: A Rebellious Dance and Sweet Dreams] Part 2', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/gallery/campaign/campaign-42.webp', w: 433, h: 212 },
+    { label: 'Gacha Banner', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/gallery/gacha/paimon.webp', w: 433, h: 212 },
+  ],
   'penny': [
     { label: 'Awakened', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/gallery/awaken/penny.webp', w: 256, h: 256 },
     { label: 'Event 9', title: '[The Fake Villainous Heiress: Red-Clad Saint Snow]', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/events/event-09.webp', w: 1024, h: 512 },

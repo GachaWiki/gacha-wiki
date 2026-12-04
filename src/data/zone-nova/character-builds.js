@@ -45,6 +45,7 @@ import { ootakemaruBuild } from './character-builds/ootakemaru.js';
 import { suzukagozenBuild } from './character-builds/suzuka-gozen.js';
 import { milaBuild } from './character-builds/mila.js';
 import { nahemaBuild } from './character-builds/nahema.js';
+import { paimonBuild } from './character-builds/paimon.js';
 import { cleopatraBuild } from './character-builds/cleopatra.js';
 import { erikaBuild } from './character-builds/erika.js';
 import { greedMammonBuild } from './character-builds/greed-mammon.js';
@@ -203,6 +204,8 @@ export const CHARACTER_BUILDS = {
   'mila': milaBuild,
   // Nahema Build - SSR Fire Tank
   'nahema': nahemaBuild,
+  // Paimon Build - SSR Ice Healer
+  'paimon': paimonBuild,
 
   // Cleopatra Build - SSR Chaos Destroyer
   'cleopatra': cleopatraBuild,
