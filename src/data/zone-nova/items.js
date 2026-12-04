@@ -1,5 +1,5 @@
 // Zone Nova item database - generated from decrypted stack_item_info master data
-// 520 items. Source: D:\ZoneNova\output\masterdata (AES crack 2026-09-03).
+// 521 items. Source: D:\ZoneNova\output\masterdata (AES crack 2026-09-03).
 // Regen: python D:\ZoneNova\gen_items_js.py
 
 export const items = [
@@ -2045,7 +2045,7 @@ export const items = [
   },
   {
     id: 91043,
-    name: 'Nakhma (S)',
+    name: 'Nahema (S)',
     description: '',
     rarity: 'SSR',
     type: 'Avatar',
@@ -2053,7 +2053,7 @@ export const items = [
   },
   {
     id: 91044,
-    name: 'Lazy Dreams - Paimon (S)',
+    name: 'Paimon (S)',
     description: '',
     rarity: 'SSR',
     type: 'Avatar',
@@ -4148,6 +4148,14 @@ export const items = [
     icon: 'Icon_Character_Awaken_4062.png',
   },
   {
+    id: 1104063,
+    name: 'Paimon\'s Soul Stone',
+    description: 'Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart.',
+    rarity: 'SSR',
+    type: 'Awakening',
+    icon: 'Icon_Character_Awaken_4063.png',
+  },
+  {
     id: 1108001,
     name: 'Sigurd Soul Stone',
     description: 'Inside, there seems to be a ball of everlasting flame slowly rotating, occasionally flashing bright spots like stars. Its surface is engraved with tiny cracks, but it exudes an indestructible aura, as if it has experienced the baptism of countless years. When you hold it in your hand, a warm and heavy feeling will spread along the palm of your hand and reach the bottom of your heart.',
@@ -4167,7 +4175,7 @@ export const items = [
 
 export const itemTypes = [
   { name: 'Avatar', count: 186 },
-  { name: 'Awakening', count: 70 },
+  { name: 'Awakening', count: 71 },
   { name: 'Campaign Token', count: 43 },
   { name: 'Character EXP', count: 3 },
   { name: 'Character Rank-Up', count: 21 },

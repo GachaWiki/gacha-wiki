@@ -12,7 +12,7 @@ export const riftSurge27Data = {
   focus: 'Heal Damage Reduction',
   lawEffects: [
     "When healed, all allied characters reduce Damage Taken by 30% for 10 seconds",
-    "After an allied character heals, they gain 1 stack of [Power of Faith]. When an allied character with 30 stacks of [Power of Faith] casts an Ultimate Skill, [Surge of Conviction] is summoned, dealing 30% of the character's Max HP as Holy</color> Damage to all enemies and increasing allied Energy Recovery Rate by 50% for the next 5 seconds. [Surge of Conviction] triggers up to once every 2 seconds."
+    "After an allied character heals, they gain 1 stack of [Power of Faith]. When an allied character with 30 stacks of [Power of Faith] casts an Ultimate Skill, [Surge of Conviction] is summoned, dealing 30% of the character's Max HP as Holy Damage to all enemies and increasing allied Energy Recovery Rate by 50% for the next 5 seconds. [Surge of Conviction] triggers up to once every 2 seconds."
   ],
 };
 

@@ -8,10 +8,10 @@ export const riftSurge39Data = {
   endDate: '2026-11-10T03:59:00',
   eventPeriod: 'October 28, 2026 14:15 - November 10, 2026 03:59',
   shortDescription: 'Limited-time Rift Surge Event (Wave XXXIX) featuring blaze & frost damage + healing and shield decay mechanics.',
-  fullDescription: "Rift Surge XXXIX focuses on blaze & frost damage + healing and shield decay. Increases the damage dealt by our characters by 50% for both Blaze</color> and Frost</color> attributes.",
+  fullDescription: "Rift Surge XXXIX focuses on blaze & frost damage + healing and shield decay. Increases the damage dealt by our characters by 50% for both Blaze and Frost attributes.",
   focus: 'Blaze & Frost Damage + Healing and Shield Decay',
   lawEffects: [
-    "Increases the damage dealt by our characters by 50% for both Blaze</color> and Frost</color> attributes.",
+    "Increases the damage dealt by our characters by 50% for both Blaze and Frost attributes.",
     "Reduces the healing received by our characters by 20% for 8 seconds after receiving healing, triggering a maximum of once every 4 seconds, stacking up to 10 times.",
     "Reduces the effectiveness of shields gained by our characters by 20% for 8 seconds after receiving a shield, triggering a maximum of once every 4 seconds, stacking up to 10 times."
   ],

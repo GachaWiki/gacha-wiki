@@ -12,7 +12,7 @@ export const riftSurge23Data = {
   focus: 'Disruptor & Destroyer Energy',
   lawEffects: [
     "At the start of the battle, for each deployed ally who is an Interrupter or Destroyer, gain 2 energy points.",
-    "When our character provides healing, they gain 1 stack of Faith Power. When a character reaches 30 stacks of Faith Power and uses an Ultimate Skill, they summon Wave of Conviction, dealing Holy</color> damage equal to 30% of their max HP to all enemies and increasing all allies’ energy recovery speed by 50% for the next 5 seconds. Wave of Conviction can be triggered at most once every 2 seconds."
+    "When our character provides healing, they gain 1 stack of Faith Power. When a character reaches 30 stacks of Faith Power and uses an Ultimate Skill, they summon Wave of Conviction, dealing Holy damage equal to 30% of their max HP to all enemies and increasing all allies’ energy recovery speed by 50% for the next 5 seconds. Wave of Conviction can be triggered at most once every 2 seconds."
   ],
 };
 

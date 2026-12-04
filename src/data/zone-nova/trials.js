@@ -184,6 +184,14 @@ export const BRAVERY_SEASONS = [
     factionsRaw: [1, 4, 6, 8],
     rule: 'Every 10 seconds, all units recover 3% of their maximum health. When a unit\'s health drops to 30% or below for the first time and it survives, it gains 4 seconds of [Tenacity]: during which it will not be knocked down by damage.',
   },
+  {
+    id: 31,
+    start: '2026-11-24',
+    end: '2026-12-08',
+    factions: factionsOf([2, 3, 4, 8]),
+    factionsRaw: [2, 3, 4, 8],
+    rule: "[Blood-Eroding Mist] Crimson mist eats away at protection, turning fading vitality into bloodlust. Every 10 seconds, all allies gain 1 stack of [Blood Erosion]. Stacks continue to accumulate and last indefinitely. Each stack reduces outgoing healing and shield effectiveness by 10%, increases damage dealt by 3%, and deals damage over time every 3 seconds with a base value of 2% of the holder's current HP. This base damage scales with stack count; actual damage follows normal damage rules.",
+  },
 ];
 
 // Current season stages (tower_setting_info): 180s time limit each

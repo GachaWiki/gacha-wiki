@@ -8,10 +8,10 @@ export const riftSurge40Data = {
   endDate: '2026-11-24T03:59:00',
   eventPeriod: 'November 11, 2026 14:15 - November 24, 2026 03:59',
   shortDescription: 'Limited-time Rift Surge Event (Wave XL) featuring chaos & holy damage + shielded damage boost mechanics.',
-  fullDescription: "Rift Surge XL focuses on chaos & holy damage + shielded damage boost. Allies deal 40% more Chaos</color> and Holy</color> damage.",
+  fullDescription: "Rift Surge XL focuses on chaos & holy damage + shielded damage boost. Allies deal 40% more Chaos and Holy damage.",
   focus: 'Chaos & Holy Damage + Shielded Damage Boost',
   lawEffects: [
-    "Allies deal 40% more Chaos</color> and Holy</color> damage.",
+    "Allies deal 40% more Chaos and Holy damage.",
     "After receiving healing, an ally gains [Sweet Echo]: Ultimate damage increases by 30% for 8s. Max 1 stack; reapplying refreshes the duration. Each ally can trigger this once every 2s.",
     "While shielded, allies deal 20% more damage and 40% more Pursue damage."
   ],

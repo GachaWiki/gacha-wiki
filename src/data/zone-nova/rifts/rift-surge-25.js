@@ -12,7 +12,7 @@ export const riftSurge25Data = {
   focus: 'Pursue Damage',
   lawEffects: [
     "Allied characters' Pursue Damage to enemies increases by 100%.",
-    "After dealing Pursue Damage, allied characters apply 1 stack of [Thunder Mark]. When dealing damage to an enemy with 10 stacks of [Thunder Mark], it detonates, dealing 300% of the character's Attack Power as Holy</color> damage and increasing Pursue Damage taken by 50% for the next 5 seconds.",
+    "After dealing Pursue Damage, allied characters apply 1 stack of [Thunder Mark]. When dealing damage to an enemy with 10 stacks of [Thunder Mark], it detonates, dealing 300% of the character's Attack Power as Holy damage and increasing Pursue Damage taken by 50% for the next 5 seconds.",
     "Each successful [Block] by an allied character deals 30% of their Defense as damage to nearby enemies, triggering up to once every",
     "5 seconds.",
     "Each successful [Block] by an allied character increases all allies' damage dealt by 2%, stacking up to 25 times, lasting 15 seconds."
