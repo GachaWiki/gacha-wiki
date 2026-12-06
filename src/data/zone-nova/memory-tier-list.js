@@ -50,7 +50,7 @@ export const MEMORY_CLASS_ORDER = [
 
 export const MEMORY_TIER_LIST = {
   name: 'Memory Card Rankings by Class',
-  lastUpdated: '2026-11-10',
+  lastUpdated: '2026-12-04',
   description:
     'Memory card rankings by class. Each character can only equip memories matching their class.',
   tiers: {
@@ -146,7 +146,7 @@ export const MEMORY_TIER_LIST = {
     },
     Healer: {
       UR: [],
-      SSS: [{ name: "Serpentine Frenzy " }, { name: "The Beauty of Heikyo Castle" }],
+      SSS: [{ name: "Serpentine Frenzy " }, { name: "The Beauty of Heikyo Castle" }, { name: "Midnight Pact" }],
       SS: [
         { name: "A Smile to Topple Cities" },
         { name: "Are the glasses the real thing?" },

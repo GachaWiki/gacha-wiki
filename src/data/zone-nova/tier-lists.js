@@ -57,8 +57,8 @@ export const UNIT_RECOMMENDATIONS = [
   },
   {
     title: 'Most Used Healers',
-    characters: ['Medusa', 'Jill'],
-    description: 'the prime 2 healers for now. They become really core for any build.',
+    characters: ['Medusa', 'Jill', 'Paimon'],
+    description: 'the prime 3 healers for now. They become really core for any build.',
   },
   {
     title: 'PvP',
@@ -87,11 +87,11 @@ export const CLASS_ORDER = [
 // Overall PvE Tier List - General content performance
 export const PVE_TIER_LIST = {
   name: 'PvE Rankings by Class & Role',
-  lastUpdated: '2026-11-10',
+  lastUpdated: '2026-12-06',
   description:
     'Class-based PvE rankings with role highlights for story, events, and general progression.',
   tiers: {
-    UR: [{ name: 'Bors' }, { name: 'Medusa' }, { name: 'Mila' }],
+    UR: [{ name: 'Bors' }, { name: 'Medusa' }, { name: 'Mila' }, { name: 'Paimon' }],
     SSS: [
       { name: 'Sharin' },
       { name: 'Gluttony - Beelzebub' },
@@ -175,10 +175,10 @@ export const PVE_TIER_LIST = {
 // PvP Arena Tier List
 export const PVP_TIER_LIST = {
   name: 'PvP Rankings by Class & Role',
-  lastUpdated: '2026-11-10',
+  lastUpdated: '2026-12-06',
   description: 'Class-based Arena PvP rankings with role highlights for competitive play.',
   tiers: {
-    UR: [{ name: 'Pride-Lucifer' }, { name: 'Bors' }, { name: 'Medusa' }, { name: 'Mila' }, { name: 'Suzuka Gozen' }],
+    UR: [{ name: 'Pride-Lucifer' }, { name: 'Bors' }, { name: 'Medusa' }, { name: 'Mila' }, { name: 'Suzuka Gozen' }, { name: 'Paimon' }],
     SSS: [{ name: 'Sharin' }, { name: 'Gluttony - Beelzebub' }, { name: 'Keller' }, { name: 'Nina' }, { name: 'Morgan Le Fay' }, { name: 'Odin' }, { name: 'Tamamo-no-Mae' }, { name: 'Jill' }, { name: 'Jorogumo' }, { name: 'Apep' }, { name: 'Artemis' }, { name: 'Freya' }, { name: 'Hiyori' }, { name: 'Veronica' }, { name: 'Set' }, { name: 'Brynhild' }, { name: 'Fenrir' }, { name: 'Ootakemaru' }],
     SS: [
       { name: 'Gaia' },
@@ -235,9 +235,11 @@ export const PVP_TIER_LIST = {
 };
 
 // New Player Tier List (F2P Friendly)
+// Only the regular recruitment characters: a limited recruitment character cannot be obtained
+// on a new account, so it is not listed here whatever its strength.
 export const NEW_PLAYER_TIER_LIST = {
   name: 'New Player / F2P Tier List',
-  lastUpdated: '2026-11-10',
+  lastUpdated: '2026-12-06',
   description:
     'You can get any character from this list from day 1. This tier list focuses on accessibility for new players. The main problem early on is finding good damage dealers.',
   tiers: {
@@ -258,10 +260,8 @@ export const NEW_PLAYER_TIER_LIST = {
       { name: 'Zashiki-warashi' },
       { name: 'Horus' },
       { name: 'Hera' },
-      { name: 'Bors' },
-      { name: 'Medusa' },
     ],
-    S: [{ name: 'Snow Girl' }, { name: 'Merlin' }, { name: 'Arthur' }, { name: 'Greed Mammon' }, { name: 'Veronica' }, { name: 'Poseidon' }, { name: 'Set' }, { name: 'Nephthys' }, { name: 'Bedivere' }, { name: 'Brynhild' }, { name: 'Fenrir' }, { name: 'Ootakemaru' }, { name: 'Suzuka Gozen' }],
+    S: [{ name: 'Snow Girl' }, { name: 'Merlin' }, { name: 'Arthur' }, { name: 'Greed Mammon' }],
     A: [
       { name: 'Tefnut' },
       { name: 'Bastet' },
@@ -403,6 +403,22 @@ export function getCharactersByTier(tierLevel, listType = 'pve') {
 
 // Tier list changelog
 export const TIER_LIST_CHANGELOG = [
+  {
+    date: '2026-12-06',
+    changes: [
+      'The New Player / F2P list now holds only the regular recruitment characters. Limited recruitment characters are no longer listed there: Bors, Medusa, Veronica, Poseidon, Set, Nephthys, Bedivere, Brynhild, Fenrir, Ootakemaru and Suzuka Gozen keep their PvE and PvP tiers',
+    ],
+  },
+  {
+    date: '2026-11-24',
+    changes: [
+      'New character added: Paimon (UR PvE, UR PvP). Not listed for New Players: she is a limited recruitment character and cannot be obtained on a new account',
+      'Paimon is an Ice Healer built around [Dream Sand]: at battle start every ally gains Max HP, a 30% Max HP shield, 2 stacks of [Dream Sand] (each stack +20% DEF, +10% damage reduction, +36.7% healing received) and 1 [Dream Double] rescue charge that keeps them at 1 HP. Allies regain a stack every 3 seconds and spend 2 stacks on each Ultimate cast or when they take a hit at 50% HP or lower, triggering a team heal plus a shield',
+      'Her combo skill grants all allies +25% ATK, +25% Max HP and +25% healing received, plus +10% healing dealt and -5% damage taken for every 500 ATK she has at battle start (up to 7 times each)',
+      'Season synergy: Rift Surge XLII (November 24 - December 22, a 28-day window) buffs Frost damage by 50% and rewards healing allies holding 2 [Nightmare] stacks with [Sweet Dreams] (skill damage +45%, energy gain efficiency +30%)',
+      'Memory card added: Midnight Pact (SSS for Healers)',
+    ],
+  },
   {
     date: '2026-11-10',
     changes: [

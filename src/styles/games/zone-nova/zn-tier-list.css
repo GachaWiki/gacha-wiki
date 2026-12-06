@@ -1103,7 +1103,8 @@
   border: 1px solid var(--zn-border);
   border-radius: 10px;
   padding: 0.9rem 1.1rem;
-  margin: 0 0 1.25rem;
+  margin: 0 0 2.25rem; /* stands between the list info and the recommendation cards */
+
   color: var(--zn-text-primary);
   font-size: var(--text-sm);
   line-height: 1.6;

@@ -72,15 +72,17 @@ structuredListTypes.forEach(listType => {
         <p class="tl-updated" id="list-updated">Last updated: {ALL_TIER_LISTS.pve.lastUpdated}</p>
       </div>
 
-      <!-- Recommended Pairs -->
+      <p class="tl-rune-note">
+        Note: when building character runes, always choose the % percentage option over flat.
+        Even if you needed ATK for a DPS but got HP or DEF %, they give more value than flat
+        by quite a bit. For DPS choose HP %, it is the best defense, even for tanks.
+      </p>
+
+      <!-- Recommended Pairs and Units: picks from the whole roster, so the script below does not
+           show them on the New Player / F2P tab, which lists regular recruitment characters only -->
       {
         RECOMMENDED_PAIRS.length > 0 && (
           <section class="tl-pairs">
-            <p class="tl-rune-note">
-              Note: when building character runes, always choose the % percentage option over flat.
-              Even if you needed ATK for a DPS but got HP or DEF %, they give more value than flat
-              by quite a bit. For DPS choose HP %, it is the best defense, even for tanks.
-            </p>
             <h3 class="tl-pairs-title">Recommended Pairs</h3>
             <div class="tl-pairs-row">
             {RECOMMENDED_PAIRS.map(pair => (
@@ -316,6 +318,7 @@ structuredListTypes.forEach(listType => {
       const makerModeContent = document.getElementById('maker-mode-content');
       const tierListInfo = document.getElementById('tier-list-info');
       const tierListDisplays = document.querySelectorAll('.tl-structured-display');
+      const recommendationBlocks = document.querySelectorAll('.tl-pairs');
 
       const makerPool = document.getElementById('maker-pool');
       const makerTierList = document.getElementById('maker-tier-list');
@@ -337,6 +340,12 @@ structuredListTypes.forEach(listType => {
 
         tierListDisplays.forEach(display => {
           display.style.display = display.id === `${listType}-tier-display` ? 'block' : 'none';
+        });
+
+        // The New Player / F2P list holds only the regular recruitment characters; the
+        // recommended pairs and units are picked from the whole roster
+        recommendationBlocks.forEach(block => {
+          block.style.display = listType === 'new-player' ? 'none' : '';
         });
       }
 
