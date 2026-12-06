@@ -1,0 +1,46 @@
+---
+// The memory cards of one group (Recommended or Alternatives) inside the Build section of a
+// Zone Nova character (character page and build page): each card as its picture beside the
+// name and the card's own effect at awakening level 5. Nothing here links to another page.
+import ZNMemoryImage from './ZNMemoryImage.astro';
+
+interface Props {
+  cards: any[];
+}
+
+const { cards } = Astro.props;
+
+// A level 5 effect often explains one of its buffs in lines that start with the buff's name,
+// as in "[Restful Sleep]: ...". The name is set in bold, like on the card's own page.
+const tokenLine = (line: string) => line.match(/^(\[[^\]]+\]:)\s*(.*)$/);
+---
+
+<ul class="zn-build-cards" role="list">
+  {cards.map((card: any) => (
+    <li class:list={['zn-build-card', { 'zn-build-card-noart': !card.image }]}>
+      {card.image && (
+        <ZNMemoryImage
+          imageName={card.image}
+          alt=""
+          width={96}
+          height={128}
+          loading="lazy"
+          class="zn-build-card-art"
+        />
+      )}
+      <div class="zn-build-card-text">
+        <span class="zn-build-item-name">{card.name}</span>
+        {card.description.map((line: string) => {
+          const token = tokenLine(line);
+          return token ? (
+            <p class="zn-build-note">
+              <strong class="zn-build-token">{token[1]}</strong> {token[2]}
+            </p>
+          ) : (
+            <p class="zn-build-note">{line}</p>
+          );
+        })}
+      </div>
+    </li>
+  ))}
+</ul>

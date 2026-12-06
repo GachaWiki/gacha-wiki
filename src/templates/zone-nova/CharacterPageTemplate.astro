@@ -14,6 +14,8 @@ import {
 import { BUFF_EXPLANATIONS } from '../../data/zone-nova/memories.js';
 import { getCharGallery } from '../../data/zone-nova/char-galleries.js';
 import { CUTE_AVATARS } from '../../data/zone-nova/avatars.js';
+import ZNBuildSection from '../../components/zone-nova/ZNBuildSection.astro';
+import { getCharacterBuild } from '../../data/zone-nova/character-builds.js';
 
 interface Props {
   characterData: any;
@@ -24,6 +26,9 @@ const { characterData } = Astro.props;
 // URL slug of this character page (e.g. /guides/zone-nova/characters/erika/ → erika).
 // Matches the index's slug/detailUrl.
 const currentSlug = Astro.url.pathname.replace(/\/+$/, '').split('/').pop() ?? '';
+
+// Runes + memory cards for this character (every character has a build file)
+const build = getCharacterBuild(currentSlug);
 
 // Profile chibi avatar (only characters that have one in the game)
 const cuteAvatar = CUTE_AVATARS[currentSlug];
@@ -521,6 +526,13 @@ function renderSkillWithState(skill, highlightedSkill) {
     });
   </script>
 </section>
+
+<!-- Build: rune sets, main stats, substats and memory cards -->
+{
+  build && (
+    <ZNBuildSection build={build} exclusiveCardImage={characterData.memoryCard?.image} />
+  )
+}
 
 <!-- Damage Analysis Section (if available) -->
 {characterData.damageAnalysis && (

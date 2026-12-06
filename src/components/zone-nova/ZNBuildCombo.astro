@@ -1,0 +1,44 @@
+---
+// One rune set combination (4-piece + 2-piece, or 2 + 2 + 2) inside the Build section of a
+// Zone Nova character (character page and build page): a picture tile per set, with the set's
+// own bonuses under it. Nothing here links to another page.
+import ZNRunesImage from './ZNRunesImage.astro';
+
+interface Props {
+  combo: any;
+  // small: the reduced rows of the "Alternative" group.
+  small?: boolean;
+}
+
+const { combo, small = false } = Astro.props;
+---
+
+<div class:list={['zn-build-combo', { 'zn-build-small': small }]}>
+  <div class="zn-build-items">
+    {combo.sets.map((set: any, index: number) => (
+      <div
+        class:list={[
+          'zn-build-item',
+          'zn-build-set',
+          { 'zn-build-set-four': set.pieces === '4-piece' },
+        ]}
+      >
+        {index > 0 && (
+          <span class="zn-build-plus" aria-hidden="true">
+            +
+          </span>
+        )}
+        <span class="zn-build-item-icon">
+          <ZNRunesImage imageName={set.icon} alt="" width={48} height={48} loading="lazy" />
+        </span>
+        <div class="zn-build-item-text">
+          <div class="zn-build-label">{set.pieces}</div>
+          <span class="zn-build-item-name">{set.name}</span>
+          {set.bonuses.map((line: string) => (
+            <div class="zn-build-note">{line}</div>
+          ))}
+        </div>
+      </div>
+    ))}
+  </div>
+</div>

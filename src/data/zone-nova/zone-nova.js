@@ -158,8 +158,8 @@ export const zoneNovaConfig = {
       id: 'character-builds',
       title: 'Character Builds',
 
-           description:
-        'Complete build guides for all Zone Nova characters. Find optimal equipment, skill priorities, and team compositions.',
+      description:
+        'Rune sets, main stats, substats and memory cards for every Zone Nova character, each build on its own page.',
       url: '/guides/zone-nova/character-builds/',
       category: 'guides',
       size: 'large',

@@ -1,0 +1,189 @@
+---
+// Build section of a Zone Nova character, on the character page and on the character's build
+// page, in three blocks: rune sets, rune stats and memory cards. Every block has a Recommended
+// group and, when the build has one, an Alternative group. Rune sets are picture tiles (set
+// icon, label, name, the set's own bonuses); a memory card is its picture beside the name
+// and the card's own effect; rune stats are label and value pairs in plain columns. Nothing in
+// the section links to another page: the build shows its info here.
+// It reads the character's build file. The summary, skill order, awakening order and teammate
+// lists that build files also carry are deliberately not shown (the skills and awakenings are
+// already on this page, and teammate lists go stale), and so is the build's commentary: sets
+// and cards show their own bonuses and effects.
+// The page script at the bottom makes /characters/<name>#build links land on the section.
+import ZNBuildCards from './ZNBuildCards.astro';
+import ZNBuildCombo from './ZNBuildCombo.astro';
+import {
+  describeMemoryCard,
+  describeRuneCombo,
+  formatSlotStat,
+  getSubstats,
+} from '../../data/zone-nova/build-utils.js';
+import '../../styles/games/zone-nova/zn-build-section.css';
+
+interface Props {
+  build: any;
+  // Art of the character's own card, a last resort for a card the wiki's memory data does not know.
+  exclusiveCardImage?: string;
+}
+
+const { build, exclusiveCardImage } = Astro.props;
+
+const runes = build.runes || {};
+const recommendedCombos: any[] = (runes.recommendedSets || [])
+  .map(describeRuneCombo)
+  .filter(Boolean);
+const alternativeCombos: any[] = (runes.alternativeSets || [])
+  .map(describeRuneCombo)
+  .filter(Boolean);
+const substats: string[] = getSubstats(runes);
+
+// Slots 1-3 are always the same flat stats; only 4-6 carry a recommendation. The per-slot
+// reason lines in the build files are not shown: most are generated boilerplate.
+const slots = Object.entries(build.mainStatsByPosition || {})
+  .sort(([a], [b]) => Number(a) - Number(b))
+  .map(([position, data]: [string, any]) => {
+    const fixed = Boolean(data.isFixed);
+    return {
+      position: Number(position),
+      fixed,
+      stat: formatSlotStat(fixed ? data.stat : data.recommendedStat, fixed),
+    };
+  });
+
+// A card shows its own picture: the one the build lists, else the one on the card's own page
+// (the wiki's memory data). Only a character's own card that neither knows falls back to the
+// character's card art.
+const describeCard = (card: any) => {
+  const described = describeMemoryCard(card.name);
+  return {
+    ...described,
+    image: card.memoryImage || described.image || (card.characterSpecific ? exclusiveCardImage : null) || null,
+  };
+};
+const recommendedCards: any[] = (build.recommendedMemoryCards || []).map(describeCard);
+const alternativeCards: any[] = (build.alternativeMemoryCards || []).map(describeCard);
+
+const hasStats = slots.length > 0 || substats.length > 0;
+const showSection =
+  recommendedCombos.length > 0 || hasStats || recommendedCards.length > 0;
+
+// "1st", "2nd", ... labels above the substat tiles
+const ORDINALS = ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8th', '9th', '10th'];
+const ordinal = (index: number) => ORDINALS[index] || `${index + 1}th`;
+---
+
+{
+  showSection ? (
+    <section class="content-section zn-build" id="build" aria-labelledby="zn-build-title">
+      <h2 class="section-title" id="zn-build-title">
+        Build
+      </h2>
+
+      {recommendedCombos.length > 0 && (
+        <div class="zn-build-block">
+          <h3 class="zn-build-heading">Rune Sets</h3>
+          <div class="zn-build-groups">
+            <div class="zn-build-group zn-build-group-main">
+              <h4 class="zn-build-caption">Recommended</h4>
+              <div class="zn-build-combos">
+                {recommendedCombos.map((combo: any) => (
+                  <ZNBuildCombo combo={combo} />
+                ))}
+              </div>
+            </div>
+            {alternativeCombos.length > 0 && (
+              <div class="zn-build-group zn-build-group-alt">
+                <h4 class="zn-build-caption">
+                  {alternativeCombos.length > 1 ? 'Alternatives' : 'Alternative'}
+                </h4>
+                <div class="zn-build-combos">
+                  {alternativeCombos.map((combo: any) => (
+                    <ZNBuildCombo combo={combo} small />
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+
+      {hasStats && (
+        <div class="zn-build-block">
+          <h3 class="zn-build-heading">Rune Stats</h3>
+
+          {slots.length > 0 && (
+            <>
+              <h4 class="zn-build-caption">Main stats by slot</h4>
+              <dl class="zn-build-facts">
+                {slots.map((slot: any) => (
+                  <div class:list={['zn-build-fact', { 'zn-build-fact-fixed': slot.fixed }]}>
+                    <dt class="zn-build-label">Slot {slot.position}</dt>
+                    <dd class="zn-build-value">{slot.stat}</dd>
+                  </div>
+                ))}
+              </dl>
+            </>
+          )}
+
+          {substats.length > 0 && (
+            <>
+              <h4 class="zn-build-caption">Substats, best first</h4>
+              <dl class="zn-build-facts zn-build-facts-substats">
+                {substats.map((stat: string, index: number) => (
+                  <div class="zn-build-fact">
+                    <dt class="zn-build-label">{ordinal(index)}</dt>
+                    <dd class="zn-build-value">{stat}</dd>
+                  </div>
+                ))}
+              </dl>
+            </>
+          )}
+        </div>
+      )}
+
+      <div class="zn-build-block">
+        <h3 class="zn-build-heading">Memory Cards</h3>
+        <div class="zn-build-groups zn-build-groups-stacked">
+          <div class="zn-build-group zn-build-group-main">
+            <h4 class="zn-build-caption">Recommended</h4>
+            {recommendedCards.length > 0 ? (
+              <ZNBuildCards cards={recommendedCards} />
+            ) : (
+              <p class="zn-build-empty">No memory card recommendation yet.</p>
+            )}
+          </div>
+          {alternativeCards.length > 0 && (
+            <div class="zn-build-group zn-build-group-alt">
+              <h4 class="zn-build-caption">
+                {alternativeCards.length > 1 ? 'Alternatives' : 'Alternative'}
+              </h4>
+              <ZNBuildCards cards={alternativeCards} />
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  ) : null
+}
+
+<script>
+  // The site scrolls smoothly (global.css), and Chromium then skips its own jump to a #fragment
+  // when a page opens with one in the URL. Bring the Build section into view ourselves so that
+  // links ending in #build land on it; anchor clicks inside an already open page are untouched.
+  const section = document.getElementById('build');
+  if (section && window.location.hash === '#build') {
+    const place = () => section.scrollIntoView({ behavior: 'instant', block: 'start' });
+    place();
+    const scrollY = window.scrollY;
+    const top = section.getBoundingClientRect().top;
+    // Web fonts and images can still move the section before the page has finished loading.
+    window.addEventListener(
+      'load',
+      () => {
+        const moved = Math.abs(section.getBoundingClientRect().top - top) > 4;
+        if (moved && window.scrollY === scrollY) place();
+      },
+      { once: true },
+    );
+  }
+</script>

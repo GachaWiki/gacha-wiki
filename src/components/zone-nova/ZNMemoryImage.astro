@@ -54,7 +54,8 @@ const memoryImageMap: Record<string, string> = {
   'Bastetcard.jpg': `${R2}/Bastetcard.jpg`,
   'AnnoyingClassroom.png': `${R2}/AnnoyingClassroom.png`,
   'Belphegarcard.jpg': `${R2}/Belphegarcard.jpg`,
-  'SleepyTank.png': `${R2}/SleepyTank.png`,
+  'SleepyTank.png': `${R2}/SleepyGuardian.png`,
+  'crimson-invitation.png': `${R2}/crimson-invitation.png`,
   'Chiyacard.jpg': `${R2}/Chiyacard.jpg`,
   'LonelyDarkDeepNight.png': `${R2}/LonelyDarkDeepNight.png`,
   'Cleopatracard.jpg': `${R2}/Cleopatracard.jpg`,
@@ -175,6 +176,9 @@ const {
   quality = 85,
 } = Astro.props;
 
+// The memory data names a card's picture by its full address; such a picture is used as it is
+const isAddress = /^[a-z][a-z0-9+.-]*:\/\//i.test(imageName);
+
 // Get the memory image URL from the map
 // Handle both with and without extension
 let imageKey = imageName;
@@ -183,7 +187,7 @@ if (!imageKey.includes('.')) {
 }
 
 // Use the specific image if found, otherwise render the shared placeholder asset.
-const imageSrc = memoryImageMap[imageKey] || null;
+const imageSrc = isAddress ? imageName : memoryImageMap[imageKey] || null;
 const placeholderSrc = '/images/placeholder.png';
 ---
 

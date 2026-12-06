@@ -36,8 +36,8 @@ export async function GET() {
       teamSynergy: build.teamSynergy,
       teamSkill: build.teamSkill,
 
-      // Page link
-      detailUrl: `/guides/zone-nova/characters/${slug}`,
+      // Page link (the character's build page)
+      detailUrl: `/guides/zone-nova/character-builds/${slug}/`,
     };
   });
 
@@ -45,7 +45,7 @@ export async function GET() {
     game: 'Zone Nova',
     type: 'builds',
     description:
-      'Detailed character build guides with skill priorities, memory card recommendations, rune setups, and team synergies',
+      'Character builds with rune setups, main stats, substats and memory card recommendations',
     count: builds.length,
     lastUpdated: new Date().toISOString().split('T')[0],
     builds,

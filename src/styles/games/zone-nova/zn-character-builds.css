@@ -205,6 +205,71 @@
 /*                       INDIVIDUAL BUILD PAGE STYLES                       */
 /* ═══════════════════════════════════════════════════════════════════════ */
 
+/* The character's info at the top of her build page (portrait, name, rarity, element, class
+   and role), in a box of its own. The build itself is the Build section (zn-build-section.css). */
+.zn-build-info {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  background: var(--zn-bg-secondary);
+  border: 1px solid var(--zn-border);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: none;
+}
+
+.zn-build-info-portrait {
+  display: block;
+  flex-shrink: 0;
+  width: 6rem;
+  height: 6rem;
+  object-fit: cover;
+  border: 1px solid var(--zn-border);
+  border-radius: 10px;
+}
+
+.zn-build-info-text {
+  min-width: 0;
+}
+
+.zn-build-info-name {
+  margin: 0;
+  color: var(--zn-text-primary);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: var(--leading-tight);
+}
+
+.zn-build-info-meta {
+  margin: 0.35rem 0 0;
+  color: var(--zn-text-secondary);
+  font-size: var(--text-md);
+  line-height: var(--leading-normal);
+}
+
+@media (max-width: 768px) {
+  .zn-build-info {
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+    border-radius: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .zn-build-info {
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .zn-build-info-portrait {
+    width: 5rem;
+    height: 5rem;
+  }
+}
+
 /* Build overview section */
 .build-overview {
   background-color: var(--zn-bg-card);

@@ -1,0 +1,421 @@
+/* Zone Nova - Build section of a character, on the character page and on the character's
+   build page. Three blocks (rune sets, rune stats, memory cards); each block has a
+   Recommended group and, when the build has one, an Alternative group. A rune set is a
+   picture tile (set icon, label, name, its bonuses); a memory card is a row of its picture
+   beside the name and the card's own effect; rune stats are label and value pairs in plain
+   columns. Nothing is boxed. */
+
+.zn-build-block + .zn-build-block {
+  margin-top: 1.75rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--zn-border);
+}
+
+.zn-build-heading {
+  color: var(--amber-glow);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: var(--leading-tight);
+  margin: 0 0 0.9rem;
+}
+
+/* Neutral captions name the groups and the rows */
+.zn-build-caption {
+  color: var(--zn-text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  line-height: var(--leading-normal);
+  margin: 1.25rem 0 0.75rem;
+}
+
+.zn-build-heading + .zn-build-caption,
+.zn-build-group .zn-build-caption {
+  margin-top: 0;
+}
+
+/* Amber labels sit inside tiles and picture tiles */
+.zn-build-label {
+  color: var(--zn-primary);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  line-height: var(--leading-normal);
+}
+
+/* Recommended | Alternative */
+.zn-build-groups {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.zn-build-group-main {
+  flex: 1 1 20rem;
+  min-width: 0;
+  padding-right: 2rem;
+}
+
+.zn-build-group-alt {
+  flex: 0 1 20rem;
+  min-width: 0;
+  padding-left: 2rem;
+  border-left: 1px solid var(--zn-border);
+}
+
+.zn-build-group-main:only-child {
+  padding-right: 0;
+}
+
+/* Rune set combinations: one block per combination, however many the build lists */
+.zn-build-combos {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.zn-build-combo + .zn-build-combo {
+  margin-top: 1.1rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--zn-border);
+}
+
+.zn-build-combo {
+  min-width: 0;
+}
+
+/* Picture tiles: image, name, label */
+.zn-build-items {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.zn-build-item {
+  /* as wide as its content, capped: three sets of a 2 + 2 + 2 combination fit one row */
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 11rem;
+}
+
+.zn-build-set {
+  position: relative;
+}
+
+/* The "+" in front of every set after the first sits in a gutter of that set's own tile,
+   so a combination that wraps keeps the "+" in front of the set it joins */
+.zn-build-set + .zn-build-set {
+  padding-left: 2.25rem;
+  max-width: calc(11rem + 2.25rem);
+}
+
+/* A 4-piece set carries the long bonus text, so its tile takes the rest of the row (never
+   wider than its own text, and narrow enough to share a row with the 2-piece set) */
+.zn-build-combo:not(.zn-build-small) .zn-build-set-four {
+  flex: 1 1 13rem;
+  max-width: max-content;
+}
+
+.zn-build-item-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  margin-bottom: 0.6rem;
+  border-radius: 14px;
+  background: var(--zn-bg-primary);
+}
+
+.zn-build-item-icon img {
+  display: block;
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+}
+
+/* set names and memory card names (plain text, nothing in the section is a link) */
+.zn-build-item-name {
+  display: block;
+  color: var(--zn-primary);
+  font-size: var(--text-md);
+  font-weight: 700;
+  line-height: var(--leading-normal);
+  overflow-wrap: anywhere;
+}
+
+.zn-build-label + .zn-build-item-name {
+  margin-top: 0.1rem;
+}
+
+.zn-build-note {
+  color: var(--zn-text-secondary);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  margin: 0.25rem 0 0;
+}
+
+.zn-build-plus {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1.25rem;
+  color: var(--zn-text-secondary);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: 4.5rem; /* centred on the set icon beside it */
+  text-align: center;
+}
+
+/* Memory cards. Every card, recommended or alternative, is a row of its picture beside the
+   name and the card's own effect; the two groups sit one under the other, and every picture
+   in the block is the same size. */
+.zn-build-groups-stacked {
+  display: block;
+}
+
+.zn-build-groups-stacked .zn-build-group-main {
+  padding-right: 0;
+}
+
+.zn-build-groups-stacked .zn-build-group-main + .zn-build-group-alt {
+  margin-top: 1.25rem;
+  padding: 1.25rem 0 0;
+  border-left: 0;
+  border-top: 1px solid var(--zn-border);
+}
+
+.zn-build-cards {
+  display: grid;
+  /* one card per row, so a long effect keeps its room instead of being squeezed into a column */
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.zn-build-card + .zn-build-card {
+  margin-top: 1.1rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--zn-border);
+}
+
+.zn-build-card {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  gap: 1rem 1.25rem;
+  align-items: start;
+  min-width: 0;
+}
+
+.zn-build-card-noart {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.zn-build-card-text {
+  min-width: 0;
+  /* the effect lines stop short of the row's end so that they stay readable */
+  max-width: 40rem;
+}
+
+.zn-build-card-art {
+  display: block;
+  width: 6rem;
+  height: 8rem;
+  object-fit: cover;
+  border: 1px solid var(--zn-border);
+  border-radius: 10px;
+}
+
+/* the name of a buff at the start of an effect line, as in "[Restful Sleep]: ..." */
+.zn-build-token {
+  font-weight: 600;
+}
+
+/* Alternative rune sets are compact rows: icon on the left, text beside it */
+.zn-build-small .zn-build-items {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+
+.zn-build-small .zn-build-set {
+  flex: 0 0 auto;
+  max-width: none;
+  padding-left: 0;
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.zn-build-small .zn-build-set .zn-build-item-icon {
+  flex-shrink: 0;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: 0;
+  border-radius: 10px;
+}
+
+.zn-build-small .zn-build-set .zn-build-item-icon img {
+  width: 2.4rem;
+  height: 2.4rem;
+}
+
+.zn-build-small .zn-build-plus {
+  display: none;
+}
+
+.zn-build-small .zn-build-item-name {
+  font-size: var(--text-sm);
+}
+
+/* Rune stats: label and value pairs ("Slot 4  ATK %") in plain columns, as many as fit */
+.zn-build-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: 0.9rem 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.zn-build-fact {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr); /* room for "Slot 4" */
+  gap: 0.85rem;
+  align-items: baseline;
+  min-width: 0;
+}
+
+/* the ordinal labels are short, so their values sit closer */
+.zn-build-facts-substats .zn-build-fact {
+  grid-template-columns: 2rem minmax(0, 1fr);
+}
+
+.zn-build-fact .zn-build-label {
+  white-space: nowrap;
+}
+
+.zn-build-value {
+  color: var(--zn-text-primary);
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 700;
+  line-height: var(--leading-normal);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Slots 1-3 are the same for every character, so they sit back visually */
+.zn-build-fact-fixed .zn-build-label,
+.zn-build-fact-fixed .zn-build-value {
+  color: var(--zn-text-secondary);
+}
+
+.zn-build-empty {
+  margin: 0;
+  color: var(--zn-text-secondary);
+  font-size: var(--text-md);
+}
+
+/* The section card and its title, the same as on the character page
+   (zn-character-individual.css), so that the Build section also stands on its own on the
+   character's build page */
+.zn-build {
+  background: var(--zn-bg-secondary);
+  border: 1px solid var(--zn-border);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: none;
+}
+
+.zn-build > .section-title {
+  color: var(--amber-glow);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  margin: 0 0 2rem;
+  text-align: left;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--zn-border);
+}
+
+/* Deep links (/characters/<name>#build) stop below the sticky site header and game nav. */
+.zn-build {
+  scroll-margin-top: 10.5rem;
+}
+
+@media (max-width: 1024px) {
+  .zn-build {
+    scroll-margin-top: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .zn-build {
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+    border-radius: 10px;
+  }
+
+  .zn-build > .section-title {
+    font-size: var(--text-2xl);
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .zn-build {
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .zn-build > .section-title {
+    font-size: var(--text-xl);
+  }
+}
+
+@media (max-width: 960px) {
+  /* the Alternative group drops under the Recommended group */
+  .zn-build-group-main,
+  .zn-build-group-alt {
+    flex: 1 1 100%;
+  }
+
+  .zn-build-group-main {
+    padding-right: 0;
+  }
+
+  .zn-build-group-main + .zn-build-group-alt {
+    margin-top: 1.25rem;
+    padding: 1.25rem 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--zn-border);
+  }
+}
+
+@media (max-width: 640px) {
+  /* sets become rows: icon on the left, text on the right */
+  .zn-build-combo:not(.zn-build-small) .zn-build-set {
+    flex: 1 1 100%;
+    max-width: none;
+    padding-left: 0;
+    display: flex;
+    gap: 0.85rem;
+  }
+
+  .zn-build-combo:not(.zn-build-small) .zn-build-set .zn-build-item-icon {
+    flex-shrink: 0;
+    margin-bottom: 0;
+  }
+
+  .zn-build-plus {
+    display: none;
+  }
+}
