@@ -202,9 +202,10 @@
   height: 100%;
 }
 
+/* Plain element word in the element color (ss-kw-element-*), next to the game icon */
 .element-text {
   font-size: var(--text-xs);
-  font-weight: var(--stss-font-medium);
+  font-weight: var(--stss-font-semibold);
 }
 
 /* Upgrade Sections */

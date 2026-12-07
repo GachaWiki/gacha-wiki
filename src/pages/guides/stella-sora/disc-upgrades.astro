@@ -153,10 +153,12 @@ function formatNumber(num: number): string {
                 <h3 class="disc-card-name">{disc.name}</h3>
                 <div class="disc-card-meta">
                   <SSRarityImage rarity={disc.star} width={56} height={14} />
-                  <span class="disc-meta-badge element">
-                      <SSElementImage elementName={disc.element} width={20} height={20} />
-                      <span>{disc.element === 'None' ? 'No Element' : disc.element}</span>
+                  <span class={`disc-meta-element${disc.element === 'None' ? ' element-none' : ''}`}>
+                    <SSElementImage elementName={disc.element} width={20} height={20} />
+                    <span class={disc.element === 'None' ? undefined : `ss-kw-element-${disc.element.toLowerCase()}`}>
+                      {disc.element === 'None' ? 'No Element' : disc.element}
                     </span>
+                  </span>
                 </div>
               </div>
             </div>

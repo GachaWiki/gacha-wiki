@@ -24,8 +24,10 @@
   white-space: nowrap;
 }
 
+/* Loved / hated are light fills, so their label is dark for contrast (neutral keeps white) */
 .ss-chip-loved {
   background: #22c55e;
+  color: var(--stss-bg-primary);
 }
 
 .ss-chip-neutral {
@@ -34,6 +36,7 @@
 
 .ss-chip-hated {
   background: #ef4444;
+  color: var(--stss-bg-primary);
 }
 
 .panel {
@@ -502,14 +505,12 @@
   object-fit: contain;
 }
 
+/* Plain element word in the element color (ss-kw-element-*), next to the game icon */
 .element-text {
   display: inline-block;
   font-size: var(--text-xs);
   font-weight: var(--stss-font-semibold);
   line-height: 1;
-  padding: 4px 8px;
-  border-radius: 5px;
-  color: var(--stss-text-primary);
 }
 
 /* Gift preference sections inside a card */

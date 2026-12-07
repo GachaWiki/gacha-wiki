@@ -212,9 +212,9 @@ const faqData = {
                 <h3 class="support-card-name">{disc.name}</h3>
                 <div class="support-card-meta">
                   <SSRarityImage grade={disc.star} width={60} height={15} />
-                  <span class="support-meta-badge element">
+                  <span class="support-meta-element">
                     <SSElementImage elementName={disc.element} width={20} height={20} />
-                    <span>{disc.element}</span>
+                    <span class={`ss-kw-element-${disc.element.toLowerCase()}`}>{disc.element}</span>
                   </span>
                 </div>
               </div>

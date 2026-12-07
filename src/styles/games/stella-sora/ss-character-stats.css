@@ -165,7 +165,8 @@
 .apply-all-btn {
   background: var(--stss-accent);
   border-color: var(--stss-border);
-  color: white;
+  /* accent is a light mint, so the label is dark for contrast */
+  color: var(--stss-bg-primary);
 }
 
 

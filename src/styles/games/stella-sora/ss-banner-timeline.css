@@ -69,8 +69,10 @@
   white-space: nowrap;
 }
 
+/* Light fills (primary blue, success green, info blue) carry a dark label for contrast */
 .ss-chip--limited {
   background: var(--stss-primary, #3d7dd8);
+  color: var(--stss-bg-primary);
 }
 
 .ss-chip--exclusive {
@@ -80,6 +82,7 @@
 
 .ss-chip--rateup {
   background: var(--stss-success, #2f9e63);
+  color: var(--stss-bg-primary);
 }
 
 .ss-chip--beginner {
@@ -92,10 +95,12 @@
 
 .ss-chip--status.ss-chip--current {
   background: var(--stss-success, #2f9e63);
+  color: var(--stss-bg-primary);
 }
 
 .ss-chip--status.ss-chip--upcoming {
   background: var(--stss-info, #3d8fd8);
+  color: var(--stss-bg-primary);
 }
 
 .ss-chip--status.ss-chip--ended {
@@ -204,8 +209,9 @@
   font-weight: var(--stss-font-normal, 400);
 }
 
+/* the five-star token is a badge background and read 3.9:1 as text; error is the text red (5.6:1) */
 .ss-run-guarantee {
-  color: var(--stss-five-star, #e8a53d);
+  color: var(--stss-error);
 }
 
 .ss-run-desc {

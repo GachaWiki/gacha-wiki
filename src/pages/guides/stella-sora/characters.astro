@@ -169,7 +169,6 @@ const structuredData = {
                 <th>Name</th>
                 <th>Rarity</th>
                 <th>Element</th>
-                <th>Icon</th>
                 <th>Position</th>
                 <th>Faction</th>
                 <th>Trekker Style</th>
@@ -216,30 +215,25 @@ const structuredData = {
                         height={18}
                       />
                     </td>
+                    {/* Element / position / style are plain words in the keyword colours (ss-colors.css) */}
                     <td>
-                      <span class={`element-badge element-${character.element.toLowerCase()}`}>
-                        {character.element}
-                      </span>
-                    </td>
-                    <td style="text-align: center; vertical-align: middle;">
-                      <div class="element-icon-container">
+                      <span class="char-element">
                         <SSElementImage
                           elementName={character.element}
-                          alt={character.element}
-                          class="element-icon"
-                          width={400}
-                          height={400}
+                          width={20}
+                          height={20}
                         />
-                      </div>
+                        <span class={`ss-kw-element-${character.element.toLowerCase()}`}>
+                          {character.element}
+                        </span>
+                      </span>
                     </td>
                     <td>
-                      <span class={`position-badge position-${character.role.toLowerCase()}`}>
-                        {character.role}
-                      </span>
+                      <span class="ss-kw-position">{character.role}</span>
                     </td>
                     <td>{character.faction}</td>
                     <td>
-                      <span class="trekker-style-text">{character.trekkerStyle || ''}</span>
+                      <span class="ss-kw-style">{character.trekkerStyle || ''}</span>
                     </td>
                     <td data-hp={character.stats.hp}>{character.stats.hp.toLocaleString()}</td>
                     <td data-attack={character.stats.attack}>
@@ -331,24 +325,31 @@ const structuredData = {
                 <div class="mobile-card-section">
                   <div class="section-title">Character Info</div>
                   <div class="mobile-card-metadata">
-                    <div class="metadata-badges">
-                      <span class={`element-badge element-${character.element.toLowerCase()}`}>
-                        <SSElementImage
-                          elementName={character.element}
-                          width={200}
-                          height={200}
-                          alt={`${character.element} element icon`}
-                        />
-                        <span>{character.element}</span>
-                      </span>
-                      <span class={`position-badge position-${character.role.toLowerCase()}`}>
-                        {character.role}
-                      </span>
-                      <span class="faction-badge">{character.faction}</span>
-                      {character.trekkerStyle && (
-                        <span class="trekker-style-text">{character.trekkerStyle}</span>
-                      )}
-                    </div>
+                    <dl class="char-info-list">
+                      <dt>Element</dt>
+                      <dd>
+                        <span class="char-element">
+                          <SSElementImage
+                            elementName={character.element}
+                            width={20}
+                            height={20}
+                          />
+                          <span class={`ss-kw-element-${character.element.toLowerCase()}`}>
+                            {character.element}
+                          </span>
+                        </span>
+                      </dd>
+                      <dt>Position</dt>
+                      <dd>
+                        <span class="ss-kw-position">{character.role}</span>
+                      </dd>
+                      <dt>Faction</dt>
+                      <dd>{character.faction}</dd>
+                      <dt>Trekker Style</dt>
+                      <dd>
+                        <span class="ss-kw-style">{character.trekkerStyle || ''}</span>
+                      </dd>
+                    </dl>
                   </div>
                 </div>
 

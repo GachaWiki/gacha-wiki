@@ -120,6 +120,12 @@
   color: var(--stss-text-secondary);
 }
 
+/* Element as a plain word in its element color (ss-kw-element-*) */
+.tbuild-element {
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
 /* Primary call to action: the main thing people click */
 .tbuild-cta {
   position: relative;
@@ -131,7 +137,8 @@
   margin-top: auto;
   padding: 0.7rem 1rem;
   background: var(--stss-primary-dark);
-  color: #fff;
+  /* primary-dark is a mid blue, so the label is dark for contrast */
+  color: var(--stss-bg-primary);
   font-size: var(--text-body);
   font-weight: 700;
   text-decoration: none;
@@ -280,7 +287,7 @@
 .tbuild-tab.active .tbuild-tab-count {
   background: var(--stss-primary-dark);
   border-color: var(--stss-primary-dark);
-  color: #fff;
+  color: var(--stss-bg-primary);
 }
 
 /* Panels only hide when JS marks the tab bar active (no-JS fallback shows all) */

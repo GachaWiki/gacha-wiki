@@ -50,9 +50,9 @@ const structuredData = {
           <a href={`/guides/stella-sora/characters/${preset.slug}/`}>{preset.name}</a>
         </h1>
         <div class="tbuild-hero-meta">
-          <span class={`element-badge element-${preset.element.toLowerCase()}`}>{preset.element}</span>
+          <span class={`tbuild-element ss-kw-element-${preset.element.toLowerCase()}`}>{preset.element}</span>
           <span class="tbuild-grade">{preset.grade}-Star</span>
-          {char?.role && <span class="tbuild-grade">{char.role}</span>}
+          {char?.role && <span class="tbuild-role ss-kw-position">{char.role}</span>}
         </div>
         <p class="tbuild-hero-note">
           The game's built-in System Presets for {preset.name}: the recommended team with every
@@ -209,6 +209,17 @@ const structuredData = {
     align-items: center;
     gap: 0.5rem;
     flex-wrap: wrap;
+  }
+
+  /* Element and role as plain words in their keyword colors (ss-kw-element-* / ss-kw-position) */
+  .tbuild-element,
+  .tbuild-role {
+    font-size: var(--text-xs);
+    font-weight: 600;
+  }
+
+  .tbuild-section-note a {
+    color: var(--stss-primary);
   }
 
   .tbuild-hero-note {

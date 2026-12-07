@@ -30,7 +30,9 @@
   --stss-text-primary: #ffffff;
   --stss-text-secondary: #b3b3b3;
   --stss-text-tertiary: #999999;
-  --stss-text-muted: #666666;
+  /* muted labels and numbers: #666666 measured 2.5 to 3.0:1 on the dark surfaces, too dim
+     to read. This value keeps 4.5:1 or better on every surface incl. bg-tertiary. */
+  --stss-text-muted: #919191;
   --stss-text-light: #c0c0c0;
 
   /* Tertiary color for badges and special elements */
@@ -43,6 +45,12 @@
   --stss-element-terra: #8b4513;
   --stss-element-umbra: #6b46c1;
   --stss-element-ventus: #10b981;
+
+  /* Element colors light enough to read as words on the dark theme. The raw Terra,
+     Ignis and Umbra values are badge backgrounds (2.2 to 3.3:1 as text); these are 5.3 to 5.8:1. */
+  --stss-element-ignis-text: #f87171;
+  --stss-element-terra-text: #cd853f;
+  --stss-element-umbra-text: #a78bfa;
 
   /* Danger button colors */
   --stss-danger: #ef4444;
@@ -293,11 +301,11 @@
 /* Keyword color system: element / position / attack-type / style names carry
    their own color wherever they appear (char hero meta, disc meta). Tokens only. */
 .ss-kw-element-aqua { color: var(--stss-element-aqua); }
-.ss-kw-element-ignis { color: var(--stss-element-ignis); }
+.ss-kw-element-ignis { color: var(--stss-element-ignis-text); }
 .ss-kw-element-ventus { color: var(--stss-element-ventus); }
-.ss-kw-element-terra { color: var(--stss-element-terra); }
+.ss-kw-element-terra { color: var(--stss-element-terra-text); }
 .ss-kw-element-lux { color: var(--stss-element-lux); }
-.ss-kw-element-umbra { color: var(--stss-element-umbra); }
+.ss-kw-element-umbra { color: var(--stss-element-umbra-text); }
 .ss-kw-position { color: var(--stss-primary); }
 .ss-kw-attack { color: var(--stss-warning); }
 .ss-kw-style { color: var(--stss-accent); }

@@ -221,14 +221,13 @@ const structuredData = {
             <div class="talent-character-info">
               <h2 class="talent-character-name">{character.name}</h2>
               <div class="talent-character-meta">
-                <span
-                  class={`talent-meta-badge element-badge element-${character.element?.toLowerCase()}`}
-                >
+                {/* Element / position as plain words in their keyword colors (ss-colors.css) */}
+                <span class={`talent-meta ss-kw-element-${character.element?.toLowerCase()}`}>
                   <SSElementImage elementName={character.element} width={20} height={20} />
                   {character.element}
                 </span>
-                <span class="talent-meta-badge position-badge">{character.position}</span>
-                <span class="talent-meta-badge rarity-badge">
+                <span class="talent-meta ss-kw-position">{character.position}</span>
+                <span class="talent-meta">
                   <SSRarityImage rarity={character.grade} type="character" width={48} height={48} />
                 </span>
               </div>

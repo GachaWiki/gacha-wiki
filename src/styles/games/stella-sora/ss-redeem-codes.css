@@ -253,7 +253,8 @@
 
 .copy-button:active {
   background: var(--stss-primary);
-  color: var(--stss-text-light);
+  /* primary is a light blue, so the label is dark for contrast */
+  color: var(--stss-bg-primary);
 }
 
 .copy-button:disabled {
@@ -263,8 +264,8 @@
 
 .copy-button.copy-success {
   background: #10b981;
-  border-color: var(--stss-text-primary);
-  color: white;
+  border-color: var(--stss-border);
+  color: var(--stss-bg-primary);
 }
 
 /* Instructions Section - Direct styling */
@@ -364,7 +365,7 @@
 
 .expired-label {
   background: var(--stss-error);
-  color: var(--stss-text-primary);
+  color: var(--stss-bg-primary);
   padding: 0.25rem 0.75rem;
   border-radius: 20px;
   font-weight: 600;
@@ -407,7 +408,7 @@
 
 .community-button.contribute {
   background: var(--stss-primary);
-  color: var(--stss-text-primary);
+  color: var(--stss-bg-primary);
   border-color: var(--stss-border);
 }
 

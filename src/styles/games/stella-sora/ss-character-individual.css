@@ -189,7 +189,8 @@
   font-weight: 700;
   border-radius: 5px;
   background: var(--stss-primary-dark);
-  color: #fff;
+  /* primary-dark is a mid blue, so the label is dark for contrast */
+  color: var(--stss-bg-primary);
 }
 
 .pv-caption {
@@ -3984,7 +3985,8 @@
 
 .lv30-stats .stat.highlight {
   background: var(--stss-primary, #9d4edd);
-  color: #fff;
+  /* primary is a light blue, so the label is dark for contrast */
+  color: var(--stss-bg-primary);
 }
 
 .lv30-cost {
@@ -4006,7 +4008,7 @@
   display: inline-block;
   padding: 0.75rem 1.5rem;
   background: var(--stss-primary, #9d4edd);
-  color: #fff;
+  color: var(--stss-bg-primary);
   font-weight: 600;
   font-size: var(--text-body);
   border-radius: 8px;

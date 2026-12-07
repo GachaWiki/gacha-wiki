@@ -172,11 +172,13 @@
   margin-top: var(--stss-spacing-xs);
 }
 
-.potential-meta-badge {
-  padding: 4px 10px;
-  border-radius: var(--stss-radius-sm);
+/* Element as icon + plain word in the element color (ss-kw-element-*), no badge */
+.potential-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   font-size: var(--text-xs);
-  font-weight: var(--stss-font-medium);
+  font-weight: var(--stss-font-semibold);
 }
 
 /* Main/Support Tabs */
@@ -513,43 +515,6 @@
 .level-max {
   font-size: var(--text-xs);
   color: var(--stss-text-muted);
-}
-
-/* Element badge colors */
-.element-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.element-ignis {
-  background: rgba(251, 146, 60, 0.2);
-  color: var(--stss-text-primary);
-}
-
-.element-aqua {
-  background: rgba(96, 165, 250, 0.2);
-  color: var(--stss-primary);
-}
-
-.element-terra {
-  background: rgba(167, 139, 250, 0.2);
-  color: var(--stss-text-primary);
-}
-
-.element-ventus {
-  background: rgba(52, 211, 153, 0.2);
-  color: var(--stss-text-primary);
-}
-
-.element-lux {
-  background: rgba(251, 191, 36, 0.2);
-  color: var(--stss-text-primary);
-}
-
-.element-umbra {
-  background: rgba(156, 163, 175, 0.2);
-  color: #9ca3af;
 }
 
 /* Responsive Design */

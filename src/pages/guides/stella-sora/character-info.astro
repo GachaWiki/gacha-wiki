@@ -215,16 +215,14 @@ const structuredData = {
               <div class="character-info-header-text">
                 <h3 class="character-info-name">{char.name}</h3>
                 <div class="character-info-badges">
-                  <span class="character-info-badge-with-icon">
+                  <span class="character-info-meta-item">
                     <SSRarityImage rarity={char.rarity} width={60} height={14} />
                   </span>
-                  <span class="character-info-badge-with-icon">
+                  <span class="character-info-meta-item">
                     <SSElementImage elementName={char.element} width={20} height={20} />
-                    {char.element}
+                    <span class={`ss-kw-element-${char.element.toLowerCase()}`}>{char.element}</span>
                   </span>
-                  <span class={`position-badge position-${char.position.toLowerCase()}`}>
-                    {char.position}
-                  </span>
+                  <span class="character-info-position ss-kw-position">{char.position}</span>
                 </div>
               </div>
             </div>
@@ -269,13 +267,6 @@ const structuredData = {
                     <span class="character-info-va-localized">{char.voiceActor.jpLocalized}</span>
                   </div>
                 </div>
-              </div>
-
-              {/* Tags */}
-              <div class="character-info-tags">
-                {char.tags.map(tag => (
-                  <span class="character-info-tag">{tag}</span>
-                ))}
               </div>
             </div>
           </div>

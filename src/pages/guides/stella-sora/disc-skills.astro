@@ -231,9 +231,9 @@ const faqData = {
                 <h3 class="skill-card-name">{disc.name}</h3>
                 <div class="skill-card-meta">
                   <SSRarityImage rarity={disc.star} width={60} height={15} />
-                  <span class="skill-meta-badge element">
+                  <span class="skill-meta-element">
                     <SSElementImage elementName={disc.element} width={20} height={20} />
-                    <span>{disc.element}</span>
+                    <span class={`ss-kw-element-${disc.element.toLowerCase()}`}>{disc.element}</span>
                   </span>
                   {disc.tag.map(tag => (
                     <span class="skill-meta-badge tag">{tag}</span>

@@ -100,9 +100,11 @@ const description = 'Get in touch to help improve Stella Sora guides';
     gap: 2rem;
     margin-top: 2rem;
   }
+  /* Stella Sora theme tokens: the site-wide --bg-primary / --neutral-200 resolve to
+     white here and turned these cards into white boxes with grey text. */
   .contact-card {
-    background: var(--bg-primary, rgba(255, 255, 255, 0.03));
-    border: 1px solid var(--neutral-200, rgba(255, 255, 255, 0.1));
+    background: var(--stss-bg-secondary);
+    border: 1px solid var(--stss-border);
     border-radius: 12px;
     padding: 2rem;
     text-align: center;
@@ -111,9 +113,10 @@ const description = 'Get in touch to help improve Stella Sora guides';
     justify-content: space-between;
     min-height: 200px;
   }
+  /* accent is a light mint, so the label is dark for contrast */
   .contact-button {
-    background: var(--stss-accent, #4a90d9);
-    color: white;
+    background: var(--stss-accent);
+    color: var(--stss-bg-primary);
     padding: 0.75rem 1.5rem;
     border: none;
     border-radius: 8px;

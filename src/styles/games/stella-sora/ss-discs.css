@@ -451,6 +451,12 @@
   gap: var(--stss-spacing-xs);
 }
 
+/* Element word next to the game icon; its color is the keyword class ss-kw-element-* */
+.element-display .element-name {
+  font-size: var(--text-md);
+  font-weight: var(--stss-font-semibold);
+}
+
 .disc-info-tags {
   display: flex;
   flex-wrap: wrap;
@@ -527,7 +533,7 @@
 .dupe-btn.active {
   background: var(--stss-accent);
   border-color: var(--stss-border);
-  color: white;
+  color: var(--stss-bg-primary);
 }
 
 .level-selector label {
@@ -805,7 +811,8 @@
 .level-btn.active {
   background: var(--stss-accent);
   border-color: var(--stss-border);
-  color: white;
+  /* accent is a light mint, so the label is dark for contrast */
+  color: var(--stss-bg-primary);
 }
 
 .skill-description {
@@ -1156,9 +1163,8 @@
     gap: var(--stss-spacing-xs);
   }
 
-  .element-badge {
+  .element-display .element-name {
     font-size: var(--text-sm);
-    padding: 3px 10px;
   }
 
   .disc-info-tags {

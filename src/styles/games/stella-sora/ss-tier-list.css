@@ -186,7 +186,8 @@
 .mode-btn.active {
   background: var(--stss-primary, #6366f1);
   border-color: var(--stss-border);
-  color: white;
+  /* primary is a light blue, so the label is dark for contrast */
+  color: var(--stss-bg-primary);
 }
 
 /* Maker Controls */

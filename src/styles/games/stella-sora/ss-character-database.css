@@ -418,9 +418,10 @@
   font-weight: 500;
 }
 
+/* primary is a light blue, so the active label is dark for contrast */
 .sort-btn.active {
   background: var(--stss-primary);
-  color: var(--stss-text-primary);
+  color: var(--stss-bg-primary);
   border-color: var(--stss-border);
 }
 
@@ -552,69 +553,65 @@
   letter-spacing: 0.05em;
 }
 
-/* Metadata Section */
-.mobile-card-metadata {
-  padding: 0.5rem 0;
-}
-
-.metadata-badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  align-items: center;
-}
-
-.metadata-badges .element-badge {
+/* Element shown as the game icon plus the element word (table cell and card row).
+   The word's color is the keyword class ss-kw-element-<x> (ss-colors.css). */
+.char-element {
   display: inline-flex;
   align-items: center;
   gap: 0.375rem;
-  font-size: var(--text-md);
-  padding: 0.375rem 0.75rem;
-  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.char-element img {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* Metadata Section: plain labelled rows, no badges. Element / position / style
+   values keep their keyword colors (ss-kw-* in ss-colors.css). */
+.mobile-card-metadata {
+  padding: 0.25rem 0;
+}
+
+.char-info-list {
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 1rem;
+  row-gap: 0.375rem;
+  /* center, not baseline: the element value holds a 20px icon whose baseline is its bottom edge */
+  align-items: center;
+}
+
+.char-info-list dt,
+.char-info-list dd {
+  margin: 0;
+  min-width: 0;
+}
+
+.char-info-list dt {
+  font-size: var(--text-xs);
   font-weight: 500;
-  border: 1px solid var(--stss-border);
-}
-
-.metadata-badges .element-badge img {
-  width: 16px;
-  height: 16px;
-  object-fit: contain;
-}
-
-.metadata-badges .role-badge {
-  font-size: var(--text-sm);
-  padding: 0.375rem 0.75rem;
-  border-radius: 20px;
-  font-weight: 500;
-  background: var(--stss-bg-primary);
-  border: 1px solid var(--stss-border);
-}
-
-.metadata-badges .faction-badge {
-  font-size: var(--text-sm);
-  padding: 0.375rem 0.75rem;
-  border-radius: 20px;
-  font-weight: 500;
-  background: var(--stss-bg-primary);
-  border: 1px solid var(--stss-border);
-}
-
-.metadata-badges .trekker-style-text {
-  font-size: var(--text-sm);
-  padding: 0.375rem 0.75rem;
-  border-radius: 20px;
-  font-weight: 500;
-  background: var(--stss-bg-primary);
-  border: 1px solid var(--stss-border);
-  text-transform: capitalize;
-}
-
-/* Trekker Style text styling - plain text like other columns */
-.character-table td .trekker-style-text {
-  font-size: var(--text-sm);
-  font-weight: 600;
   color: var(--stss-text-secondary);
-  text-transform: capitalize;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.char-info-list dd {
+  font-size: var(--text-md);
+  font-weight: 500;
+  color: var(--stss-text-primary);
+  overflow-wrap: anywhere;
+}
+
+/* Keyword words read a touch heavier than the grey table text */
+.character-table .char-element,
+.character-table .ss-kw-position,
+.character-table .ss-kw-style,
+.char-info-list .ss-kw-position,
+.char-info-list .ss-kw-style {
+  font-weight: 600;
 }
 
 /* Advanced Stats Section */
@@ -766,7 +763,7 @@
   }
 
   .character-table {
-    min-width: 1200px;
+    min-width: 1080px;
   }
 }
 
@@ -894,16 +891,9 @@
     font-size: var(--text-2xs);
   }
 
-  .metadata-badges {
-    gap: 0.375rem;
-  }
-
-  .metadata-badges .element-badge,
-  .metadata-badges .role-badge,
-  .metadata-badges .faction-badge,
-  .metadata-badges .style-badge {
-    font-size: var(--text-xs);
-    padding: 0.25rem 0.5rem;
+  .char-info-list {
+    column-gap: 0.75rem;
+    row-gap: 0.25rem;
   }
 
   .mobile-card-secondary-stats {
@@ -1067,16 +1057,12 @@
     font-size: var(--text-3xs);
   }
 
-  .metadata-badges {
-    gap: 0.25rem;
+  .char-info-list dt {
+    font-size: var(--text-2xs);
   }
 
-  .metadata-badges .element-badge,
-  .metadata-badges .role-badge,
-  .metadata-badges .faction-badge,
-  .metadata-badges .style-badge {
-    font-size: var(--text-2xs);
-    padding: 0.25rem 0.5rem;
+  .char-info-list dd {
+    font-size: var(--text-sm);
   }
 
   .mobile-card-secondary-stats {

@@ -61,7 +61,7 @@
 .ss-uchip.active {
   background: var(--stss-primary, #3d7dd8);
   border-color: var(--stss-primary, #3d7dd8);
-  color: #fff;
+  color: var(--stss-bg-primary);
 }
 
 .ss-updates-search {
@@ -123,16 +123,20 @@
   white-space: nowrap;
 }
 
+/* Light fills (primary blue, success green) carry a dark label for contrast */
 .ss-chip--notices {
   background: var(--stss-primary, #3d7dd8);
+  color: var(--stss-bg-primary);
 }
 
 .ss-chip--news {
   background: var(--stss-success, #2f9e63);
+  color: var(--stss-bg-primary);
 }
 
+/* dark enough a fill to keep the white label (7:1) */
 .ss-chip--events {
-  background: #8b5cf6;
+  background: var(--stss-versatile-dark, #6d28d9);
 }
 
 .ss-update-title {
