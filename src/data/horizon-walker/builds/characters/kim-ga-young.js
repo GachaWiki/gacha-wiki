@@ -10,7 +10,7 @@ export const kimGaYoungBuildConfig = {
     {
       title: 'How she plays',
       description:
-        'Kim is a stealth sniper who works through support attacks and stays safe in Stealth. Her two weaknesses, weak base Ranged ATK and low crit rate, are fixed by the team: run her with Ahram, Juha and Mu Yingying (exactly 18 cost), where Ahram buffs her Ranged ATK and shreds Pierce DEF, Juha adds Pierce Boost, and Mu covers her Crit Rate in Stealth and adds +200% Crit DMG. Stack Crit DMG and Ranged ATK, take Phantom Banquet unless you need Four Horsemen crit rate without Mu, and keep her within 3m of Mu for Ambush Cover.',
+        'Kim is a stealth sniper who works through support attacks and stays safe in Stealth. Her two weaknesses, weak base Ranged ATK and low crit rate, are fixed by the team: run her with Ahram, Juha and Mu Yingying (exactly 18 cost), where Ahram buffs her Ranged ATK and shreds Pierce DEF, Juha adds Pierce Boost, and Mu covers her Crit Rate in Stealth and adds +200% Crit DMG. Stack Crit DMG and Ranged ATK, take Phantom Banquet unless you need Four Horsemen crit rate without Mu, and keep her within 3m of Mu for Surprise Cover.',
     },
   ],
   recommendedSubstats: [
@@ -64,5 +64,5 @@ export const kimGaYoungBuildConfig = {
     },
   ],
   traitRecommendation:
-    'Mu Yingying\'s Ambush Cover gives +100% Crit Rate while she is in Stealth, so stack Ranged ATK and Crit DMG.',
+    'Mu Yingying\'s Surprise Cover gives +100% Crit Rate while she is in Stealth, so stack Ranged ATK and Crit DMG.',
 };

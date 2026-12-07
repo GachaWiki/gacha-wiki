@@ -24,6 +24,7 @@ import {
   HW_ZH_ITEMS,
 } from '../../../../../data/horizon-walker/ja/game-text.js';
 import { HW_ZH } from '../../../../../data/horizon-walker/ja/ui.js';
+import { storyLead } from '../../../../../utils/horizon-walker/story-lead.js';
 
 // Same CSS set as the EN CharacterIndividualLayout so the page is pixel-identical
 import '../../../../../styles/global.css';
@@ -87,9 +88,12 @@ const jaData = { ...detail };
 jaData.name = jaName;
 jaData.nameEn = detail.name || char.name; // used by the template for EN-keyed lookups
 jaData.description = epithet || detail.description;
-jaData.shortDescription = epithet
-  ? `${jaName}、${epithet}。`
-  : String(detail.description || '').split('.')[0] + '.';
+// The title has its own line in the header now, so the summary under it is the lead sentence
+// of the official story (the EN template's rule); the old "Name、Title。" only without a JA story
+jaData.heroTitle = epithet || undefined;
+jaData.shortDescription =
+  storyLead(jaStory) ||
+  (epithet ? `${jaName}、${epithet}。` : String(detail.description || '').split('.')[0] + '.');
 jaData.story = jaStory || detail.story;
 
 // Profile values from the official JA game profile (EN fallback per field)

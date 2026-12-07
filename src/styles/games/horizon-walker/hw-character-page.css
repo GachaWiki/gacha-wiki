@@ -148,6 +148,16 @@
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
   }
 
+  /* The hero's in-game title (DescriptionText2), under the name */
+  .character-title {
+    font-family: var(--font-primary);
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    line-height: 1.35;
+    color: var(--hw-text-light);
+    margin: 0.25rem 0 0;
+  }
+
   .character-description {
     font-family: var(--font-primary);
     font-size: var(--text-sm);

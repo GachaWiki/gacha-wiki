@@ -10,6 +10,7 @@ import { validateCharacterData, validateSkillReplacements } from '../../utils/ho
 import { getCharacterById } from '../../data/horizon-walker/character-gifts.js';
 import { GIFT_BOXES } from '../../data/horizon-walker/gifts.js';
 import { getTagCategory, HORIZON_WALKER_CHARACTERS } from '../../data/horizon-walker/characters.js';
+import { HW_HERO_TITLE } from '../../data/horizon-walker/hero-titles.js';
 import { SKILL_LEVELS } from '../../data/horizon-walker/skill-levels.js';
 import { r2Url } from '../../data/r2-config.js';
 import { getSkinsByHeroId } from '../../data/horizon-walker/char-skins.js';
@@ -371,6 +372,11 @@ const hwCharEntry = HORIZON_WALKER_CHARACTERS.find(
   (c: any) => normHwName(c.name) === normHwName(enName)
 );
 const reworkArchive = hwCharEntry ? getReworkArchive(hwCharEntry.slug) : null;
+// The game shows a second description line under each hero's name (DescriptionText2).
+// Locale pages pass their localized one as `heroTitle`; EN looks the game's EN text up by hero id.
+const heroTitle: string | undefined =
+  (characterData as any).heroTitle ??
+  HW_HERO_TITLE[(characterData as any).heroId ?? hwCharEntry?.id];
 
 // Official YouTube videos (from the @official.horizonwalker channel, keyed by character slug).
 // The intro video is featured first; the rest render in the grid, newest first.
@@ -975,6 +981,7 @@ function getSkillCardClasses(skill: any, key: string, isBase: boolean = false, i
           <div class="character-portrait-overlay"></div>
           <div class="character-portrait-info">
             <h1 class="character-name">{characterData.name}</h1>
+            {heroTitle && <p class="character-title">{heroTitle}</p>}
             <div class="character-portrait-badges">
               <HWRarityIcon rarity={characterData.rarity} width={56} height={28} />
               <span class="hw-meta-text is-cost">{fill(labels.costBadge, { n: characterData.cost })}</span>

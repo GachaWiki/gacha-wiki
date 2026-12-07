@@ -63,6 +63,13 @@ const NOTE_ZH = {
     title: '全游戏最强增益辅助之一',
     text: '尤洁妮亚是全游戏最强的增益辅助之一：她的 Soul Resonance 能为主力输出提供随自身最大生命值规模增长的大幅攻击力提升，被强化目标的每次攻击还会追加造成无形伤害。她能让尚可的伤害进入一击必杀的领域，这也是本页许多说明都建议与她搭配的原因。',
   },
+  Erneste: {
+    type: 'info',
+    variant: 'buffer',
+    shortTitle: '近战增益辅助',
+    title: '近战队的增益辅助',
+    text: '艾尔涅斯特是近战增益辅助。「胜利宣言」为自身及5公尺范围内的队友提升相当于自身近战攻击力最高76%的近战攻击力，并增加95点移动力，持续2轮；[指挥]使周围5公尺内每有1名队友，自身及周围队友的近战攻击力提升10%；[蛇舌]在轮次开始时为队友额外提升10%近战攻击力。EX武器专属技能「我们的守护者」把[胜利宣言]延长到3轮，并追加相当于自身近战攻击力200%的提升。她的攻击力增益全部提升近战攻击力，因此是搭配近战输出手的辅助。',
+  },
   Palekar: {
     type: 'info',
     variant: 'def-down',
@@ -95,7 +102,7 @@ const NOTE_ZH = {
   Nari: {
     type: 'warning',
     title: '条件型角色，需要半神技能',
-    text: '娜莉需要半神技能才能成长，没有半神技能时相当弱。她获得如此高评价的唯一原因是 Total War：她能非常快地速刷该模式。在其他地图上她并不算出色，比她强的角色有很多。总体而言她是典型的条件型角色，专门留给 Total War 使用即可。',
+    text: '娜莉需要半神技能才能成长，没有半神技能时相当弱。她获得如此高评价的唯一原因是 Total War：她能非常快地速刷该模式。在其他地图上她并不算出色，比她强的角色有很多。和阿岚搭配时她的单体伤害会大幅提升：阿岚用[压制]削减目标的穿刺防御，并用[突击态势]强化她的射击攻击力。总体而言她是典型的条件型角色，专门留给 Total War 使用即可。',
   },
   Ines: {
     type: 'warning',
@@ -114,8 +121,31 @@ const NOTE_ZH = {
   },
   'Mu Yingying': {
     type: 'info',
-    title: '超坦身板，伤害超模',
-    text: '沐瑛英能打出极其离谱的伤害，同时又超级耐打，是全游戏最坦的角色之一。她的伤害量堪称超模，强度非常高，而且不需要重复抽取。',
+    variant: 'wave-clear',
+    shortTitle: '女王',
+    title: '女王',
+    text: '她能支撑队友打出强力连携，自身也非常强。「奇袭掩护」让隐身状态的队友暴击率最多+100%，[同伴情谊]给Discover所属的队友暴击伤害+200%，而且她不需要重复抽取。',
+  },
+  'Kim Ga-young': {
+    type: 'info',
+    variant: 'dps',
+    shortTitle: '阿岚 + 沐瑛英联动',
+    title: '有阿岚和沐瑛英时伤害爆炸',
+    text: '有阿岚和沐瑛英在，金佳映能打出爆炸级的伤害。阿岚的[突击态势]为她叠加大量射击攻击力，[压制]削掉目标的穿刺防御，沐瑛英则用「奇袭掩护」让隐身状态的她暴击率+100%，再加[同伴情谊]的暴击伤害+200%，她的暴击穿刺射击因此能击穿一切。',
+  },
+  Yui: {
+    type: 'info',
+    variant: 'dps',
+    shortTitle: '沐瑛英 + 阿岚联动',
+    title: '有沐瑛英和阿岚时非常强',
+    text: '和沐瑛英搭配时，优伊可以变得非常强：[同伴情谊]给她暴击伤害+200%，「奇袭掩护」在她处于隐身状态时补足她的暴击率。再加上能强化射击攻击力、削减穿刺防御的阿岚，阿岚 + 优伊 + 沐瑛英就是一支满编成费用18的队伍。',
+  },
+  Ahram: {
+    type: 'info',
+    variant: 'def-down',
+    shortTitle: '最强穿刺削防',
+    title: '全游戏最高的穿刺削防能力',
+    text: '阿岚拥有全游戏最强的穿刺防御削减：[压制]最多能削减相当于她射击攻击力300%的目标穿刺防御，而且随着培养继续提升。[突击态势]把同样的数值作为射击攻击力交给队友，这也是她能让金佳映变成怪物的原因。她能把全队输出推到爆炸级。',
   },
 };
 
@@ -208,7 +238,7 @@ function getTierClassName(tier) {
         {MODE_ZH['map-clear'].description}
       </p>
       <p class="tier-list-updated" id="list-updated" data-initial-type="map-clear">
-        最后更新：2026-10-31
+        最后更新：2026-12-07
       </p>
     </div>
 
@@ -514,8 +544,8 @@ function getTierClassName(tier) {
         if (listDescription && listDescription.textContent !== mode.description) {
           listDescription.textContent = mode.description;
         }
-        if (listUpdated && listUpdated.textContent !== '最后更新：2026-10-31') {
-          listUpdated.textContent = '最后更新：2026-10-31';
+        if (listUpdated && listUpdated.textContent !== '最后更新：2026-12-07') {
+          listUpdated.textContent = '最后更新：2026-12-07';
         }
 
         const allDisplays = document.querySelectorAll('.tier-list-display');

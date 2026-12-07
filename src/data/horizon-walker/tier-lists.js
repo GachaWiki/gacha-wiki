@@ -132,7 +132,7 @@ export const GAME_MODES = {
 const MAP_CLEAR_CHARACTERS = {
   URP: ['Mu Yingying'],
   UR: ['Cora', 'Luise', 'Juza', 'Yui', 'Ahram'],
-  SSS: ['Olivia', 'Palekar', 'Matrotho', 'Eugenia', 'Nari', 'Garud', 'Kim ga-young'],
+  SSS: ['Olivia', 'Palekar', 'Matrotho', 'Eugenia', 'Nari', 'Garud', 'Kim ga-young', 'Dorothea'],
   SS: [
     'Vlissing',
     'Valeta',
@@ -199,12 +199,11 @@ const MAP_CLEAR_CHARACTERS = {
 const SPECIAL_OPERATIONS_CHARACTERS = {
   URP: ['Mu Yingying'],
   UR: ['Cora', 'Luise', 'Juza', 'Yui', 'Ahram'],
-  SSS: ['Yeonwoo', 'Leah', 'Nymset', 'Palekar', 'Juha', 'So Joo-Hee', 'Mahari', 'Matrotho', 'Eugenia', 'Nari', 'Garud', 'Kim ga-young'],
+  SSS: ['Yeonwoo', 'Leah', 'Nymset', 'Palekar', 'Juha', 'So Joo-Hee', 'Mahari', 'Matrotho', 'Eugenia', 'Nari', 'Garud', 'Kim ga-young', 'Dorothea'],
   SS: [
     'Vlissing',
     'Olivia',
     'Yvonna',
-    'Vlissing',
     'Korabi',
     'Kalma',
     'Valeta',
@@ -280,6 +279,7 @@ const DOPAMIN_CHARACTERS = {
     'Marhim',
     'Garud',
     'Kim ga-young',
+    'Dorothea',
   ],
   SS: [
     'Vlissing',
@@ -510,6 +510,13 @@ export const TIER_CHARACTER_NOTES = {
     title: 'One of the Best Buffers in the Game',
     text: 'Eugenia is one of the best buffers in the game: her Soul Resonance grants a carry a huge ATK increase that scales with her Max HP, and every attack the buffed target makes deals additional Immaterial DMG on top. She pushes good damage into one-shot territory, which is why so many notes on this page tell you to pair with her.',
   },
+  Erneste: {
+    type: 'info',
+    variant: 'buffer',
+    shortTitle: 'Melee Buffer',
+    title: 'The Melee Buffer',
+    text: "Erneste is the melee buffer. Declaration of Victory raises the Melee ATK of herself and allies within 5m by up to 76% of her own Melee ATK and gives them +95 SPD for 2R, Command adds 10% Melee ATK for each ally within 5m, and Snake-tongue gives her allies another 10% Melee ATK at the start of each Round. Her EX weapon signature, Our Protector, stretches Declaration of Victory to 3R and adds another 200% of her Melee ATK to it. Every ATK buff she has raises Melee ATK, so she is the buffer to pair with melee damage dealers.",
+  },
   Palekar: {
     type: 'info',
     variant: 'def-down',
@@ -564,21 +571,21 @@ export const TIER_CHARACTER_NOTES = {
     variant: 'wave-clear',
     shortTitle: 'The Queen',
     title: 'The Queen',
-    text: 'She enables strong team combos and is very strong herself. Ambush Cover gives allies in Stealth up to +100% Crit Rate and Camaraderie gives Discover allies +200% Crit DMG, and she does not need dupes either.',
+    text: 'She enables strong team combos and is very strong herself. Surprise Cover gives allies in Stealth up to +100% Crit Rate and Camaraderie gives Discover allies +200% Crit DMG, and she does not need dupes either.',
   },
   'Kim Ga-young': {
     type: 'info',
     variant: 'dps',
     shortTitle: 'Ahram + Mu Synergy',
     title: 'Insane Damage with Ahram and Mu',
-    text: 'With Ahram and Mu Yingying she can deal an insane amount of damage. Ahram\'s Assault Formation stacks a huge Ranged ATK bonus on her while Suppression shreds the target\'s Pierce DEF, and Mu Yingying gives her +100% Crit Rate while she is in Stealth through Ambush Cover plus +200% Crit DMG from Camaraderie, so her crit pierce shots tear through everything.',
+    text: 'With Ahram and Mu Yingying she can deal an insane amount of damage. Ahram\'s Assault Formation stacks a huge Ranged ATK bonus on her while Suppression shreds the target\'s Pierce DEF, and Mu Yingying gives her +100% Crit Rate while she is in Stealth through Surprise Cover plus +200% Crit DMG from Camaraderie, so her crit pierce shots tear through everything.',
   },
   Yui: {
     type: 'info',
     variant: 'dps',
     shortTitle: 'Mu + Ahram Synergy',
     title: 'Really Strong with Mu and Ahram',
-    text: 'With Mu Yingying she can be really strong: Camaraderie gives her +200% Crit DMG and Ambush Cover covers her Crit Rate while she is in Stealth. Add Ahram, who buffs her Ranged ATK and shreds Pierce DEF, and Ahram + Yui + Mu is a full 18-cost team.',
+    text: 'With Mu Yingying she can be really strong: Camaraderie gives her +200% Crit DMG and Surprise Cover covers her Crit Rate while she is in Stealth. Add Ahram, who buffs her Ranged ATK and shreds Pierce DEF, and Ahram + Yui + Mu is a full 18-cost team.',
   },
   Ahram: {
     type: 'info',

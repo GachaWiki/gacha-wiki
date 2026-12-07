@@ -63,6 +63,13 @@ const NOTE_ZH = {
     title: '全遊戲最強增益輔助之一',
     text: '尤潔妮亞是全遊戲最強的增益輔助之一：她的 Soul Resonance 能為主力輸出提供隨自身最大生命值規模增長的大幅攻擊力提升，被強化目標的每次攻擊還會追加造成無形傷害。她能讓尚可的傷害進入一擊必殺的領域，這也是本頁許多說明都建議與她搭配的原因。',
   },
+  Erneste: {
+    type: 'info',
+    variant: 'buffer',
+    shortTitle: '近戰增益輔助',
+    title: '近戰隊的增益輔助',
+    text: '艾爾涅斯特是近戰增益輔助。「勝利宣言」為自身及半徑5公尺範圍內的隊友提升相當於自身近戰攻擊力最高76%的近戰攻擊力，並增加95點移動力，持續2輪；[指揮]使周圍5公尺內每有1名隊友，自身及周圍隊友的近戰攻擊力提升10%；[蛇舌]在輪次開始時為隊友額外提升10%近戰攻擊力。EX武器專屬技能「我們的守護者」把[勝利宣言]延長到3輪，並追加相當於自身近戰攻擊力200%的提升。她的攻擊力增益全部提升近戰攻擊力，因此是搭配近戰輸出手的輔助。',
+  },
   Palekar: {
     type: 'info',
     variant: 'def-down',
@@ -95,7 +102,7 @@ const NOTE_ZH = {
   Nari: {
     type: 'warning',
     title: '條件型角色，需要半神技能',
-    text: '娜莉需要半神技能才能成長，沒有半神技能時相當弱。她獲得如此高評價的唯一原因是 Total War：她能非常快地速刷該模式。在其他地圖上她並不算出色，比她強的角色有很多。總體而言她是典型的條件型角色，專門留給 Total War 使用即可。',
+    text: '娜莉需要半神技能才能成長，沒有半神技能時相當弱。她獲得如此高評價的唯一原因是 Total War：她能非常快地速刷該模式。在其他地圖上她並不算出色，比她強的角色有很多。和阿嵐搭配時她的單體傷害會大幅提升：阿嵐用[壓制]削減目標的穿刺防禦，並用[突擊態勢]強化她的射擊攻擊力。總體而言她是典型的條件型角色，專門留給 Total War 使用即可。',
   },
   Ines: {
     type: 'warning',
@@ -114,8 +121,31 @@ const NOTE_ZH = {
   },
   'Mu Yingying': {
     type: 'info',
-    title: '超坦身板，傷害超模',
-    text: '沐瑛英能打出極其離譜的傷害，同時又超級耐打，是全遊戲最坦的角色之一。她的傷害量堪稱超模，強度非常高，而且不需要重複抽取。',
+    variant: 'wave-clear',
+    shortTitle: '女王',
+    title: '女王',
+    text: '她能支撐隊友打出強力連攜，自身也非常強。「奇襲掩護」讓隱身狀態的隊友暴擊率最多+100%，[同伴情誼]給Discover所屬的隊友暴擊傷害+200%，而且她不需要重複抽取。',
+  },
+  'Kim Ga-young': {
+    type: 'info',
+    variant: 'dps',
+    shortTitle: '阿嵐 + 沐瑛英聯動',
+    title: '有阿嵐和沐瑛英時傷害爆炸',
+    text: '有阿嵐和沐瑛英在，金佳映能打出爆炸級的傷害。阿嵐的[突擊態勢]為她疊加大量射擊攻擊力，[壓制]削掉目標的穿刺防禦，沐瑛英則用「奇襲掩護」讓隱身狀態的她暴擊率+100%，再加[同伴情誼]的暴擊傷害+200%，她的暴擊穿刺射擊因此能擊穿一切。',
+  },
+  Yui: {
+    type: 'info',
+    variant: 'dps',
+    shortTitle: '沐瑛英 + 阿嵐聯動',
+    title: '有沐瑛英和阿嵐時非常強',
+    text: '和沐瑛英搭配時，優伊可以變得非常強：[同伴情誼]給她暴擊傷害+200%，「奇襲掩護」在她處於隱身狀態時補足她的暴擊率。再加上能強化射擊攻擊力、削減穿刺防禦的阿嵐，阿嵐 + 優伊 + 沐瑛英就是一支滿編成費用18的隊伍。',
+  },
+  Ahram: {
+    type: 'info',
+    variant: 'def-down',
+    shortTitle: '最強穿刺削防',
+    title: '全遊戲最高的穿刺削防能力',
+    text: '阿嵐擁有全遊戲最強的穿刺防禦削減：[壓制]最多能削減相當於她射擊攻擊力300%的目標穿刺防禦，而且隨著培養繼續提升。[突擊態勢]把同樣的數值作為射擊攻擊力交給隊友，這也是她能讓金佳映變成怪物的原因。她能把全隊輸出推到爆炸級。',
   },
 };
 
@@ -208,7 +238,7 @@ function getTierClassName(tier) {
         {MODE_ZH['map-clear'].description}
       </p>
       <p class="tier-list-updated" id="list-updated" data-initial-type="map-clear">
-        最後更新：2026-10-31
+        最後更新：2026-12-07
       </p>
     </div>
 
@@ -514,8 +544,8 @@ function getTierClassName(tier) {
         if (listDescription && listDescription.textContent !== mode.description) {
           listDescription.textContent = mode.description;
         }
-        if (listUpdated && listUpdated.textContent !== '最後更新：2026-10-31') {
-          listUpdated.textContent = '最後更新：2026-10-31';
+        if (listUpdated && listUpdated.textContent !== '最後更新：2026-12-07') {
+          listUpdated.textContent = '最後更新：2026-12-07';
         }
 
         const allDisplays = document.querySelectorAll('.tier-list-display');

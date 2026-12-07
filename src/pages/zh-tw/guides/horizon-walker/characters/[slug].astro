@@ -24,6 +24,7 @@ import {
   HW_ZH_ITEMS,
 } from '../../../../../data/horizon-walker/zh-tw/game-text.js';
 import { HW_ZH } from '../../../../../data/horizon-walker/zh-tw/ui.js';
+import { storyLead } from '../../../../../utils/horizon-walker/story-lead.js';
 
 // Same CSS set as the EN CharacterIndividualLayout so the page is pixel-identical
 import '../../../../../styles/global.css';
@@ -87,9 +88,12 @@ const zhData = { ...detail };
 zhData.name = zhName;
 zhData.nameEn = detail.name || char.name; // used by the template for EN-keyed lookups
 zhData.description = epithet || detail.description;
-zhData.shortDescription = epithet
-  ? `${zhName}，${epithet}。`
-  : String(detail.description || '').split('.')[0] + '.';
+// The title has its own line in the header now, so the summary under it is the lead sentence
+// of the official story (the EN template's rule); the old "Name，Title。" only without a ZH story
+zhData.heroTitle = epithet || undefined;
+zhData.shortDescription =
+  storyLead(zhStory) ||
+  (epithet ? `${zhName}，${epithet}。` : String(detail.description || '').split('.')[0] + '.');
 zhData.story = zhStory || detail.story;
 
 // Profile values from the official ZH game profile (EN fallback per field)
