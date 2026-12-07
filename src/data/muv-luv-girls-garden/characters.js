@@ -1,12 +1,13 @@
-// Muv-Luv Girls Garden student roster (51 students, 91 Style Cards).
+// Muv-Luv Girls Garden student roster (54 students, 102 Style Cards).
 // Source: official site muvluv-girls-garden.com (romaji names, profiles,
 //   team art) cross-checked with the wikiru.jp community wiki
 //   (muvluv-girls-garden.wikiru.jp): card list, per-card flavor text,
-//   profile table. loreEn = editorial EN translation of the official JP
-//   profile text. nameEn/titleEn = official English names extracted from
-//   the Steam demo (Sep 17, 2026) master data, covering the 29 launch
-//   students and 34 launch Style Cards; later waves remain JP-only until
-//   the EN client ships them. Images live on R2 under muv-luv-girls-garden/.
+//   profile table. nameEn / titleEn / loreEn / originEn / hobbyEn / likesEn
+//   are the OFFICIAL English text of the worldwide version, taken from its
+//   master database (December 4, 2026; Steam release of November 23, 2026):
+//   48 students and 96 Style Cards. Cards without titleEn have not reached
+//   the worldwide version yet and keep their Japanese titles. Images live
+//   on R2 under muv-luv-girls-garden/.
 
 export const ATTRIBUTES = {
   "キュート": "Cute",
@@ -42,6 +43,7 @@ export const SCHOOLS = {
   "不明": "Unknown",
   "-": "Unaffiliated",
   "ザルトゥーム学園": "Zar'tum Academy",
+  "---": "---",
 };
 
 export const TEAMS = {
@@ -52,13 +54,14 @@ export const TEAMS = {
   "トレブルクインテット": "Treble Quintet",
   "ピクシス・マスール": "Pyxis Ma Soeur",
   "クラスナ": "Krasna",
-  "風紀委員会": "Discipline Committee",
+  "風紀委員会": "Disciplinary Committee",
   "プレ・クラス－Ａ": "Pre-Class A",
   "トリニティ・ジュエル": "Trinity Jewel",
-  "STRANGERS Ⅰ": "STRANGERS I",
-  "STRANGERS Ⅱ": "STRANGERS II",
+  "STRANGERS Ⅰ": "Strangers I",
+  "STRANGERS Ⅱ": "Strangers II",
   "The Manor's Favor": "The Manor's Favor",
-  "双頭の斧": "Double-Headed Axe",
+  "双頭の斧": "Labrys",
+  "ステラマリス": "Stella Maris",
 };
 
 // Official rarity badge art from the Steam demo client (rarity_r ... rarity_lr_plus5).
@@ -96,7 +99,7 @@ export const girlsGardenCharacters = [
     likesEn: "Sweets & friends",
     cv: "結城ほのか",
     lore: "社交的で明るいメイズオタク。 会員が自分だけの『メイズ研究同好会』を立ち上げ, １人で研究を行う変わり者。 非常に賢いらしいが, 怪しい実験をしては部室で爆発を起こすため, 周囲からは頭のいいバカと思われている。",
-    loreEn: "A sociable, cheerful Maze otaku. An oddball who founded a Maze Research Club where she is the only member and does all the research alone. Apparently very smart, but her suspicious experiments keep exploding in the club room, so people around her think of her as a clever idiot.",
+    loreEn: "A cheerful researcher and Maze devotee who runs the one-person Maze Research Club. Extremely intelligent but infamous for causing explosions, leading others to view her as a mad scientist.",
     art: "characters/chiyuru-tsukigase.webp",
     cards: [
       {
@@ -132,6 +135,7 @@ export const girlsGardenCharacters = [
       {
         n: 3,
         title: "新春のメイズ研究者",
+        titleEn: "New Year's Maze Expert",
         rarity: "SSR",
         attribute: "スマート",
         type: "物理",
@@ -145,6 +149,7 @@ export const girlsGardenCharacters = [
       {
         n: 4,
         title: "穹に閃く探求の学識",
+        titleEn: "Inquisitive Lore Flashing in the Sky",
         rarity: "SSR",
         attribute: "キュート",
         type: "EN",
@@ -175,7 +180,7 @@ export const girlsGardenCharacters = [
     likesEn: "Flowers/Nature",
     cv: "歩サラ",
     lore: "シリウスシュガーのリーダー。 ＭＧ事業で１代にして財を築いた鳴滝家の長女。 世の中からは『成金』として知られ, そのことにコンプレックスを抱く。 鳴滝家をまっとうな資産家として世の中に認めさせたいと考えている。",
-    loreEn: "Leader of Sirius Sugar. Eldest daughter of the Narutaki family, which built a fortune in a single generation through the MG business. Society knows them as nouveau riche, a label she feels self-conscious about. She wants the world to recognize the Narutaki family as a proper, respectable house.",
+    loreEn: "The leader of Sirius Sugar and the eldest daughter of the Narutakis, the creators of the first gen MGs. Insecure about being \"new money\" and determined to make the Narutakis part of the global elite.",
     art: "characters/nanairo-narutaki.webp",
     cards: [
       {
@@ -211,6 +216,7 @@ export const girlsGardenCharacters = [
       {
         n: 3,
         title: "穹を統べる虹色の号令",
+        titleEn: "Rainbow Command Ruling the Skies",
         rarity: "SSR",
         attribute: "シャイ",
         type: "物理",
@@ -241,7 +247,7 @@ export const girlsGardenCharacters = [
     likesEn: "Animals & oddly designed accessories",
     cv: "夏峰いろは",
     lore: "カオスメイデンのリーダー。 パイロットとして天才的なセンスを持っているが, 性格は問題だらけ。 明るくカリスマはあるものの, 子供っぽくデリカシーがない。 出自に何か秘密があるらしいが……",
-    loreEn: "Leader of Chaos Maiden. She has genius talent as a pilot, but her personality is full of problems. Bright and charismatic, yet childish and tactless. There seems to be some secret about her origins...",
+    loreEn: "The charismatic leader of Chaos Maiden and a pilot with extraordinary natural talent. Fun-loving and energetic, but also immature and tactless. Her origins are shrouded in mystery...",
     art: "characters/julia-barnes.webp",
     cards: [
       {
@@ -262,6 +268,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "はだけるわんぱく浴衣",
+        titleEn: "Naughty in Yukata",
         rarity: "SSR",
         attribute: "シャイ",
         type: "物理",
@@ -275,6 +282,7 @@ export const girlsGardenCharacters = [
       {
         n: 3,
         title: "自由に煌めくジョーカーカード",
+        titleEn: "Freely Sparkling Joker Card",
         rarity: "SSR",
         attribute: "クレバー",
         type: "EN",
@@ -305,7 +313,7 @@ export const girlsGardenCharacters = [
     likesEn: "Jogging & the sea",
     cv: "",
     lore: "起業家の父親と画家の母親の間に生まれた, 商売人気質な少女。 親から教わった手腕で, 学生ながらいくつもビジネスを手掛けている。 人付き合いも広く, 社交的ではあるものの不器用で, 人間関係を損得で考えてしまう悩みがある。",
-    loreEn: "Born between an entrepreneur father and a painter mother, a girl with a business head. Using the skills her parents taught her, she runs several businesses while still a student. She has a wide social network, but she is clumsy at intimacy and worries that she ends up weighing relationships in profit and loss.",
+    loreEn: "The daughter of a businessman and a painter who inherited her father's temperament and aptitude. Has started various student businesses with the skills learned from him. Has a wild social circle but worries that she evaluates relationships too transactionally.",
     art: "characters/layla-jenkins.webp",
     cards: [
       {
@@ -326,6 +334,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "商売上手のエンジェルナース",
+        titleEn: "Savvy Angel Nurse",
         rarity: "SSR",
         attribute: "キュート",
         type: "敏捷",
@@ -356,7 +365,7 @@ export const girlsGardenCharacters = [
     likesEn: "Listening to music & singing",
     cv: "",
     lore: "金属工芸アーティストとして有名であり, 一部界隈からは『空想造形師ロージー』という二つ名で呼ばれている。 実家が小さな自動車整備工場なせいか, 機械にも強い。 非常に明るく自由気ままな性格で, 気に入った相手を振り回す人物。",
-    loreEn: "Famous as a metalwork artist, known in certain circles by the nickname Rosie the Fantasy Sculptor. Her family runs a small auto repair shop, so she is good with machines too. Extremely bright and free-spirited, she drags along anyone she takes a liking to.",
+    loreEn: "A famous metal sculptor known as \"Fantasy Sculptor Rosie.\" A car maker's daughter with an aptitude for all things mechanical. Cheerful, spontaneous, and prone to dragging people she likes off on adventures.",
     art: "characters/rosie-hughes.webp",
     cards: [
       {
@@ -377,6 +386,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "蠱惑のキャンペーンガール",
+        titleEn: "Bewitching Promo Girl",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "敏捷",
@@ -402,14 +412,18 @@ export const girlsGardenCharacters = [
     origin: "リバティ",
     hobby: "日記をつける",
     likes: "カスタードプリン・動物",
+    originEn: "Liberty",
+    hobbyEn: "Keeping a diary",
+    likesEn: "Custard pudding & animals",
     cv: "",
     lore: "不思議な雰囲気を持つフワフワとした博愛主義の女の子。みんなを笑顔にするために, 色んな人の困り事解決や願い事成就のお手伝いをしている。 のんびり屋にみえるが, パイロットとしては天才と称されるほど高い操縦技術を持つ。",
-    loreEn: "A fluffy, altruistic girl with an otherworldly air. To make everyone smile, she helps all sorts of people with their troubles and wishes. She seems laid-back, but her piloting control is so high she is called a genius.",
+    loreEn: "A soft, loving girl with a mysterious aura. Wants nothing more than to help people and make them smile. Comes off as low energy, even lazy, but is a strong enough pilot to have earned the label \"genius.\"",
     art: "characters/lydia-eldridge.webp",
     cards: [
       {
         n: 1,
         title: "純真無垢なるジーニアス",
+        titleEn: "Pure-Hearted Genius",
         rarity: "SSR",
         attribute: "コミカル",
         type: "敏捷",
@@ -423,6 +437,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "おたすけさんぽ・イン・サマー",
+        titleEn: "Helping Stroll in Summer",
         rarity: "SSR",
         attribute: "シャイ",
         type: "物理",
@@ -453,7 +468,7 @@ export const girlsGardenCharacters = [
     likesEn: "Quiet places & her room",
     cv: "",
     lore: "引っ込み思案で自信のない少女。 学園にも両親に言われて入学しただけで, 危険で怖いから辞めたいと思っている。 しかし, その実力は非常に高く, チームからも評価されている。 だが本人は自覚していないため, 常に怯えている。",
-    loreEn: "A shy girl with no self-confidence. She only enrolled at the academy because her parents told her to, and thinks about quitting because it is dangerous and scary. Her actual skill is extremely high and her teammates rate her well, but she is unaware of it and stays anxious.",
+    loreEn: "A shy, anxious girl who enrolled at the academy at her parents' urging, although she'd rather avoid danger at all costs. Despite being one of the team's most capable members, she has almost no confidence in herself and is constantly frightened.",
     art: "characters/uruu-namise.webp",
     cards: [
       {
@@ -474,6 +489,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "夏色シャイガール",
+        titleEn: "Summer-Hued Shy Girl",
         rarity: "SSR",
         attribute: "コミカル",
         type: "敏捷",
@@ -504,7 +520,7 @@ export const girlsGardenCharacters = [
     likesEn: "Sweets & princess-style clothes",
     cv: "みる",
     lore: "ノヴァセレスをルーツに持つ少女。 仲の良い相手をからかい, その反応で親愛を試すような悪癖を持っている。 母子家庭であり, 母親は心の病で入院中。 その費用を稼ぐことと将来の安定のため, パイロットになった。",
-    loreEn: "A girl with Nova Ceres roots. She has the bad habit of teasing people she is close to, testing their affection by their reactions. She is from a single-mother household, and her mother is hospitalized with an illness. She became a pilot to pay for that and to secure her future.",
+    loreEn: "Has roots in Nova Ceres. Has the bad habit of teasing the people she cares about to test their loyalty. Raised by a single mother who's hospitalized with a heart condition. She became a pilot to pay for her mom's hospital bills as well as to secure a stable future for herself.",
     art: "characters/anis-bennett.webp",
     cards: [
       {
@@ -525,6 +541,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "渚のスイートデビル",
+        titleEn: "Seaside Sweet Devil",
         rarity: "SSR",
         attribute: "シャイ",
         type: "EN",
@@ -543,6 +560,7 @@ export const girlsGardenCharacters = [
     name: "姜小花",
     kana: "きょうしゃおふぁ",
     romaji: "Xiaohua Jiang",
+    nameEn: "Jiang Xiaohua",
     school: "スカラ校舎",
     team: "風紀委員会",
     birthday: "March 20",
@@ -550,14 +568,18 @@ export const girlsGardenCharacters = [
     origin: "スカラ",
     hobby: "健康体操",
     likes: "書物",
+    originEn: "Scalar",
+    hobbyEn: "Fitness",
+    likesEn: "Reading",
     cv: "",
     lore: "スカラ地区の華連というコミュニティの名家出身。様々なコネクションを持っており, その全貌は知られていない。 四王天神楽を尊敬しており, 彼女のためなら多少の無理も押し通す。辛いものは苦手で隠しているが, 周知の事実となっている。",
-    loreEn: "From a prestigious family in the Hualian community of the Skala district. She holds a wide web of connections whose full extent nobody knows. She respects Kagura Shioten and will push through some unreasonable things for her sake. She hides that she cannot handle spicy food, though it is an open secret.",
+    loreEn: "Born to an influential family from the Hualian community of Scalar. Possesses an extensive network of connections. Respects Kagura and would do anything for her. Doesn't want anyone to know she can't handle spicy food, but the secret's already out.",
     art: "characters/xiaohua-jiang.webp",
     cards: [
       {
         n: 1,
         title: "風紀委員会の策謀家",
+        titleEn: "Committee Strategist",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "敏捷",
@@ -571,6 +593,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "砂浜の策謀家",
+        titleEn: "Beachside Schemer",
         rarity: "SSR",
         attribute: "スマート",
         type: "EN",
@@ -596,14 +619,18 @@ export const girlsGardenCharacters = [
     origin: "アマツ",
     hobby: "編み物（ただし下手）",
     likes: "正しいこと・小動物・子ども",
+    originEn: "Amatsu",
+    hobbyEn: "Knitting (Not very good at it)",
+    likesEn: "Small animals, children, and doing the right thing",
     cv: "",
     lore: "風紀委員会・委員長。身体能力が高く, ＭＧ操作技術も風紀委員会トップ。 正義感も強く真面目な人物だが, ＭＧ操縦以外仕事面ではポンコツ。しかしいざというときはリーダーらしく率先して行動し, 心折れず, 強くあれる皆の精神的支柱である。",
-    loreEn: "Chair of the Discipline Committee. High physical ability, and top MG control in the committee. A serious person with a strong sense of justice, but a klutz at everything other than piloting an MG. When it counts, though, she leads from the front, unbroken and strong, the emotional pillar of everyone.",
+    loreEn: "The chair of the Disciplinary Committee as well as a capable fighter and MG pilot. Despite her powerful sense of justice and strong work ethic, she's bumbling outside of the cockpit. Still, she's a reliable leader in a crisis and serves as the emotional backbone of the team.",
     art: "characters/mao-taiga.webp",
     cards: [
       {
         n: 1,
         title: "ポンコツいいんちょ",
+        titleEn: "Bumbling Chairwoman",
         rarity: "SSR",
         attribute: "キュート",
         type: "EN",
@@ -617,6 +644,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "真夏の風紀委員長",
+        titleEn: "Midsummer Chief Prefect",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "EN",
@@ -642,14 +670,18 @@ export const girlsGardenCharacters = [
     origin: "レドフカ",
     hobby: "人をからかうこと",
     likes: "他人の笑顔・可愛い文房具やメモ帳",
+    originEn: "Redovka",
+    hobbyEn: "Teasing people",
+    likesEn: "Seeing others smile, cute stationery, and notebooks",
     cv: "",
     lore: "クラスナのムードメーカー。明るく元気な性格で, 周囲の空気を読むことが得意。パイロットとしての実力は他のメンバーに一歩譲るものの, メンバー同士の調整能力に優れている。",
-    loreEn: "Krasna's mood-maker. Bright and energetic, with a knack for reading the room. As a pilot she is a step behind the other members, but she excels at smoothing things over between them.",
+    loreEn: "The life of the party in Krasna. Bright, cheerful, and remarkably good at reading the room. While her skills as a pilot might take a back seat to the rest of the team, she excels at mediating and keeping everyone in harmony.",
     art: null,
     cards: [
       {
         n: 1,
         title: "心色見つめるムードメーカー",
+        titleEn: "Heart-Attuned Life of the Party",
         rarity: "SSR",
         attribute: "キュート",
         type: "敏捷",
@@ -660,6 +692,20 @@ export const girlsGardenCharacters = [
         flavor: "クラスナのムードメーカー。明るく元気な性格で, 周囲の空気を読むことが得意。パイロットとしての実力は他のメンバーに一歩譲るものの, メンバー同士の調整能力に優れている。",
         icon: "cards/elena-pastelkova-1.webp",
       },
+      {
+        n: 2,
+        title: "ととのう頑張り屋",
+        titleEn: "Refreshed Hard Worker",
+        rarity: "SSR",
+        attribute: "アグレッシブ",
+        type: "EN",
+        role: "タンク",
+        position: "front",
+        released: "2026-11-24",
+        acquisition: "ガチャ",
+        flavor: "クラスナのムードメーカー。明るく元気な性格で, 周囲の空気を読むことが得意。パイロットとしての実力は他のメンバーに一歩譲るものの, メンバー同士の調整能力に優れている。",
+        icon: "cards/elena-pastelkova-2.webp",
+      },
     ],
   },
   {
@@ -668,6 +714,7 @@ export const girlsGardenCharacters = [
     name: "タチアナ・ドロズドヴァ",
     kana: "たちあなどろずどゔぁ",
     romaji: "Tatiana Drozdova",
+    nameEn: "Tatyana Drozdova",
     school: "ゾリャー校舎",
     team: "クラスナ",
     birthday: "September 21",
@@ -675,14 +722,18 @@ export const girlsGardenCharacters = [
     origin: "レドフカ",
     hobby: "いろんな茶葉をあつめること",
     likes: "秩序と理性",
+    originEn: "Redovka",
+    hobbyEn: "Collecting various types of tea leaves",
+    likesEn: "Order and reason",
     cv: "",
     lore: "クラスナの作戦参謀。作戦立案力の高さを評価されており, その実力を買われてチームに加入した。一見, 分析と思考に徹する合理的なタイプだが, 情が深く仲間思い。彼女の古風な口調は恩師である女性の影響によるものである。",
-    loreEn: "Krasna's operations strategist. She joined the team after her planning skill was recognized. At first glance a purely analytical, rational type, but she is deeply affectionate and cares about her comrades. Her old-fashioned speech comes from a female teacher she looks up to.",
+    loreEn: "Krasna's tactical strategist. Recruited into the team for her outstanding strategic planning skills. At first glance, she appears to be a purely rational type focused strictly on logic and analysis, but she is deeply compassionate and devoted to her friends. Her archaic tone of speech was passed down from her former female mentor.",
     art: null,
     cards: [
       {
         n: 1,
         title: "理解深き老成の智者",
+        titleEn: "Sage of Deep Insight",
         rarity: "SSR",
         attribute: "シャイ",
         type: "EN",
@@ -713,7 +764,7 @@ export const girlsGardenCharacters = [
     likesEn: "Soft cushions & hammocks",
     cv: "青山ゆかり",
     lore: "面倒くさがりな省エネ主義で, 目立ったことを嫌い, 必要以上に前に出ないようにしている。 葵とは昔からの仲で親友同士。 何かと軋轢を生みやすい彼女を常日頃からサポートしている。",
-    loreEn: "A lazy energy-saver who dislikes standing out and avoids stepping forward more than necessary. She and Aoi are old friends. She is always supporting Aoi, whose nature tends to create friction with others.",
+    loreEn: "A brilliant but lazy genius who avoids attention and unnecessary effort. A longtime friend of Aoi's who supports her without being fazed by her sometimes difficult personality.",
     art: "characters/maia-yunagi.webp",
     cards: [
       {
@@ -734,6 +785,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "眠れる社交界の淑女",
+        titleEn: "Slumbering Socialite",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "物理",
@@ -764,7 +816,7 @@ export const girlsGardenCharacters = [
     likesEn: "Dogs & fluffy things",
     cv: "",
     lore: "カラフルブーケのリーダー。 政治家の父を持つ名家出身の少女。 柊校舎内でも優秀なパイロット。 自他ともに厳しい性格で, 特に規律を重んじる。 校舎内では一部の生徒から恐れられるが, 根は思いやり深い。",
-    loreEn: "Leader of Colorful Bouquet. A girl from a prestigious family with a politician father, and one of the best pilots in the Hiiragi building. Strict with herself and others, placing particular weight on discipline. Some students fear her, but at heart she is deeply caring.",
+    loreEn: "The leader of Colorful Bouquet. A skilled pilot and a politician's daughter who demands excellence from herself and others. Feared by some for her strictness but is caring deep down.",
     art: "characters/aoi-ikoma.webp",
     cards: [
       {
@@ -785,6 +837,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "優雅なる規律の花",
+        titleEn: "Graceful Flower of Order",
         rarity: "SSR",
         attribute: "スマート",
         type: "敏捷",
@@ -810,7 +863,7 @@ export const girlsGardenCharacters = [
     origin: "不明",
     hobby: "",
     likes: "",
-    cv: "",
+    cv: "葉月あかり",
     lore: "メイズの内部で出会った『衛士』を名乗る少女。『戦術機』と呼ばれるＭＧに似た人型兵器に乗っている。ケンカっ早い性格で, 戦術機の戦闘では独自に編み出した機動を用いた近接格闘戦を得意としている。",
     loreEn: "A girl calling herself an Eishi, met inside a Maze. She rides a Tactical Surface Fighter, a humanoid weapon similar to an MG. Quick to quarrel, she specializes in close-quarters combat using maneuvers she worked out on her own.",
     art: null,
@@ -843,7 +896,7 @@ export const girlsGardenCharacters = [
     origin: "不明",
     hobby: "",
     likes: "",
-    cv: "",
+    cv: "天白帆乃花",
     lore: "メイズの内部で出会った『衛士』を名乗る少女。『戦術機』と呼ばれるＭＧに似た人型兵器に乗っている。オトナの色香薫るクールビューティー。時には母国の料理を振舞うなど家庭的な一面も。",
     loreEn: "A girl calling herself an Eishi, met inside a Maze. She rides a Tactical Surface Fighter, a humanoid weapon similar to an MG. A cool beauty with mature charm. She has a domestic side too, sometimes treating others to dishes from her homeland.",
     art: null,
@@ -914,7 +967,7 @@ export const girlsGardenCharacters = [
     likesEn: "Everyone in Pyxis Ma Soeur",
     cv: "",
     lore: "下級貴族ヘイワード家の生まれ。 実家は貴族としての体面を維持するのがギリギリで, 暮らしぶりは平民とほぼ同じ。 ある事件からドロテアを尊敬し, メイド見習いに。 勉強はできないが自信は誰にも負けない。",
-    loreEn: "Born to the lower noble Hayward family. The family can barely keep up noble appearances, and their lifestyle is almost commoner. After a certain incident she came to admire Dorothea and became a maid-in-training. She is bad at studying, but her confidence yields to no one.",
+    loreEn: "Born to the minor noble house Hayward. Her family is barely clinging to its noble title, and her life growing up was little different than a commoner's. Came to respect Dorothea after a certain incident and became her maid. Not book-smart in the slightest, but has the confidence to make up for it.",
     art: "characters/miriam-hayward.webp",
     cards: [
       {
@@ -935,6 +988,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "元気印の大魔導士",
+        titleEn: "High-Spirited Archmage",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "EN",
@@ -965,7 +1019,7 @@ export const girlsGardenCharacters = [
     likesEn: "Fluffy things",
     cv: "",
     lore: "中級貴族フルニエ家の生まれ。 やや特殊な家庭環境で育ったせいか, 運動神経抜群。 ある事件からドロテアに憧れ, メイド見習いに。 普段は気弱だが, 実は怒らせたらチームで一番怖いらしい。",
-    loreEn: "Born to the middle noble Fournier family. Perhaps because of her somewhat unusual home environment, her athletic ability is outstanding. After a certain incident she came to admire Dorothea and became a maid-in-training. She is normally timid, but she is said to be the scariest one on the team when angered.",
+    loreEn: "From a mid-rank noble house. Extremely athletic due to her unusual upbringing. Came to admire Dorothea after a certain incident and became her maid. Timid, but said to be the scariest member of the team when angered.",
     art: "characters/kate-fournier.webp",
     cards: [
       {
@@ -986,6 +1040,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "人見知りの聖騎士",
+        titleEn: "Timid Paladin",
         rarity: "SSR",
         attribute: "キュート",
         type: "EN",
@@ -1016,7 +1071,7 @@ export const girlsGardenCharacters = [
     likesEn: "Snacks",
     cv: "",
     lore: "下級貴族ミルズ家の生まれ。 多忙な両親の元で一人で過ごしてきた事から, 内向的で人見知りな性格となった。 ある事件からドロテアを崇拝し, メイド見習いに。 チームメンバー以外には警戒心が強く毒舌家だが, 根は真面目で情が深い。",
-    loreEn: "Born to the lower noble Mills family. Growing up alone under busy parents made her introverted and shy around strangers. After a certain incident she came to revere Dorothea and became a maid-in-training. She is guarded and sharp-tongued toward anyone outside the team, but at root she is serious and deeply affectionate.",
+    loreEn: "From the minor Mills noble family. Spent her childhood alone due to her parents' busy lives, making her wary of others. Came to look up to Dorothea after a certain incident and became her maid. Untrusting and sharp-tongued to those outside her team, but is actually a sincere and caring person.",
     art: "characters/harriet-mills.webp",
     cards: [
       {
@@ -1037,6 +1092,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "憎まれ口の大賢者",
+        titleEn: "Sharp-Tongued Grand Sage",
         rarity: "SSR",
         attribute: "スマート",
         type: "EN",
@@ -1062,14 +1118,18 @@ export const girlsGardenCharacters = [
     origin: "レドフカ",
     hobby: "手芸（娘の服を繕ったりする）",
     likes: "レドフカ・規律と秩序",
+    originEn: "Redovka",
+    hobbyEn: "Sewing (Mending her daughter's clothes)",
+    likesEn: "Redovka, discipline & order",
     cv: "",
     lore: "クラスナのリーダー。パイロット歴 10年以上のベテランであり, 一人の娘を持つ母親でもある。規律を重んじ, 合理を優先する厳格な人物。滅多に感情を見せないが, 不器用ながらも娘への深い愛情は本物である。",
-    loreEn: "Leader of Krasna. A veteran with more than ten years as a pilot, and a mother raising one daughter. Disciplined and strictly rational. She rarely shows emotion, but her clumsy, deep love for her daughter is real.",
+    loreEn: "The leader of Krasna. A veteran pilot with over ten years of experience as well as the single mother of a daughter. Values order and rationality. Despite her stern demeanor, her love for her daughter is unquestionable, even if she struggles to express it.",
     art: null,
     cards: [
       {
         n: 1,
         title: "歴戦の鉄母",
+        titleEn: "Steely Veteran Mother",
         rarity: "SSR",
         attribute: "クレバー",
         type: "EN",
@@ -1080,6 +1140,20 @@ export const girlsGardenCharacters = [
         flavor: "クラスナのリーダー。パイロット歴 10年以上のベテランであり, 一人の娘を持つ母親でもある。規律を重んじ, 合理を優先する厳格な人物。滅多に感情を見せないが, 不器用ながらも娘への深い愛情は本物である。",
         icon: "cards/olga-volkova-1.webp",
       },
+      {
+        n: 2,
+        title: "湯けむりの慈母",
+        titleEn: "Loving Mother of the Steamy Hot Springs",
+        rarity: "SSR",
+        attribute: "シャイ",
+        type: "物理",
+        role: "物理アタッカー",
+        position: "front",
+        released: "2026-11-17",
+        acquisition: "ガチャ",
+        flavor: "クラスナのリーダー。パイロット歴 10年以上のベテランであり, 一人の娘を持つ母親でもある。規律を重んじ, 合理を優先する厳格な人物。滅多に感情を見せないが, 不器用ながらも娘への深い愛情は本物である。",
+        icon: "cards/olga-volkova-2.webp",
+      },
     ],
   },
   {
@@ -1088,6 +1162,7 @@ export const girlsGardenCharacters = [
     name: "ナージャ・ヴォルコワ",
     kana: "なーじゃゔぉるこわ",
     romaji: "Nadya Volkova",
+    nameEn: "Nadja Volkova",
     school: "ゾリャー校舎",
     team: "クラスナ",
     birthday: "May 5",
@@ -1095,14 +1170,18 @@ export const girlsGardenCharacters = [
     origin: "レドフカ",
     hobby: "日記をつける（誰にも見せない）",
     likes: "母に従うこと・甘い食べ物・一家団欒",
+    originEn: "Redovka",
+    hobbyEn: "Keeping a diary (For her eyes only)",
+    likesEn: "Sweets, obeying mother's orders, & family gatherings",
     cv: "",
     lore: "オルガの一人娘。引っ込み思案で甘えん坊気質。母親に褒めてもらうため, 日々努力を重ねる頑張り屋でもある。母子家庭であるため, 父親という存在に憧れを持つ。こう見えて母親譲りの実力者で, 高いMG操作技術を有している。",
-    loreEn: "Olga's only daughter. Shy and affectionate. A hard worker who keeps at it every day so her mother will praise her. Coming from a single-mother household, she yearns for the idea of a father. Despite appearances she is her mother's child through and through, with high MG control skill.",
+    loreEn: "Olga's shy and hardworking daughter. She strives every day to earn her mother's praise. Longs for a father figure. Looks unassuming, but inherited her mother's talent as a pilot.",
     art: null,
     cards: [
       {
         n: 1,
         title: "輝ける次代の娘",
+        titleEn: "Dazzling Prodigy",
         rarity: "SSR",
         attribute: "キュート",
         type: "敏捷",
@@ -1133,7 +1212,7 @@ export const girlsGardenCharacters = [
     likesEn: "Tea & Japanese sweets",
     cv: "遠野そよぎ",
     lore: "アマツをルーツに持つスカラ地区出身の茶道宗家の息女。 茶の道を究める精神修行を兼ねてパイロットに。 ほんわかしたお嬢様と周囲からは認識されているが, チームメンバーからは違う認識を持たれているらしい。",
-    loreEn: "Daughter of a tea ceremony grandmaster family from the Skala district with Amatsu roots. She became a pilot as part of the spiritual discipline of pursuing the way of tea. People around her see her as a gentle, soft lady, but her teammates apparently see her differently.",
+    loreEn: "From Scalar with roots in Amatsu. The daughter of a tea ceremony master who is now applying the discipline learned from studying tea to piloting. Seen by most as a gentle, elegant young lady, but her teammates seem to know a different side of her.",
     art: "characters/saya-shiun.webp",
     cards: [
       {
@@ -1154,6 +1233,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "発情バニー",
+        titleEn: "Bunny in Heat",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "物理",
@@ -1185,7 +1265,7 @@ export const girlsGardenCharacters = [
     likesEn: "Clean places",
     cv: "",
     lore: "スカラ地区の華連というコミュニティの出身。 商家の娘でビジネスの世界を知るせいか他人にやや厳しめだが, 根は面倒見が良く優しい性格。 一族の商売に縛られることを厭い, 将来は待遇のいい安定した企業に就職したいと思っている。",
-    loreEn: "From the Hualian community in the Skala district. A merchant family's daughter who knows the business world, which makes her a bit harsh on others, but at root she is caring and kind. She dislikes being tied to her family's trade and wants a stable job with good conditions in the future.",
+    loreEn: "From the Hualian district of Scalar. The pragmatic daughter of a businessman, she can come across as critical, but she's actually caring. Resents the brutal business world and just wants a stable, well-paying job.",
     art: "characters/cuilan-liu.webp",
     cards: [
       {
@@ -1206,6 +1286,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "恥じらうカジノラビット",
+        titleEn: "Shy Casino Bunny",
         rarity: "SSR",
         attribute: "シャイ",
         type: "物理",
@@ -1224,6 +1305,7 @@ export const girlsGardenCharacters = [
     name: "カリナ・ジェンティーレ",
     kana: "かりなじぇんてぃーれ",
     romaji: "Karina Gentile",
+    nameEn: "Carina Gentile",
     school: "ユーロ・タワー",
     team: "風紀委員会",
     birthday: "November 5",
@@ -1231,14 +1313,18 @@ export const girlsGardenCharacters = [
     origin: "ノヴァセレス",
     hobby: "ファッション小物集め・真桜ウォッチング",
     likes: "カフェスイーツ・ファッション雑貨・ポップミュージック",
+    originEn: "Nova Ceres",
+    hobbyEn: "Collecting accessories & watching over Mao",
+    likesEn: "Cafe shop sweets, accessories, & pop music",
     cv: "",
     lore: "風紀委員会・副委員長。一見気怠げなギャルだが, 実はノヴァセレスの下級貴族出身である。不真面目でサボり魔だが, 要領は良く, ミスの多い真桜を陰で支える。普段は微塵もその気配を感じさせないが, 真桜に強い憧憬の念を抱いている。",
-    loreEn: "Vice chair of the Discipline Committee. She looks like a listless gyaru, but is actually from a lower noble family of Nova Ceres. Unmotivated and a chronic slacker, but good at getting things done, she quietly supports the mistake-prone Mao. She never shows a hint of it, but she holds strong admiration for Mao.",
+    loreEn: "The vice chair of the Disciplinary Committee. A laid-back gyaru from a minor noble family. A bit of a slacker, but always willing to use her skills to help out the error-prone Mao. You wouldn't think it, but she deeply admires Mao.",
     art: null,
     cards: [
       {
         n: 1,
         title: "ダウナーギャルな副委員長",
+        titleEn: "Gyaru Vice Chair",
         rarity: "SSR",
         attribute: "スマート",
         type: "物理",
@@ -1264,14 +1350,18 @@ export const girlsGardenCharacters = [
     origin: "リバティ",
     hobby: "ヒーロー作品を見ること・グッズ収集",
     likes: "ガジェット",
+    originEn: "Liberty",
+    hobbyEn: "Watching hero shows & collecting merch",
+    likesEn: "Gadgets",
     cv: "榊原ゆい",
     lore: "元々は内気で臆病な少女だったが, 『超機神ジャスティオン』という作品を読んでからヒーローに憧れるようになり, 明るく正義感の強い性格になった。 ヒーローについては一家言あり, 同好の士を見つけるとつい話が止まらなくなる。",
-    loreEn: "Originally a timid, cowardly girl, she came to admire heroes after reading a series called Chokikishin Justion, and grew bright with a strong sense of justice. She has firm opinions about heroes, and when she finds a fellow fan she cannot stop talking.",
+    loreEn: "A formerly timid girl who was inspired to become a hero after reading Super Machine God Justion. She adores heroes and will happily talk about them any chance she gets.",
     art: "characters/lilly-lavoix.webp",
     cards: [
       {
         n: 1,
         title: "正義のヒーロー",
+        titleEn: "Hero of Justice",
         rarity: "SSR",
         attribute: "スマート",
         type: "物理",
@@ -1285,6 +1375,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "想い響かせるヒーローシンガー",
+        titleEn: "Heroic Singer",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "EN",
@@ -1315,7 +1406,7 @@ export const girlsGardenCharacters = [
     likesEn: "Small animals",
     cv: "秋野花",
     lore: "かつてはザルトゥーム島でも有名な歌手として活動していた。 現在は活動を休止し, パイロットとして活動中。ふわふわして明るく, 一緒にいると癒されるような雰囲気をしている。 サボテン栽培が趣味。",
-    loreEn: "Once a famous singer known across Zaltoom island. She has put that career on hold and now works as a pilot. Fluffy and bright, being around her feels healing. Her hobby is growing cacti.",
+    loreEn: "Once a famous singer on Zar'tum island, but now focused solely on piloting. Gentle and cheerful with a naturally calming presence. Her hobby is growing cacti.",
     art: "characters/sienna-clark.webp",
     cards: [
       {
@@ -1336,6 +1427,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "旋律を紡ぐ静謐のディーヴァ",
+        titleEn: "Serene Diva",
         rarity: "SSR",
         attribute: "シャイ",
         type: "敏捷",
@@ -1361,14 +1453,18 @@ export const girlsGardenCharacters = [
     origin: "ザルトゥーム学園",
     hobby: "食べたことないもの探し",
     likes: "豪華な物",
+    originEn: "Zar'tum Academy",
+    hobbyEn: "Searching for new foods to try",
+    likesEn: "Luxury items",
     cv: "",
     lore: "違法パイロット組織『双頭の斧』のボス。その正体は『ＡＩＤＡプロトコル統括ＡＩ・イザナミ』の支配から世界を開放するため, 暗躍していたオリジナル四王天神楽の同位生成体である。一見勝ち気な性格だが, 根は他人を思いやる優しい人物。",
-    loreEn: "Boss of the illegal pilot organization Double-Headed Axe. Her true identity is a homologous clone of the original Kagura Shioten, working in the shadows to free the world from the control of the AIDA Protocol master AI Izanami. She looks headstrong at a glance, but at root she is kind and caring toward others.",
+    loreEn: "The boss of the illegal pilot organization Labrys. A clone of Kagura released into the world by AIDA Protocol AI Izanami. Presents herself as a tough-as-nails rebel but is kind deep down.",
     art: null,
     cards: [
       {
         n: 1,
         title: "世界への反逆者",
+        titleEn: "Rebel vs. the World",
         rarity: "SSR",
         attribute: "クレバー",
         type: "敏捷",
@@ -1378,6 +1474,20 @@ export const girlsGardenCharacters = [
         acquisition: "ガチャ",
         flavor: "違法パイロット組織『双頭の斧』のボス。その正体は『ＡＩＤＡプロトコル統括ＡＩ・イザナミ』の支配から世界を解放するため, 暗躍しているオリジナル四王天神楽の同位生成体である。一見勝ち気な性格だが, 根は他人を思いやる優しい人物。",
         icon: "cards/kotoha-1.webp",
+      },
+      {
+        n: 2,
+        title: "歩む先に新たな日常を",
+        titleEn: "A New Tomorrow Ahead",
+        rarity: "SSR",
+        attribute: "アグレッシブ",
+        type: "EN",
+        role: "コントロール",
+        position: "front-back",
+        released: "2026-10-13",
+        acquisition: "ガチャ",
+        flavor: "違法パイロット組織『双頭の斧』のボス。その正体は『ＡＩＤＡプロトコル統括ＡＩ・イザナミ』の支配から世界を開放するため, 暗躍していたオリジナル四王天神楽の同位生成体である。一見勝ち気な性格だが, 根は他人を思いやる優しい人物。",
+        icon: "cards/kotoha-2.webp",
       },
     ],
   },
@@ -1399,7 +1509,7 @@ export const girlsGardenCharacters = [
     likesEn: "Clothes & accessories",
     cv: "風音",
     lore: "ミステリアスなオーラを漂わせる寡黙な少女。 様々な分野で好成績を残し, 学内でも一目置かれている。 何やら, 誰にも言えない秘密があるらしいが……?",
-    loreEn: "A quiet girl wrapped in a mysterious aura. She posts excellent grades across many fields and is regarded highly inside the academy. Rumor has it she has a secret she cannot tell anyone...?",
+    loreEn: "A quiet girl with a mysterious aura. Respected throughout the school for her talents and rumored to be hiding a secret she can't reveal to anyone.",
     art: "characters/shirona-ichijo.webp",
     cards: [
       {
@@ -1435,6 +1545,7 @@ export const girlsGardenCharacters = [
       {
         n: 3,
         title: "期待応える輝きの穹",
+        titleEn: "Radiant Ray of Hope",
         rarity: "SSR",
         attribute: "シャイ",
         type: "EN",
@@ -1465,7 +1576,7 @@ export const girlsGardenCharacters = [
     likesEn: "Good food",
     cv: "藤崎紗矢香",
     lore: "平凡な家庭に生まれた少女。 過集中の傾向があり, 集中すれば高いパフォーマンスを発揮できるが, 一方で周囲とトラブルを起こしてしまった過去も。 人の役に立ちたいという気持ちが強い。",
-    loreEn: "A girl born into an ordinary family. She tends toward hyperfocus: when she concentrates she performs at a very high level, but it has also gotten her into trouble with the people around her in the past. She strongly wants to be of help to others.",
+    loreEn: "A kind-hearted girl from an ordinary family. Her tendency to hyperfocus allows her to perform exceptionally well but can also cause social problems. Wants to help others.",
     art: "characters/meru-momozono.webp",
     cards: [
       {
@@ -1492,7 +1603,7 @@ export const girlsGardenCharacters = [
         attribute: "アグレッシブ",
         type: "EN",
         role: "ENアタッカー",
-        position: "front",
+        position: "front-back",
         released: "2025-09-03",
         acquisition: "事前登録ガチャ",
         flavor: "アマツの平凡な家庭に生まれた少女。過集中という特性を持っており, 集中すれば高いパフォーマンスを発揮できるが, その特性から周囲とのトラブルを起こしてしまった過去がある。人の役に立ちたいという気持ちが強い。",
@@ -1501,6 +1612,7 @@ export const girlsGardenCharacters = [
       {
         n: 3,
         title: "蒼き穹舞うフラットスピン",
+        titleEn: "Blue Sky Spinner",
         rarity: "SSR",
         attribute: "コミカル",
         type: "敏捷",
@@ -1510,6 +1622,20 @@ export const girlsGardenCharacters = [
         acquisition: "ガチャ",
         flavor: "アマツの平凡な家庭に生まれた少女。過集中という特性を持っており, 集中すれば高いパフォーマンスを発揮できるが, その特性から周囲とのトラブルを起こしてしまった過去がある。人の役に立ちたいという気持ちが強い。",
         icon: "cards/meru-momozono-3.webp",
+      },
+      {
+        n: 4,
+        title: "隣歩む想い",
+        titleEn: "Feelings Walking Side-by-Side",
+        rarity: "SSR",
+        attribute: "シャイ",
+        type: "EN",
+        role: "サポート",
+        position: "front-back",
+        released: "2026-10-06",
+        acquisition: "ガチャ",
+        flavor: "平凡な家庭に生まれた少女。過集中の傾向があり, 集中すれば高いパフォーマンスを発揮できるが, 一方で周囲とトラブルを起こしてしまった過去も。人の役に立ちたいという気持ちが強い。",
+        icon: "cards/meru-momozono-4.webp",
       },
     ],
   },
@@ -1625,14 +1751,18 @@ export const girlsGardenCharacters = [
     origin: "ノヴァセレス",
     hobby: "カービング",
     likes: "紅茶",
+    originEn: "Nova Ceres",
+    hobbyEn: "Decorative carving",
+    likesEn: "Black tea",
     cv: "",
     lore: "カークランド家のメイド。孤児。 幼い頃施設を飛び出し, 路上生活を送っていたが, ある日川で溺れかけたドロテアを助けたのを契機に彼女のメイドとなった。 ドロテアの事を主人であると同時に, 妹のように想っている。",
-    loreEn: "Maid of the Kirkland family. An orphan. She ran away from the institution she grew up in and lived on the streets, until the day she rescued Dorothea, who had nearly drowned in a river, and became her maid. She thinks of Dorothea as both her master and a younger sister.",
+    loreEn: "A maid of the Kirkland family. An only child who grew up in an orphanage until the fateful day she saved Dorothea from drowning in a river. After that, she became Dorothea's maid. She views Dorothea as both her mistress and her younger sister.",
     art: "characters/lucie-moorcroft.webp",
     cards: [
       {
         n: 1,
         title: "忠義の狂犬メイド",
+        titleEn: "Guard Dog Maid",
         rarity: "SSR",
         attribute: "シャイ",
         type: "物理",
@@ -1646,6 +1776,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "連れ添い歩む傍らの友",
+        titleEn: "Close Companion",
         rarity: "SSR",
         attribute: "スマート",
         type: "EN",
@@ -1676,7 +1807,7 @@ export const girlsGardenCharacters = [
     likesEn: "Handmade items",
     cv: "月野きいろ",
     lore: "ピクシス・マスールのリーダー。名門カークランド公爵家の一人娘。 上に立つべき人間としての責務を大切に考えて, 誰からも尊敬されるように振舞う本物の貴族。 メイドのリュシーとは幼い頃からの親友同士で, 姉のように想っている。",
-    loreEn: "Leader of Pyxis Massue. Only daughter of the prestigious Duke Kirkland family. She treasures the duty of those who stand above others and carries herself so as to be respected by everyone, a true noble. She and her maid Lucie have been close friends since childhood, and she thinks of her like a younger sister.",
+    loreEn: "The leader of Pyxis Ma Soeur. The only daughter of the powerful Kirkland family. A true aristocrat who believes leadership is a responsibility, not a privilege. Views her maid Lucie, a dear friend since childhood, as an older sister.",
     art: "characters/dorothea-kirkland.webp",
     cards: [
       {
@@ -1697,6 +1828,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "新たなる時代の導き手",
+        titleEn: "Herald of a New Era",
         rarity: "SSR",
         attribute: "キュート",
         type: "EN",
@@ -1716,7 +1848,7 @@ export const girlsGardenCharacters = [
     kana: "くろもりらうら",
     romaji: "Laura Kuromori",
     school: "特別養成校舎",
-    team: "プレ・クラス－A",
+    team: "プレ・クラス－Ａ",
     birthday: "December 6",
     height: "157cm",
     origin: "ノヴァセレス",
@@ -1727,7 +1859,7 @@ export const girlsGardenCharacters = [
     likesEn: "Gelato",
     cv: "",
     lore: "母親がアマツ出身なハーフの女の子。弟や妹が多く, 家族の生活のためにパイロットを目指して学園に入学した。 おっとりとしたお姉さん気質な少女で, 誰かの助けになれる事を喜べる優しい性格をしている。 お化けと虫がとても苦手。",
-    loreEn: "A half girl whose mother is from Amatsu. With many younger brothers and sisters, she aimed to become a pilot and entered the academy to support her family's livelihood. She has a gentle big-sister nature and is happy when she can help someone. She is very bad with ghosts and bugs.",
+    loreEn: "A mixed-race girl whose mother is from Amatsu. She has a lot of younger siblings and enrolled as a pilot to help support her family. Gentle and every bit the big sister type you'd expect. Nothing makes her happier than helping others. Terrified of ghosts and insects.",
     art: "characters/laura-kuromori.webp",
     cards: [
       {
@@ -1748,6 +1880,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "みんなを見守る山ガール",
+        titleEn: "Mountain Guardian",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "物理",
@@ -1767,7 +1900,7 @@ export const girlsGardenCharacters = [
     kana: "じゅりーすていしー",
     romaji: "Julie Stacy",
     school: "特別養成校舎",
-    team: "プレ・クラス－A",
+    team: "プレ・クラス－Ａ",
     birthday: "September 29",
     height: "155cm",
     origin: "リバティ",
@@ -1778,7 +1911,7 @@ export const girlsGardenCharacters = [
     likesEn: "Junk food",
     cv: "",
     lore: "プレ・クラス－Ａのリーダー。 ４人兄妹の末っ子として, 家族に愛されて育ってきた明るい女の子。 小さな会社の経営者である父親を尊敬していて, 将来は自分も起業しようと考えている。 ポンコツだが, とにかくポジティブ。",
-    loreEn: "Leader of Pre-Class-A. The youngest of four siblings, a bright girl raised full of family love. She admires her father, who runs a small company, and intends to start her own business someday. A klutz, but relentlessly positive.",
+    loreEn: "The leader of Pre-Class A. Raised by a loving family as the youngest of 4 siblings. She respects her dad and wants to start a business like him one day. Her positivity outweighs her competence.",
     art: "characters/julie-stacy.webp",
     cards: [
       {
@@ -1799,6 +1932,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "雪山もこもこ少女",
+        titleEn: "Snowy Mountain Girl",
         rarity: "SSR",
         attribute: "シャイ",
         type: "EN",
@@ -1829,7 +1963,7 @@ export const girlsGardenCharacters = [
     likesEn: "Money",
     cv: "",
     lore: "お金を稼ぐためにザルトゥーム学園へ入学した少女。 生意気で負けず嫌いな性格で, 相手が年上でも決して引かない。 複雑な家庭環境で, それについてはあまり語らない。",
-    loreEn: "A girl who entered Zar'tum Academy to earn money. Cheeky and fiercely competitive, she never backs down even against someone older. Her family situation is complicated, and she does not like to talk about it.",
+    loreEn: "Enrolled at Zar'tum Academy to earn money. Bratty and competitive, she refuses to back down even against those who are older than her. Her family situation is messy, and she doesn't like talking about it.",
     art: "characters/rami-kuchiba.webp",
     cards: [
       {
@@ -1865,6 +1999,7 @@ export const girlsGardenCharacters = [
       {
         n: 3,
         title: "大吉ハッピーニューイヤー",
+        titleEn: "New Year's Lucky Charm",
         rarity: "SSR",
         attribute: "キュート",
         type: "敏捷",
@@ -1878,6 +2013,7 @@ export const girlsGardenCharacters = [
       {
         n: 4,
         title: "穹を駆ける不屈の翼",
+        titleEn: "Indomitable Wings Soaring the Sky",
         rarity: "SSR",
         attribute: "スマート",
         type: "物理",
@@ -1908,7 +2044,7 @@ export const girlsGardenCharacters = [
     likesEn: "Gifts from friends",
     cv: "",
     lore: "ノヴァセレスの元貴族。 元貴族ではあるが, 誇りを重んじる負けん気の強い性格。 いつか実家の事業を再興して, 周囲を見返すのが夢。 分かりやすくチョロい一面がある。 『綺羅』は母方の姓。",
-    loreEn: "A former noble of Nova Ceres. Her family has fallen, but she is proud and fiercely competitive. Her dream is to revive her family's business and prove everyone wrong someday. She has an easily-read, soft-hearted side. Kira is her mother's family name.",
+    loreEn: "A prideful, competitive former noble from Nova Ceres who dreams of rebuilding her family's business and restoring their reputation. Acts tough but is easily won over. \"Kira\" is her mother's maiden name.",
     art: "characters/kurara-kira.webp",
     cards: [
       {
@@ -1929,6 +2065,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "聖夜のサンタシンガー",
+        titleEn: "Christmas Singer",
         rarity: "SSR",
         attribute: "スマート",
         type: "EN",
@@ -1959,7 +2096,7 @@ export const girlsGardenCharacters = [
     likesEn: "Sports",
     cv: "",
     lore: "生まれつき知能が高く, 周囲にも献身的で慕われている優等生。 効率的に立ち回る事を好んでいる。 カラフルブーケの参謀であり, 表にはあまり出ず裏方としてチームを支えている。 何やら彼女には隠している秘密があるらしい。",
-    loreEn: "A model student: born with high intelligence, devoted to the people around her and loved by them. She likes to move efficiently. She is the strategist of Colorful Bouquet, staying out of the spotlight and supporting the team from behind the scenes. Apparently she is keeping a secret from the others.",
+    loreEn: "A brilliant honors student and the widely-admired strategist of Colorful Bouquet. Loves efficiency. Prefers supporting the team from behind the scenes. Seems to be hiding a secret.",
     art: "characters/senka-himekawa.webp",
     cards: [
       {
@@ -1980,6 +2117,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "クリスマスコーデの参謀",
+        titleEn: "Christmas Strategist",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "物理",
@@ -2010,7 +2148,7 @@ export const girlsGardenCharacters = [
     likesEn: "Nothing (Quiet time)",
     cv: "",
     lore: "掴みどころのない性格をしており, 普段はぼんやりとしていることが多い。 しかしＭＧに乗ると一流のパイロットとして, 様々な状況に対応できる優秀さを発揮する。学園には感情を学びに来たとは彼女の弁",
-    loreEn: "She has an elusive personality and is usually spaced out. But when she boards an MG she performs as a first-rate pilot, handling all kinds of situations. By her own account, she came to the academy to learn about emotions.",
+    loreEn: "A quiet, emotionally detached girl who often seems absent-minded and difficult to read. However, she becomes an exceptional pilot when inside an MG. Claims to have enrolled at the academy to learn about emotions.",
     art: "characters/fee-drese.webp",
     cards: [
       {
@@ -2031,6 +2169,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "自己に揺れる白湯気",
+        titleEn: "Shy and Steamy",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "敏捷",
@@ -2040,6 +2179,20 @@ export const girlsGardenCharacters = [
         acquisition: "ガチャ",
         flavor: "掴みどころのない性格をしており, 普段はぼんやりとしている事が多い。　しかしMGに乗ると一流のパイロットとして, 様々な状況に対応できる優秀さを発揮する。学園には感情を学びに来たとは彼女の弁。",
         icon: "cards/fee-drese-2.webp",
+      },
+      {
+        n: 3,
+        title: "心弾む運営委員",
+        titleEn: "Enthusiastic Executive Member",
+        rarity: "SSR",
+        attribute: "スマート",
+        type: "敏捷",
+        role: "物理アタッカー",
+        position: "front-back",
+        released: "2026-11-02",
+        acquisition: "ガチャ",
+        flavor: "掴みどころのない性格をしており, 普段はぼんやりとしていることが多い。しかしMGに乗ると一流のパイロットとして, 様々な状況に対応できる優秀さを発揮する。学園には感情を学びに来たとは彼女の弁。",
+        icon: "cards/fee-drese-3.webp",
       },
     ],
   },
@@ -2056,14 +2209,18 @@ export const girlsGardenCharacters = [
     origin: "リバティ",
     hobby: "読書",
     likes: "甘いもの",
+    originEn: "Liberty",
+    hobbyEn: "Reading",
+    likesEn: "Sweets",
     cv: "",
     lore: "運動が苦手で自尊心が低い陰気な女の子。だが, 非常に高いメイズ適性と知識, 観察力で支援役として高い実力を持っている。 自分を変えたいと思っており, まず痩せるのが目標だが甘いものに目がないため, 達成の気配はない。",
-    loreEn: "A gloomy girl, bad at sports and with low self-esteem. But with very high Maze aptitude, knowledge, and observation skills, she is a highly capable support. She wants to change herself, and her first goal is to slim down, but her sweet tooth shows no sign of letting that happen.",
+    loreEn: "A shy, smart girl with low self-esteem but extraordinary Maze aptitude. She dreams of becoming a better version of herself, though her weakness for sweets keeps sabotaging her diet plans.",
     art: "characters/luna-mellow.webp",
     cards: [
       {
         n: 1,
         title: "博識なハングリーガール",
+        titleEn: "Smart and Hungry",
         rarity: "SSR",
         attribute: "キュート",
         type: "物理",
@@ -2089,14 +2246,18 @@ export const girlsGardenCharacters = [
     origin: "リバティ",
     hobby: "推し活",
     likes: "故郷のハーブティー",
-    cv: "",
+    originEn: "Liberty",
+    hobbyEn: "Oshikatsu",
+    likesEn: "Herbal tea from her hometown",
+    cv: "蒼乃むすび",
     lore: "有名なモデルとしても活躍している精鋭クラスのパイロット。クールで知的なリーダーとしてトリニティ・ジュエルを率いている。 少数民族の生まれで己の故郷を大切に思っている。どうやら, 誰にも教えていない秘密の趣味があるらしい。",
-    loreEn: "An elite-class pilot who also works as a famous model. Cool and intelligent, she leads Trinity Jewel. Born to an ethnic minority, she cares deeply about her homeland. Apparently she has a secret hobby she has told no one about.",
+    loreEn: "An elite pilot, former top model, and the calm, intelligent leader of Trinity Jewel. A member of a minority group who deeply loves her hometown. Rumored to have a secret hobby.",
     art: "characters/reivel-brightleaf.webp",
     cards: [
       {
         n: 1,
         title: "気高きランウェイモデル",
+        titleEn: "Noble Runway Model",
         rarity: "SSR",
         attribute: "スマート",
         type: "敏捷",
@@ -2122,14 +2283,16 @@ export const girlsGardenCharacters = [
     origin: "不明",
     hobby: "",
     likes: "",
+    originEn: "Unknown",
     cv: "春野美波",
     lore: "メイズの内部で出会った『衛士』を名乗る処女。『戦術機』と呼ばれるMGに似た人型兵器に乗っている。剣術に秀でており, 非常に気高く冷静沈着。故郷ではとある高貴な人物に似ていると言われていたとかいないとか。",
-    loreEn: "A maiden calling herself an Eishi, met inside a Maze. She rides a Tactical Surface Fighter, a humanoid weapon similar to an MG. Excellent at swordsmanship, extremely noble and composed. Back in her homeland she was said to resemble a certain highly noble figure... or so the story goes.",
+    loreEn: "An \"Eishi\" first encountered in the Maze who pilots an MG she calls a \"TSF.\" An ice-cold master of the sword. May or may not be the splitting image of a certain person of noble blood from her hometown.",
     art: null,
     cards: [
       {
         n: 1,
         title: "天命を受けし剣術乙女",
+        titleEn: "Fated Swordsmaiden",
         rarity: "SSR",
         attribute: "シャイ",
         type: "物理",
@@ -2148,6 +2311,7 @@ export const girlsGardenCharacters = [
     name: "珠瀬壬姫",
     kana: "たませみき",
     romaji: "Tama Tamase",
+    nameEn: "Miki Tamase",
     school: "-",
     team: "STRANGERS Ⅰ",
     birthday: "February 29",
@@ -2155,14 +2319,16 @@ export const girlsGardenCharacters = [
     origin: "不明",
     hobby: "",
     likes: "",
+    originEn: "Unknown",
     cv: "北都南",
     lore: "メイズの内部で出会った『衛士』を名乗る処女。『戦術機』と呼ばれるMGに似た人型兵器に乗っている。常に明るく天真爛漫。人懐っこい性格。白銀武からは『たま』の相性で呼ばれている。狙撃の腕前が極めて優秀。",
-    loreEn: "A maiden calling herself an Eishi, met inside a Maze. She rides a Tactical Surface Fighter, a humanoid weapon similar to an MG. Always bright and innocent, with a friendly personality. Takeru Shirogane calls her by the nickname Tama. Her sniping skill is exceptional.",
+    loreEn: "An \"Eishi\" first encountered in the Maze who pilots an MG she calls a \"TSF.\" Cheerful, naive, and easy to get along with. Calls Takeru \"Tama.\" An exceptional sniper.",
     art: null,
     cards: [
       {
         n: 1,
         title: "稀代の狙撃手",
+        titleEn: "Peerless Sharpshooter",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "敏捷",
@@ -2188,14 +2354,16 @@ export const girlsGardenCharacters = [
     origin: "不明",
     hobby: "",
     likes: "",
+    originEn: "Unknown",
     cv: "藤原理加",
     lore: "メイズの内部で出会った『衛士』を名乗る少女。『戦術機』と呼ばれるMGに似た人型兵器に乗っている。何事にもポジティブでめげない性格。幼なじみに白銀武にだけはやたら強気でお節介焼き。",
-    loreEn: "A girl calling herself an Eishi, met inside a Maze. She rides a Tactical Surface Fighter, a humanoid weapon similar to an MG. Positive and never discouraged no matter what happens. Only toward her childhood friend Takeru Shirogane is she pushy and meddlesome.",
+    loreEn: "An \"Eishi\" first encountered in the Maze who pilots an MG she calls a \"TSF.\" Unfailingly positive, but has a bossy side she reserves for her childhood friend Takeru.",
     art: null,
     cards: [
       {
         n: 1,
         title: "唯一無二の幼なじみ",
+        titleEn: "True Childhood Friend",
         rarity: "SSR",
         attribute: "キュート",
         type: "物理",
@@ -2226,7 +2394,7 @@ export const girlsGardenCharacters = [
     likesEn: "Computers",
     cv: "",
     lore: "幼い頃からＰＣに慣れ親しみ, ネットで出会った師匠から教わったハッキング技術で, 一流のホワイトハッカーとして活動している。 夢や野心を持たず, タイパ・コスパ重視な効率を重んじる価値観をしている。",
-    loreEn: "At home on a PC since childhood, she learned hacking from a mentor she met online and works as a first-rate white-hat hacker. She holds no dreams or ambitions, and her values center on efficiency: time-performance and cost-performance above all.",
+    loreEn: "A computer prodigy who was taught by a master hacker and became a top white hat hacker herself. Has no dreams or ambitions and values efficiency above all else.",
     art: "characters/evi-leenhardt.webp",
     cards: [
       {
@@ -2247,6 +2415,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "キョンシーハッカー",
+        titleEn: "Jiangshi Hacker",
         rarity: "SSR",
         attribute: "シャイ",
         type: "EN",
@@ -2256,6 +2425,20 @@ export const girlsGardenCharacters = [
         acquisition: "ガチャ",
         flavor: "幼い頃からPCに慣れ親しみ, ネットで出会った師匠から教わったハッキング技術で, 一流のホワイトハッカーとして活動している。夢や野心を持たず, タイパ・コスパ重視な効率を重んじる価値観をしている。",
         icon: "cards/evi-leenhardt-2.webp",
+      },
+      {
+        n: 3,
+        title: "理想求める運営委員",
+        titleEn: "Ideal-Seeking Executive Member",
+        rarity: "SSR",
+        attribute: "キュート",
+        type: "敏捷",
+        role: "コントロール",
+        position: "front-back",
+        released: "2026-11-10",
+        acquisition: "ガチャ",
+        flavor: "幼い頃からPCに慣れ親しみ, ネットで出会った師匠から教わったハッキング技術で, 一流のホワイトハッカーとして活動している。夢や野心を持たず, タイパ・コスパ重視な効率を重んじる価値観をしている。",
+        icon: "cards/evi-leenhardt-3.webp",
       },
     ],
   },
@@ -2277,7 +2460,7 @@ export const girlsGardenCharacters = [
     likesEn: "Fruits",
     cv: "",
     lore: "トレブルクインテットのリーダー。 元々は真面目で大人しい地味な子だったが, ネットを通じてアマツの『ギャル文化』を知ったことでギャルを目指すように。 現在はギャル配信者として活動しており, 人気を博している。",
-    loreEn: "Leader of Treble Quintet. Originally a serious, quiet, plain girl, she discovered Amatsu gyaru culture through the internet and set out to become a gyaru herself. She now works as a gyaru streamer and has become quite popular.",
+    loreEn: "The leader of Treble Quintet. Was once quiet, studious, and plain, but decided to become a gyaru after learning about the subculture online. Now a very popular gyaru livestreamer.",
     art: "characters/flute-melville.webp",
     cards: [
       {
@@ -2298,6 +2481,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "＃激カワ吸血鬼配信者♪",
+        titleEn: "#CuteVampireStreamer",
         rarity: "SSR",
         attribute: "スマート",
         type: "敏捷",
@@ -2317,7 +2501,7 @@ export const girlsGardenCharacters = [
     kana: "ひむかいしんか",
     romaji: "Shinka Himukai",
     school: "特別養成校舎",
-    team: "プレ・クラス－A",
+    team: "プレ・クラス－Ａ",
     birthday: "October 31",
     height: "159cm",
     origin: "アマツ",
@@ -2328,7 +2512,7 @@ export const girlsGardenCharacters = [
     likesEn: "Cute things",
     cv: "",
     lore: "かつて将来を期待された陸上競技の選手だったが, 事故によってその道を諦めることに。 メイズ適性の判明を機に, 第２の人生として学園へ入学。 ストイックで努力家だが, 協調性がなくトラブルになることも。",
-    loreEn: "Once a promising track and field athlete, she gave up that path after an accident. When her Maze aptitude was discovered, she entered the academy as her second life. Stoic and hardworking, but lacking in cooperativeness, which sometimes causes trouble.",
+    loreEn: "A former top track athlete forced to choose a new path after an accident. Started her second life as a pilot after her Maze aptitude was discovered. Stoic, hardworking, and intensely disciplined, but struggles with teamwork due to her independent nature.",
     art: "characters/shinka-himukai.webp",
     cards: [
       {
@@ -2349,6 +2533,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "体育祭のサポート役",
+        titleEn: "Sports Fest Supporter",
         rarity: "SSR",
         attribute: "キュート",
         type: "EN",
@@ -2368,7 +2553,7 @@ export const girlsGardenCharacters = [
     kana: "のえるあるえ",
     romaji: "Noelle Arouet",
     school: "特別養成校舎",
-    team: "プレ・クラス－A",
+    team: "プレ・クラス－Ａ",
     birthday: "April 5",
     height: "163cm",
     origin: "ノヴァセレス",
@@ -2379,7 +2564,7 @@ export const girlsGardenCharacters = [
     likesEn: "Breaking things",
     cv: "",
     lore: "人懐っこく誰とでも仲良くなれるが, メイズに潜ると我を忘れて暴れまわる危険な一面を持っている。 実はロマンチストな一面があり, 誰にもバレないように恋愛小説を愛読している。",
-    loreEn: "Friendly and able to get along with anyone, but she has a dangerous side: when she dives into a Maze she loses herself and rampages wildly. She is secretly a romantic at heart, and reads romance novels where no one can find out.",
+    loreEn: "A cheerful, friendly girl who gets along with everyone, but Maze combat brings out a dangerously uncontrollable side of her. Secretly a huge romantic obsessed with romance novels.",
     art: "characters/noelle-arouet.webp",
     cards: [
       {
@@ -2400,6 +2585,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "体育祭の暴れん坊",
+        titleEn: "Sports Fest Hooligan",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "物理",
@@ -2430,7 +2616,7 @@ export const girlsGardenCharacters = [
     likesEn: "Her father",
     cv: "",
     lore: "アマツ系の少女。凄腕のパイロットだが他人と行動するのが苦手。 実力で学園に特例を認めさせ, 単独でチームとして活動することを許されている。 幼い頃は父親と山で自給自足の生活を送っていた。 愛用のネイルガンはその父親の形見。",
-    loreEn: "A girl of Amatsu descent. A superb pilot, but bad at operating with others. Her skill forced the academy to make a special exception, allowing her to act as a one-person team. As a child she lived self-sufficiently in the mountains with her father. Her beloved nail gun is a memento of him.",
+    loreEn: "From Amatsu. An elite pilot who excels in solo combat but struggles with cooperation. Obtained special permission from the academy on the basis of her skill to form a one-person team. Lived a brutal life with her father in the mountains as a child. Her beloved nail gun is her only memento of him.",
     art: "characters/hiiro-sakakino.webp",
     cards: [
       {
@@ -2451,6 +2637,7 @@ export const girlsGardenCharacters = [
       {
         n: 2,
         title: "疾走する自由の孤狼",
+        titleEn: "Sprinting Lone Wolf of Freedom",
         rarity: "SSR",
         attribute: "アグレッシブ",
         type: "敏捷",
@@ -2460,6 +2647,115 @@ export const girlsGardenCharacters = [
         acquisition: "ガチャ",
         flavor: "",
         icon: "cards/hiiro-sakakino-2.webp",
+      },
+    ],
+  },
+  {
+    id: 52,
+    slug: "nina-gina-mishina",
+    name: "ニーナ／ジーナ・ミーシナ",
+    kana: "にーな／じーなみーじな",
+    romaji: "Nina / Gina Mishina",
+    school: "ゾリャー校舎",
+    team: "クラスナ",
+    birthday: "October 1",
+    height: "151cm",
+    origin: "レドフカ",
+    hobby: "読書, ポエムを書く",
+    likes: "静かな場所",
+    originEn: "Redovka",
+    hobbyEn: "Reading, writing poetry",
+    likesEn: "Quiet places",
+    cv: "",
+    lore: "主人格のニーナ・ミーシナ。クラスナのメンバーで, 二重人格の少女。物腰柔らかく, 穏やかな性格。日常生活では主人格のニーナが活動しており, くしゃみをすることで人格を切り替えることができる。ただし時たまジーナが勝手に出てくることも。",
+    loreEn: "The primary personality, Nina Mishina. A member of Krasna with a split personality. Soft-spoken and gentle. Nina is the one active in daily life and can switch personalities by sneezing, though Gina occasionally pops out of her own accord.",
+    cards: [
+      {
+        n: 1,
+        title: "双翼のフロントランナー",
+        titleEn: "Twin-Winged Frontrunners",
+        rarity: "SSR",
+        attribute: "スマート",
+        type: "物理",
+        role: "物理アタッカー",
+        position: "front",
+        released: "2026-09-15",
+        acquisition: "ガチャ",
+        flavor: "主人格のニーナ・ミーシナ。クラスナのメンバーで, 二重人格の少女。物腰柔らかく, 穏やかな性格。日常生活では主人格のニーナが活動しており, くしゃみをすることで人格を切り替えることができる。ただし時たまジーナが勝手に出てくることも。 別人格のジーナ・ミーシナ。クラスナのメンバーで, 二重人格の少女。やや芝居がかった口調で話す個性的な性格。主にＭＧに搭乗しての戦闘はジーナが担う。彼女たちが言うには人格交代中も互いに記憶は共有しているとのこと。",
+        icon: "cards/nina-gina-mishina-1.webp",
+      },
+    ],
+  },
+  {
+    id: 53,
+    slug: "olga-and-nadja",
+    name: "オルガ＆ナージャ",
+    kana: "おるが＆なーじゃ",
+    romaji: "Olga & Nadja",
+    school: "ゾリャー校舎",
+    team: "クラスナ",
+    birthday: "May 10",
+    height: "170cm",
+    origin: "",
+    hobby: "",
+    likes: "",
+    originEn: "",
+    hobbyEn: "",
+    likesEn: "",
+    cv: "",
+    lore: "",
+    loreEn: "",
+    cards: [
+      {
+        n: 1,
+        title: "繋がり合う母娘の絆",
+        titleEn: "Intertwined Mother-Daughter Bond",
+        rarity: "SSR",
+        attribute: "キュート",
+        attribute2: "アグレッシブ",
+        type: "EN",
+        role: "コントロール",
+        position: "front-back",
+        released: "2026-09-22",
+        acquisition: "ガチャ",
+        flavor: "クラスナのリーダー。パイロット歴 10年以上のベテランであり, 一人の娘を持つ母親でもある。規律を重んじ, 合理を優先する厳格な人物。滅多に感情を見せないが, 不器用ながらも娘への深い愛情は本物である。 オルガの一人娘。引っ込み思案で甘えん坊気質。母親に褒めてもらうため, 日々努力を重ねる頑張り屋でもある。母子家庭であるため, 父親という存在に憧れを持つ。こう見えて母親譲りの実力者で, 高いMG操作技術を有している。",
+        icon: "cards/olga-and-nadja-1.webp",
+      },
+    ],
+  },
+  {
+    id: 54,
+    slug: "liliya-oriens",
+    name: "リーリヤ・オリエンス",
+    kana: "りーりや・おりえんす",
+    romaji: "Liliya Oriens",
+    school: "-",
+    team: "ステラマリス",
+    birthday: "August 28",
+    height: "158cm",
+    origin: "",
+    hobby: "",
+    likes: "",
+    originEn: "Hairos",
+    hobbyEn: "Listening to people, sunbathing",
+    likesEn: "Warm, sunlit places, singing, friendship",
+    cv: "",
+    lore: "",
+    loreEn: "The leader of Stella Maris. An exchange student from the Holy Divine Realm of Hairos on the continent of Hidamari. As a Saint of the Holy Sun Faith, she is a pure-hearted girl who bestows compassion equally upon everyone. At the same time, however, she possesses a dangerous innocence that leads her to overstep others' boundaries without any ill intent.",
+    cards: [
+      {
+        n: 1,
+        title: "聖導神国の聖女",
+        titleEn: "Saint of the Holy Divine Realm",
+        rarity: "SSR",
+        attribute: "コミカル",
+        type: "EN",
+        role: "サポート",
+        position: "back",
+        released: "2026-12-01",
+        acquisition: "ガチャ",
+        flavor: "ステラマリスのリーダー。陽だまりの大陸, 聖導神国ハイロス出身の留学生。聖陽教の聖女として, 誰にでも分け隔てなく慈愛を注ぐ純粋無垢な少女。しかしその一方で, 悪気なく他人の領域に踏み込んでしまう危うさも持つ。",
+        icon: "cards/liliya-oriens-1.webp",
       },
     ],
   },

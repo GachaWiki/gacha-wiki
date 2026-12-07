@@ -2,8 +2,7 @@
 // kamigame.jp (最強キャラランキング, updated 2026-09-16), mapped to student slugs
 // in characters.js by JP display name (variant prefixes like 周年/水着 resolved
 // to the student). Each placement = the student's best-ranked card in that category.
-// Coverage note: the Sep 15, 2026 duo unit ニーナジーナ (Nina Zina) is ranked SS
-// Overall on the source but is not in the student list yet.
+// Cards released after the source snapshot are not ranked here.
 export const TIER_ORDER = ['SS', 'S+', 'S', 'A+', 'A', 'B', 'C'];
 
 export const TIER_CATEGORIES = [
@@ -21,7 +20,7 @@ export const TIER_SOURCE = {
 };
 
 export const TIER_NOTES = [
-  'The September 15, 2026 duo unit Nina Zina (ニーナジーナ) ranks SS Overall on the source but is not in the student list yet.',
+  'The September 15, 2026 unit Nina / Gina Mishina ranks SS Overall on the source; later releases are not ranked yet.',
   'A placement reflects the highest-ranked card of a student: kamigame scores individual Style Cards, so a student with several ranked cards takes the highest one here.',
 ];
 
@@ -38,7 +37,8 @@ export const MLGG_TIER_PLACEMENTS =
       "dorothea-kirkland",
       "sumika-kagami",
       "evi-leenhardt",
-      "hiiro-sakakino"
+      "hiiro-sakakino",
+      "nina-gina-mishina"
     ],
     "S+": [
       "anis-bennett",

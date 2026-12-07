@@ -25,13 +25,14 @@ export interface Props {
   heroImage?: any;
   crumbName?: string;
   breadcrumbItems?: Array<{ name: string; href?: string }>;
+  showBackButton?: boolean;
 }
 
-const { title, description, gameTitle, heroImage, crumbName, breadcrumbItems } = Astro.props;
+const { title, description, gameTitle, heroImage, crumbName, breadcrumbItems, showBackButton = true } = Astro.props;
 const seoTitle = title;
 const seoDescription =
   description ||
-  'Complete guide for Muv-Luv Girls Garden (マブラヴ ガールズガーデン). Student list, Style Cards, teams, types and roles for the Muv-Luv idle RPG on DMM GAMES and Steam.';
+  'Complete guide for Muv-Luv Girls Garden. Student list, Style Cards, teams, types and roles for the Muv-Luv idle RPG on DMM GAMES and Steam.';
 ---
 
 <html lang="en">
@@ -81,7 +82,7 @@ const seoDescription =
             items={breadcrumbItems}
             autoGenerate={!breadcrumbItems}
             gameKey="muv-luv-girls-garden"
-            showBackButton={true}
+            showBackButton={showBackButton}
             currentPageName={crumbName}
           />
 

@@ -41,29 +41,35 @@ function roleClass(roleJp) {
 function positionParts(position) {
   return position.split('-').filter(p => positionLabel[p]);
 }
+// English display name: official worldwide name when present, romaji otherwise.
+const chEn = ch.nameEn || ch.romaji;
+// Only cards that have an official English title can be listed here.
+const globalCards = ch.cards.filter(card => card.titleEn);
+const styleCount = `${globalCards.length} card style${globalCards.length === 1 ? '' : 's'}`;
+const styleLine = globalCards.length
+  ? `${styleCount} with rarity, attribute, type and role.`
+  : 'No style cards in the worldwide version yet.';
 ---
 
 <MLGGLayout
-  title={`${ch.name} ${ch.romaji} - Muv-Luv Girls Garden Pilot`}
-  description={`${ch.romaji} (${ch.name}) pilot guide for Muv-Luv Girls Garden. ${SCHOOLS[ch.school] || ch.school}, ${TEAMS[ch.team] || ch.team}. ${ch.cards.length} card styles with rarity, attribute, type and role.`}
-  crumbName={ch.romaji}
+  title={`${chEn} - Muv-Luv Girls Garden Pilot`}
+  description={`${chEn} pilot guide for Muv-Luv Girls Garden. ${SCHOOLS[ch.school] || ch.school}, ${TEAMS[ch.team] || ch.team}. ${styleLine}`}
+  crumbName={chEn}
 >
   <section class="mlgg-section">
     <div class="mlgg-detail-header">
       <MLGGImage
         path={artPath}
-        alt={`${ch.name} Muv-Luv Girls Garden`}
+        alt={`${chEn} Muv-Luv Girls Garden`}
         class={usingIconArt ? 'mlgg-detail-icon-fallback' : 'mlgg-detail-art'}
         loading="eager"
       />
       <div class="mlgg-detail-info">
-        <h1 class="mlgg-detail-name">{ch.name}</h1>
-        <p class="mlgg-detail-romaji">{ch.romaji}</p>
-        <p class="mlgg-detail-kana">{ch.kana}</p>
+        <h1 class="mlgg-detail-name">{chEn}</h1>
         <div class="mlgg-detail-badges">
           <span class="mlgg-badge">{SCHOOLS[ch.school] || ch.school}</span>
           <span class="mlgg-badge">{TEAMS[ch.team] || ch.team}</span>
-          <span class="mlgg-badge">{ch.cards.length} card styles</span>
+          <span class="mlgg-badge">{styleCount}</span>
         </div>
         <div class="mlgg-profile-grid">
           <div class="mlgg-profile-item">
@@ -74,28 +80,22 @@ function positionParts(position) {
             <p class="mlgg-profile-label">Height</p>
             <p class="mlgg-profile-value">{ch.height}</p>
           </div>
-          {ch.origin && (
+          {ch.originEn && (
             <div class="mlgg-profile-item">
               <p class="mlgg-profile-label">Origin</p>
-              <p class="mlgg-profile-value">{ch.origin}</p>
+              <p class="mlgg-profile-value">{ch.originEn}</p>
             </div>
           )}
-          {ch.hobby && (
+          {ch.hobbyEn && (
             <div class="mlgg-profile-item">
               <p class="mlgg-profile-label">Hobby</p>
-              <p class="mlgg-profile-value">{ch.hobby}</p>
+              <p class="mlgg-profile-value">{ch.hobbyEn}</p>
             </div>
           )}
-          {ch.likes && (
+          {ch.likesEn && (
             <div class="mlgg-profile-item">
               <p class="mlgg-profile-label">Likes</p>
-              <p class="mlgg-profile-value">{ch.likes}</p>
-            </div>
-          )}
-          {ch.cv && (
-            <div class="mlgg-profile-item">
-              <p class="mlgg-profile-label">CV</p>
-              <p class="mlgg-profile-value">{ch.cv}</p>
+              <p class="mlgg-profile-value">{ch.likesEn}</p>
             </div>
           )}
         </div>
@@ -108,21 +108,17 @@ function positionParts(position) {
       <h2 class="mlgg-section-title">Profile</h2>
       <div class="mlgg-card mlgg-lore">
         <p class="mlgg-lore-en">{ch.loreEn}</p>
-        {ch.lore && (
-          <div>
-            <p class="mlgg-lore-jp-label">Official profile (Japanese)</p>
-            <p class="mlgg-lore-jp">{ch.lore}</p>
-          </div>
-        )}
       </div>
     </section>
   )}
 
   <section class="mlgg-section">
     <h2 class="mlgg-section-title">Card Styles</h2>
+    {globalCards.length ? (
+      <Fragment>
     <p class="mlgg-section-sub">
-      Every implemented style of {ch.romaji}, oldest to newest. Card titles are the
-      Japanese originals.
+      Every implemented style of {chEn} in the worldwide version, oldest to newest,
+      with the official English titles.
     </p>
     <div class="mlgg-card mlgg-cards-table-wrap">
       <table class="mlgg-table">
@@ -140,33 +136,32 @@ function positionParts(position) {
           </tr>
         </thead>
         <tbody>
-          {ch.cards.map(card => (
+          {globalCards.map(card => (
             <tr>
               <td>
                 <MLGGImage
                   path={card.icon}
-                  alt={`${ch.name} ${card.title}`}
+                  alt={`${chEn} ${card.titleEn}`}
                   class="mlgg-card-icon"
                   width={52}
                   height={52}
                 />
               </td>
               <td>
-                {card.titleEn ? (
-                  <a
-                    class="mlgg-card-link"
-                    href={`/guides/muv-luv-girls-garden/characters/${ch.slug}/${variantSlug(card.titleEn)}/`}
-                    title={card.titleEn}
-                  >
-                    {card.title}
-                  </a>
-                ) : (
-                  card.title
-                )}
-                {card.flavor && <p class="mlgg-card-flavor">{card.flavor}</p>}
+                <a
+                  class="mlgg-card-link"
+                  href={`/guides/muv-luv-girls-garden/characters/${ch.slug}/${variantSlug(card.titleEn)}/`}
+                  title={card.titleEn}
+                >
+                  {card.titleEn}
+                </a>
               </td>
               <td><span class={`mlgg-badge mlgg-badge-rarity-${card.rarity}`}>{card.rarity}</span></td>
-              <td><span class={`mlgg-badge mlgg-badge-attr-${ATTRIBUTES[card.attribute] || ''}`}>{ATTRIBUTES[card.attribute] || card.attribute}</span></td>
+              <td>
+                {[card.attribute, card.attribute2].filter(Boolean).map(attr => (
+                  <span class={`mlgg-badge mlgg-badge-attr-${ATTRIBUTES[attr] || ''}`}>{ATTRIBUTES[attr] || attr}</span>
+                ))}
+              </td>
               <td><span class={`mlgg-badge mlgg-badge-type-${TYPES[card.type] || ''}`}>{TYPES[card.type] || card.type}</span></td>
               <td><span class={roleClass(card.role)}>{ROLES[card.role] || card.role}</span></td>
               <td>
@@ -183,6 +178,10 @@ function positionParts(position) {
         </tbody>
       </table>
     </div>
+      </Fragment>
+    ) : (
+      <p class="mlgg-section-sub">No style cards in the worldwide version yet.</p>
+    )}
   </section>
 
   {teammates.length > 0 && (
@@ -196,12 +195,12 @@ function positionParts(position) {
           >
             <MLGGImage
               path={t.cards[t.cards.length - 1].icon}
-              alt={`${t.name} card style`}
+              alt={`${t.nameEn || t.romaji} card style`}
               class="mlgg-related-icon"
               width={150}
               height={150}
             />
-            <p class="mlgg-related-name">{t.name}</p>
+            <p class="mlgg-related-name">{t.nameEn || t.romaji}</p>
           </a>
         ))}
       </div>

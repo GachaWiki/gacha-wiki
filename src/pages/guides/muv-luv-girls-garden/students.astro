@@ -1,7 +1,7 @@
 ---
-// Muv-Luv Girls Garden global student list: every student of the worldwide
-// Steam version (demo coverage), one page per student, shown with the game's
-// official 360x640 card portraits on the collection-style tile grid. The
+// Muv-Luv Girls Garden worldwide student list: every Style Card of the
+// worldwide (English) version, one page per card, shown with the game's
+// official collector tile icons on the collection-style tile grid. The
 // Japan server's full student database lives separately at /characters/.
 import MLGGLayout from '../../../layouts/muv-luv-girls-garden/LandingLayout.astro';
 import MLGGImage from '../../../components/muv-luv-girls-garden/MLGGImage.astro';
@@ -17,7 +17,7 @@ import {
 import {
   MLGG_CARDS,
 } from '../../../data/muv-luv-girls-garden/game-data.js';
-import { mlggPortrait } from '../../../data/muv-luv-girls-garden/portraits.js';
+import { mlggPortrait, mlggCardIcon } from '../../../data/muv-luv-girls-garden/portraits.js';
 import { variantSlug } from '../../../data/muv-luv-girls-garden/default-variant.js';
 import '../../../styles/games/muv-luv-girls-garden/mlgg-common.css';
 import '../../../styles/games/muv-luv-girls-garden/mlgg-characters.css';
@@ -35,12 +35,15 @@ const variants = girlsGardenCharacters.flatMap(ch =>
     .filter(card => card.titleEn)
     .map(card => {
       const g = gameBySlugN.get(`${ch.slug}:${card.n}`) || null;
-      const portrait = mlggPortrait(idBySlugN.get(`${ch.slug}:${card.n}`));
+      const id = idBySlugN.get(`${ch.slug}:${card.n}`);
+      const portrait = mlggPortrait(id);
+      const cardIcon = mlggCardIcon(id);
       return {
         href: `/guides/muv-luv-girls-garden/characters/${ch.slug}/${variantSlug(card.titleEn)}/`,
         title: card.titleEn,
         titleJp: card.title,
         portrait,
+        cardIcon,
         art: (g?.fullbody || card.iconEn || card.icon) as string,
         framed: !g?.fullbody,
         lowres: !g?.fullbody,
@@ -59,26 +62,20 @@ const variants = girlsGardenCharacters.flatMap(ch =>
 const studentsWithGlobal = new Set(
   girlsGardenCharacters.filter(c => c.cards.some(k => k.titleEn)).map(c => c.slug)
 ).size;
-const schools = [...new Set(girlsGardenCharacters.map(c => c.school).filter(Boolean))];
-const teams = [...new Set(girlsGardenCharacters.map(c => c.team).filter(Boolean))];
+// Filter values only for students that are in the worldwide version.
+const globalStudents = girlsGardenCharacters.filter(c => c.cards.some(k => k.titleEn));
+const schools = [...new Set(globalStudents.map(c => c.school).filter(Boolean))];
+const teams = [...new Set(globalStudents.map(c => c.team).filter(Boolean))];
 // base rarities that actually exist (UR and LR only appear via Limit Break)
 const rarities = ['SSR', 'SR', 'R'];
 ---
 
 <MLGGLayout
   title="Students (Global) - Muv-Luv Girls Garden"
-  description={`All ${variants.length} students of the global version of Muv-Luv Girls Garden (マブラヴ ガールズガーデン): ${studentsWithGlobal} girls with official English names, stats, skills and profiles from the Steam demo master data.`}
+  description={`All ${studentsWithGlobal} students of the worldwide version of Muv-Luv Girls Garden (マブラヴ ガールズガーデン) and their ${variants.length} Style Cards with official English names, stats, skills and profiles from the game's master data.`}
   gameTitle="Students (Global)"
 >
   <section class="mlgg-section">
-    <p class="mlgg-section-sub">
-      The worldwide Steam version of Muv-Luv Girls Garden, one page per student:
-      {variants.length} students with stats, skills and profiles from the
-      official demo data. Variants of the same girl are listed separately.
-      Students that have not come to the global version yet stay on the
-      <a href="/guides/muv-luv-girls-garden/characters/">Student List (Japan)</a>.
-    </p>
-
     <div class="mlgg-filter-bar">
       <input
         type="text"
@@ -106,7 +103,7 @@ const rarities = ['SSR', 'SR', 'R'];
         <option value="student">Name A to Z</option>
       </select>
       <button type="button" class="mlgg-btn mlgg-btn-secondary mlgg-reset" id="mlgg-reset">Reset</button>
-      <span class="mlgg-count" id="mlgg-count">{variants.length} Students</span>
+      <span class="mlgg-count" id="mlgg-count">{variants.length} Cards</span>
     </div>
 
     <div class="mlgg-sctile-grid" id="mlgg-variant-grid">
@@ -122,7 +119,16 @@ const rarities = ['SSR', 'SR', 'R'];
           data-rarity-rank={v.rarityRank}
           data-student={v.studentRomaji}
         >
-          {v.portrait ? (
+          {v.cardIcon ? (
+            <span class="mlgg-sctile-bed">
+              <MLGGImage
+                path={v.cardIcon}
+                alt={`${v.student} ${v.title}`}
+                class="mlgg-sctile-icon"
+                loading="lazy"
+              />
+            </span>
+          ) : v.portrait ? (
             <span class="mlgg-sctile-bed">
               <MLGGImage
                 path={v.portrait}
@@ -208,7 +214,7 @@ const rarities = ['SSR', 'SR', 'R'];
     items.sort(sorter).forEach(card => grid.appendChild(card));
 
     const visible = items.filter(c => c.style.display !== 'none').length;
-    if (countEl) countEl.textContent = `${visible} Student${visible !== 1 ? 's' : ''}`;
+    if (countEl) countEl.textContent = `${visible} Card${visible !== 1 ? 's' : ''}`;
     if (noResults) noResults.hidden = visible !== 0;
   }
 

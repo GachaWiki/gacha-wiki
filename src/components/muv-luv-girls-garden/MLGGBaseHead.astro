@@ -45,10 +45,10 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site).href;
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&display=swap" />
 
-<meta name="game:title" content="Muv-Luv Girls Garden マブラヴ ガールズガーデン" />
+<meta name="game:title" content="Muv-Luv Girls Garden" />
 <meta name="game:genre" content="Idle RPG, Gacha, School" />
 <meta name="game:platform" content="PC, Android, iOS" />
-<meta name="game:distribution" content="DMM GAMES" />
+<meta name="game:distribution" content="DMM GAMES, Steam, EROLABS" />
 
 <script
   type="application/ld+json"
@@ -56,13 +56,12 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site).href;
     '@context': 'https://schema.org',
     '@type': 'VideoGame',
     name: 'Muv-Luv Girls Garden',
-    alternateName: ['マブラヴ ガールズガーデン', 'マブガル'],
     description:
-      'Full-auto idle RPG set at the academy city of Zar\'tum in the Muv-Luv universe. Students dive into the underground Maze in giant Maze Guarder mechs. Live in Japan on DMM GAMES and coming worldwide to Steam.',
+      'Full-auto idle RPG set at the academy city of Zar\'tum in the Muv-Luv universe. Students dive into the underground Maze in giant Maze Guarder mechs. Live in Japan on DMM GAMES and worldwide on Steam since November 2026.',
     genre: ['Idle RPG', 'Gacha', 'School'],
     applicationCategory: 'Game',
-    operatingSystem: 'PC, Android, iOS',
-    playMode: 'SinglePlayer',
+    operatingSystem: 'Windows, Android, iOS',
+    playMode: ['SinglePlayer', 'MultiPlayer'],
     url: canonicalURL,
   })}
 />

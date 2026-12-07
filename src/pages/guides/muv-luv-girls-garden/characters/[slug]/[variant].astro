@@ -1,19 +1,19 @@
 ---
 // Per-Style-Card page for Muv-Luv Girls Garden: one variant of a student,
-// with its own art, rarity ladder, stat calculator, skills and story.
+// with the worldwide client's stats, skills and rarity ladder as plain text
+// and tables. English only: the Japanese title and flavor text are not shown.
+// The page title and breadcrumb use the card's full name (layout renders the title).
 // Reached from the student hub page; n is the card's number on the hub.
 import MLGGLayout from '../../../../../layouts/muv-luv-girls-garden/LandingLayout.astro';
 import MLGGImage from '../../../../../components/muv-luv-girls-garden/MLGGImage.astro';
 import { R2_BASE } from '../../../../../data/r2-config.js';
-import { mlggVariantHref, variantSlug } from '../../../../../data/muv-luv-girls-garden/default-variant.js';
+import { variantSlug } from '../../../../../data/muv-luv-girls-garden/default-variant.js';
 import { mlggPortrait } from '../../../../../data/muv-luv-girls-garden/portraits.js';
 import {
   girlsGardenCharacters,
   ATTRIBUTES,
   TYPES,
   ROLES,
-  SCHOOLS,
-  TEAMS,
   ACQUISITIONS,
   RARITY_ICONS,
 } from '../../../../../data/muv-luv-girls-garden/characters.js';
@@ -28,7 +28,6 @@ import {
 } from '../../../../../data/muv-luv-girls-garden/game-data.js';
 import '../../../../../styles/games/muv-luv-girls-garden/mlgg-common.css';
 import '../../../../../styles/games/muv-luv-girls-garden/mlgg-characters.css';
-import '../../../../../styles/games/muv-luv-girls-garden/mlgg-collector.css';
 
 export function getStaticPaths() {
   return girlsGardenCharacters.flatMap(character =>
@@ -58,17 +57,23 @@ const STAT_LABELS: Record<string, string> = {
   hp: 'HP', atk: 'ATK', def: 'DEF', spd: 'SPD', crit: 'CRT',
 };
 const STAT_ORDER = ['hp', 'atk', 'def', 'spd', 'crit'];
-const SKILL_TYPE_CLASS: Record<string, string> = {
-  Extra: 'mlgg-badge mlgg-badge-skill-extra',
-  Active: 'mlgg-badge mlgg-badge-skill-active',
-  Passive: 'mlgg-badge mlgg-badge-skill-passive',
-};
 const SKILL_COST_LABEL: Record<string, string> = {
   Extra: 'EX Charge',
   Active: 'AP Cost',
   Passive: 'PP Cost',
 };
-const defaultSkillLv = 10;
+// Skill icons: the game's own art on the image host, one per skill category
+// and one per skill type (the AP, PP and EX resource gems).
+const SKILL_KIND_ICON: Record<string, string> = {
+  Attack: 'skill_attack', Support: 'skill_support',
+  Interference: 'skill_interference', Recovery: 'skill_recovery',
+};
+const SKILL_TYPE_ICON: Record<string, string> = {
+  Active: 'skill_type_active', Passive: 'skill_type_passive', Extra: 'skill_type_extra',
+};
+const skillIcon = (file: string) => `${R2_BASE}/muv-luv-girls-garden/icons/${file}.webp`;
+// The level inputs open at the card's maximum skill level.
+const defaultSkillLv = MLGG_SKILL_CAP;
 
 // Strength / Hits values as the game's skill screen shows them: from the
 // skill's display tags at a given level (hitsTag may be a literal count).
@@ -100,26 +105,25 @@ function fmt(v: number): string {
 function nfmt(v: number): string {
   return v.toLocaleString('en-US');
 }
-function roleClass(roleJp: string) {
-  const en = ROLES[roleJp] || roleJp;
-  return `mlgg-badge mlgg-badge-role-${en.replace(/\s+/g, '-')}`;
-}
-function positionParts(position: string) {
-  return position.split('-').filter(p => positionLabel[p]);
-}
 function rarityClass(label: string) {
   return `mlgg-badge mlgg-badge-rarity-${String(label).replace('+', '')}`;
 }
 
 const displayName = card.titleEn || card.title;
-const rarOptions = g ? [g.rarity, ...g.rarityUp.map(u => u.rarity)] : [];
+const studentName = ch.nameEn || ch.romaji;
+// A card's full name: title first, then the student, as on the Students list.
+const fullName = `${displayName} ${studentName}`;
+// The student's other worldwide cards, each linking to its own page.
+const otherStyles = ch.cards.filter(c => c.titleEn && c.n !== card.n);
 const artPath = g?.fullbody || portrait || card.iconEn || card.icon;
+// Opaque scene art = the Exclusive OS illustrations, whose card ids end in
+// 301; transparent standees are every other fullbody. Cards without such
+// art fall back to their portrait or the small bust icon.
+const framed = !g?.fullbody;
+const lowres = !g?.fullbody && !portrait;
 
-// Collector bed hero: the game's Style Card acquisition layout. Icon keys
-// map the card's Japanese stat keys onto the official icon art extracted
-// from the Steam demo (uploaded to R2 icons/). Opaque scene art (the n=3
-// exclusive illustrations) gets the framed-portrait treatment; transparent
-// standees sit directly on the dotted circle.
+// Header fact icons: the card's Japanese stat keys onto the official icon
+// art extracted from the Steam demo (R2 icons/).
 const ATTR_ICON: Record<string, string> = {
   'アグレッシブ': 'aggressive', 'スマート': 'smart', 'シャイ': 'shy',
   'キュート': 'cute', 'コミカル': 'comical', 'クレバー': 'clever',
@@ -129,395 +133,393 @@ const ROLE_ICON: Record<string, string> = {
   '物理アタッカー': 'physicalAttacker', 'ENアタッカー': 'intelligenceAttacker',
   'タンク': 'tank', 'サポート': 'support', 'コントロール': 'control',
 };
-// OS class emblem shown beside the headline, like the game's OS screens:
+// OS class emblem shown beside the OS name, like the game's OS screens:
 // attackers (flame), defenders (shield), supporters (atom).
-const ROLE_EMBLEM: Record<string, string> = {
+const OS_EMBLEM: Record<string, string> = {
   '物理アタッカー': 'attacker', 'ENアタッカー': 'attacker',
   'タンク': 'defender', 'サポート': 'supporter', 'コントロール': 'supporter',
 };
-// Opaque scene art = the demo's Exclusive OS illustrations, whose card ids
-// end in 301; transparent standees are every other fullbody. Cards without
-// demo art fall back to their icon in a small frame.
-const framed = !g?.fullbody;
-const lowres = !g?.fullbody && !portrait;
-const bgKey = ({ R: 'r', SR: 'sr', SSR: 'ssr', UR: 'ssr', LR: 'ssr' } as Record<string, string>)[String(card.rarity).replace('+', '')] || 'r';
-const aptitude = positionParts(card.position).map(p => positionLabel[p]).join(' & ') || '—';
+const aptitude = (card.position as string).split('-').filter(p => positionLabel[p]).map(p => positionLabel[p]).join(' & ') || '-';
+// A few cards carry a second attribute (duo units).
+const attributes = [card.attribute, card.attribute2].filter(Boolean);
+
+// Stats: the level curve plus the Limit Break ladder. A rarityUp row holds
+// that stage's TOTAL bonus over the base rarity, not a per-step gain.
+const baseRarityLabel = g ? MLGG_RARITY_LABELS[String(g.rarity)] : String(card.rarity);
+const maxRarityLabel = g ? MLGG_RARITY_LABELS[String(g.maxRarity)] : String(card.rarity);
+const defaultStatLv = MLGG_LEVEL_CAP;
+// Rarity picker: the base rarity, then every Limit Break stage.
+const raritySteps = g
+  ? [
+      { rarity: g.rarity, label: baseRarityLabel },
+      ...g.rarityUp.map((u: any) => ({ rarity: u.rarity as number, label: MLGG_RARITY_LABELS[String(u.rarity)] })),
+    ]
+  : [];
+const statAtDefault = g ? mlggStatAt(g, defaultStatLv, g.rarity) : null;
+const statCell = (k: string, v: number | null | undefined) =>
+  v === null || v === undefined ? '-' : k === 'crit' ? `${fmt(v)}%` : nfmt(v);
 ---
 
   <MLGGLayout
-    title={`${displayName} - ${ch.nameEn || ch.romaji} - Muv-Luv Girls Garden`}
-    description={`${displayName}, a ${card.rarity} student of ${ch.nameEn || ch.romaji} in Muv-Luv Girls Garden. ${TYPES[card.type] || card.type} type, ${ROLES[card.role] || card.role} role.${g ? ' Stats, skills and rarity upgrades from the official Steam demo master data.' : ''}`}
-    crumbName={displayName}
+    title={`${fullName} - Muv-Luv Girls Garden`}
+    gameTitle={fullName}
+    description={`${displayName}, a ${baseRarityLabel} style card of ${studentName} in Muv-Luv Girls Garden. ${TYPES[card.type] || card.type} type, ${ROLES[card.role] || card.role} role.${g ? ' Stats, skills and rarity upgrades from the official master data of the worldwide version.' : ''}`}
+    crumbName={fullName}
+    showBackButton={false}
     breadcrumbItems={[
       { name: 'Home', href: '/' },
       { name: 'Muv-Luv Girls Garden', href: '/guides/muv-luv-girls-garden/' },
       { name: 'Characters', href: '/guides/muv-luv-girls-garden/characters/' },
-      { name: ch.nameEn || ch.romaji, href: mlggVariantHref(ch.slug) },
-      { name: displayName },
+      { name: fullName },
     ]}
   >
   <section class="mlgg-section">
-    <div class="mlgg-collector" data-rarity={card.rarity}>
-      <MLGGImage
-        path={`gameimg/collector_bg_${bgKey}.webp`}
-        alt=""
-        class="mlgg-collector-bgimg"
-        loading="eager"
-      />
-      <div class="mlgg-collector-dots" aria-hidden="true"></div>
-      <div class={`mlgg-collector-art ${framed ? (lowres ? 'is-framed is-lowres' : 'is-framed') : 'is-standee'}`}>
+    <div class="mlgg-card mlgg-sc-panel mlgg-sc-hero">
+      <div class={`mlgg-sc-hero-art${framed ? ' is-framed' : ''}${lowres ? ' is-lowres' : ''}`}>
         <MLGGImage
           path={artPath}
-          alt={`${ch.nameEn || ch.romaji} ${displayName} student art`}
-          class="mlgg-collector-img"
+          alt={`${studentName} ${displayName} style card art`}
+          class="mlgg-sc-hero-img"
           loading="eager"
         />
       </div>
-      <div class="mlgg-collector-who">
-        {RARITY_ICONS[card.rarity] && (
-          <MLGGImage
-            path={RARITY_ICONS[card.rarity]}
-            alt={`${card.rarity} rarity`}
-            class="mlgg-collector-rarity"
-            width={64}
-            height={64}
-          />
-        )}
-        <div>
-          <p class="mlgg-collector-title">{displayName}</p>
-        </div>
-      </div>
-      <div class="mlgg-collector-panel">
-        <p class="mlgg-collector-os-eyebrow">{g?.os ? 'Exclusive OS' : g ? 'Standard Issue' : 'Student'}</p>
-        <div class="mlgg-collector-osline">
-          {ROLE_EMBLEM[card.role] && (
-            <img
-              class="mlgg-collector-emblem"
-              src={`${R2_BASE}/muv-luv-girls-garden/icons/os_${ROLE_EMBLEM[card.role]}.webp`}
-              alt=""
-              width="44"
-              height="44"
-              loading="lazy"
-            />
-          )}
-          <p class="mlgg-collector-os">{g?.os ? g.os.name : 'Pre Class'}</p>
-        </div>
-        <div class="mlgg-collector-row">
-          <span class="mlgg-collector-label">School</span>
-          <span class="mlgg-collector-value">{SCHOOLS[ch.school] || ch.school}</span>
-        </div>
-        <div class="mlgg-collector-row">
-          <span class="mlgg-collector-label">Attribute</span>
-          {ATTR_ICON[card.attribute] && (
-            <img class="mlgg-collector-icon" src={`${R2_BASE}/muv-luv-girls-garden/icons/attribute_${ATTR_ICON[card.attribute]}.webp`} alt="" width="40" height="40" loading="lazy" />
-          )}
-          <span class="mlgg-collector-value">{ATTRIBUTES[card.attribute] || card.attribute}</span>
-        </div>
-        <div class="mlgg-collector-row">
-          <span class="mlgg-collector-label">Type</span>
-          {TYPE_ICON[card.type] && (
-            <img class="mlgg-collector-icon" src={`${R2_BASE}/muv-luv-girls-garden/icons/type_${TYPE_ICON[card.type]}.webp`} alt="" width="40" height="40" loading="lazy" />
-          )}
-          <span class="mlgg-collector-value">{TYPES[card.type] || card.type}</span>
-        </div>
-        <div class="mlgg-collector-row">
-          <span class="mlgg-collector-label">Role</span>
-          {ROLE_ICON[card.role] && (
-            <img class="mlgg-collector-icon" src={`${R2_BASE}/muv-luv-girls-garden/icons/role_${ROLE_ICON[card.role]}.webp`} alt="" width="40" height="40" loading="lazy" />
-          )}
-          <span class="mlgg-collector-value">{ROLES[card.role] || card.role}</span>
-        </div>
-        <div class="mlgg-collector-row">
-          <span class="mlgg-collector-label">Aptitude</span>
-          <span class="mlgg-collector-value">{aptitude}</span>
-        </div>
-      </div>
-    </div>
-    <div class="mlgg-detail-info mlgg-detail-info-solo">
-        <h1 class="mlgg-detail-name">{displayName}</h1>
-        <p class="mlgg-detail-kana">{ch.nameEn || ch.romaji} · {TEAMS[ch.team] || ch.team}</p>
-        <div class="mlgg-detail-badges">
-          {RARITY_ICONS[card.rarity] && (
-            <MLGGImage
-              path={RARITY_ICONS[card.rarity]}
-              alt={`${card.rarity} rarity badge`}
-              class="mlgg-rarity-icon"
-              width={26}
-              height={26}
-            />
-          )}
-          <span class={`mlgg-badge mlgg-badge-rarity-${card.rarity}`}>{card.rarity}</span>
-          {g && g.maxRarity > g.rarity && (
-            <span class="mlgg-badge mlgg-badge-rarity-up">
-              Upgrades to {MLGG_RARITY_LABELS[String(g.maxRarity)]}
+      <div class="mlgg-sc-hero-info">
+        <div class="mlgg-sc-facts">
+          <div class="mlgg-sc-fact">
+            <span class="mlgg-sc-fact-label">Rarity</span>
+            <span class="mlgg-sc-fact-value">
+              {RARITY_ICONS[card.rarity] && (
+                <MLGGImage path={RARITY_ICONS[card.rarity]} alt="" class="mlgg-sc-icon" width={26} height={26} />
+              )}
+              {baseRarityLabel}{g && g.maxRarity > g.rarity ? `, upgrades to ${maxRarityLabel}` : ''}
             </span>
+          </div>
+          <div class="mlgg-sc-fact">
+            <span class="mlgg-sc-fact-label">Attribute</span>
+            <span class="mlgg-sc-fact-value">
+              {attributes.map(attr => (
+                <Fragment>
+                  {ATTR_ICON[attr] && (
+                    <img class="mlgg-sc-icon" src={`${R2_BASE}/muv-luv-girls-garden/icons/attribute_${ATTR_ICON[attr]}.webp`} alt="" width="26" height="26" loading="lazy" />
+                  )}
+                  {ATTRIBUTES[attr] || attr}
+                </Fragment>
+              ))}
+            </span>
+          </div>
+          <div class="mlgg-sc-fact">
+            <span class="mlgg-sc-fact-label">Type</span>
+            <span class="mlgg-sc-fact-value">
+              {TYPE_ICON[card.type] && (
+                <img class="mlgg-sc-icon" src={`${R2_BASE}/muv-luv-girls-garden/icons/type_${TYPE_ICON[card.type]}.webp`} alt="" width="26" height="26" loading="lazy" />
+              )}
+              {TYPES[card.type] || card.type}
+            </span>
+          </div>
+          <div class="mlgg-sc-fact">
+            <span class="mlgg-sc-fact-label">Role</span>
+            <span class="mlgg-sc-fact-value">
+              {ROLE_ICON[card.role] && (
+                <img class="mlgg-sc-icon" src={`${R2_BASE}/muv-luv-girls-garden/icons/role_${ROLE_ICON[card.role]}.webp`} alt="" width="26" height="26" loading="lazy" />
+              )}
+              {ROLES[card.role] || card.role}
+            </span>
+          </div>
+          <div class="mlgg-sc-fact">
+            <span class="mlgg-sc-fact-label">Position</span>
+            <span class="mlgg-sc-fact-value">{aptitude}</span>
+          </div>
+          {g?.os && (
+            <div class="mlgg-sc-fact">
+              <span class="mlgg-sc-fact-label">Exclusive OS</span>
+              <span class="mlgg-sc-fact-value">
+                {OS_EMBLEM[card.role] && (
+                  <img class="mlgg-sc-icon mlgg-sc-icon-os" src={`${R2_BASE}/muv-luv-girls-garden/icons/os_${OS_EMBLEM[card.role]}.webp`} alt="" width="30" height="30" loading="lazy" />
+                )}
+                {g.os.name}
+              </span>
+            </div>
           )}
-          <span class={`mlgg-badge mlgg-badge-attr-${ATTRIBUTES[card.attribute] || ''}`}>{ATTRIBUTES[card.attribute] || card.attribute}</span>
-          <span class={`mlgg-badge mlgg-badge-type-${TYPES[card.type] || ''}`}>{TYPES[card.type] || card.type}</span>
-          <span class={roleClass(card.role)}>{ROLES[card.role] || card.role}</span>
-          {positionParts(card.position).map(p => (
-            <span class={`mlgg-badge mlgg-badge-position-${p}`}>{positionLabel[p]}</span>
-          ))}
-          <span class="mlgg-badge mlgg-badge-acq">{ACQUISITIONS[card.acquisition] || card.acquisition}</span>
-          <span class="mlgg-badge">{card.released}</span>
+          <div class="mlgg-sc-fact">
+            <span class="mlgg-sc-fact-label">Released (JP)</span>
+            <span class="mlgg-sc-fact-value">{card.released}</span>
+          </div>
+          <div class="mlgg-sc-fact">
+            <span class="mlgg-sc-fact-label">How to obtain</span>
+            <span class="mlgg-sc-fact-value">{ACQUISITIONS[card.acquisition] || card.acquisition}</span>
+          </div>
         </div>
-        {g && (
-          <p class="mlgg-variant-statsline">
-            AP <b>{g.ap}</b> · PP <b>{g.pp}</b> · CP <b>{nfmt(g.cp[0])}</b> to <b>{nfmt(g.cp[1])}</b>
-          </p>
-        )}
-        {g?.os && (
-          <p class="mlgg-stylecard-os">
-            <span class="mlgg-os-label">Exclusive MG OS</span>
-            <span class="mlgg-os-name">{g.os.name}</span>
-            <span class="mlgg-os-desc">{g.os.desc}</span>
-          </p>
-        )}
+      </div>
     </div>
   </section>
 
-  {g ? (
+  {g && statAtDefault && (
     <section class="mlgg-section">
-      <article class="mlgg-card mlgg-stylecard" data-mlgg-card="0">
-        <script type="application/json" data-mlgg-data="0" set:html={JSON.stringify(g)} />
-
-        <div class="mlgg-stylecard-grid">
-          <div class="mlgg-stylecard-panel">
-            <h4 class="mlgg-panel-title">Stats</h4>
-            <div class="mlgg-grades-row">
-              {STAT_ORDER.map(k => (
-                <span class="mlgg-grade-chip mlgg-grade-{g.grades[k]}">
-                  {STAT_LABELS[k]} <b>{g.grades[k]}</b>
-                </span>
-              ))}
-            </div>
-
-            <div class="mlgg-stat-controls">
-              <label class="mlgg-stat-ctrl">
-                <span>Level</span>
-                <input type="range" min="1" max={MLGG_LEVEL_CAP} value={MLGG_LEVEL_CAP} data-mlgg-level />
-                <b data-mlgg-level-label>{MLGG_LEVEL_CAP}</b>
-              </label>
-              <label class="mlgg-stat-ctrl mlgg-stat-ctrl-rarity">
-                <span>Rarity</span>
-                <select data-mlgg-rarity>
-                  {rarOptions.map(r => (
-                    <option value={r} selected={r === g.rarity}>{MLGG_RARITY_LABELS[String(r)]}</option>
-                  ))}
-                </select>
-              </label>
-            </div>
-
-            <div class="mlgg-stat-tiles" data-mlgg-stats>
-              {STAT_ORDER.map(k => {
-                const v = mlggStatAt(g, MLGG_LEVEL_CAP, g.rarity)[k];
-                return (
-                  <div class="mlgg-stat-tile">
-                    <span class="mlgg-stat-tile-label">{STAT_LABELS[k]}</span>
-                    <span class="mlgg-stat-tile-value" data-stat={k}>{k === 'crit' ? fmt(v) : nfmt(v)}{k === 'crit' ? '%' : ''}</span>
-                  </div>
-                );
-              })}
-            </div>
-            <p class="mlgg-stat-note">
-              Lv1 base: {STAT_ORDER.map(k => `${STAT_LABELS[k]} ${k === 'crit' ? fmt(g.min[k]) + '%' : nfmt(g.min[k])}`).join(', ')}.
-              Lv{MLGG_LEVEL_CAP} at base rarity: {STAT_ORDER.map(k => `${STAT_LABELS[k]} ${k === 'crit' ? fmt(mlggStatAt(g, MLGG_LEVEL_CAP, g.rarity)[k]) + '%' : nfmt(mlggStatAt(g, MLGG_LEVEL_CAP, g.rarity)[k])}`).join(', ')}.
-            </p>
-          </div>
-
-          <div class="mlgg-stylecard-panel">
-            <h4 class="mlgg-panel-title">Limit Break Bonuses</h4>
-            <div class="mlgg-cards-table-wrap mlgg-rarity-table-wrap">
-              <table class="mlgg-table mlgg-rarity-table">
-                <thead>
-                  <tr><th>Rarity</th><th>HP</th><th>ATK</th><th>DEF</th><th>SPD</th><th>CRT</th><th>AP</th><th>PP</th></tr>
-                </thead>
-                <tbody>
-                  {g.rarityUp.map(u => (
-                    <tr>
-                      <td><span class={rarityClass(MLGG_RARITY_LABELS[String(u.rarity)])}>{MLGG_RARITY_LABELS[String(u.rarity)]}</span></td>
-                      <td>+{nfmt(u.hp)}</td>
-                      <td>+{nfmt(u.atk)}</td>
-                      <td>+{nfmt(u.def)}</td>
-                      <td>+{nfmt(u.spd)}</td>
-                      <td>{u.crit ? `+${fmt(u.crit)}%` : '-'}</td>
-                      <td>{u.ap ? `+${u.ap}` : '-'}</td>
-                      <td>{u.pp ? `+${u.pp}` : '-'}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <p class="mlgg-stat-note">Each Limit Break raises this card's rarity and adds these stats on top of the level scaling shown under Stats.</p>
-          </div>
-        </div>
-
-        <div class="mlgg-stylecard-panel mlgg-skills-panel">
-          <div class="mlgg-skills-head">
-            <h4 class="mlgg-panel-title">Skills</h4>
+      <div class="mlgg-card mlgg-sc-panel">
+        <div class="mlgg-sc-panel-head">
+          <h2 class="mlgg-section-title">Stats</h2>
+          <div class="mlgg-sc-ctrls">
             <label class="mlgg-stat-ctrl">
-              <span>Skill Lv</span>
-              <input type="range" min="1" max={MLGG_SKILL_CAP} value={defaultSkillLv} data-mlgg-skill-level />
-              <b data-mlgg-skill-label>{defaultSkillLv}</b>
+              <span>Level</span>
+              <input type="number" min="1" max={MLGG_LEVEL_CAP} value={defaultStatLv} data-mlgg-stat-level />
+            </label>
+            <label class="mlgg-stat-ctrl">
+              <span>Rarity</span>
+              <select data-mlgg-stat-rarity>
+                {raritySteps.map(step => (
+                  <option value={step.rarity} selected={step.rarity === g.rarity}>{step.label}</option>
+                ))}
+              </select>
             </label>
           </div>
-          <div class="mlgg-skill-list" data-mlgg-skills>
-            {g.skills.map((skill: any, si: number) => (
-              <div class="mlgg-skill" data-skill={si}>
-                <div class="mlgg-skill-head">
-                  <span class={SKILL_TYPE_CLASS[skill.type] || 'mlgg-badge'}>{skill.type}</span>
-                  <span class="mlgg-skill-name">{skill.name}</span>
-                  <span class="mlgg-skill-cost">{SKILL_COST_LABEL[skill.type]} {skill.cost}</span>
-                </div>
-                <div class="mlgg-skill-rows">
-                  {tagAt(skill, skill.powerTag, defaultSkillLv) !== null && (
-                    <span><em>Strength</em> <b data-mlgg-strength>{fmtTag(tagAt(skill, skill.powerTag, defaultSkillLv))}%</b></span>
-                  )}
-                  {tagAt(skill, skill.hitsTag, defaultSkillLv) !== null && (
-                    <span><em>Hits</em> <b>{fmtTag(tagAt(skill, skill.hitsTag, defaultSkillLv))}</b></span>
-                  )}
-                  {skill.tType && <span><em>Target</em> {skill.tType}</span>}
-                  {skill.tRange && <span><em>Range</em> {skill.tRange}</span>}
-                  {skill.tPriority && <span><em>Priority</em> {skill.tPriority}</span>}
-                  {skill.ct !== null && <span><em>Cooldown</em> {skill.ct} ({skill.ctTiming})</span>}
-                </div>
-                {skill.traits.length > 0 && (
-                  <div class="mlgg-skill-traits">
-                    {skill.traits.map(t => <span class="mlgg-skill-trait">{t}</span>)}
-                  </div>
-                )}
-                <p class="mlgg-skill-desc" data-mlgg-desc>{mlggResolveSkill(g, si, defaultSkillLv)}</p>
-              </div>
-            ))}
-          </div>
-          <p class="mlgg-stat-note">
-            Skill levels 1 to 10 are available at base rarity; Limit Breaks
-            raise the cap to Lv{MLGG_SKILL_CAP}. Values update with the slider.
-          </p>
         </div>
-      </article>
-    </section>
-  ) : (
-    <section class="mlgg-section">
-      <div class="mlgg-card mlgg-lore">
-        <p class="mlgg-lore-en">
-          Japan server release only: this student has not come to the
-          global version yet, so official stats and skills are not available
-          for it.
+        <div class="mlgg-sc-table-scroll">
+          <table class="mlgg-table">
+            <thead>
+              <tr>
+                <th>Stat</th>
+                <th>Grade</th>
+                <th data-mlgg-stat-col>{`Lv ${defaultStatLv}, ${baseRarityLabel}`}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {STAT_ORDER.map(k => (
+                <tr>
+                  <td>{STAT_LABELS[k]}</td>
+                  <td>{g.grades[k]}</td>
+                  <td data-mlgg-stat={k}>{statCell(k, statAtDefault[k])}</td>
+                </tr>
+              ))}
+              <tr>
+                <td>AP</td>
+                <td>-</td>
+                <td data-mlgg-stat="ap">{g.ap}</td>
+              </tr>
+              <tr>
+                <td>PP</td>
+                <td>-</td>
+                <td data-mlgg-stat="pp">{g.pp}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="mlgg-stat-note">
+          Combat Power at base rarity: {nfmt(g.cp[0])} at Lv 1, {nfmt(g.cp[1])} at Lv {MLGG_LEVEL_CAP}.
         </p>
       </div>
     </section>
   )}
 
-  <section class="mlgg-section">
-    <h2 class="mlgg-section-title">Profile</h2>
-    <p class="mlgg-section-sub">
-      {ch.nameEn || ch.romaji} ({ch.name}), {SCHOOLS[ch.school] || ch.school}, {TEAMS[ch.team] || ch.team}
-    </p>
-    <div class="mlgg-profile-wrap">
-      {portrait && (
-        <MLGGImage
-          path={portrait}
-          alt={`${ch.nameEn || ch.romaji} portrait`}
-          class="mlgg-profile-portrait"
-          width={180}
-          height={320}
-        />
-      )}
-      <div class="mlgg-profile-grid">
-      <div class="mlgg-profile-item">
-        <p class="mlgg-profile-label">Birthday</p>
-        <p class="mlgg-profile-value">{ch.birthday}</p>
-      </div>
-      <div class="mlgg-profile-item">
-        <p class="mlgg-profile-label">Height</p>
-        <p class="mlgg-profile-value">{ch.height}</p>
-      </div>
-      <div class="mlgg-profile-item">
-        <p class="mlgg-profile-label">Origin</p>
-        <p class="mlgg-profile-value">{ch.originEn || ch.origin}</p>
-      </div>
-      <div class="mlgg-profile-item">
-        <p class="mlgg-profile-label">Hobby</p>
-        <p class="mlgg-profile-value">{ch.hobbyEn || ch.hobby}</p>
-      </div>
-      <div class="mlgg-profile-item">
-        <p class="mlgg-profile-label">Likes</p>
-        <p class="mlgg-profile-value">{ch.likesEn || ch.likes}</p>
-      </div>
-      {ch.cv && (
-        <div class="mlgg-profile-item">
-          <p class="mlgg-profile-label">CV</p>
-          <p class="mlgg-profile-value">{ch.cv}</p>
-        </div>
-      )}
-    </div>
-    </div>
-    <div class="mlgg-card mlgg-lore mlgg-profile-lore">
-      <p class="mlgg-lore-en">{ch.loreEn}</p>
-      {ch.lore && (
-        <div>
-          <p class="mlgg-lore-jp-label">Official profile (Japanese)</p>
-          <p class="mlgg-lore-jp">{ch.lore}</p>
-        </div>
-      )}
-    </div>
-  </section>
-
-  {card.flavor && (
+  {g && g.rarityUp.length > 0 && (
     <section class="mlgg-section">
-      <h2 class="mlgg-section-title">Story</h2>
-      <div class="mlgg-card mlgg-lore">
-        <p class="mlgg-lore-jp">{card.flavor}</p>
-        <p class="mlgg-lore-jp-label">Official flavor text (Japanese)</p>
+      <div class="mlgg-card mlgg-sc-panel">
+        <h2 class="mlgg-section-title">Limit Break Bonuses</h2>
+        <div class="mlgg-sc-table-scroll">
+          <table class="mlgg-table mlgg-rarity-table">
+            <thead>
+              <tr><th>Rarity</th><th>HP</th><th>ATK</th><th>DEF</th><th>SPD</th><th>CRT</th><th>AP</th><th>PP</th></tr>
+            </thead>
+            <tbody>
+              {g.rarityUp.map(u => (
+                <tr>
+                  <td><span class={rarityClass(MLGG_RARITY_LABELS[String(u.rarity)])}>{MLGG_RARITY_LABELS[String(u.rarity)]}</span></td>
+                  <td>{u.hp ? `+${nfmt(u.hp)}` : '-'}</td>
+                  <td>{u.atk ? `+${nfmt(u.atk)}` : '-'}</td>
+                  <td>{u.def ? `+${nfmt(u.def)}` : '-'}</td>
+                  <td>{u.spd ? `+${nfmt(u.spd)}` : '-'}</td>
+                  <td>{u.crit ? `+${fmt(u.crit)}%` : '-'}</td>
+                  <td>{u.ap ? `+${u.ap}` : '-'}</td>
+                  <td>{u.pp ? `+${u.pp}` : '-'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="mlgg-stat-note">Total bonus over the base rarity at each Limit Break stage.</p>
       </div>
     </section>
   )}
 
-  <section class="mlgg-section">
-    <h2 class="mlgg-section-title">Other variants of {ch.nameEn || ch.romaji}</h2>
-    <div class="mlgg-related-grid">
-      {ch.cards.filter(c => c.titleEn && c.n !== card.n).map(c => (
-        <a href={`/guides/muv-luv-girls-garden/characters/${ch.slug}/${variantSlug(c.titleEn)}/`} class="mlgg-related-card">
-          <MLGGImage
-            path={c.iconEn || c.icon}
-            alt={`${ch.name} ${c.titleEn || c.title} student card`}
-            class={c.iconEn ? 'mlgg-related-icon mlgg-char-icon-en' : 'mlgg-related-icon'}
-            width={150}
-            height={150}
-          />
-          <p class="mlgg-related-name">{c.titleEn}</p>
-          <p class="mlgg-related-jp">
-            {RARITY_ICONS[c.rarity] && (
-              <MLGGImage path={RARITY_ICONS[c.rarity]} alt={`${c.rarity} rarity badge`} class="mlgg-rarity-badge" width={18} height={18} loading="lazy" />
-            )}
-            {c.rarity}
-          </p>
-        </a>
-      ))}
-    </div>
-  </section>
+  {g && (
+    <section class="mlgg-section">
+      <div class="mlgg-card mlgg-sc-panel">
+        <div class="mlgg-sc-panel-head">
+          <h2 class="mlgg-section-title">Skills</h2>
+          <label class="mlgg-stat-ctrl">
+            <span>Skill Lv</span>
+            <input type="number" min="1" max={MLGG_SKILL_CAP} value={defaultSkillLv} data-mlgg-skill-level />
+          </label>
+        </div>
+        <article class="mlgg-sc-data" data-mlgg-card="0">
+          <script type="application/json" data-mlgg-data="0" set:html={JSON.stringify({ card: g, lerp: MLGG_LERP })} />
+        </article>
+        <div class="mlgg-skill-list" data-mlgg-skills>
+          {g.skills.map((skill: any, si: number) => (
+            <div class="mlgg-skill" data-skill={si}>
+              <div class="mlgg-skill-head">
+                {SKILL_KIND_ICON[skill.kind] && (
+                  <img class="mlgg-skill-icon" src={skillIcon(SKILL_KIND_ICON[skill.kind])} alt={`${skill.kind} skill`} width={40} height={40} loading="lazy" />
+                )}
+                <span class="mlgg-skill-name">{skill.name}</span>
+                <span class="mlgg-skill-kind">
+                  {SKILL_TYPE_ICON[skill.type] && (
+                    <img class="mlgg-skill-type-icon" src={skillIcon(SKILL_TYPE_ICON[skill.type])} alt="" width={20} height={15} loading="lazy" />
+                  )}
+                  {skill.type}
+                </span>
+              </div>
+              <div class="mlgg-skill-rows">
+                <span><em>{SKILL_COST_LABEL[skill.type] || 'Cost'}</em> {skill.cost}</span>
+                {tagAt(skill, skill.powerTag, defaultSkillLv) !== null && (
+                  <span><em>Strength</em> <b data-mlgg-strength>{fmtTag(tagAt(skill, skill.powerTag, defaultSkillLv))}%</b></span>
+                )}
+                {tagAt(skill, skill.hitsTag, defaultSkillLv) !== null && (
+                  <span><em>Hits</em> <b>{fmtTag(tagAt(skill, skill.hitsTag, defaultSkillLv))}</b></span>
+                )}
+                {skill.tType && <span><em>Target</em> {skill.tType}</span>}
+                {skill.tRange && <span><em>Range</em> {skill.tRange}</span>}
+                {skill.tPriority && <span><em>Priority</em> {skill.tPriority}</span>}
+                {skill.ct !== null && <span><em>Cooldown</em> {skill.ct} ({skill.ctTiming})</span>}
+                {skill.traits.length > 0 && (
+                  <span><em>{skill.traits.length > 1 ? 'Traits' : 'Trait'}</em> {skill.traits.join(', ')}</span>
+                )}
+              </div>
+              <p class="mlgg-skill-desc" data-mlgg-desc>{mlggResolveSkill(g, si, defaultSkillLv)}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {!g && (
+    <section class="mlgg-section">
+      <div class="mlgg-card mlgg-lore">
+        <p class="mlgg-lore-en">
+          Gameplay data for this card is not available yet.
+        </p>
+      </div>
+    </section>
+  )}
+
+  {otherStyles.length > 0 && (
+    <section class="mlgg-section">
+      <div class="mlgg-card mlgg-sc-panel">
+        <h2 class="mlgg-section-title">Other styles of {studentName}</h2>
+        <div class="mlgg-sc-table-scroll">
+          <table class="mlgg-table mlgg-sc-styles">
+            <thead>
+              <tr>
+                <th>Style</th>
+                <th>Rarity</th>
+                <th>Attribute</th>
+                <th>Type</th>
+                <th>Role</th>
+                <th>Released (JP)</th>
+              </tr>
+            </thead>
+            <tbody>
+              {otherStyles.map(c => (
+                <tr>
+                  <td>
+                    <a class="mlgg-sc-style-link" href={`/guides/muv-luv-girls-garden/characters/${ch.slug}/${variantSlug(c.titleEn)}/`}>
+                      <MLGGImage
+                        path={c.iconEn || c.icon}
+                        alt={`${studentName} ${c.titleEn} style card`}
+                        class="mlgg-sc-style-icon"
+                        width={44}
+                        height={44}
+                        loading="lazy"
+                      />
+                      {c.titleEn}
+                    </a>
+                  </td>
+                  <td>
+                    <span class="mlgg-sc-style-meta">
+                      {RARITY_ICONS[c.rarity] && (
+                        <MLGGImage path={RARITY_ICONS[c.rarity]} alt="" class="mlgg-sc-style-rarity" width={20} height={20} loading="lazy" />
+                      )}
+                      {c.rarity}
+                    </span>
+                  </td>
+                  <td>{[c.attribute, c.attribute2].filter(Boolean).map(attr => ATTRIBUTES[attr] || attr).join(', ')}</td>
+                  <td>{TYPES[c.type] || c.type}</td>
+                  <td>{ROLES[c.role] || c.role}</td>
+                  <td>{c.released}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  )}
 </MLGGLayout>
 
 <script>
-  // Stat/skill recompute for this student page. The lerp curve and the card
-  // data ship as JSON islands rendered with the page.
-  const lerpEl = document.getElementById('mlgg-lerp');
-  const LERP = lerpEl ? JSON.parse(lerpEl.textContent) : null;
-
-  document.querySelectorAll('.mlgg-stylecard[data-mlgg-card]').forEach(block => {
+  // Level inputs: the card's data ships as a JSON island rendered with the
+  // page. The stat inputs recompute stats from the level curve and the
+  // Limit Break stage; the skill input re-resolves the official text.
+  document.querySelectorAll('.mlgg-sc-data[data-mlgg-card]').forEach(block => {
     const idx = block.getAttribute('data-mlgg-card');
-    const dataEl = document.querySelector(`script[data-mlgg-data="${idx}"]`);
-    if (!dataEl || !LERP) return;
-    let card;
-    try { card = JSON.parse(dataEl.textContent); } catch { return; }
+    const dataEl = block.querySelector(`script[data-mlgg-data="${idx}"]`);
+    if (!dataEl) return;
+    let card, lerp;
+    try { ({ card, lerp } = JSON.parse(dataEl.textContent)); } catch { return; }
 
-    const levelInput = block.querySelector('[data-mlgg-level]');
-    const levelLabel = block.querySelector('[data-mlgg-level-label]');
-    const raritySel = block.querySelector('[data-mlgg-rarity]');
-    const statEls = block.querySelectorAll('[data-mlgg-stats] [data-stat]');
-    const skillInput = block.querySelector('[data-mlgg-skill-level]');
-    const skillLabel = block.querySelector('[data-mlgg-skill-label]');
+    // Level typed into a number input, held inside its min/max.
+    function levelOf(input) {
+      if (input.value === '') return null;
+      const v = Number(input.value);
+      if (!Number.isFinite(v)) return null;
+      return Math.min(Math.max(Math.round(v), Number(input.min)), Number(input.max));
+    }
+    function clampInput(input) {
+      const lv = levelOf(input);
+      if (lv !== null && String(lv) !== input.value) input.value = String(lv);
+    }
+
+    const statInput = document.querySelector('[data-mlgg-stat-level]');
+    const raritySelect = document.querySelector('[data-mlgg-stat-rarity]');
+    const statCol = document.querySelector('[data-mlgg-stat-col]');
+
+    // Same formula as mlggStatAt in game-data.js.
+    function statAt(level, rarity) {
+      const amt = lerp[Math.min(Math.max(level, 1), lerp.length) - 1];
+      const up = card.rarityUp.find(r => r.rarity === rarity);
+      const out = {};
+      for (const k of ['hp', 'atk', 'def', 'spd', 'crit']) {
+        const base = card.min[k] + (card.max[k] - card.min[k]) * amt;
+        const bonus = up ? up[k] || 0 : 0;
+        out[k] = k === 'crit' ? Math.round((base + bonus) * 10) / 10 : Math.round(base + bonus);
+      }
+      out.ap = card.ap + (up ? up.ap || 0 : 0);
+      out.pp = card.pp + (up ? up.pp || 0 : 0);
+      return out;
+    }
+
+    function updateStats() {
+      if (!statInput || !raritySelect) return;
+      const lv = levelOf(statInput);
+      if (lv === null) return;
+      const stats = statAt(lv, Number(raritySelect.value));
+      document.querySelectorAll('[data-mlgg-stat]').forEach(el => {
+        const k = el.getAttribute('data-mlgg-stat');
+        const v = stats[k];
+        if (v === undefined) return;
+        el.textContent = k === 'crit' ? `${Number.isInteger(v) ? v : v.toFixed(1)}%` : v.toLocaleString('en-US');
+      });
+      if (statCol) statCol.textContent = `Lv ${lv}, ${raritySelect.options[raritySelect.selectedIndex].text}`;
+    }
+
+    statInput?.addEventListener('input', updateStats);
+    statInput?.addEventListener('change', () => { clampInput(statInput); updateStats(); });
+    raritySelect?.addEventListener('change', updateStats);
+
+    const container = document.querySelector('[data-mlgg-skills]');
+    if (!container) return;
+
+    const skillInput = document.querySelector('[data-mlgg-skill-level]');
 
     function tagValue(tag, level) {
       const pts = tag.v;
@@ -551,38 +553,11 @@ const aptitude = positionParts(card.position).map(p => positionLabel[p]).join(' 
       });
     }
 
-    function statAt(level, rarity) {
-      const amt = LERP[Math.min(Math.max(level, 1), LERP.length) - 1];
-      const up = card.rarityUp.find(r => r.rarity === Number(rarity));
-      const out = {};
-      for (const k of ['hp', 'atk', 'def', 'spd', 'crit']) {
-        const base = card.min[k] + (card.max[k] - card.min[k]) * amt + (up ? (up[k] || 0) : 0);
-        out[k] = k === 'crit' ? Math.round(base * 10) / 10 : Math.round(base);
-      }
-      return out;
-    }
-
-    function fmtN(v) {
-      return Number.isInteger(v) ? v.toLocaleString('en-US') : v.toFixed(1);
-    }
-
-    function updateStats() {
-      if (!levelInput || !statEls.length) return;
-      const level = Number(levelInput.value);
-      const rarity = raritySel ? Number(raritySel.value) : card.rarity;
-      if (levelLabel) levelLabel.textContent = String(level);
-      const stats = statAt(level, rarity);
-      statEls.forEach(el => {
-        const k = el.getAttribute('data-stat');
-        el.textContent = k === 'crit' ? `${fmtN(stats.crit)}%` : fmtN(stats[k]);
-      });
-    }
-
     function updateSkills() {
       if (!skillInput) return;
-      const lv = Number(skillInput.value);
-      if (skillLabel) skillLabel.textContent = String(lv);
-      block.querySelectorAll('[data-mlgg-skills] .mlgg-skill').forEach(el => {
+      const lv = levelOf(skillInput);
+      if (lv === null) return;
+      container.querySelectorAll('.mlgg-skill').forEach(el => {
         const si = Number(el.getAttribute('data-skill'));
         const skill = card.skills[si];
         const descEl = el.querySelector('[data-mlgg-desc]');
@@ -595,9 +570,7 @@ const aptitude = positionParts(card.position).map(p => positionLabel[p]).join(' 
       });
     }
 
-    levelInput?.addEventListener('input', updateStats);
-    raritySel?.addEventListener('change', updateStats);
     skillInput?.addEventListener('input', updateSkills);
+    skillInput?.addEventListener('change', () => { clampInput(skillInput); updateSkills(); });
   });
 </script>
-<script type="application/json" id="mlgg-lerp" set:html={JSON.stringify(MLGG_LERP)} />

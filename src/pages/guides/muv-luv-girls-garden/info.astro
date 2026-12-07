@@ -9,6 +9,9 @@ import '../../../styles/games/muv-luv-girls-garden/mlgg-info.css';
 
 const students = girlsGardenCharacters.length;
 const cards = girlsGardenCharacters.reduce((n, c) => n + c.cards.length, 0);
+// Students / cards that exist in the worldwide version (they carry an official EN title).
+const globalStudents = girlsGardenCharacters.filter(c => c.cards.some(k => k.titleEn)).length;
+const globalCards = girlsGardenCharacters.reduce((n, c) => n + c.cards.filter(k => k.titleEn).length, 0);
 
 // Team summary: members + schools + links to each student page.
 const teamMap = new Map();
@@ -16,7 +19,8 @@ for (const ch of girlsGardenCharacters) {
   if (!teamMap.has(ch.team)) teamMap.set(ch.team, { members: [] });
   teamMap.get(ch.team).members.push(ch);
 }
-// Official EN team descriptions from the Steam demo master data (TeamMaster).
+// Official EN team descriptions from the worldwide version's master data (TeamMaster).
+// The collaboration teams (Strangers, The Manor's Favor, Labrys) carry none there.
 const TEAM_DESC_EN = {
   'シリウスシュガー': 'Led by Nanairo. No one can beat them at friendship!',
   'カラフルブーケ': 'Led by Aoi. Excels at precise team tactics.',
@@ -24,7 +28,11 @@ const TEAM_DESC_EN = {
   'インスカーレット': 'A team made up solely of Hiiro under special permission.',
   'ピクシス・マスール': 'Led by Dorothea. Efficient teamwork is their strength.',
   'トレブルクインテット': 'Led by Flute. They all have talents outside of piloting.',
+  'トリニティ・ジュエル': 'Led by Reivel. Only 3 members, but one of the strongest around.',
   'プレ・クラス－Ａ': 'A team from the Remedial Education Facility.',
+  'クラスナ': 'Led by Olga. Said to be better-coordinated than the other teams.',
+  '風紀委員会': 'Run by the Student Council. Has members from various schools.',
+  'ステラマリス': 'A team of exchange students from the continent of Hidamari, led by Liliya. Dispatched by the off-island authority, the Crossworld Council.',
 };
 const teams = [...teamMap.entries()]
   .map(([jp, info]) => {
@@ -37,22 +45,24 @@ const teams = [...teamMap.entries()]
 
 const facts = [
   { label: 'Developer', value: 'EXNOA × KMS', sub: 'Offered by DMM GAMES' },
-  { label: 'Genre', value: 'Full-auto idle RPG', sub: '放置系RPG' },
-  { label: 'Platforms', value: 'PC, Android, iOS', sub: 'PC browser / DMM GAMES PLAYER, DMM GAMES STORE' },
+  { label: 'Genre', value: 'Full-auto idle RPG' },
+  { label: 'Platforms', value: 'PC, Android, iOS', sub: 'DMM GAMES: PC browser / DMM GAMES PLAYER, DMM GAMES STORE' },
   { label: 'JP Launch', value: 'September 3, 2025', sub: 'Free to play, with in-app purchases' },
-  { label: 'Steam Version', value: 'Worldwide, coming soon', sub: 'By MOEDOKI, Shiravune and aNCHOR. Free to play' },
-  { label: 'Steam Demo', value: 'Live since September 17, 2026', sub: 'English, Simplified Chinese, Traditional Chinese' },
+  { label: 'Worldwide Launch', value: 'November 23, 2026', sub: 'Steam (Windows), free to play. By MOEDOKI, Shiravune and aNCHOR', link: { text: 'Steam', href: 'https://store.steampowered.com/app/4789870/MuvLuv_Girls_Garden/' } },
+  { label: 'Languages', value: 'English, Simplified Chinese, Traditional Chinese', sub: 'Worldwide version; Japanese on DMM GAMES' },
+  { label: 'Steam Demo', value: 'Live since September 17, 2026', sub: 'Free playable demo of the worldwide version', link: { text: 'Demo', href: 'https://store.steampowered.com/app/5105970/MuvLuv_Girls_Garden_Demo/' } },
+  { label: 'X Version', value: 'Girls Garden X on EROLABS', sub: 'Adult version of the worldwide release for PC and Android, since November 24, 2026', link: { text: 'EROLABS', href: 'https://game.erolabsshare.live/app/f302f717/Muv_Luv_Girls_Garden_X' } },
   { label: 'Companion App', value: 'Mellow Days', sub: 'Productivity ADV with Meru. November 2026, own demo since August 31, 2026' },
   { label: 'Age Rating', value: 'General + R18 builds', sub: 'DMM distributes both versions' },
-  { label: 'Theme Song', value: 'Fukutsu no Fanfare', sub: '不屈のファンファーレ, sung by Koki Nakae' },
-  { label: 'Roster', value: `${students} students, ${cards} Style Cards`, sub: `Across ${teams.length} teams` },
+  { label: 'Theme Song', value: 'Fukutsu no Fanfare', sub: 'Sung by Koki Nakae' },
+  { label: 'Roster', value: `${students} students, ${cards} Style Cards`, sub: `${globalStudents} students and ${globalCards} cards in the worldwide version` },
   { label: 'Staff', value: 'World: Tashiro Hayato', sub: 'Chara draft: Hasama, design: Siino / Pro-p, mecha: Wataru Inada' },
 ];
 ---
 
 <MLGGLayout
   title="Game Info - Muv-Luv Girls Garden"
-  description="Muv-Luv Girls Garden (マブラヴ ガールズガーデン) game info: developer, platforms, release dates, the world of Zar'tum and the Maze, and every team with its school and students."
+  description="Muv-Luv Girls Garden game info: developer, platforms, release dates (Japan on DMM GAMES, worldwide on Steam), the world of Zar'tum and the Maze, and every team with its school and students."
   gameTitle="Game Info"
 >
   <div class="mlgg-info-container">
@@ -64,7 +74,13 @@ const facts = [
           <dt class="mlgg-fact-label">{f.label}</dt>
           <dd class="mlgg-fact-value">
             {f.value}
-            <span class="mlgg-fact-sub">{f.sub}</span>
+            {f.link && (
+              <Fragment>
+                {' '}
+                <a class="mlgg-fact-link" href={f.link.href} target="_blank" rel="noopener noreferrer">{f.link.text}</a>
+              </Fragment>
+            )}
+            {f.sub && <span class="mlgg-fact-sub">{f.sub}</span>}
           </dd>
         </div>
       ))}
@@ -72,15 +88,17 @@ const facts = [
   </section>
 
   <section class="mlgg-section">
-    <h2 class="mlgg-section-title">Steam Version (Worldwide)</h2>
-    <p class="mlgg-section-sub">Announced for Steam, published by MOEDOKI, Shiravune and aNCHOR Inc.</p>
+    <h2 class="mlgg-section-title">Worldwide Version (Steam)</h2>
+    <p class="mlgg-section-sub">Live since November 23, 2026, published by MOEDOKI, Shiravune and aNCHOR Inc.</p>
     <p class="mlgg-info-p">
-      On September 17, 2026 a free playable <strong>Steam demo</strong> went live, and the
-      full <strong>free-to-play game</strong> is listed as coming soon. The Steam version
-      supports <strong>English, Simplified Chinese and Traditional Chinese</strong>, with
-      region-selectable servers, and carries over the full-auto idle RPG loop of the
-      Japanese release: Main Quests, randomized Maze dives, Recruit (gacha) with a wishlist
-      system, Groups (guilds), and PvP through Combined Tactical Exercises.
+      The worldwide version launched on <strong>Steam</strong> on November 23, 2026 as a
+      <strong>free-to-play</strong> Windows game, after a free playable demo that had been
+      live since September 17, 2026. It supports <strong>English, Simplified Chinese and
+      Traditional Chinese</strong>, with region-selectable servers, and carries over the
+      full-auto idle RPG loop of the Japanese release: Main Quests, randomized Maze dives,
+      Recruit (gacha) with a wishlist system, Groups (guilds), and PvP through Combined
+      Tactical Exercises. An adult version, <strong>Muv-Luv Girls Garden X</strong>, has
+      been available on EROLABS since November 24, 2026.
     </p>
     <p class="mlgg-info-p">
       A standalone companion app, <strong>MUV-LUV GIRLS GARDEN Mellow Days</strong>
@@ -88,7 +106,7 @@ const facts = [
       productivity partner: Pomodoro timer, ToDo list, calendar, music and ambient sounds,
       with new conversations unlocking as you work. Its own free demo has been live since
       August 31, 2026. English names and terms on this wiki are taken from the official
-      English text of the Steam demo.
+      English text of the worldwide version.
     </p>
   </section>
 
@@ -123,15 +141,14 @@ const facts = [
   <section class="mlgg-section">
     <h2 class="mlgg-section-title">Teams</h2>
     <p class="mlgg-section-sub">
-      {teams.length} squads across the schools of Zar'tum. Students link to their student
-      list page.
+      {teams.length} squads across the schools of Zar'tum. Students link to their Style
+      Card page.
     </p>
     <div class="mlgg-info-table-scroll">
       <table class="mlgg-table">
         <thead>
           <tr>
             <th>Team</th>
-            <th>Japanese</th>
             <th>School</th>
             <th>Students</th>
           </tr>
@@ -143,8 +160,7 @@ const facts = [
                 {t.en}
                 {t.desc && <p class="mlgg-team-desc-en">{t.desc}</p>}
               </td>
-              <td>{t.jp}</td>
-              <td>{t.schools.join(', ')}</td>
+              <td>{t.schools.length ? t.schools.join(', ') : '-'}</td>
               <td>
                 <div class="mlgg-team-members">
                   {t.members.map(m => (

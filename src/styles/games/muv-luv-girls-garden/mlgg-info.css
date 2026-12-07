@@ -118,3 +118,10 @@
   white-space: normal;
   line-height: 1.5;
 }
+
+/* Store links inside a fact value. */
+.mlgg-fact-link {
+  color: var(--mlgg-accent-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

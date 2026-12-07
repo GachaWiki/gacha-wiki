@@ -161,7 +161,7 @@ export const GAMES: Game[] = [
     name: 'Muv-Luv Girls Garden',
     slug: 'muv-luv-girls-garden',
     description:
-      'Idle RPG • DMM GAMES • Muv-Luv Series • 51 Pilots • Banner History • JP Live, EN TBA',
+      'Idle RPG • Muv-Luv Series • 54 Students • 102 Style Cards • Japan + Worldwide Steam',
     image: r2Url('muv-luv-girls-garden', 'gameimg/icon.webp'),
     url: '/guides/muv-luv-girls-garden/',
     status: 'active',

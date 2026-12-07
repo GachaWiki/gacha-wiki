@@ -125,6 +125,11 @@
   text-decoration: none;
 }
 
+/* Cards without a detail page (crossover guests not in the student list). */
+.mlgg-banner-card-name-plain {
+  color: var(--mlgg-text-primary);
+}
+
 .mlgg-banner-card-romaji {
   color: var(--mlgg-text-tertiary);
   font-weight: 400;

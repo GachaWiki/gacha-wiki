@@ -1,6 +1,6 @@
 // Variant page routing for Muv-Luv Girls Garden. Style Card pages are the
-// main pages: /characters/<student-slug>/<variant-name-slug>/ (EN titles
-// only, matching the global focus). Student-level pages do not exist.
+// main pages: /characters/<student-slug>/<variant-name-slug>/ (official EN
+// titles only). Student hub pages live at /characters/<student-slug>/.
 import { MLGG_CARDS } from './game-data.js';
 import { girlsGardenCharacters } from './characters.js';
 
@@ -14,8 +14,9 @@ export function mlggCardHref(slug, card) {
   return `/guides/muv-luv-girls-garden/characters/${slug}/${variantSlug(card.titleEn)}/`;
 }
 
-// URL for the student's main card: the demo default when known, else their
-// first global card; Japan-only students fall back to their student page.
+// URL for the student's main card: the game's default Style Card when known,
+// else their first worldwide card; Japan-only students fall back to their
+// student hub page.
 export function mlggVariantHref(slug) {
   const ch = girlsGardenCharacters.find(c => c.slug === slug);
   const global = ch ? ch.cards.filter(c => c.titleEn) : [];

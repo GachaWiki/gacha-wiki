@@ -17,6 +17,13 @@ import '../../../styles/games/muv-luv-girls-garden/mlgg-tier.css';
 
 const bySlug = new Map(girlsGardenCharacters.map(c => [c.slug, c]));
 
+// Only placements with an exact student match that has an official English
+// card (titleEn) can be shown; Japan-only students are left out.
+function hasEnglishCard(slug) {
+  const ch = bySlug.get(slug);
+  return !!ch && ch.cards.some(card => card.titleEn);
+}
+
 // Student chip icon: newest Style Card, same convention as the student list.
 function newestIcon(ch) {
   const newest = ch.cards[ch.cards.length - 1];
@@ -33,7 +40,7 @@ const updated = new Date(`${TIER_SOURCE.updated}T00:00:00Z`).toLocaleDateString(
 
 <MLGGLayout
   title="Tier List - Muv-Luv Girls Garden"
-  description="Muv-Luv Girls Garden (マブラヴ ガールズガーデン) tier list from the Japanese community: Overall, Maze Exploration, Tactical Exercise and No Limit Break rankings for all 51 students."
+  description="Muv-Luv Girls Garden tier list from the Japanese community: Overall, Maze Exploration, Tactical Exercise and No Limit Break rankings, mapped onto this wiki's student list."
   gameTitle="Tier List"
 >
   <div class="mlgg-tier-container">
@@ -41,10 +48,11 @@ const updated = new Date(`${TIER_SOURCE.updated}T00:00:00Z`).toLocaleDateString(
       <p>
         Tier placements come from the Japanese community source
         <a href={TIER_SOURCE.url} target="_blank" rel="noopener noreferrer">{TIER_SOURCE.name}</a>
-        (最強キャラランキング, updated {updated}), mapped onto this wiki's student list.
+        (updated {updated}), mapped onto this wiki's student list.
         A student sits in the tier of their best-ranked card: the source scores individual
-        Style Cards, so the same student can appear in two tiers there. See also the
-        <a href={TIER_SOURCE.secondary.url} target="_blank" rel="noopener noreferrer">Gamerch tier ranking</a>.
+        Style Cards, so the same student can appear in two tiers there. Students whose
+        Style Cards have not reached the worldwide version yet are not listed here. See
+        also the <a href={TIER_SOURCE.secondary.url} target="_blank" rel="noopener noreferrer">Gamerch tier ranking</a>.
       </p>
       {TIER_NOTES.map(note => <p>{note}</p>)}
     </div>
@@ -57,7 +65,6 @@ const updated = new Date(`${TIER_SOURCE.updated}T00:00:00Z`).toLocaleDateString(
           type="button"
         >
           {cat.en}
-          <span class="mlgg-tier-tab-jp">{cat.jp}</span>
         </button>
       ))}
     </div>
@@ -69,7 +76,7 @@ const updated = new Date(`${TIER_SOURCE.updated}T00:00:00Z`).toLocaleDateString(
         hidden={i !== 0}
       >
         {TIER_ORDER.map(rank => {
-          const slugs = MLGG_TIER_PLACEMENTS[cat.key]?.[rank] || [];
+          const slugs = (MLGG_TIER_PLACEMENTS[cat.key]?.[rank] || []).filter(hasEnglishCard);
           if (!slugs.length) return null;
           return (
             <div class="mlgg-tier-row">
@@ -85,13 +92,12 @@ const updated = new Date(`${TIER_SOURCE.updated}T00:00:00Z`).toLocaleDateString(
                     >
                       <MLGGImage
                         path={newestIcon(ch)}
-                        alt={`${ch.name} Style Card`}
+                        alt={`${ch.nameEn || ch.romaji} Style Card`}
                         width={40}
                         height={40}
                       />
                       <span class="mlgg-tier-chip-name">
                         {ch.nameEn || ch.romaji}
-                        <span class="mlgg-tier-chip-jp">{ch.name}</span>
                       </span>
                     </a>
                   );

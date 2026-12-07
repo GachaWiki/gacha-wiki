@@ -1059,6 +1059,9 @@ const GAME_SEO_CONFIG: Record<string, GameSEOConfig> = {
       'muv-luv girls garden wiki characters',
       'muv-luv girls garden release date',
       'muv-luv girls garden dmm',
+      'muv-luv girls garden steam',
+      'muv-luv girls garden english',
+      'muv-luv girls garden global',
       'マブガル チーム',
       'マブガル リリース',
       // Character names (high-intent)
@@ -1080,7 +1083,7 @@ const GAME_SEO_CONFIG: Record<string, GameSEOConfig> = {
       'mobile rpg',
     ] as const,
     themeColor: muvLuvGirlsGarden.themeColor,
-    description: `Muv-Luv Girls Garden (マブラヴ ガールズガーデン) wiki - full-auto idle RPG set at the Zar'tum academy city. Student list with Style Cards, rarity, teams, types, roles, and profiles. Japan live on DMM GAMES, worldwide Steam version coming soon with a demo out now.`,
+    description: `Muv-Luv Girls Garden (マブラヴ ガールズガーデン) wiki - full-auto idle RPG set at the Zar'tum academy city. Every student and Style Card of the worldwide Steam version with official English names, stats and skills, plus the Japan server roster, banner history, teams and profiles.`,
     genres: ['Idle RPG', 'Gacha', 'School'] as const,
     platform: 'Mobile, PC',
     alternateName: ['マブラヴ ガールズガーデン', 'マブガル'],

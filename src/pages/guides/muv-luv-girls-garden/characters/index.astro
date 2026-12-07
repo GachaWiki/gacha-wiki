@@ -27,7 +27,7 @@ function newestCardRarities(ch) {
 
 <MLGGLayout
   title="Student List (Japan) - Muv-Luv Girls Garden"
-  description={`Complete Japan server student database for Muv-Luv Girls Garden (マブラヴ ガールズガーデン). All ${characters.length} students and ${characters.reduce((n, c) => n + c.cards.length, 0)} card styles with rarity, attribute, type, role, team and profile.`}
+  description={`Complete Japan server student database for Muv-Luv Girls Garden. All ${characters.length} students and ${characters.reduce((n, c) => n + c.cards.length, 0)} card styles with rarity, attribute, type, role, team and profile.`}
   gameTitle="Student List (Japan)"
 >
   <section class="mlgg-section">
@@ -76,14 +76,13 @@ function newestCardRarities(ch) {
         >
           <MLGGImage
             path={newestIcon(ch)}
-            alt={`${ch.name} card style`}
+            alt={`${ch.nameEn || ch.romaji} card style`}
             class="mlgg-char-icon"
             width={150}
             height={150}
           />
           <div class="mlgg-char-body">
-            <p class="mlgg-char-name">{ch.name}</p>
-            <p class="mlgg-char-romaji">{ch.romaji}</p>
+            <p class="mlgg-char-name">{ch.nameEn || ch.romaji}</p>
             <div class="mlgg-char-meta">
               <span class="mlgg-badge">{SCHOOLS[ch.school] || ch.school}</span>
               <span class="mlgg-badge">{TEAMS[ch.team] || ch.team}</span>

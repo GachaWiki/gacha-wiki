@@ -20,7 +20,7 @@ import '../../../../styles/games/muv-luv-girls-garden/mlgg-banners.css';
 
 const entries = bannerTimeline;
 
-// Official EN card titles keyed by JP title (Steam demo coverage).
+// Official EN card titles keyed by JP title (worldwide version coverage).
 const TITLE_EN = new Map(
   girlsGardenCharacters.flatMap(c => c.cards.filter(k => k.titleEn).map(k => [k.title, k.titleEn]))
 );
@@ -28,6 +28,9 @@ const TITLE_EN = new Map(
 const NAME_EN = new Map(
   girlsGardenCharacters.filter(c => c.nameEn).map(c => [c.name, c.nameEn])
 );
+// Crossover cards that are not in the student list yet get no detail-page link.
+const knownSlugs = new Set(girlsGardenCharacters.map(c => c.slug));
+const cardHref = (slug: string) => (knownSlugs.has(slug) ? mlggVariantHref(slug) : null);
 const totalCards = entries.reduce((n, e) => n + e.cards.length, 0);
 const totalMems = entries.reduce((n, e) => n + e.memories.length, 0);
 
@@ -54,10 +57,11 @@ function typeClass(t) {
       and {totalMems} memories across {entries.length} entries).
     </p>
     <div class="mlgg-note">
-      Banner art is the wide card illustration from each style's Japanese wiki page. Card
-      titles show the official English name from the Steam demo when it exists, otherwise
-      the Japanese original; two cards added on September 8, 2026 have no banner art
-      uploaded yet and show their card icon instead.
+      Banner art is the wide card illustration from each style's Japanese wiki page; where
+      none is uploaded yet the card icon is shown instead. Card titles show the official
+      English name from the worldwide version when it exists, otherwise the Japanese
+      original. Three crossover cards of the New World, New Dawn event are not in the
+      student list yet and have no detail page.
     </div>
   </section>
 
@@ -84,57 +88,72 @@ function typeClass(t) {
 
           {entry.cards.length > 0 && (
             <div class="mlgg-banner-cards">
-              {entry.cards.map(card => (
-                <div class="mlgg-banner-card">
-                  <a
-                    href={mlggVariantHref(card.slug)}
-                    class="mlgg-banner-art-link"
-                  >
-                    <MLGGImage
-                      path={card.art || card.icon}
-                      alt={`${card.name} ${card.title} banner`}
-                      class={card.art ? 'mlgg-banner-art' : 'mlgg-banner-art-fallback'}
-                      width={654}
-                      height={260}
-                    />
-                  </a>
-                  <div class="mlgg-banner-card-info">
-                    <p class="mlgg-banner-card-title">【{card.title}】</p>
-                    {TITLE_EN.get(card.title) && (
-                      <p class="mlgg-banner-card-title-en">{TITLE_EN.get(card.title)}</p>
+              {entry.cards.map(card => {
+                const href = cardHref(card.slug);
+                const attrs = [card.attribute, card.attribute2].filter(Boolean);
+                const name = NAME_EN.get(card.name) || card.romaji;
+                return (
+                  <div class="mlgg-banner-card">
+                    {href ? (
+                      <a href={href} class="mlgg-banner-art-link">
+                        <MLGGImage
+                          path={card.art || card.icon}
+                          alt={`${card.name} ${card.title} banner`}
+                          class={card.art ? 'mlgg-banner-art' : 'mlgg-banner-art-fallback'}
+                          width={654}
+                          height={260}
+                        />
+                      </a>
+                    ) : (
+                      <MLGGImage
+                        path={card.art || card.icon}
+                        alt={`${card.name} ${card.title} banner`}
+                        class={card.art ? 'mlgg-banner-art' : 'mlgg-banner-art-fallback'}
+                        width={654}
+                        height={260}
+                      />
                     )}
-                    <a
-                      href={mlggVariantHref(card.slug)}
-                      class="mlgg-banner-card-name"
-                    >
-                      {NAME_EN.get(card.name) || card.romaji}{' '}
-                      <span class="mlgg-banner-card-romaji">{card.name}</span>
-                    </a>
-                    <div class="mlgg-banner-card-badges">
-                      <span class="mlgg-rarity-cell">
-                        {RARITY_ICONS[card.rarity] && (
-                          <MLGGImage
-                            path={RARITY_ICONS[card.rarity]}
-                            alt={`${card.rarity} rarity badge`}
-                            class="mlgg-rarity-icon"
-                            width={24}
-                            height={24}
-                          />
-                        )}
-                        <span class={`mlgg-badge mlgg-badge-rarity-${card.rarity}`}>{card.rarity}</span>
-                      </span>
-                      <span class={`mlgg-badge mlgg-badge-attr-${ATTRIBUTES[card.attribute] || ''}`}>
-                        {ATTRIBUTES[card.attribute] || card.attribute}
-                      </span>
-                      <span class={`mlgg-badge mlgg-badge-type-${TYPES[card.type] || ''}`}>
-                        {TYPES[card.type] || card.type}
-                      </span>
-                      <span class="mlgg-badge">{ROLES[card.role] || card.role}</span>
-                      <span class="mlgg-badge mlgg-badge-acq">{card.acquisition}</span>
+                    <div class="mlgg-banner-card-info">
+                      <p class="mlgg-banner-card-title">【{card.title}】</p>
+                      {TITLE_EN.get(card.title) && (
+                        <p class="mlgg-banner-card-title-en">{TITLE_EN.get(card.title)}</p>
+                      )}
+                      {href ? (
+                        <a href={href} class="mlgg-banner-card-name">
+                          {name}{' '}
+                          <span class="mlgg-banner-card-romaji">{card.name}</span>
+                        </a>
+                      ) : (
+                        <p class="mlgg-banner-card-name mlgg-banner-card-name-plain">{card.name}</p>
+                      )}
+                      <div class="mlgg-banner-card-badges">
+                        <span class="mlgg-rarity-cell">
+                          {RARITY_ICONS[card.rarity] && (
+                            <MLGGImage
+                              path={RARITY_ICONS[card.rarity]}
+                              alt={`${card.rarity} rarity badge`}
+                              class="mlgg-rarity-icon"
+                              width={24}
+                              height={24}
+                            />
+                          )}
+                          <span class={`mlgg-badge mlgg-badge-rarity-${card.rarity}`}>{card.rarity}</span>
+                        </span>
+                        {attrs.map(attr => (
+                          <span class={`mlgg-badge mlgg-badge-attr-${ATTRIBUTES[attr] || ''}`}>
+                            {ATTRIBUTES[attr] || attr}
+                          </span>
+                        ))}
+                        <span class={`mlgg-badge mlgg-badge-type-${TYPES[card.type] || ''}`}>
+                          {TYPES[card.type] || card.type}
+                        </span>
+                        <span class="mlgg-badge">{ROLES[card.role] || card.role}</span>
+                        <span class="mlgg-badge mlgg-badge-acq">{card.acquisition}</span>
+                      </div>
                     </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           )}
 

@@ -84,12 +84,6 @@
   font-size: var(--text-base);
 }
 
-.mlgg-char-romaji {
-  color: var(--mlgg-text-tertiary);
-  font-size: var(--text-sm);
-  margin: 0.15rem 0 0.6rem;
-}
-
 .mlgg-char-meta {
   display: flex;
   align-items: center;
@@ -151,16 +145,11 @@
   line-height: 1.2;
 }
 
-.mlgg-detail-romaji {
-  color: var(--mlgg-accent-light);
-  font-size: var(--text-base);
-  margin: 0.2rem 0 0.1rem;
-}
-
-.mlgg-detail-kana {
-  color: var(--mlgg-text-tertiary);
-  font-size: var(--text-md);
-  margin-bottom: 0.8rem;
+.mlgg-detail-name {
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  color: var(--mlgg-text-primary);
+  line-height: 1.2;
 }
 
 .mlgg-detail-badges {
@@ -234,20 +223,6 @@
   margin-bottom: 1rem;
 }
 
-.mlgg-lore-jp {
-  color: var(--mlgg-text-tertiary);
-  line-height: 1.85;
-  font-size: var(--text-md);
-}
-
-.mlgg-lore-jp-label {
-  font-size: var(--text-xs);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--mlgg-text-muted);
-  margin-bottom: 0.4rem;
-}
-
 .mlgg-cards-table-wrap {
   padding: 0.4rem 0.6rem;
   overflow-x: auto;
@@ -268,27 +243,11 @@
   flex-wrap: wrap;
 }
 
-.mlgg-card-title-en {
-  font-size: var(--text-sm);
-  color: var(--mlgg-accent-light);
-  white-space: normal;
-  line-height: 1.5;
-  margin: 0.15rem 0 0;
-}
-
 /* Card style title linking to its English Style Card page. */
 .mlgg-card-link {
   color: var(--mlgg-accent-light);
   font-weight: 600;
   text-decoration: none;
-}
-
-.mlgg-card-flavor {
-  font-size: var(--text-sm);
-  color: var(--mlgg-text-tertiary);
-  max-width: 460px;
-  white-space: normal;
-  line-height: 1.6;
 }
 
 .mlgg-related-grid {
@@ -578,6 +537,17 @@
   font-size: var(--text-md);
 }
 
+.mlgg-stat-ctrl input[type='number'] {
+  width: 4.5rem;
+  background: var(--mlgg-bg-tertiary);
+  border: 1px solid var(--mlgg-border-strong);
+  border-radius: 8px;
+  color: var(--mlgg-text-primary);
+  padding: 0.35rem 0.5rem;
+  font-size: var(--text-md);
+  text-align: right;
+}
+
 /* Stat tiles */
 .mlgg-stat-tiles {
   display: flex;
@@ -691,6 +661,8 @@
   color: var(--mlgg-text-secondary);
   font-size: var(--text-md);
   line-height: 1.7;
+  /* the game's skill text is multi-line: keep its line breaks */
+  white-space: pre-line;
 }
 
 .mlgg-skill-max {
@@ -1106,14 +1078,15 @@
   flex-wrap: wrap;
   gap: 0.25rem 1.1rem;
   margin: 0 0 0.4rem;
-  color: var(--mlgg-text-secondary);
+  color: var(--mlgg-text-primary);
   font-size: var(--text-sm);
   line-height: 1.5;
 }
 
 .mlgg-skill-rows em {
   font-style: normal;
-  color: var(--mlgg-text-muted);
+  color: var(--mlgg-accent-light);
+  font-weight: 600;
   font-size: var(--text-3xs);
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -1121,8 +1094,32 @@
 }
 
 .mlgg-skill-rows b {
+  color: var(--mlgg-text-primary);
+  font-weight: 600;
+}
+
+/* Skill category as plain text next to the name (Extra / Active / Passive) */
+.mlgg-skill-kind {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
   color: var(--mlgg-accent-light);
-  font-weight: 700;
+}
+
+/* The game's own skill art: a kind icon (attack, support, interference,
+   recovery) before the name, and the resource gem before the type */
+.mlgg-skill-icon {
+  width: 40px;
+  height: 40px;
+  flex: none;
+}
+
+.mlgg-skill-type-icon {
+  width: 20px;
+  height: 15px;
+  vertical-align: -2px;
+  margin-right: 0.25rem;
 }
 
 .mlgg-skill-traits {
@@ -1168,4 +1165,168 @@
   letter-spacing: 0.06em;
   margin-right: 0.3rem;
   font-weight: 400;
+}
+
+/* ---- Style Card page (variant) header: art left, identity facts right.
+   The page title (the card's full name) is rendered by the layout ---- */
+.mlgg-sc-hero {
+  display: flex;
+  gap: 1.6rem;
+  align-items: flex-start;
+}
+
+.mlgg-sc-hero-art {
+  flex: none;
+  width: min(320px, 36%);
+  display: flex;
+  justify-content: center;
+}
+
+.mlgg-sc-hero-img {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+}
+
+/* Opaque scene illustrations get a plain frame; small bust icons stay small */
+.mlgg-sc-hero-art.is-framed {
+  background: var(--mlgg-bg-card);
+  border: 1px solid var(--mlgg-border);
+  border-radius: 10px;
+  padding: 0.8rem;
+}
+
+.mlgg-sc-hero-art.is-lowres {
+  width: min(260px, 60%);
+}
+
+.mlgg-sc-hero-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.mlgg-sc-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 0.5rem 1.8rem;
+  margin-top: 0.2rem;
+}
+
+.mlgg-sc-fact {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.mlgg-sc-fact-label {
+  flex: none;
+  min-width: 96px;
+  font-size: var(--text-2xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--mlgg-accent-light);
+  font-weight: 600;
+}
+
+.mlgg-sc-fact-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  color: var(--mlgg-text-primary);
+  font-weight: 600;
+  font-size: var(--text-md);
+}
+
+.mlgg-sc-icon {
+  width: 26px;
+  height: 26px;
+  display: inline-block;
+  flex: none;
+}
+
+.mlgg-sc-icon-os {
+  width: 30px;
+  height: 30px;
+}
+
+/* Section container: each section's title sits inside the box with its content */
+.mlgg-sc-panel {
+  padding: 1.1rem 1.25rem 1.25rem;
+}
+
+.mlgg-sc-panel > .mlgg-section-title {
+  margin-bottom: 0.9rem;
+}
+
+/* Tables scroll sideways inside their container on narrow screens */
+.mlgg-sc-table-scroll {
+  overflow-x: auto;
+}
+
+/* Container header: section title left, level controls right */
+.mlgg-sc-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.mlgg-sc-ctrls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+}
+
+/* Other styles table: the style name links to its card page */
+.mlgg-sc-style-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--mlgg-accent-light);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.mlgg-sc-style-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--mlgg-bg-tertiary);
+  flex: none;
+}
+
+.mlgg-sc-style-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
+
+.mlgg-sc-style-rarity {
+  width: 20px;
+  height: 20px;
+}
+
+/* Hidden JSON island holding the card data for the level input script */
+.mlgg-sc-data {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .mlgg-sc-hero {
+    flex-direction: column;
+  }
+
+  .mlgg-sc-hero-art {
+    width: min(300px, 100%);
+  }
+
+  .mlgg-sc-panel {
+    padding: 0.9rem 0.8rem 1rem;
+  }
 }
