@@ -308,7 +308,7 @@ export const COMMUNITY_CODES = {
     "dropped": []
   },
   "gerie:0": {
-    "code": "AAAAlQAAAJwAAAB0MADDbADBgBgMAKGAAGwA",
+    "code": "AAAAlQAAAJwAAAB0MADDbADBgBgNgKGAAGwA",
     "reason": "",
     "members": {
       "gerie": [
@@ -379,6 +379,12 @@ export const COMMUNITY_CODES = {
           "name": "Double Delight",
           "kind": "normal",
           "level": 6
+        },
+        {
+          "id": 515641,
+          "name": "Operation: Pandemonium",
+          "kind": "common",
+          "level": 6
         }
       ],
       "ridge": [
@@ -414,9 +420,7 @@ export const COMMUNITY_CODES = {
         }
       ]
     },
-    "dropped": [
-      "nazuna: Operation: Pandemonium (support slot uses the other board)"
-    ]
+    "dropped": []
   },
   "gerie:1": {
     "code": "AAAAlQAAAJwAAAB0AAAAAAAAAAAAAAAAAAAA",
@@ -464,7 +468,7 @@ export const COMMUNITY_CODES = {
     "dropped": []
   },
   "fuyuka:0": {
-    "code": "AAAAhgAAAH4AAACNwbAAAAA8BhhgAMwAAGwA",
+    "code": "AAAAhgAAAH4AAACNwbAAADY8BhhgAMwAAGwA",
     "reason": "",
     "members": {
       "fuyuka": [
@@ -490,6 +494,18 @@ export const COMMUNITY_CODES = {
           "id": 513407,
           "name": "All-Out Effort",
           "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 513442,
+          "name": "Ironfist Blow",
+          "kind": "common",
+          "level": 6
+        },
+        {
+          "id": 513443,
+          "name": "Peak Performance",
+          "kind": "common",
           "level": 6
         }
       ],
@@ -564,10 +580,7 @@ export const COMMUNITY_CODES = {
         }
       ]
     },
-    "dropped": [
-      "fuyuka: Peak Performance (main slot uses the other board)",
-      "fuyuka: Ironfist Blow (main slot uses the other board)"
-    ]
+    "dropped": []
   },
   "fuyuka:1": {
     "code": "AAAAhgAAAJ4AAAB+AAAAAAAAAAAAAAAAAAAA",
@@ -961,7 +974,7 @@ export const COMMUNITY_CODES = {
     "dropped": []
   },
   "kasimira:0": {
-    "code": "AAAAhgAAAH4AAABsAAAAAAAAAAAAAMGwAAwA",
+    "code": "AAAAhgAAAH4AAABsAAAAAAAAAAAAAMGwAA2A",
     "reason": "",
     "members": {
       "kasimira": [
@@ -994,12 +1007,16 @@ export const COMMUNITY_CODES = {
           "name": "Meltdown Threshold",
           "kind": "normal",
           "level": 6
+        },
+        {
+          "id": 510841,
+          "name": "Army Breaker",
+          "kind": "common",
+          "level": 6
         }
       ]
     },
-    "dropped": [
-      "kasimira: Army Breaker (support slot uses the other board)"
-    ]
+    "dropped": []
   },
   "caramel:0": {
     "code": "AAAAkwAAAIcAAACOMAbAbAAAAAAAAAAAAAAA",
@@ -1485,6 +1502,1129 @@ export const COMMUNITY_CODES = {
       ],
     },
     "dropped": []
-  }
-
+  },
+  "leafia:0": {
+    "code": "AAAAnAAAAJUAAAChwYYDbAZgANsMAMwAAwwA",
+    "reason": "",
+    "members": {
+      "nazuna": [
+        {
+          "id": 515601,
+          "name": "Small Force",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 515602,
+          "name": "Wobble Dance",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 515606,
+          "name": "Cutie's Rally",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515608,
+          "name": "Clean Sweep",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515610,
+          "name": "Focus Fire",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515612,
+          "name": "Touch of Nature",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515613,
+          "name": "Wily Wonder",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515643,
+          "name": "Rocket Cart",
+          "kind": "common",
+          "level": 6
+        }
+      ],
+      "gerie": [
+        {
+          "id": 514922,
+          "name": "Curtain Call",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 514923,
+          "name": "Sin-Bound Echo",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 514930,
+          "name": "Hexacalamity: Famine",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 514931,
+          "name": "Twilight's Verdict",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 514932,
+          "name": "Twilight's Hunt",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 514933,
+          "name": "Anima Resonance",
+          "kind": "normal",
+          "level": 6
+        }
+      ],
+      "leafia": [
+        {
+          "id": 516121,
+          "name": "Tactical Co-Draw",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 516122,
+          "name": "Observer Iteration",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 516125,
+          "name": "Terra DMG Etching",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516132,
+          "name": "Earthen Deposition",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516133,
+          "name": "Leyline Amp",
+          "kind": "normal",
+          "level": 6
+        }
+      ]
+    },
+    "dropped": []
+  },
+  "leafia:1": {
+    "code": "AAAAjAAAAJwAAAChAAAAAAAAAAAAAAAGwGwA",
+    "reason": "",
+    "members": {
+      "leafia": [
+        {
+          "id": 516128,
+          "name": "Calibration Expansion",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516129,
+          "name": "Mark Etching",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516130,
+          "name": "Mark Suppression",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516133,
+          "name": "Leyline Amp",
+          "kind": "normal",
+          "level": 6
+        }
+      ]
+    },
+    "dropped": []
+  },
+  "leafia:2": {
+    "code": "AAAAnAAAAIwAAAChwAAADADAAAAAAM2wAAwA",
+    "reason": "",
+    "members": {
+      "nazuna": [
+        {
+          "id": 515601,
+          "name": "Small Force",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 515602,
+          "name": "Wobble Dance",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 515612,
+          "name": "Touch of Nature",
+          "kind": "normal",
+          "level": 6
+        }
+      ],
+      "sparkla": [
+        {
+          "id": 514021,
+          "name": "Bunny Backfire",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 514022,
+          "name": "Rolling Support",
+          "kind": "core",
+          "level": null
+        }
+      ],
+      "leafia": [
+        {
+          "id": 516121,
+          "name": "Tactical Co-Draw",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 516122,
+          "name": "Observer Iteration",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 516125,
+          "name": "Terra DMG Etching",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516126,
+          "name": "Tier 2 Etching",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516127,
+          "name": "Ascending Draw Zone",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516133,
+          "name": "Leyline Amp",
+          "kind": "normal",
+          "level": 6
+        }
+      ]
+    },
+    "dropped": []
+  },
+  "leafia:3": {
+    "code": "AAAAjAAAAKEAAACcAAAAAAAwBsBsAAAAAAAA",
+    "reason": "",
+    "members": {
+      "leafia": [
+        {
+          "id": 516123,
+          "name": "Vanguard Calibration",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 516124,
+          "name": "Calibration Detonation",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 516128,
+          "name": "Calibration Expansion",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516129,
+          "name": "Mark Etching",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516130,
+          "name": "Mark Suppression",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516133,
+          "name": "Leyline Amp",
+          "kind": "normal",
+          "level": 6
+        }
+      ]
+    },
+    "dropped": []
+  },
+  "leafia:4": {
+    "code": "AAAAnAAAAJUAAAChwYAbbAZgANsMAM2wAAwA",
+    "reason": "",
+    "members": {
+      "nazuna": [
+        {
+          "id": 515601,
+          "name": "Small Force",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 515602,
+          "name": "Wobble Dance",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 515606,
+          "name": "Cutie's Rally",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515610,
+          "name": "Focus Fire",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515611,
+          "name": "Swiftstep",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515612,
+          "name": "Touch of Nature",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515613,
+          "name": "Wily Wonder",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515643,
+          "name": "Rocket Cart",
+          "kind": "common",
+          "level": 6
+        }
+      ],
+      "gerie": [
+        {
+          "id": 514922,
+          "name": "Curtain Call",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 514923,
+          "name": "Sin-Bound Echo",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 514930,
+          "name": "Hexacalamity: Famine",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 514931,
+          "name": "Twilight's Verdict",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 514932,
+          "name": "Twilight's Hunt",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 514933,
+          "name": "Anima Resonance",
+          "kind": "normal",
+          "level": 6
+        }
+      ],
+      "leafia": [
+        {
+          "id": 516121,
+          "name": "Tactical Co-Draw",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 516122,
+          "name": "Observer Iteration",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 516125,
+          "name": "Terra DMG Etching",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516126,
+          "name": "Tier 2 Etching",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516127,
+          "name": "Ascending Draw Zone",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 516133,
+          "name": "Leyline Amp",
+          "kind": "normal",
+          "level": 6
+        }
+      ]
+    },
+    "dropped": []
+  },
+  "kaede:0": {
+    "code": "AAAAcgAAAHkAAAB+MAbbbADNsAMMAMw2GAGA",
+    "reason": "",
+    "members": {
+      "chaton": [
+        {
+          "id": 511403,
+          "name": "Meowth's Curse",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 511404,
+          "name": "Reincarnation of Darkness",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 511408,
+          "name": "Mark of Darkness",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511409,
+          "name": "Lucky Bullet",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511410,
+          "name": "Hunting Mark",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511411,
+          "name": "Mobile Combat",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511412,
+          "name": "Dominant Firepower",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511413,
+          "name": "Foe Annihilation",
+          "kind": "normal",
+          "level": 6
+        }
+      ],
+      "kaede": [
+        {
+          "id": 512121,
+          "name": "Wheelspin Unending",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512122,
+          "name": "Whirling Surge",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512125,
+          "name": "Hexblade Overflow",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512126,
+          "name": "Amplified Spin",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512127,
+          "name": "Whirl Resonance",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512131,
+          "name": "Sisterly Encouragement",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512133,
+          "name": "Maplewoods Aflame",
+          "kind": "normal",
+          "level": 6
+        }
+      ],
+      "flora": [
+        {
+          "id": 512621,
+          "name": "Ember of Tomorrow",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512622,
+          "name": "Ember Rekindled",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512625,
+          "name": "Foreshadowing Verification",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512627,
+          "name": "Perfect Acting",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512628,
+          "name": "Visual Impact",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512631,
+          "name": "Guest Performer",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512641,
+          "name": "Lethal Inferno",
+          "kind": "common",
+          "level": 6
+        }
+      ]
+    },
+    "dropped": []
+  },
+  "kaede:1": {
+    "code": "AAAAcgAAAHkAAACeMAbDbADNsAMMAMwAGAwG",
+    "reason": "",
+    "members": {
+      "chaton": [
+        {
+          "id": 511403,
+          "name": "Meowth's Curse",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 511404,
+          "name": "Reincarnation of Darkness",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 511408,
+          "name": "Mark of Darkness",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511409,
+          "name": "Lucky Bullet",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511410,
+          "name": "Hunting Mark",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511412,
+          "name": "Dominant Firepower",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511413,
+          "name": "Foe Annihilation",
+          "kind": "normal",
+          "level": 6
+        }
+      ],
+      "kaede": [
+        {
+          "id": 512121,
+          "name": "Wheelspin Unending",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512122,
+          "name": "Whirling Surge",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512125,
+          "name": "Hexblade Overflow",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512126,
+          "name": "Amplified Spin",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512127,
+          "name": "Whirl Resonance",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512131,
+          "name": "Sisterly Encouragement",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512133,
+          "name": "Maplewoods Aflame",
+          "kind": "normal",
+          "level": 6
+        }
+      ],
+      "snowishLaru": [
+        {
+          "id": 515821,
+          "name": "Fire Downpour",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 515822,
+          "name": "Special Ammo",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 515825,
+          "name": "Two-Gun Salute",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515831,
+          "name": "Celebration Resumed",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515833,
+          "name": "Fairy Tale Rule",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515843,
+          "name": "Toy Army",
+          "kind": "common",
+          "level": 6
+        }
+      ]
+    },
+    "dropped": []
+  },
+  "kaede:2": {
+    "code": "AAAAcgAAAHkAAAB+MAYDbbbNsANgAMwwGGGA",
+    "reason": "",
+    "members": {
+      "chaton": [
+        {
+          "id": 511403,
+          "name": "Meowth's Curse",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 511404,
+          "name": "Reincarnation of Darkness",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 511408,
+          "name": "Mark of Darkness",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511409,
+          "name": "Lucky Bullet",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511412,
+          "name": "Dominant Firepower",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511413,
+          "name": "Foe Annihilation",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511441,
+          "name": "Curse Fall",
+          "kind": "common",
+          "level": 6
+        },
+        {
+          "id": 511442,
+          "name": "Penetrating Bullet",
+          "kind": "common",
+          "level": 6
+        },
+        {
+          "id": 511443,
+          "name": "Doom's Echo",
+          "kind": "common",
+          "level": 6
+        }
+      ],
+      "kaede": [
+        {
+          "id": 512121,
+          "name": "Wheelspin Unending",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512122,
+          "name": "Whirling Surge",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512125,
+          "name": "Hexblade Overflow",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512126,
+          "name": "Amplified Spin",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512127,
+          "name": "Whirl Resonance",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512131,
+          "name": "Sisterly Encouragement",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512132,
+          "name": "Sisterly Sanctuary",
+          "kind": "normal",
+          "level": 6
+        }
+      ],
+      "flora": [
+        {
+          "id": 512621,
+          "name": "Ember of Tomorrow",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512622,
+          "name": "Ember Rekindled",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512625,
+          "name": "Foreshadowing Verification",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512627,
+          "name": "Perfect Acting",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512629,
+          "name": "Reinforced Impression",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512631,
+          "name": "Guest Performer",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512641,
+          "name": "Lethal Inferno",
+          "kind": "common",
+          "level": 6
+        }
+      ]
+    },
+    "dropped": []
+  },
+  "kaede:3": {
+    "code": "AAAAcgAAAHkAAACeMAYDbbbNsANgAMwAGAwG",
+    "reason": "",
+    "members": {
+      "chaton": [
+        {
+          "id": 511403,
+          "name": "Meowth's Curse",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 511404,
+          "name": "Reincarnation of Darkness",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 511408,
+          "name": "Mark of Darkness",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511409,
+          "name": "Lucky Bullet",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511412,
+          "name": "Dominant Firepower",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511413,
+          "name": "Foe Annihilation",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511441,
+          "name": "Curse Fall",
+          "kind": "common",
+          "level": 6
+        },
+        {
+          "id": 511442,
+          "name": "Penetrating Bullet",
+          "kind": "common",
+          "level": 6
+        },
+        {
+          "id": 511443,
+          "name": "Doom's Echo",
+          "kind": "common",
+          "level": 6
+        }
+      ],
+      "kaede": [
+        {
+          "id": 512121,
+          "name": "Wheelspin Unending",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512122,
+          "name": "Whirling Surge",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512125,
+          "name": "Hexblade Overflow",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512126,
+          "name": "Amplified Spin",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512127,
+          "name": "Whirl Resonance",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512131,
+          "name": "Sisterly Encouragement",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512132,
+          "name": "Sisterly Sanctuary",
+          "kind": "normal",
+          "level": 6
+        }
+      ],
+      "snowishLaru": [
+        {
+          "id": 515821,
+          "name": "Fire Downpour",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 515822,
+          "name": "Special Ammo",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 515825,
+          "name": "Two-Gun Salute",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515831,
+          "name": "Celebration Resumed",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515833,
+          "name": "Fairy Tale Rule",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 515843,
+          "name": "Toy Army",
+          "kind": "common",
+          "level": 6
+        }
+      ]
+    },
+    "dropped": []
+  },
+  "kaede:4": {
+    "code": "AAAAcgAAAHkAAAB+MAbDbADNsAMAAMwGGAGG",
+    "reason": "",
+    "members": {
+      "chaton": [
+        {
+          "id": 511403,
+          "name": "Meowth's Curse",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 511404,
+          "name": "Reincarnation of Darkness",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 511408,
+          "name": "Mark of Darkness",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511409,
+          "name": "Lucky Bullet",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511410,
+          "name": "Hunting Mark",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511412,
+          "name": "Dominant Firepower",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 511413,
+          "name": "Foe Annihilation",
+          "kind": "normal",
+          "level": 6
+        }
+      ],
+      "kaede": [
+        {
+          "id": 512121,
+          "name": "Wheelspin Unending",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512122,
+          "name": "Whirling Surge",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512125,
+          "name": "Hexblade Overflow",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512126,
+          "name": "Amplified Spin",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512127,
+          "name": "Whirl Resonance",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512131,
+          "name": "Sisterly Encouragement",
+          "kind": "normal",
+          "level": 6
+        }
+      ],
+      "flora": [
+        {
+          "id": 512621,
+          "name": "Ember of Tomorrow",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512622,
+          "name": "Ember Rekindled",
+          "kind": "core",
+          "level": null
+        },
+        {
+          "id": 512625,
+          "name": "Foreshadowing Verification",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512628,
+          "name": "Visual Impact",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512631,
+          "name": "Guest Performer",
+          "kind": "normal",
+          "level": 6
+        },
+        {
+          "id": 512641,
+          "name": "Lethal Inferno",
+          "kind": "common",
+          "level": 6
+        },
+        {
+          "id": 512643,
+          "name": "Reincarnation of Fire",
+          "kind": "common",
+          "level": 6
+        }
+      ]
+    },
+    "dropped": []
+  },
 };

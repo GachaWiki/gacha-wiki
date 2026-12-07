@@ -98,9 +98,11 @@ for (const [slug, entry] of Object.entries(COMMUNITY_BUILDS)) {
           continue;
         }
         const isMain = member.role === 'main';
+        // commons are shared by both boards; only cores and normals belong to one board
         const onWrongBoard =
-          (isMain && (hit.kind === 'core' ? member.lists.masterSpec : member.lists.masterNorm).every(e => e.id !== hit.id)) ||
-          (!isMain && (hit.kind === 'core' ? member.lists.assistSpec : member.lists.assistNorm).every(e => e.id !== hit.id));
+          hit.kind !== 'common' &&
+          ((isMain && (hit.kind === 'core' ? member.lists.masterSpec : member.lists.masterNorm).every(e => e.id !== hit.id)) ||
+            (!isMain && (hit.kind === 'core' ? member.lists.assistSpec : member.lists.assistNorm).every(e => e.id !== hit.id)));
         if (onWrongBoard) {
           record.dropped.push(`${memberSlug}: ${name} (${member.role} slot uses the other board)`);
           problems.push(`${key}: WRONG BOARD ${memberSlug}: ${name}`);

@@ -1,6 +1,7 @@
 // Stella Sora character art manifest: main portrait / gallery / skins per character.
 // Auto-generated from the CharacterSkin table + extracted head textures (charart/ on R2).
-// Gallery also includes official X account art (x/ on R2, EN+JP, harvested 2026-09/10).
+// Gallery also includes official X account art (x/ on R2, EN+JP, harvested 2026-09/10 and 2026-12;
+// yt-/reddit- names are official PV thumbnails and one intro card whose X post url was not recoverable).
 export const CHAR_ART = {
   "amber": {
     "base": "10301",
@@ -88,6 +89,10 @@ export const CHAR_ART = {
       {
         "src": "x/2042981417051918509-0.webp",
         "caption": "Official X art (JP)"
+      },
+      {
+        "src": "dating/amber-event-2.png",
+        "caption": "Date: Bouncy Ball Showdown"
       }
     ]
   },
@@ -165,6 +170,10 @@ export const CHAR_ART = {
       {
         "src": "x/1931274940256518544-0.webp",
         "caption": "Introduction card"
+      },
+      {
+        "src": "dating/tilia-event-2.png",
+        "caption": "Date: Training Canceled"
       }
     ]
   },
@@ -209,6 +218,10 @@ export const CHAR_ART = {
       {
         "src": "x/1952293437304099064-0.webp",
         "caption": "Introduction card"
+      },
+      {
+        "src": "dating/kasimira-event-2.png",
+        "caption": "Date: One Lucky Monkey"
       }
     ]
   },
@@ -279,6 +292,10 @@ export const CHAR_ART = {
       {
         "src": "x/2014903484802596872-0.webp",
         "caption": "Misti's Investigation Journal"
+      },
+      {
+        "src": "dating/firenze-event-2.png",
+        "caption": "Date: A \"Romantic\" Stroll"
       }
     ]
   },
@@ -348,6 +365,10 @@ export const CHAR_ART = {
       {
         "src": "x/1871027951484969110-0.webp",
         "caption": "Introduction card (JP)"
+      },
+      {
+        "src": "dating/iris-event-2.png",
+        "caption": "Date: Childish Antics"
       }
     ]
   },
@@ -415,6 +436,10 @@ export const CHAR_ART = {
       {
         "src": "x/1871752727216132574-0.webp",
         "caption": "Introduction card (JP)"
+      },
+      {
+        "src": "dating/noya-event-2.png",
+        "caption": "Date: The Jukebox Queen"
       }
     ]
   },
@@ -465,6 +490,10 @@ export const CHAR_ART = {
       {
         "src": "x/1890325123103678628-0.webp",
         "caption": "Introduction card"
+      },
+      {
+        "src": "dating/shimiao-event-2.png",
+        "caption": "Date: Heat-Acclimation Training"
       }
     ]
   },
@@ -615,6 +644,10 @@ export const CHAR_ART = {
       {
         "src": "x/1953742981879505157-0.webp",
         "caption": "Introduction card"
+      },
+      {
+        "src": "dating/ridge-event-2.png",
+        "caption": "Date: A Taste of Competition"
       }
     ]
   },
@@ -667,6 +700,10 @@ export const CHAR_ART = {
       {
         "src": "x/1887788396833091773-0.webp",
         "caption": "Introduction card"
+      },
+      {
+        "src": "dating/jinglin-event-2.png",
+        "caption": "Date: Dividing the Eggs"
       }
     ]
   },
@@ -719,6 +756,10 @@ export const CHAR_ART = {
       {
         "src": "x/1895398548491161652-0.webp",
         "caption": "Introduction card (JP)"
+      },
+      {
+        "src": "dating/coronis-event-2.png",
+        "caption": "Date: Alternative Use"
       }
     ]
   },
@@ -786,6 +827,10 @@ export const CHAR_ART = {
       {
         "src": "Banner_timeline/official/11119.webp",
         "caption": "Recruitment: A Fateful Encounter"
+      },
+      {
+        "src": "dating/nanoha-event-2.png",
+        "caption": "Date: Maid Attendant"
       }
     ]
   },
@@ -848,6 +893,10 @@ export const CHAR_ART = {
       {
         "src": "x/1951206275964084421-0.webp",
         "caption": "Introduction card (JP)"
+      },
+      {
+        "src": "dating/canace-event-2.png",
+        "caption": "Date: The Mirror Never Lies"
       }
     ]
   },
@@ -906,6 +955,10 @@ export const CHAR_ART = {
       {
         "src": "x/1960265965058597238-0.webp",
         "caption": "Official X art"
+      },
+      {
+        "src": "dating/ann-event-2.png",
+        "caption": "Date: Eager to Learn"
       }
     ]
   },
@@ -973,6 +1026,10 @@ export const CHAR_ART = {
       {
         "src": "x/1874742434871324968-0.webp",
         "caption": "Introduction card (JP)"
+      },
+      {
+        "src": "dating/freesia-event-2.png",
+        "caption": "Date: A Snack"
       }
     ]
   },
@@ -1037,6 +1094,10 @@ export const CHAR_ART = {
       {
         "src": "x/1967528822838100199-0.webp",
         "caption": "VA announcement art (JP)"
+      },
+      {
+        "src": "dating/flora-event-2.png",
+        "caption": "Date: Perfect Improv"
       }
     ]
   },
@@ -1091,6 +1152,10 @@ export const CHAR_ART = {
       {
         "src": "x/1937435534516977979-0.webp",
         "caption": "Introduction card (JP)"
+      },
+      {
+        "src": "dating/teresa-event-2.png",
+        "caption": "Date: A Handy Fix"
       }
     ]
   },
@@ -1151,6 +1216,10 @@ export const CHAR_ART = {
       {
         "src": "Banner_timeline/official/10130.webp",
         "caption": "Recruitment: Heartfelt Messages, Delivered on Time"
+      },
+      {
+        "src": "dating/donna-event-2.png",
+        "caption": "Date: Blown Away"
       }
     ]
   },
@@ -1216,6 +1285,10 @@ export const CHAR_ART = {
       {
         "src": "x/1877279142145671445-0.webp",
         "caption": "Introduction card (JP)"
+      },
+      {
+        "src": "dating/minova-event-2.png",
+        "caption": "Date: Deceptive Packaging"
       }
     ]
   },
@@ -1287,6 +1360,10 @@ export const CHAR_ART = {
       {
         "src": "x/1996868396428714415-0.webp",
         "caption": "VA announcement art (JP)"
+      },
+      {
+        "src": "dating/nazuka-event-2.png",
+        "caption": "Date: Poems for You"
       }
     ]
   },
@@ -1362,6 +1439,14 @@ export const CHAR_ART = {
       {
         "src": "x/1990332831407460440-0.webp",
         "caption": "Rate-up key art (JP)"
+      },
+      {
+        "src": "dating/fuyuka-event-1.png",
+        "caption": "Date: The Brave One's Proposition"
+      },
+      {
+        "src": "dating/fuyuka-event-2.png",
+        "caption": "Date: Healthy Habit"
       }
     ]
   },
@@ -1443,6 +1528,10 @@ export const CHAR_ART = {
       {
         "src": "x/1882714968480530704-0.webp",
         "caption": "Trekker Trivia art"
+      },
+      {
+        "src": "dating/mistique-event-2.png",
+        "caption": "Date: Broom and Vroom"
       }
     ]
   },
@@ -1610,6 +1699,10 @@ export const CHAR_ART = {
       {
         "src": "x/1956642090617618621-0.webp",
         "caption": "Introduction card (JP)"
+      },
+      {
+        "src": "dating/chixia-event-2.png",
+        "caption": "Date: A Hot Spring Mystery"
       }
     ]
   },
@@ -1668,6 +1761,10 @@ export const CHAR_ART = {
       {
         "src": "x/1953018213500965304-0.webp",
         "caption": "Introduction card (JP)"
+      },
+      {
+        "src": "dating/cosette-event-2.png",
+        "caption": "Date: Hitting the Books"
       }
     ]
   },
@@ -1686,6 +1783,12 @@ export const CHAR_ART = {
         "name": "Awakened",
         "desc": "",
         "type": 2
+      },
+      {
+        "unit": "14303",
+        "name": "Silver Wind Toward the Blue",
+        "desc": "Ready to set sail?\n—Yes, Captain!\nI can't hear you!\n—Yes, Captain Wraith!",
+        "type": 3
       }
     ],
     "gallery": [
@@ -1720,6 +1823,10 @@ export const CHAR_ART = {
       {
         "src": "Banner_timeline/official/10143.webp",
         "caption": "Recruitment: Silver Shattering the Dark"
+      },
+      {
+        "src": "dating/wraith-event-2.png",
+        "caption": "Date: Watermelon Ice Pop"
       }
     ]
   },
@@ -1803,6 +1910,10 @@ export const CHAR_ART = {
       {
         "src": "x/1980922072038519104-0.webp",
         "caption": "Nova Doodles comic"
+      },
+      {
+        "src": "dating/chitose-event-2.png",
+        "caption": "Date: A Hint of Jealousy"
       }
     ]
   },
@@ -1851,6 +1962,10 @@ export const CHAR_ART = {
       {
         "src": "x/2042958346827768021-0.webp",
         "caption": "Introduction card (JP)"
+      },
+      {
+        "src": "dating/otoha-event-2.png",
+        "caption": "Date: Campus Rendezvous"
       }
     ]
   },
@@ -1901,6 +2016,10 @@ export const CHAR_ART = {
       {
         "src": "x/1988139633885200535-0.webp",
         "caption": "Birthday Log art (Nov 2025)"
+      },
+      {
+        "src": "dating/caramel-event-2.png",
+        "caption": "Date: Jumbo Parfait"
       }
     ]
   },
@@ -1951,6 +2070,10 @@ export const CHAR_ART = {
       {
         "src": "x/1955554944079004122-0.webp",
         "caption": "Introduction card (JP)"
+      },
+      {
+        "src": "dating/gerie-event-2.png",
+        "caption": "Date: The Snow Spirit"
       }
     ]
   },
@@ -2007,6 +2130,10 @@ export const CHAR_ART = {
       {
         "src": "x/1920765690673590650-0.webp",
         "caption": "Official X art"
+      },
+      {
+        "src": "dating/laru-event-2.png",
+        "caption": "Date: Hot Spring Fish"
       }
     ]
   },
@@ -2089,6 +2216,10 @@ export const CHAR_ART = {
       {
         "src": "x/1983745928898261177-0.webp",
         "caption": "Official X art (JP)"
+      },
+      {
+        "src": "dating/shia-event-2.png",
+        "caption": "Date: Sky-gazy Pie"
       }
     ]
   },
@@ -2148,6 +2279,10 @@ export const CHAR_ART = {
       {
         "src": "x/1946132845707342195-0.webp",
         "caption": "Introduction card (JP)"
+      },
+      {
+        "src": "dating/nazuna-event-2.png",
+        "caption": "Date: Raffle Support"
       }
     ]
   },
@@ -2248,6 +2383,18 @@ export const CHAR_ART = {
       {
         "src": "x/2003027738429653105-0.webp",
         "caption": "Skill introduction card"
+      },
+      {
+        "src": "dating/snowish-laru-event-0.png",
+        "caption": "Date: The Photo"
+      },
+      {
+        "src": "dating/snowish-laru-event-1.png",
+        "caption": "Date: Where Are the Fish?"
+      },
+      {
+        "src": "dating/snowish-laru-event-2.png",
+        "caption": "Date: Surprise"
       }
     ]
   },
@@ -2292,6 +2439,10 @@ export const CHAR_ART = {
       {
         "src": "x/2017160864164684216-0.webp",
         "caption": "Official X art"
+      },
+      {
+        "src": "dating/springseek-coronis-event-2.png",
+        "caption": "Date: Cake Anatomy"
       }
     ]
   },
@@ -2414,5 +2565,157 @@ export const CHAR_ART = {
         "caption": "Date: Warmth"
       }
     ]
-  }
+  },
+  "leafia": {
+    "base": "16101",
+    "main": "charart/16101_SK.png",
+    "skins": [
+      {
+        "unit": "16101",
+        "name": "Default",
+        "desc": "",
+        "type": 1
+      },
+      {
+        "unit": "16102",
+        "name": "Awakened",
+        "desc": "",
+        "type": 2
+      }
+    ],
+    "gallery": [
+      {
+        "src": "charart/16101_GOODS.png",
+        "caption": "Illustrated Card"
+      },
+      {
+        "src": "charart/16101_XL.png",
+        "caption": "Portrait"
+      },
+      {
+        "src": "gameimg/characters/Leafia.jpg",
+        "caption": "Splash Art"
+      },
+      {
+        "src": "dating/leafia-event-0.png",
+        "caption": "Date: Expert Goofball"
+      },
+      {
+        "src": "dating/leafia-event-1.png",
+        "caption": "Date: Opening Up"
+      },
+      {
+        "src": "x/2119389468289581515-0.webp",
+        "caption": "Introduction card"
+      },
+      {
+        "src": "x/yt-1yUMH3Ugbic-0.webp",
+        "caption": "Trekker PV key art"
+      },
+      {
+        "src": "x/2119633578426257631-0.webp",
+        "caption": "Skill introduction card"
+      },
+      {
+        "src": "Banner_timeline/official/10161.webp",
+        "caption": "Recruitment: Boundless Journey, Endless Romance"
+      },
+      {
+        "src": "x/2121437971828105610-0.webp",
+        "caption": "Event celebration art: Map the Uncharted With Pen in Hand"
+      },
+      {
+        "src": "x/2121890954521248079-0.webp",
+        "caption": "Moments with Leafia"
+      },
+      {
+        "src": "x/2121890954521248079-1.webp",
+        "caption": "Moments with Leafia"
+      },
+      {
+        "src": "x/2123249910632108535-0.webp",
+        "caption": "Nova Doodles comic"
+      },
+      {
+        "src": "x/2124065294037426640-0.webp",
+        "caption": "Stella Odyssey episode art"
+      },
+      {
+        "src": "x/2124337074597691681-0.webp",
+        "caption": "Smartphone wallpaper"
+      },
+      {
+        "src": "x/2124702217165042165-0.webp",
+        "caption": "Misti's Investigation Journal"
+      }
+    ]
+  },
+  "kaede": {
+    "base": "12101",
+    "main": "charart/12101_SK.png",
+    "skins": [
+      {
+        "unit": "12101",
+        "name": "Default",
+        "desc": "",
+        "type": 1
+      },
+      {
+        "unit": "12102",
+        "name": "Awakened",
+        "desc": "",
+        "type": 2
+      }
+    ],
+    "gallery": [
+      {
+        "src": "charart/12101_GOODS.png",
+        "caption": "Illustrated Card"
+      },
+      {
+        "src": "charart/12101_XL.png",
+        "caption": "Portrait"
+      },
+      {
+        "src": "gameimg/characters/Kaede.jpg",
+        "caption": "Splash Art"
+      },
+      {
+        "src": "dating/kaede-event-0.png",
+        "caption": "Date: A Sip of Adulthood"
+      },
+      {
+        "src": "dating/kaede-event-1.png",
+        "caption": "Date: Crossed Stitches"
+      },
+      {
+        "src": "x/1943596131919020384-0.webp",
+        "caption": "Petal Bloom introduction card"
+      },
+      {
+        "src": "x/reddit-3namtfp1tp4i1-0.webp",
+        "caption": "Introduction card"
+      },
+      {
+        "src": "x/yt-7fKLgvSfmTU-0.webp",
+        "caption": "Trekker PV key art"
+      },
+      {
+        "src": "x/2127606113701130457-0.webp",
+        "caption": "Skill introduction card"
+      },
+      {
+        "src": "Banner_timeline/official/10121.webp",
+        "caption": "Recruitment: Upturned Lips in Rosy Glow"
+      },
+      {
+        "src": "x/2129048126455439653-0.webp",
+        "caption": "Event celebration art: Sweetness Brewing, Rich as Wine"
+      },
+      {
+        "src": "x/2129501109752680938-0.webp",
+        "caption": "Smartphone wallpaper"
+      }
+    ]
+  },
 };

@@ -89,12 +89,20 @@ export const GAME_MODES = {
   },
 };
 
-// Character lists for tier rankings (all 41 characters, post-v2.0 anniversary meta)
-// 5-Star: Firstlight Noya, Nanoha, Freesia, Minova, Nazuka, Fuyuka, Mistique, Chixia, Chitose, Gerie, Shia, Nazuna, Snowish Laru, Springseek Coronis, Wraith, Donna, Chaton, Firefly, Eleanor, Sparkla, Otoha, Karin, Suntide Willow, Allie, Firenze
+// Character lists for tier rankings (all 43 characters, post-v2.2 meta)
+// 5-Star: Kaede, Leafia, Firstlight Noya, Nanoha, Freesia, Minova, Nazuka, Fuyuka, Mistique, Chixia, Chitose, Gerie, Shia, Nazuna, Snowish Laru, Springseek Coronis, Wraith, Donna, Chaton, Firefly, Eleanor, Sparkla, Otoha, Karin, Suntide Willow, Allie, Firenze
 // 4-Star: Amber, Tilia, Kasimira, Iris, Noya, Shimiao, Ridge, Jinglin, Coronis, Canace, Ann, Flora, Teresa, Cosette, Caramel, Laru
 // Placements synthesized from cross-community consensus (Oct 2026, post v2.0):
 // AppMedia + Game8 (JP, Oct 22), Gamemeca + DC Inside + Arca.live (KR, Oct 20),
 // Kaiden.gg (EN, Oct 20), Bahamut team-strength one-pager + bilibili guides (CN/TW, Oct 20)
+// 2026-12-07: Leafia + Kaede placed from post-release sources (Dec 1 to 7):
+// Game8 JP tier list (Leafia main B / support S, Kaede main A / support SS),
+// kazena KR guide (Leafia support S / main B), Bahamut team-strength sheet
+// (Leafia teams 6th and 7th of 13, Chaton + Kaede fire team 5th of 13).
+// Leafia is an earth-only support: every source runs her in the support slot of a
+// Nazuna mark team or a Sparkla skill-damage team, and owners of Springseek Coronis
+// rate her a sidegrade. Kaede's placement is provisional (3 days of data): top fire
+// support behind Chaton, unproven as a main and little use to Fuyuka's ult build.
 // 2026-10-31: Otoha + Suntide Willow raised to SSS (KR Gamemeca SS + TW Bahamut tower-8
 // meta sheet: Otoha must-pull def-shred support, Suntide Willow Ventus core);
 // Fuyuka lowered to SS (both KR and TW rate her a notch below Firstlight Noya);
@@ -121,6 +129,7 @@ const OVERALL_CHARACTERS = {
     'Donna',
     'Snowish Laru',
     'Springseek Coronis',
+    'Kaede',
   ],
   S: [
     'Gerie',
@@ -130,6 +139,7 @@ const OVERALL_CHARACTERS = {
     'Freesia',
     'Flora',
     'Cosette',
+    'Leafia',
   ],
   A: [
     'Nanoha',
@@ -168,6 +178,7 @@ const STORY_CHARACTERS = {
     'Freesia',
     'Donna',
     'Nazuka',
+    'Leafia',
   ],
   A: [
     'Tilia',
@@ -187,6 +198,7 @@ const STORY_CHARACTERS = {
     'Caramel',
     'Coronis',
     'Shimiao',
+    'Kaede',
   ],
 };
 
@@ -205,6 +217,8 @@ const MONOLITH_CHARACTERS = {
     'Nazuna',
     'Otoha',
     'Firefly',
+    'Kaede',
+    'Leafia',
   ],
   A: [
     'Nazuka',
@@ -246,6 +260,7 @@ const SUPPORT_CHARACTERS = {
     'Nazuka',
     'Gerie',
     'Minova',
+    'Kaede',
   ],
   S: [
     'Firefly',
@@ -260,6 +275,7 @@ const SUPPORT_CHARACTERS = {
     'Iris',
     'Teresa',
     'Ridge',
+    'Leafia',
   ],
   A: [
     'Firstlight Noya',
