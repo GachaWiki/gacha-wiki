@@ -112,7 +112,7 @@ const mightList = getMightSkillList().map(m => {
             <div class="demi-db-id">
               <h3 class="demi-db-name">{nameJa(d)}</h3>
               <div class="demi-db-meta">
-                <span class="demi-db-cost" title="編成消費">DP {d.deploymentCost}</span>
+                <span class="demi-db-cost" title={d.deploymentCost != null ? '編成消費' : 'データには存在しますが、まだ実装されていません'}>{d.deploymentCost != null ? `DP ${d.deploymentCost}` : '未実装'}</span>
                 {d.slug && demiBySlug[d.slug] && (
                   <span
                     class="demi-db-rel"

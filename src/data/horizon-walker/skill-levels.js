@@ -399,7 +399,7 @@ export const SKILL_LEVELS = {
     1: { min: '1', max: '1.21' },
   },
   'CommandIssuedNika': {
-    1: { min: '0.4', max: '0.48' },
+    1: { min: '1', max: '1.21' },
   },
   'CommandIssuedPaleka': {
     1: { min: '1.5', max: '1.82' },
@@ -617,7 +617,7 @@ export const SKILL_LEVELS = {
     1: { min: '1.5', max: '1.82' },
   },
   'DaggerThrowing': {
-    1: { min: '0.4', max: '0.48' },
+    1: { min: '1', max: '1.21' },
   },
   'DaringLeap': {
     1: { min: '1.25', max: '1.51' },
@@ -712,6 +712,9 @@ export const SKILL_LEVELS = {
     9: { min: '1.8', max: '2.18' },
     10: { min: '1.9', max: '2.3' },
   },
+  'DiffusionLaser': {
+    1: { min: '0.8', max: '0.97' },
+  },
   'DirtyPairDaggerThrowingByMarhim': {
     1: { min: '1', max: '1.21' },
   },
@@ -758,7 +761,7 @@ export const SKILL_LEVELS = {
     1: { min: '100', max: '121' },
   },
   'DreamLiar_HumanGod_EndlessNightmare': {
-    1: { min: '0.1', max: '0.12' },
+    1: { min: '0.4', max: '0.48' },
   },
   'DreamLiar_KingNateSummoned_DA': {
     1: { min: '0.1', max: '0.12' },
@@ -1542,16 +1545,16 @@ export const SKILL_LEVELS = {
     1: { min: '0.15', max: '0.18' },
   },
   'KingsAnger': {
-    1: { min: '2', max: '2.42' },
-    2: { min: '2.2', max: '2.66' },
-    3: { min: '2.4', max: '2.9' },
-    4: { min: '2.6', max: '3.15' },
-    5: { min: '2.8', max: '3.39' },
-    6: { min: '3', max: '3.63' },
-    7: { min: '3.2', max: '3.87' },
-    8: { min: '3.4', max: '4.11' },
-    9: { min: '3.6', max: '4.36' },
-    10: { min: '3.8', max: '4.6' },
+    1: { min: '6', max: '7.26' },
+    2: { min: '6.6', max: '7.99' },
+    3: { min: '7.2', max: '8.71' },
+    4: { min: '7.8', max: '9.44' },
+    5: { min: '8.4', max: '10.16' },
+    6: { min: '9', max: '10.89' },
+    7: { min: '9.6', max: '11.62' },
+    8: { min: '10.2', max: '12.34' },
+    9: { min: '10.8', max: '13.07' },
+    10: { min: '11.4', max: '13.79' },
   },
   'KingsWave': {
     1: { min: '0.3', max: '0.36' },
@@ -1606,16 +1609,16 @@ export const SKILL_LEVELS = {
     10: { min: '2.85', max: '3.45' },
   },
   'LifeWillEater': {
-    1: { min: '0.3', max: '0.36' },
-    2: { min: '0.33', max: '0.4' },
-    3: { min: '0.36', max: '0.44' },
-    4: { min: '0.39', max: '0.47' },
-    5: { min: '0.42', max: '0.51' },
-    6: { min: '0.45', max: '0.54' },
-    7: { min: '0.48', max: '0.58' },
-    8: { min: '0.51', max: '0.62' },
-    9: { min: '0.54', max: '0.65' },
-    10: { min: '0.57', max: '0.69' },
+    1: { min: '1.2', max: '1.45' },
+    2: { min: '1.32', max: '1.6' },
+    3: { min: '1.44', max: '1.74' },
+    4: { min: '1.56', max: '1.89' },
+    5: { min: '1.68', max: '2.03' },
+    6: { min: '1.8', max: '2.18' },
+    7: { min: '1.92', max: '2.32' },
+    8: { min: '2.04', max: '2.47' },
+    9: { min: '2.16', max: '2.61' },
+    10: { min: '2.28', max: '2.76' },
   },
   'LightningEdge': {
     1: { min: '0.25', max: '0.3' },
@@ -1663,16 +1666,16 @@ export const SKILL_LEVELS = {
     10: { min: '1.14', max: '1.38' },
   },
   'MentalShock': {
-    1: { min: '0.5', max: '0.61' },
-    2: { min: '0.55', max: '0.67' },
-    3: { min: '0.6', max: '0.73' },
-    4: { min: '0.65', max: '0.79' },
-    5: { min: '0.7', max: '0.85' },
-    6: { min: '0.75', max: '0.91' },
-    7: { min: '0.8', max: '0.97' },
-    8: { min: '0.85', max: '1.03' },
-    9: { min: '0.9', max: '1.09' },
-    10: { min: '0.95', max: '1.15' },
+    1: { min: '0.6', max: '0.73' },
+    2: { min: '0.66', max: '0.8' },
+    3: { min: '0.72', max: '0.87' },
+    4: { min: '0.78', max: '0.94' },
+    5: { min: '0.84', max: '1.02' },
+    6: { min: '0.9', max: '1.09' },
+    7: { min: '0.96', max: '1.16' },
+    8: { min: '1.02', max: '1.23' },
+    9: { min: '1.08', max: '1.31' },
+    10: { min: '1.14', max: '1.38' },
   },
   'MindPeeling': {
     1: { min: '2', max: '2.42' },
@@ -1786,6 +1789,9 @@ export const SKILL_LEVELS = {
     19: { min: '2.7', max: '3.27' },
     20: { min: '2.85', max: '3.45' },
   },
+  'Overcharge': {
+    1: { min: '1.25', max: '1.51' },
+  },
   'PeacefulPoison': {
     1: { min: '2', max: '2.42' },
     2: { min: '2.2', max: '2.66' },
@@ -1797,6 +1803,9 @@ export const SKILL_LEVELS = {
     8: { min: '3.4', max: '4.11' },
     9: { min: '3.6', max: '4.36' },
     10: { min: '3.8', max: '4.6' },
+  },
+  'PiercingLaser': {
+    1: { min: '1', max: '1.21' },
   },
   'PlasmaExplosion': {
     1: { min: '0.8', max: '0.97' },

@@ -163,7 +163,7 @@ const rawMarikaData = {
       unique: {
         name: "Spiral Blade",
         type: 'Unique',
-        description: "During battle, your SPD increases by {10,15,20,25,30}%. Each time you attack, Crit DMG increases by {1,2,3,4,5}% for 1R. Stacks up to 10 times.",
+        description: "During battle, your SPD increases by {10,15,20,25,30}%. Each time you attack, Crit DMG increases by {1,2,3,4,5}% for 2R. Stacks up to 10 times.",
       },
       signature: {
         name: "Marika Signature: Wish of Devoted Love",

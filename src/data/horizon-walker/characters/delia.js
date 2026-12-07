@@ -120,7 +120,7 @@ const rawDeliaData = {
     value: '152%',
    },
    description:
-    'Releases pure energy in the form of a heat ray to attack. Deals Heat DMG equal to 152% of magic ATK to enemies within a 1m by 7m rectangular area. This skill cannot be used for a Weakness Attack.',
+    'Releases pure energy in the form of a heat ray to attack. Deals Heat DMG equal to N% of magic ATK to enemies within a 2m by 7m rectangular area. This skill cannot be used for a Weak Point Attack.',
   },
   spatialShift: {
    gameKey: 'SpaceWarp',
@@ -142,7 +142,7 @@ const rawDeliaData = {
    apCost: 60,
    cooldown: 2,
    description:
-    'Starlight shines upon the enemy. Applies the [Starlight Gaze] effect to the enemy and grants the [Aurora] effect to the user 3 times. - [Starlight Gaze]: Reduces All ATK by {20,22,24,26,28,30,32,34,36,38}% and generates a 7m circular [Starlight] area that tracks the target. - [Aurora]: While possessing this effect, allies attacking enemies with the [Starlight Gaze] effect inside the [Starlight] area will be supported by [Delayed Aurora]. Delayed Aurora Deals Heat DMG equal to {80,88,96,104,112,120,128,136,144,152}% of magic ATK to enemies with the [Starlight Gaze] effect within a 1m by 7m rectangular area. Recovers the HP of all allies within the [Starlight] area by {20,22,24,26,28,30,32,34,36,38}% of magic ATK. Consumes one [Aurora] effect. This skill cannot be used for a Weakness Attack.',
+    'Causes starlight to shine upon the enemy. Applies [Starlight Gaze] to the target and grants yourself 3 stacks of [Aurora]. - [Starlight Gaze]: Reduces All ATK by {20,22,24,26,28,30,32,34,36,38}% and creates a 7m-radius [Starlight] zone that follows the target. - [Aurora]: While active, performs a Support ATK using [Delayed Aurora] when an ally attacks an enemy affected by [Starlight Gaze] within the [Starlight] zone.  Delayed Aurora Deals Heat DMG equal to {90,99,108,117,126,135,144,153,162,171}% of Magic ATK to enemies affected by [Starlight Gaze] within a 2m*7m rectangular area. Restores HP to all allies in the [Starlight] zone equal to {20,22,24,26,28,30,32,34,36,38}% of Magic ATK. Consumes 1 stack of [Aurora]. This skill cannot perform Weak Point Attacks.',
   },
   warpedStarlight: {
    gameKey: 'DistortedStarlight',

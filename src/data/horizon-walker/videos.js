@@ -2,6 +2,8 @@
 // Mapped from the @official.horizonwalker channel (titles, dates, ids fetched 2026-09-18)
 // Types: intro = New Vanguard reveal, costume = New Costume, affection = Affection update, preview = other previews
 // Note: videos for Prisoner (죄수) and Inshin (인신) are not listed here because those characters have no wiki pages yet.
+// Refreshed 2026-12-07 from the channel RSS feed + yt-dlp (new since Oct 2026: Dorothea, Min Eun-sol,
+// Samarika, Berga, Yui, Vlissing, So Joo-hee, Mu Yingying, Emilia). Weapon reveal videos are not listed.
 
 export const VIDEO_TYPE_LABELS = {
   intro: 'New Vanguard',
@@ -24,6 +26,7 @@ export const HW_CHARACTER_VIDEOS = {
     { id: 'gNuEz6CQliw', type: 'preview', title: 'Bella Bedroom Touch', date: '2024-09-27' },
   ],
   berga: [
+    { id: '6r4Ym1lD7rk', type: 'costume', title: 'New Costume - Torta Traditional Costume', date: '2026-12-01' },
     { id: 'eqgDayrGNFc', type: 'costume', title: 'New Costume - Timid Cow Berga', date: '2025-04-15' },
     { id: 'xT1SP8cGKWw', type: 'affection', title: 'Affection Update Sneak Peek', date: '2025-04-15' },
     { id: 'GG0I9J242WY', type: 'intro', title: 'New Vanguard - Berga', date: '2025-04-15' },
@@ -39,6 +42,7 @@ export const HW_CHARACTER_VIDEOS = {
     { id: '0fWQmpay6Z0', type: 'costume', title: 'New Costume - Blazing Flame', date: '2025-06-17' },
   ],
   emilia: [
+    { id: 'hBYGpiynacE', type: 'costume', title: 'New Costume - Private Checkup', date: '2026-10-06' },
     { id: 'pCyXrmXTBiE', type: 'affection', title: 'Affection Update Sneak Peek', date: '2025-12-02' },
     { id: 'C2NO2FFs7V4', type: 'costume', title: 'New Costume - Combat Field Medic', date: '2025-12-01' },
     { id: 'YRIsK-R7ztI', type: 'intro', title: 'New Vanguard - Emilia', date: '2025-12-01' },
@@ -152,6 +156,7 @@ export const HW_CHARACTER_VIDEOS = {
     { id: 'gGbvVoARUUg', type: 'intro', title: 'New Vanguard - Maximilia', date: '2026-03-23' },
   ],
   'mu-ying-ying': [
+    { id: 'acnW8DfmOLI', type: 'costume', title: 'New Costume - Sweet & Spooky Vampire Bride', date: '2026-10-16' },
     { id: 'qgb5-aeZ9ps', type: 'intro', title: 'New Vanguard - Mu Yingying', date: '2026-10-14' },
   ],
   mira: [
@@ -204,9 +209,11 @@ export const HW_CHARACTER_VIDEOS = {
     { id: 'PqN1dn1JImY', type: 'costume', title: 'New Costume - Chilling Grim Reaper', date: '2024-11-04' },
   ],
   samarika: [
+    { id: 'kit3b-sp7i0', type: 'costume', title: 'New Costume - A Heartfelt Holy Night', date: '2026-12-01' },
     { id: 'jar2ouyBAdI', type: 'costume', title: 'New Costume - Maid of Silent Service', date: '2025-06-30' },
   ],
   'so-joo-hee': [
+    { id: 'r6FTtIuLNkc', type: 'costume', title: 'New Costume - Too Much to Contain', date: '2026-10-19' },
     { id: 'hxzCo_jlGIM', type: 'costume', title: 'New Costume - Unbeaten Heart', date: '2025-08-10' },
     { id: 'ZyW7RWfPsmE', type: 'costume', title: 'New Costume - Work Memo', date: '2024-11-04' },
   ],
@@ -217,6 +224,7 @@ export const HW_CHARACTER_VIDEOS = {
     { id: '_YNy07gAhtA', type: 'affection', title: 'Affection Update', date: '2024-10-22' },
   ],
   vlissing: [
+    { id: 'Kz8HGXX7Y4M', type: 'costume', title: 'New Costume - Sealed Pride', date: '2026-10-26' },
     { id: 'CQuBq6iRloA', type: 'affection', title: 'Affection Update Sneak Peek', date: '2025-08-26' },
     { id: 'W_N_7LjD-gw', type: 'costume', title: 'New Costume - Finally, Tonight Lingerie', date: '2025-08-24' },
     { id: 'KdLOgwarev4', type: 'costume', title: 'New Costume - Angel of Mercy', date: '2024-11-13' },
@@ -230,6 +238,7 @@ export const HW_CHARACTER_VIDEOS = {
     { id: 'tEuZ-e8LfLQ', type: 'preview', title: 'Yeonwoo Preview', date: '2025-07-07' },
   ],
   yui: [
+    { id: 'hxaYdlW_SZI', type: 'costume', title: 'New Costume - Vampire Hunter', date: '2026-11-02' },
     { id: 'EbhI5Fp-w_Y', type: 'affection', title: 'Affection Update Sneak Peek', date: '2025-05-19' },
     { id: 'cLjNr-9XL3c', type: 'costume', title: 'New Costume - Long-Dreamed First Lingerie', date: '2025-05-18' },
     { id: 'eE2qoeeheNk', type: 'intro', title: 'New Vanguard - Matsumoto Yui', date: '2025-05-16' },
@@ -243,6 +252,14 @@ export const HW_CHARACTER_VIDEOS = {
     { id: 'QypXAiPB-qY', type: 'costume', title: 'New Costume - Hidden True Feelings Lingerie', date: '2024-10-02' },
     { id: 'bfhqMoXhLHk', type: 'affection', title: 'Affection Update', date: '2024-09-30' },
     { id: '6SRhASpvUhU', type: 'intro', title: 'New Vanguard - Smiling Maiden Yvonna', date: '2024-09-25' },
+  ],
+  'dorothea': [
+    { id: 'AFgZvwKjTxE', type: 'costume', title: 'New Costume - Dressed for Desire', date: '2026-11-13' },
+    { id: 'ZivrtC2ZNIk', type: 'intro', title: 'New Vanguard - Dorothea', date: '2026-11-12' },
+  ],
+  'min-eun-sol': [
+    { id: 'Lcg9U3pGyZU', type: 'costume', title: 'New Costume - Dress of Everlasting Devotion', date: '2026-11-17' },
+    { id: 'LBGTPv5s7R0', type: 'preview', title: 'Body Slider Preview (Min Eun-sol)', date: '2026-11-17' },
   ],
 };
 

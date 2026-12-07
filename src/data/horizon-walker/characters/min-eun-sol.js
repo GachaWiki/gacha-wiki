@@ -80,29 +80,30 @@ const rawMinEunSolData = {
     maxLevel: 60,
     stats: {
       "Magic ATK (weapon)": "77",
-      "Max HP (%)": "+49%",
+      "AP Recovery (%)": "+19.6%",
     },
     uniqueSkills: {
       unique: {
         name: "Dark Guardianship",
         type: 'Unique',
-        description: "During battle, increases magic ATK by {12,15,18,21,24}% of max HP. Recovers {12,15,18,21,24}% of HP each time an enemy on the battlefield is defeated.",
+        description: "During battle, increases Immaterial Boost by {10,20,30,40,50}%. During battle, increases AP Recovery by {10,20,30,40,50}. At the start of each round, grants all allies Shields equal to {10,20,30,40,50}% of Magic ATK.",
       },
       signature: {
         name: "Min Eun-sol Signature: Black Pulse",
         type: 'Signature',
-        description: "At the start of any turn, if you have the [King's Favor] effect, all allies except yourself gain +1000 to all DEF for the duration of the turn.",
+        description: "From the start to the end of any unit's turn, increases Min Eun-sol's Magic ATK by 100% of the combined Shield values of all allies. At the end of your turn, deals Fixed DMG to allies with Shields equal to their respective Shield values.",
         note: "This signature skill only activates when Min Eun-sol equips this weapon.",
       },
     },
     levelStats: {
       "Magic ATK (weapon)": [12.1, 77.0],
-      "Max HP (%)": [7.7, 49.0],
+      "AP Recovery (%)": [3.08, 19.6],
     },
     exLevels: {
       effects: [
-        { name: "During battle, increases magic ATK", valuesByLevel: "12% / 15% / 18% / 21% / 24%" },
-        { name: "Recovers", valuesByLevel: "12% / 15% / 18% / 21% / 24%" },
+        { name: "During battle, increases Immaterial Boost", valuesByLevel: "10% / 20% / 30% / 40% / 50%" },
+        { name: "During battle, increases AP Recovery", valuesByLevel: "10 / 20 / 30 / 40 / 50" },
+        { name: "At the start of each round, grants all allies Shields equal to", valuesByLevel: "10% / 20% / 30% / 40% / 50% of Magic ATK" },
       ],
     },
   },
@@ -126,12 +127,12 @@ const rawMinEunSolData = {
     wholehearted: {
       name: 'Wholehearted',
       description:
-        'Activates the Level 1 passive skill [Wholhearted]. [Wholhearted]: Looks solely towards the Human God with blind devotion. If deployed with the Human God, decreases Evasion by 10% but increases Magic ATK by 15%.',
+        'Unlocks the Lv. 1 passive skill [Wholehearted]. [Wholehearted]: Her eyes are fixed solely on the Human God in blind devotion. When deployed alongside the Human God, increases Crit Rate by 100% and Magic ATK by 150%.',
     },
     mentalBulwark: {
-      name: 'Mental Bulwark',
+      name: 'The Sacrifice Unleashed',
       description:
-        "Activates the Level 1 passive skill [Mental Bulwark]. [Mental Bulwark]: During battle, increase all allies' Heat, Cold, Electric, Poison, and Immaterial DEF by 50.",
+        "When the Human God dies, Min Eun-sol's mind collapses, allowing demonic power to take control of her body After the Human God's death, performs an Additional Response using 'Breaking Point'.Using 'Breaking Point' grants [Mental Breakdown]. [Mental Breakdown]: For 5 turns, HP cannot fall below 1, AP is fixed at 1000, and Magic ATK, Crit Rate, and Crit DMG increase by 300%. While this effect is active, the Human God cannot issue commands, and Min Eun-sol fights on her own. Performs an Additional Response using 'The Gaze of the Dark King' Dies instantly when [Mental Breakdown] ends.",
     },
     human: {
       name: 'Human',
@@ -158,7 +159,7 @@ const rawMinEunSolData = {
         value: '95%',
       },
       description:
-        "Inflicts an unavoidable attack by shocking the enemy's mind. Deals Immaterial DMG equal to N% of magic ATK and reduces the target's AP by 5. If the target has the [One Who Disturbed the King's Offering] effect, deals an additional Immaterial DMG equal to {70,77,84,91,98,105,112,119,126,133}% of magic ATK.",
+        "Shocks the enemy's mind with an unblockable attack.Deals Immaterial DMG equal to N% of Magic ATK.",
     },
     kingsOffering: {
       gameKey: 'KingsOffering',
@@ -169,7 +170,7 @@ const rawMinEunSolData = {
       apCost: 0,
       cooldown: 0,
       description:
-        "\"This creature is the offering of the Dark King, and none shall covet it.\" When attacked by an enemy, deals additional Immaterial DMG equal to {25, 27, 30, 32, 35, 38, 41, 44, 47, 50}% of magic ATK to the target and applies [One Who Disturbed the King's Offering] for 2 rounds. [One Who Disturbed the King's Offering]: Reduces AP recovery by {10, 11, 12, 13, 14, 15, 16, 17, 18, 19}% and reduces all ATK by {10, 11, 12, 13, 14, 15, 16, 17, 18, 19}%.",
+        "“This creature is the offering of the Dark King, and none shall covet it.” At the start of each round, increases the Human God's All ATK and Immaterial Boost by {100,110,120,130,140,150,160,170,180,190}% for 1R. From the start to the end of any unit's turn, increases Min Eun-sol's Magic ATK by the sum of the Human God's ATK stats.",
     },
     devourWill: {
       gameKey: 'LifeWillEater',
@@ -184,7 +185,7 @@ const rawMinEunSolData = {
         value: '57%',
       },
       description:
-        "The authority of the Dark King devours the enemy's will to survive. Deals unblockable magic ATK equal to N% as Immaterial DMG to an enemy, inflicting [Devour Will] for 2R and [Taunt]. [Devour Will]: Reduces Evasion by {40,44,48,52,56,60,64,68,72,76}% and makes Counterattack impossible.",
+        "The Dark King's power devours the enemy's will to survive.Deals Immaterial DMG equal to N% of Magic ATK to the enemy and applies [Loss of Will] for 1R. - [Loss of Will]: Reduces AP by 5 and prevents Evades and Counterattacks.",
     },
     kingsFavor: {
       gameKey: 'KingsConcern',
@@ -195,12 +196,12 @@ const rawMinEunSolData = {
       apCost: 0,
       cooldown: 0,
       description:
-        'Upon successful attack, gain a shield equal to magic ATK of {50,55,60,65,70,75,80,85,90,95}% lasting for 2R.',
+        'From the start to the end of any unit\'s turn, increases Final DMG by {10,20,30,40,50,60,70,80,90,100}% of AP Recovery. This effect reaches its maximum at 300 AP Recovery.',
     },
     kingsWrath: {
       gameKey: 'KingsAnger',
       icon: 'UI_SkillIcon_KingsAnger',
-      name: "The King's Wrath",
+      name: "The Gaze of the Dark King",
       level: '10/10',
       type: 'Skill',
       apCost: 90,
@@ -210,7 +211,18 @@ const rawMinEunSolData = {
         value: '380%',
       },
       description:
-        "This skill can only target an enemy with the [Touched the King's Offering] effect originating from yourself that exists on the battlefield. This attack does not trigger a critical hit and must hit as a Weakness Attack if the target has a weakness.",
+        "A mysterious gaze watches, its owner unknown. Deals Immaterial DMG equal to N% of Magic ATK to the enemy.",
+    },
+    breakingPoint: {
+      gameKey: 'SelfCollapse',
+      icon: 'UI_SkillIcon_KingsConcern',
+      name: 'Breaking Point',
+      level: '1/1',
+      type: 'Passive',
+      apCost: 0,
+      cooldown: 0,
+      description:
+        "[Mental Breakdown]: For 5 turns, HP cannot fall below 1, AP is fixed at 1000, and Magic ATK, Crit Rate, and Crit DMG increase by 300%. While this effect is active, the Human God cannot issue commands, and Min Eun-sol fights on her own.",
     },
   },
   heroId: 2,
@@ -331,10 +343,10 @@ const rawHighlightPatterns = {
   damage: /\b(?:\d{1,3}%\s+of\s+\w{3,15}\s+ATK|\d{1,3}%\s+as\s+\w{3,15}\s+DMG|\w{3,15}\s+DMG)\b/gi,
   effects: /\[([^[\]]{1,150})\]/g,
   buffsDebuffs:
-    /\b(?:Devour\s+Will|One\s+Who\s+Disturbed\s+the\s+King's\s+Offering|Wholehearted|Mental\s+Bulwark|King's\s+Favor|Taunt|Weakness\s+Attack|Counterattack|shield|critical\s+hit)\b/gi,
+    /\b(?:Loss\s+of\s+Will|Mental\s+Breakdown|Breaking\s+Point|The\s+Gaze\s+of\s+the\s+Dark\s+King|Wholehearted|King's\s+Favor|Taunt|Weak\s+Point\s+Attack|Counterattack|shield|critical\s+hit)\b/gi,
   percentages: /\b(\d{1,3}%)\b/g,
   statChanges: /\b(?:reduces?|increases?|decreases?)\s+(?:\w{1,15}\s+){0,5}by\s+(\d{1,3}%?)\b/gi,
-  keywords: /\b(?:unavoidable|unblockable|Choosen\s+Human|blind\s+devotion)\b/gi,
+  keywords: /\b(?:unblockable|Human\s+God|blind\s+devotion|Mental\s+Breakdown)\b/gi,
   attributes:
     /\b(?:AP|Magic\s+ATK|Immaterial|Physical|Slash|Pierce|Crush|Heat|Cold|Electric|Poison|Evasion|ATK|AP\s+recovery|all\s+ATK|DEF|Technic|max\s+HP|HP)\b/gi,
 };

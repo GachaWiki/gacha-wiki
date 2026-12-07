@@ -578,7 +578,7 @@ export const stigmas = {
     {
       name: 'Thorned Heart',
       twoSet: 'Melee ATK +9% during battle',
-      fourSet: 'Upon a successful counterattack, Melee ATK increases by 35% for 2R.',
+      fourSet: 'On a successful Counterattack, increases Melee ATK by 36% for 2R. Stacks up to 5 times.',
       pieces: {
         top: {
           name: 'Thorned Brawler',

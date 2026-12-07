@@ -86,7 +86,7 @@ const rawYeonChaeYoungData = {
 
  // Character Story
  story:
-  "During her adolescence, Yeon Chae-young lost her parents to an Abomination. That experience led her to deeply question the role of the state, which ultimately had a profound influence on her decision to apply to the Bureau of Rift Management. Passing the administrative examination for Rift management—widely considered one of the highest elite paths in the Federation—Yeon Chae-young qualified as a fifth-grade officer and chose to volunteer for field duty, becoming an active field agent. And then she met him. Within the Rift's barrier, sacrificing himself for countless people only to rise again and obliterate the Blood Maker in an instant—she met the chosen human. In that moment, she knew it was destiny.",
+  "During her adolescence, Yeon Chae-young lost her parents to an Abomination. That experience led her to deeply question the role of the state, which ultimately had a profound influence on her decision to apply to the Bureau of Rift Management. Passing the administrative examination for Rift management - widely considered one of the highest elite paths in the Federation - Yeon Chae-young qualified as a fifth-grade officer and chose to volunteer for field duty, becoming an active field agent. And then she met him. Within the Rift's barrier, sacrificing himself for countless people only to rise again and obliterate the Blood Maker in an instant - she met the chosen human. In that moment, she knew it was destiny.",
 
  // Unique Traits
  uniqueTraits: {

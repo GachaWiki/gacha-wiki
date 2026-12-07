@@ -13,10 +13,10 @@ export const tickerItems = [
   {
     date: 'Now',
     game: 'Horizon Walker',
-    text: 'Active coupon code 26HAPPYHW, Erolabs: 26HAPPYHWE, until Nov 30',
+    text: 'Active coupon code in100HWDR, Erolabs: in100HWDRe, until Dec 31',
     href: '/guides/horizon-walker/redeem-codes/',
     isCode: true,
-    code: { label: 'Horizon Walker', panels: ['26HAPPYHW'], until: 'until Nov 30', isNew: true },
+    code: { label: 'Horizon Walker', panels: ['in100HWDR'], until: 'until Dec 31', isNew: true },
   },
   {
     date: 'Now',

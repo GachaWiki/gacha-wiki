@@ -130,7 +130,7 @@ const rawKalinaData = {
     obedience: {
       name: 'Obedience',
       description:
-        'Activates the Level 1 passive skill [Obedience]. [Obedience]: If deployed with the Chosen Human, increases own Melee ATK by 10%. Increases the Melee ATK of all Swamp Rangers by 5%.',
+        'Activates the Level 1 passive skill [Obedience]. [Obedience]: If deployed with the Human God, increases own Melee ATK by 10%. Increases the Melee ATK of all Swamp Elves by 10%.',
     },
     doubleDown: {
       name: 'Double Down',

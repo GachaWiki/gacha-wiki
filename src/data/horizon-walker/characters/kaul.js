@@ -94,7 +94,7 @@ const rawKaulData = {
 
   // Character Story
   story:
-    "Once a warband warrior feared across the stars, Kaul of the Bel-Lamori was a name spoken in dread—a Kesak Sky Pirate with a trail of legendary pillages behind her. When the Rift Crisis struck, her fate was shrouded in rumor. Some claimed she slaughtered her own allies and vanished. Others said she died in the chaos of a world swallowed by rupture.\n\nBut the truth was stranger still. Kaul survived. And against all odds, she made it to Earth.\n\nHer arrival, of course, wasn't without incident. She clashed violently with the Bureau of Rift Management— but somehow, through fire, force, and sheer stubborn will, she was brought into the fold.\n\nNow serving as one of the Human God's Vanguards, Kaul holds onto a simple, almost innocent dream: to save what's left of her world... and one day, return to the glory days of raiding—this time, maybe with the Human God at her side.",
+    "Once a warband warrior feared across the stars, Kaul of the Bel-Lamori was a name spoken in dread - a Kesak Sky Pirate with a trail of legendary pillages behind her. When the Rift Crisis struck, her fate was shrouded in rumor. Some claimed she slaughtered her own allies and vanished. Others said she died in the chaos of a world swallowed by rupture.\n\nBut the truth was stranger still. Kaul survived. And against all odds, she made it to Earth.\n\nHer arrival, of course, wasn't without incident. She clashed violently with the Bureau of Rift Management -  but somehow, through fire, force, and sheer stubborn will, she was brought into the fold.\n\nNow serving as one of the Human God's Vanguards, Kaul holds onto a simple, almost innocent dream: to save what's left of her world... and one day, return to the glory days of raiding - this time, maybe with the Human God at her side.",
 
   // Unique Traits
   uniqueTraits: {
@@ -186,7 +186,7 @@ const rawKaulData = {
         value: '238%',
       },
       description:
-        "OK DaringLeap",
+        "Leaps high and lands at the designated location, attacking enemies nearby. Deals Slash DMG equal to N% of Melee ATK to enemies within a 3m radius and reduces your Weak Point Angle by 120º until the start of your next turn. On attack, has a {40,44,48,52,56,60,64,68,72,76}% chance to apply [Taunt] to the target for 1R.",
     },
     timeToFeast: {
       gameKey: 'TimeToEnjoy',
@@ -197,7 +197,7 @@ const rawKaulData = {
       apCost: 0,
       cooldown: 0,
       description:
-        "OK TimeToEnjoy",
+        "After using a skill other than Standby, increases All DEF by {55,60,65,70,75,80,85,90,95,100}% of current SPD. This effect lasts until the start of the user's next turn.",
     },
     masochisticFrenzy: {
       gameKey: 'Masochism',
@@ -208,7 +208,7 @@ const rawKaulData = {
       apCost: 45,
       cooldown: 2,
       description:
-        "OK Masochism",
+        "Lowers the shield and shifts into an aggressive stance. Restores HP equal to 100% of max HP and gains the [Seeker of Pleasure] effect, becoming driven solely by lust and destruction.",
       replacedBy: 'irresistibleUrge',
     },
     slaughterTheWeak: {
@@ -224,7 +224,7 @@ const rawKaulData = {
         value: '100%',
       },
       description:
-        "Deals Slash DMG equal to {100,190}% of the user's Melee ATK to enemies within a 3m, 75° cone in front.",
+        "Can only be used when HP is above 1%. Swings the blade in a wide, sweeping arc to strike nearby enemies. Upon use, takes Fixed DMG equal to the user's Shield value + 20% of Max HP, but HP cannot drop below 1 during this turn. Deals Slash DMG equal to {100,110,120,130,140,150,160,170,180,190}% of the user's Melee ATK to enemies within a 3m, 75° cone in front.",
       replaces: 'gapStab',
       isReplacement: true,
     },
@@ -241,7 +241,7 @@ const rawKaulData = {
         value: '150%',
       },
       description:
-        "PLACEHOLDER",
+        "Counts as a Basic Skill and can only be used when HP is 60% or below. Temporarily increases Critical Rate by 100% and boosts Crit DMG by 1.75% for every 1% HP lost. Deals Slash DMG equal to {150,165,180,195,210,225,240,255,270,285}% of the user's Melee ATK to the target and Splash Slash DMG equal to {80,88,96,104,112,120,128,136,144,152}% of the user's Melee ATK to nearby enemies. This attack ignores counterattacks. After use, removes the [Seeker of Pleasure] effect and restores HP equal to 100% of Max HP.",
       replaces: 'masochisticFrenzy',
       isReplacement: true,
     },
@@ -254,7 +254,7 @@ const rawKaulData = {
       apCost: 0,
       cooldown: 0,
       description:
-        "PLACEHOLDER",
+        "When 'Masochistic Frenzy' is used, and the [Seeker of Pleasure] effect is active, the skills 'Gap Stab' and 'Masochistic Frenzy' are replaced with 'Slaughter the Weak' and 'Irresistible Urge', respectively.",
       isReplacementTrigger: true,
       triggersReplacements: ['gapStab', 'masochisticFrenzy'],
     },

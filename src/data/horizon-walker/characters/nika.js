@@ -152,7 +152,7 @@ const rawNikaData = {
         value: '57%',
       },
       description:
-        "Targets up to 3 enemies in order of proximity and fires poisoned arrows drenched in a special toxin. On hit, deals Melee ATK N% as Pierce DMG and inflicts 1 stack of [Necrotoxin]. - [Necrotoxin]: Accumulates based on the user’s Accuracy {70,77,84,91,98,105,112,119,126,133}%. Newly applied stacks also scale with the user’s Additional DMG Boost and Poison Boost. At the start of each round, the afflicted target takes Additional Poison DMG equal to 100% of accumulated Necrotoxin. This effect can stack up to 6 times with the same name.",
+        "Targets up to 3 enemies in order of proximity and throws poisoned arrows drenched in a specially prepared toxin. On hit, deals Pierce DMG equal to N% of Melee ATK and applies 1 stack of [Necrotoxin]. - [Necrotoxin]: Accumulates a Necrotoxin value equal to {100,110,120,130,140,150,160,170,180,190}% of the caster's Accuracy. Newly accumulated Necrotoxin values are affected by the caster's Additional DMG Boost and Poison Boost. At the start of each round, affected targets take additional Poison DMG equal to 100% of their accumulated Necrotoxin value. Effects of the same name stack up to 6 times.",
     },
     lethalPoison: {
       gameKey: 'DeadlyPoison',
@@ -167,7 +167,7 @@ const rawNikaData = {
         value: '57%',
       },
       description:
-        "When the user’s attack hits, inflicts 1 stack of [Necrotoxin]. If the target is already afflicted, additionally deals {30,33,36,39,42,45,48,51,54,57}% of the accumulated Necrotoxin as Additional Poison DMG. (This bonus damage does not scale with the user’s Additional DMG Boost or Poison Boost.) [Necrotoxin]: Accumulates based on the user’s Accuracy {70,77,84,91,98,105,112,119,126,133}%. Newly applied stacks also scale with the user’s Additional DMG Boost and Poison Boost. At the start of each round, the afflicted target takes Additional Poison DMG equal to 100% of accumulated Necrotoxin. This effect can stack up to 6 times with the same name.",
+        "On a successful hit, applies 1 stack of [Necrotoxin] to the target. When attacking a target already affected by [Necrotoxin], deals additional Poison DMG equal to {30,33,36,39,42,45,48,51,54,57}% of the accumulated Necrotoxin value. This additional damage is not affected by the caster's Additional DMG Boost or Poison Boost. - [Necrotoxin]: Accumulates a Necrotoxin value equal to {100,110,120,130,140,150,160,170,180,190}% of the caster's Accuracy. Newly accumulated Necrotoxin values are affected by the caster's Additional DMG Boost and Poison Boost. At the start of each round, affected targets take additional Poison DMG equal to 100% of their accumulated Necrotoxin value. Effects of the same name stack up to 6 times.",
     },
     poisonAccumulation: {
       gameKey: 'PoisonAccumulation',

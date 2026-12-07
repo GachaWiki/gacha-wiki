@@ -91,7 +91,7 @@ const rawMu_ying_yingData = {
       icon: "UI_SkillIcon_PlasmaExplosion",
       name: "Plasma Burst",
       type: 'Skill',
-      description: "Unleashes a powerful electric discharge, creating an electrified field for a short duration. Deals Electric DMG equal to {80,88,96,104,112,120,128,136,142,150}% of Melee ATK to enemies within a 5m radius. On a successful hit, inflicts [Electrocution] for 2R. At EX+1, also inflicts Taunt for 2R on a successful hit. [Electrocution]: When hit, deals additional Electric DMG equal to {200,220,240,260,280,300,320,340,360,380}% of the caster's Electric DEF to enemies within a 5m radius. When hit by Electric DMG, this effect triggers one additional time. DMG from [Electrocution] only occurs after 'Plasma Burst' has been used at least once. At EX+2, adds additional Electric DMG equal to 20% of Electric DEF.",
+      description: "Unleashes a powerful electric discharge, creating an electrified field for a short duration. Deals Electric DMG equal to {80,88,96,104,112,120,128,136,144,152}% of Melee ATK to enemies within a 5m radius. On a successful hit, inflicts [Electrocution] for 2R. At EX+1, also inflicts Taunt for 2R on a successful hit. [Electrocution]: When hit, deals additional Electric DMG equal to {200,220,240,260,280,300,320,340,360,380}% of the caster's Electric DEF to enemies within a 5m radius. When hit by Electric DMG, this effect triggers one additional time. DMG from [Electrocution] only occurs after 'Plasma Burst' has been used at least once. At EX+2, adds additional Electric DMG equal to 20% of Electric DEF.",
     },
     swift: {
       gameKey: "Swift",

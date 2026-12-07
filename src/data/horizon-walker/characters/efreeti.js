@@ -193,7 +193,7 @@ const rawEfreetiData = {
       apCost: 15,
       cooldown: 0,
       description:
-        'Forge a pact to share the power of the Eternal Flame. This skill can only be used when HP is 80% or higher. Consumes 30% of base Max HP and 50% of current HP to activate. Generates a 5m radius [Ember Garden] zone that moves with the caster and restores 15 AP. Grants the [Emberbound] effect to a targeted ally. When a [Emberbound] ally successfully lands an attack, the caster restores {5.5,6,6.5,7,7.5,8,8.5,9,9.5,10}% of Max HP as healing. If the ally is hit, the caster suffers 15% of their current HP as Fixed DMG.',
+        'Forms a pact to share the power of the Eternal Flame. This skill can only be used at 80% HP or higher. Consumes 30% of your Base Max HP to activate. Creates a [Ember Garden] zone with a 5m radius that moves with you, refunds 15 AP, and grants the designated ally [Emberbound]. When the ally with [Emberbound] successfully hits an enemy, you recover HP equal to {5.5,6,6.5,7,7.5,8,8.5,9,9.5,10}% of Max HP. When that ally is hit, you take Fixed DMG equal to 15% of your current HP. This skill can only be used once per battle.',
     },
   },
 

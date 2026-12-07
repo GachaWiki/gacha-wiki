@@ -162,7 +162,7 @@ const rawJuhaData = {
       apCost: 0,
       cooldown: 0,
       description:
-        'Allies with over 50% HP who attack using a <Firearm> based skill receive the [Blessing of Firepower] effect from the Bullet Priestess. [Blessing of Firepower]: Increases AP Recovery by {15,16.5,18,19.5,21,22.5,24,25.5,27,28.5}%, Ranged ATK by {25,28,31,34,37,40,43,46,49,52}%, and Pierce Boost and Crush Boost by {8,8.5,9,9.5,10,10.5,11,11.5,12}% until the start of the next round. When the effect ends, inflicts fixed damage equal to 5% of current HP.',
+        'When an ally with 50% HP or more uses a <Firearm>-based skill, they gain [Blessing of Firepower] from the Bullet Priestess. - [Blessing of Firepower]: Until the start of the next round, increases AP Recovery by {15,16.5,18,19.5,21,22.5,24,25.5,27,28.5}%, Ranged ATK by {25,28,31,34,37,40,43,46,49,52}%, and Pierce Boost and Crush Boost by {8,8.5,9,9.5,10,10.5,11,11.5,12,12.5}%. When the effect ends, takes Fixed DMG equal to 5% of current HP.',
     },
     theExecutioner: {
       gameKey: 'EnforcementShooter',

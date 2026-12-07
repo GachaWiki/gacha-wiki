@@ -6,6 +6,42 @@
 export const bannerRuns = [
   {
     type: "rerun",
+    start: "2026-12-03", end: "2026-12-17",
+    approximate: false, reconstructed: false,
+    entries: [
+      { name: "Soft & Cozy Hikikomori", kind: "vanguard", charSlug: "berga" },
+      { name: "Crimson Veil Torturas", kind: "weapon", weaponImage: "Weapon_FullIMG_Torturas_ForBerga" },
+      { name: "Nocturnal Watcher", kind: "weapon", weaponImage: "Weapon_FullIMG_DualSword_ForSamarika" },
+    ],
+    bannerImage: "patch-notes/0118ee064e7d.webp",
+    sourceNote: "update-2026-12-02",
+    sourceUrl: "/guides/horizon-walker/updates/update-2026-12-02/",
+  },
+  {
+    type: "debut",
+    start: "2026-11-19", end: "2026-12-17",
+    approximate: false, reconstructed: false,
+    entries: [
+      { name: "Caller of the Ancestors, Dorothea", kind: "vanguard", charSlug: "dorothea", noteImage: "patch-notes/ccfb794490d1.webp" },
+      { name: "Wail of the Vengeful Dead", kind: "weapon", weaponImage: "Weapon_FullIMG_TwoHandedMaul_ForDorothea" },
+    ],
+    bannerImage: "patch-notes/9ea5491796d1.webp",
+    sourceNote: "update-2026-11-18",
+    sourceUrl: "/guides/horizon-walker/updates/update-2026-11-18/",
+  },
+  {
+    type: "rerun",
+    start: "2026-11-19", end: "2026-12-17",
+    approximate: false, reconstructed: false,
+    entries: [
+      { name: "The Grand Ancestor's Spirit", kind: "weapon", weaponImage: "Weapon_FullIMG_TheGrandAncestorsSpirit" },
+    ],
+    bannerImage: null,
+    sourceNote: "update-2026-11-18",
+    sourceUrl: "/guides/horizon-walker/updates/update-2026-11-18/",
+  },
+  {
+    type: "rerun",
     start: "2026-11-05", end: "2026-11-19",
     approximate: false, reconstructed: false,
     entries: [
@@ -1011,6 +1047,11 @@ export const focusedSearches = [
     "start": "2026-04-09",
     "end": "2026-04-23",
     "note": "update-2026-04-08"
+  },
+  {
+    "start": "2026-12-03",
+    "end": "2026-12-17",
+    "note": "update-2026-12-02"
   }
 ];
 
@@ -1018,6 +1059,17 @@ export const focusedSearches = [
 // from the patch notes; characters never introduced there are launch roster
 // (2024-11-21, the first maintenance the notes cover).
 export const characterReleases = [
+  {
+    "name": "Dorothea",
+    "slug": "dorothea",
+    "rarity": "EX",
+    "image": "Dorothea",
+    "date": "2026-11-19",
+    "via": "banner",
+    "bannerName": "Caller of the Ancestors, Dorothea",
+    "sourceNote": "update-2026-11-18",
+    "sourceUrl": "/guides/horizon-walker/updates/update-2026-11-18/"
+  },
   {
     "name": "Mu Yingying",
     "slug": "mu-ying-ying",
@@ -1635,17 +1687,6 @@ export const characterReleases = [
     "sourceUrl": null
   },
   {
-    "name": "Dorothea",
-    "slug": "dorothea",
-    "rarity": "EX",
-    "image": "Dorothea",
-    "date": "2024-11-21",
-    "via": "launch",
-    "bannerName": null,
-    "sourceNote": null,
-    "sourceUrl": null
-  },
-  {
     "name": "Delia",
     "slug": "delia",
     "rarity": "A",
@@ -1727,6 +1768,14 @@ export const characterReleases = [
 // Demi-God Ascension release dates. batch: true = released with the system
 // itself (the patch note introduces the system without naming characters).
 export const demiReleases = [
+  {
+    "name": "Berga",
+    "slug": "berga",
+    "date": "2026-12-03",
+    "batch": false,
+    "note": "update-2026-12-02",
+    "url": "/guides/horizon-walker/updates/update-2026-12-02/"
+  },
   {
     "name": "Yui",
     "slug": "yui",

@@ -75,7 +75,7 @@ export const prerender = true;
             <div class="demi-db-id">
               <h3 class="demi-db-name">{d.name}</h3>
               <div class="demi-db-meta">
-                <span class="demi-db-cost" title="Deployment cost">DP {d.deploymentCost}</span>
+                <span class="demi-db-cost" title={d.deploymentCost != null ? 'Deployment cost' : 'In the game data but not released yet'}>{d.deploymentCost != null ? `DP ${d.deploymentCost}` : 'Unreleased'}</span>
                 {d.slug && demiBySlug[d.slug] && (
                   <span
                     class="demi-db-rel"

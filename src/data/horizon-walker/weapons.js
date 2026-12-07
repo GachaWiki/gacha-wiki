@@ -59,6 +59,10 @@ import { mu_ying_yingData } from './characters/mu-ying-ying.js';
 import { dorotheaData } from './characters/dorothea.js';
 import { marikaData } from './characters/marika.js';
 import { juzaData } from './characters/juza.js';
+// Staged in the Dec 3 2026 build: real stats + skills, no name or art in the game yet
+import { rhasadinaData } from './characters/rhasadina.js';
+import { claraData } from './characters/clara.js';
+import { charlotteData } from './characters/charlotte.js';
 
 // Helper function to extract weapon skills from character data
 function extractWeaponSkills(characterData) {
@@ -143,6 +147,10 @@ const CHARACTER_DATA = {
   dorothea: dorotheaData,
   marika: marikaData,
   juza: juzaData,
+  // Staged (Dec 3 2026 build): shipped without a name or art; pages show a placeholder
+  rhasadina: rhasadinaData,
+  clara: claraData,
+  charlotte: charlotteData,
 };
 
 // Dynamically build weapon skills from character data

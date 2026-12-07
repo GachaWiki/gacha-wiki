@@ -102,7 +102,10 @@ const hasNonExVariation = nonExSkillTexts.length > 1;
 const signatureShortName = weapon.signatureSkill?.name
   ? skillNameZh(weapon.signatureSkill.name).replace(/^[^:]+Signature:\s*/, '').replace(/^[^：]+专属[：:]\s*/, '')
   : '';
-const uniqueSkillName = weapon.uniqueSkill?.name ? skillNameZh(weapon.uniqueSkill.name) : '';
+// Game names carry their own "Unique:" tag (EN / ko / ja / zh wording); the heading already says it
+const uniqueSkillName = weapon.uniqueSkill?.name
+  ? skillNameZh(weapon.uniqueSkill.name).replace(/^(?:Unique|고유|固有)\s*[:：]\s*/, '')
+  : '';
 const specialEffectName = weapon.specialEffect?.name
   ? skillNameZh(weapon.specialEffect.name).replace(/^Unique:\s*/, '')
   : '';

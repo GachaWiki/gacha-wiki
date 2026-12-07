@@ -208,7 +208,7 @@ const rawOslaData = {
         value: '57%',
       },
       description:
-        'With a shout filled with intense determination, demoralizes enemies and boosts own resolve. Deals Immaterial DMG equal to N% of magic ATK. Hit enemies lose 10 AP, while self gains the [Primal Regeneration] effect for 2R and Aggro Adjustment increases. - [Primal Regeneration]: Whenever damaged, recovers HP by {30,33,36,39,42,45,48,51,54,57}% of magic ATK. This recovery amount increases as the current HP ratio decreases, up to 4 times at 40% HP ratio.',
+        'Lets out a fierce battle cry to break the enemy\'s morale and bolster your own resolve. Deals Immaterial DMG equal to N% of Magic ATK. Reduces the AP of enemies hit by {10,11,12,13,14,15,16,17,18,19}, grants yourself [Primal Regeneration] for 2R, and increases Aggro Adjustment. - [Primal Regeneration]: Whenever hit, restores HP equal to {30,33,36,39,42,45,48,51,54,57}% of Magic ATK. The healing amount increases as current HP percentage decreases, up to 4 times at 40% HP.',
     },
     endlessMalice: {
       gameKey: 'EndlessKillingAura',

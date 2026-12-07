@@ -114,7 +114,7 @@ const samarikaData = {
         value: 'Melee ATK 190%',
       },
       description:
-        'Leaps over the target while throwing a swamp trap. Deals Slash DMG equal to N% of Melee ATK and has a {55,60,65,70,75,80,85,90,95,100}% chance to apply [Slow] effect for 2R. Weakness attacks cannot be performed with this skill. - [Slow]: Reduces SPD by 40%.',
+        'Leaps over the target while throwing a swamp trap. Deals Slash DMG equal to N% of Melee ATK and has a {55,60,65,70,75,80,85,90,95,100}% chance to apply [Slow] for 2R. Then gains [Beast of the Night] for 1R. This skill cannot perform Weak Point Attacks. - [Slow]: Reduces SPD by 40%. - [Beast of the Night]: Increases Evasion by {10,20,30,40,50,60,70,80,90,100}%.',
     },
     skill4: {
       gameKey: 'TheFangsOfABog',
@@ -129,7 +129,7 @@ const samarikaData = {
         value: 'Melee ATK 257%',
       },
       description:
-        "Leaps low toward the enemy, slashing past them with a deadly dual strike from both Harpes. Deals Slash DMG equal to N% of Melee ATK as the user vaults over the target.If the target is afflicted with [Slow], deals additional Slash DMG equal to {100,110,120,130,140,150,160,170,180,190}% of the user’s combined Melee ATK and Base Evasion.",
+        "Leaps low over the enemy, landing a deadly strike with both Harpes. Deals Slash DMG equal to N% of Melee ATK while vaulting over the target. Against a target affected by [Slow], deals additional Slash DMG equal to {100,110,120,130,140,150,160,170,180,190}% of the combined Melee ATK and Evasion.",
     },
   },
 
@@ -142,7 +142,7 @@ const samarikaData = {
     trait2: {
       name: 'Swamp Hunting',
       description:
-        "Activates the Level 3 passive skill [Hunter's Intuition]. [Hunter's Intuition]: At the end of a turn in which the user attacks, there is a 90% chance to trigger the Throw Swamp Trap follow-up skill. [Throw Swamp Trap]: Throws a swamp trap at the enemy, dealing Poison DMG equal to 36% of Melee ATK and has a 65% chance to reduce the target's SPD by 40%. Each time this skill is used, the user's Crit Rate increases by 5%, stacking up to 5 times.",
+        "Activates the Level 3 passive skill [Hunter's Intuition]. [Hunter's Intuition]: After attacking, performs an Additional Response using [Throw Swamp Trap]. [Throw Swamp Trap]: Throws a swamp trap at the enemy, dealing Poison DMG equal to 36% of Melee ATK and creating a Poison zone with a 2m radius. At the end of each turn, the zone deals additional Poison DMG equal to 100% of Melee ATK and applies [Swamp Poison] and [Slow]. Up to 5 Poison zones can exist at once. When more than 5 zones are created, the oldest zone disappears. Each zone disappears after dealing damage 5 times. [Slow]: Reduces SPD by 40%. [Swamp Poison]: Accumulates a Swamp Poison value equal to 100% of the caster's Evasion. Newly accumulated Swamp Poison values from this effect are affected by the caster's Additional DMG Boost and Poison Boost. At the end of each turn, affected targets take additional Poison DMG equal to 100% of their accumulated Swamp Poison value. Effects of the same name stack up to 20 times.",
     },
     trait3: {
       name: 'Swamp Elf',
@@ -171,12 +171,12 @@ const samarikaData = {
       unique: {
         name: "Silent Wings",
         type: 'Unique',
-        description: "During combat, Crit Rate increases by {20,25,30,35,40}%. While it is your turn, enemies afflicted with [Slow] are visible. If you attack and at least one enemy has the [Slow] effect, your Slash Boost and Poison Boost each increase by {40,50,60,70,80}% until the end of the turn.",
+        description: "During battle, increases Crit Rate by {20,25,30,35,40}%. During your turn, enemies affected by [Slow] are visible. On a successful hit against an enemy affected by [Slow], increases your Slash Boost and Poison Boost by {40,50,60,70,80}% each until the end of the turn.",
       },
       signature: {
         name: "Samarika Signature: Owl Huntress",
         type: 'Signature',
-        description: "At the start of battle, gains 30 AP and increases Slash Boost and Poison Boost by 12% of base Evasion. This bonus can reach up to 30%. When successfully hitting an enemy afflicted with [Slow] during your turn, deal additional Poison DMG equal to 9% of base Melee ATK × the total AP spent on skills that turn. This Additional DMG can Crit. The additional Slash DMG dealt by Fang of the Swamp can also Crit. After using this skill, its cooldown is reduced by 2 rounds and you recover 55 AP. Cooldown reduction and AP recovery effect can trigger once every 2 rounds.",
+        description: "At the start of battle, gains AP equal to 10% of Base Evasion and increases Crit Rate by 10% of Base Evasion. On a successful hit against a target affected by [Slow], deals additional Poison DMG equal to 100% of the combined Melee ATK and Evasion, then applies [Swamp Poison]. On a successful hit against a target affected by [Swamp Poison], deals additional Poison DMG equal to 200% of the accumulated Swamp Poison value. This additional Poison DMG increases based on your Crit DMG. During battle, after using 'Fang of the Swamp', reduces its cooldown by 2R and refunds 55 AP. The cooldown reduction and AP refund can activate up to 2 times per round. [Slow]: Reduces SPD by 40%. [Swamp Poison]: Accumulates a Swamp Poison value equal to 100% of the caster's Evasion. Newly accumulated Swamp Poison values from this effect are affected by the caster's Additional DMG Boost and Poison Boost. At the end of each turn, affected targets take additional Poison DMG equal to 100% of the accumulated Swamp Poison value. Effects of the same name stack up to 20 times.",
       },
     },
     levelStats: {
@@ -185,8 +185,8 @@ const samarikaData = {
     },
     exLevels: {
       effects: [
-        { name: "During combat, Crit Rate increases", valuesByLevel: "20% / 25% / 30% / 35% / 40%" },
-        { name: "If you attack and at least one enemy has the [Slow] effect, your Slash Boost and Poison Boost each increase", valuesByLevel: "40% / 50% / 60% / 70% / 80%" },
+        { name: "During battle, increases Crit Rate", valuesByLevel: "20% / 25% / 30% / 35% / 40%" },
+        { name: "On a successful hit against an enemy affected by [Slow], increases your Slash Boost and Poison Boost by", valuesByLevel: "40% / 50% / 60% / 70% / 80%" },
       ],
     },
   },

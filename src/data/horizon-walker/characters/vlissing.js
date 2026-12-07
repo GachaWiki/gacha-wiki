@@ -162,7 +162,7 @@ const rawVlissingData = {
       apCost: 0,
       cooldown: 0,
       description:
-        "Redirects the current—granting life to allies and suffering to enemies. Grants the targeted ally 1 stack of [Clean Flow] and the targeted enemy 1 stack of [Tangled Flow]. Both effects stack up to 5 times.",
+        "Redirects the current - granting life to allies and suffering to enemies. Grants the targeted ally 1 stack of [Clean Flow] and the targeted enemy 1 stack of [Tangled Flow]. Both effects stack up to 5 times.",
     },
   },
 

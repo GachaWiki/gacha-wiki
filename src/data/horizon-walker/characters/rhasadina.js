@@ -126,7 +126,7 @@ const rawRhasadinaData = {
         value: '57%',
       },
       description:
-        "Pulls out a fruit(?) from a mysterious fruit pouch and throws it to attack. Deals Crush DMG equal to 57% of magic ATK and applies the [Fruit Fragment] effect for 3R. [Fruit Fragment]: At the start of each round, inflicts Pierce DMG equal to 30% of the caster's magic ATK.",
+        "Takes a mysterious fruit(?) from a strange pouch and throws it at the target. Deals Crush DMG equal to N% of Magic ATK and applies [Fruit Fragment] for 3R. - [Fruit Fragment]: At the start of each round, takes Pierce DMG equal to {30,33,36,39,42,45,48,51,54,57}% of the caster's Magic ATK.",
     },
     aspectShift: {
       gameKey: 'PhaseShift',
@@ -163,8 +163,40 @@ const rawRhasadinaData = {
     },
   },
 
-  // Weapon - Not yet released in game
-  weapon: null,
+  // STAGED (Dec 3 2026 build): the game ships this weapon's stats and skills, but no name, flavor text or art yet. The name is a wiki placeholder, not game text.
+  weapon: {
+    name: "Unnamed Mana Shard (unreleased)",
+    type: "Mana Shard",
+    rarity: 'EX',
+    image: "Weapon_FullIMG_ShardOfSpell_ForRhasadina",
+    maxLevel: 60,
+    stats: {
+      "Magic ATK (weapon)": "77",
+      "Evade (%)": "98%",
+    },
+    uniqueSkills: {
+      unique: {
+        name: "Unique: Fairy’s Guidance",
+        type: 'Unique',
+        description: "At the start of battle, increases AP by {5,7,9,11,13}. At the start of battle, increases Magic ATK by {5,10,15,20,25}%.",
+      },
+      signature: {
+        name: "Rhasadina Signature: 100% at Pity",
+        type: 'Signature',
+        description: "On the first turn of each round, performs an Additional Response using 'Game Spice'. If nothing happens when 'Game Spice' is used, gains 1 stack of [One Step from Pity]. Upon reaching 2 stacks of [One Step from Pity], removes all stacks and immediately applies all effects of 'Game Spice' to allies and enemies. This effect can stack with the ATK increase effect of 'Game Spice'. Cannot gain [One Step from Pity] while [Pity] is active. [One Step from Pity]: An additional effect of 'Game Spice'. Cannot gain this effect while [Pity] is active.",
+      },
+    },
+    levelStats: {
+      "Magic ATK (weapon)": [12.1, 77.0],
+      "Evade (%)": [15.4, 98.0],
+    },
+    exLevels: {
+      effects: [
+        { name: "At the start of battle, increases AP by", valuesByLevel: "5 / 7 / 9 / 11 / 13" },
+        { name: "At the start of battle, increases Magic ATK by", valuesByLevel: "5% / 10% / 15% / 20% / 25%" },
+      ],
+    },
+  },
   heroId: 42,
 
   rarityStages: {

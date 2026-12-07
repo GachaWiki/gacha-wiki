@@ -187,7 +187,7 @@ const rawGriseldaData = {
       apCost: 47,
       cooldown: 2,
       description:
-        "Bends space with overwhelming arcane power. Increases the SPD of all allies (excluding self) by {100,110,120,130,140,150,160,170,180,190}% of the Arcane Elemental’s base AP recovery until the end of their turn, and creates an [Undefined Space] zone at the target location for 3 rounds. Allies within the [Uncertain Space] zone recover a portion of AP spent on movement. Enemies within the zone are periodically pulled toward its center.",
+        "Bends space with overwhelming arcane power. Increases each ally's SPD by {100,110,120,130,140,150,160,170,180,190}% of the Queen of Arcane Elemental's Base AP Recovery until the end of their turn. Creates a [Undefined Space] zone with an 8m radius at the designated location for 3R. Allies within the [Undefined Space] zone recover a portion of the AP spent on movement, while enemies are periodically pulled toward its center.",
     },
     certainFortune: {
       gameKey: 'DeterminedLuck',
@@ -198,7 +198,7 @@ const rawGriseldaData = {
       apCost: 0,
       cooldown: 0,
       description:
-        "On hit, grants all allies a [Banish Misfortune] shield for 1 round (does not stack), and restores HP to allies within [Undefined Space] equal to {20,22,24,26,28,30,32,34,36,38}% of the Arcane Elemental’s Max HP. The lower the target’s current HP, the more HP is restored—up to an additional 40%.",
+        "On hit, grants all allies a [Banish Misfortune] shield for 1 round (does not stack), and restores HP to allies within [Undefined Space] equal to {20,22,24,26,28,30,32,34,36,38}% of the Arcane Elemental’s Max HP. The lower the target’s current HP, the more HP is restored - up to an additional 40%.",
     },
     quantumSingularity: {
       gameKey: 'QuantumSingularity',

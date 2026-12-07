@@ -125,8 +125,7 @@ const rawTxManticoreData = {
     type: 'Ranged ATK',
     value: '114%',
    },
-   description:
-    "Fires machine gun at the enemy. Deals Pierce DMG equal to N% of Ranged ATK to the enemies hit by the attack. After the basic attack, performs a Support Attack with the 'Detection Shot' skill on a random enemy, dealing Pierce DMG equal to 35% of Ranged ATK. Detection Shot Attacks a random enemy, dealing Pierce DMG equal to 35% of Ranged ATK.",
+   description: 'Fires a machine gun at the enemy. Deals Pierce DMG equal to N% of Ranged ATK to enemies hit. After using a Basic ATK, performs a Support ATK using \'Detection Shot\' against a random enemy.  Detection Shot Fires a machine gun at the enemy. Deals Pierce DMG equal to {35,39,42,46,49,53,56,60,63,67}% of Ranged ATK to the enemy hit.',
   },
   tacticalClearing: {
    gameKey: 'TacticalSecurity',
@@ -188,7 +187,7 @@ const rawTxManticoreData = {
     type: 'Ranged ATK',
     value: '35%',
    },
-   description: 'Fires machine gun at the enemy. Deals Pierce DMG equal to N% of Ranged ATK to the enemies hit by the attack. After the basic attack, performs a Support Attack with the \'Detection Shot\' skill on a random enemy, dealing Pierce DMG equal to 35% of Ranged ATK. Detection Shot Attacks a random enemy, dealing Pierce DMG equal to 35% of Ranged ATK.',
+   description: 'Detection Shot Fires a machine gun at the enemy. Deals Pierce DMG equal to {35,39,42,46,49,53,56,60,63,67}% of Ranged ATK to the enemy hit.',
   },
  },
 

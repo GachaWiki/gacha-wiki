@@ -4,6 +4,7 @@ export const CHAR_SKINS = {
   2: [
     { id: 16, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_MinEunsol_N01.png', fullIcon: 'UI_Icon_Hero_Full_MinEunsol_N01.png', isDefault: true },
     { id: 58, number: 'S01', name: "BunnyGirl", icon: 'UI_Icon_Hero_MinEunsol_S01.png', fullIcon: 'UI_Icon_Hero_Full_MinEunsol_S01.png', isDefault: false },
+    { id: 233, number: 'S02', name: "Dress of Everlasting Devotion", icon: 'UI_Icon_Hero_MinEunsol_S02.png', fullIcon: 'UI_Icon_Hero_Full_MinEunsol_S02.png', isDefault: false },
   ],
   3: [
     { id: 15, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Everette_N01.png', fullIcon: 'UI_Icon_Hero_Full_Everette_N01.png', isDefault: true },
@@ -40,7 +41,7 @@ export const CHAR_SKINS = {
     { id: 112, number: 'S03', name: "Bloomers", icon: 'UI_Icon_Hero_YeonChaeyoung_S03.png', fullIcon: 'UI_Icon_Hero_Full_YeonChaeyoung_S03.png', isDefault: false },
     { id: 144, number: 'S04', name: "Inverted Bunny Girl", icon: 'UI_Icon_Hero_YeonChaeyoung_S04.png', fullIcon: 'UI_Icon_Hero_Full_YeonChaeyoung_S04.png', isDefault: false },
     { id: 175, number: 'S05', name: "Barely-Maid", icon: 'UI_Icon_Hero_YeonChaeyoung_S05.png', fullIcon: 'UI_Icon_Hero_Full_YeonChaeyoung_S05.png', isDefault: false },
-    { id: 221, number: 'S06', name: "Swimsuit", icon: 'UI_Icon_Hero_YeonChaeyoung_S06.png', fullIcon: 'UI_Icon_Hero_Full_YeonChaeyoung_S06.png', isDefault: false },
+    { id: 221, number: 'S06', name: "On the Edge of Reason", icon: 'UI_Icon_Hero_YeonChaeyoung_S06.png', fullIcon: 'UI_Icon_Hero_Full_YeonChaeyoung_S06.png', isDefault: false },
     { id: 5, number: 'UW01', name: "Lingerie", icon: 'UI_Icon_Hero_YeonChaeyoung_UW01.png', fullIcon: 'UI_Icon_Hero_Full_YeonChaeyoung_UW01.png', isDefault: false },
   ],
   8: [
@@ -68,7 +69,7 @@ export const CHAR_SKINS = {
     { id: 13, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Erneste_N01.png', fullIcon: 'UI_Icon_Hero_Full_Erneste_N01.png', isDefault: true },
     { id: 60, number: 'S01', name: "Swimsuit", icon: 'UI_Icon_Hero_Erneste_S01.png', fullIcon: 'UI_Icon_Hero_Full_Erneste_S01.png', isDefault: false },
     { id: 179, number: 'S02', name: "Barely-Maid", icon: 'UI_Icon_Hero_Erneste_S02.png', fullIcon: 'UI_Icon_Hero_Full_Erneste_S02.png', isDefault: false },
-    { id: 220, number: 'S03', name: "Bikini Armor", icon: 'UI_Icon_Hero_Erneste_S03.png', fullIcon: 'UI_Icon_Hero_Full_Erneste_S03.png', isDefault: false },
+    { id: 220, number: 'S03', name: "Bikini Armor of Valor", icon: 'UI_Icon_Hero_Erneste_S03.png', fullIcon: 'UI_Icon_Hero_Full_Erneste_S03.png', isDefault: false },
   ],
   13: [
     { id: 20, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Araha_N01.png', fullIcon: 'UI_Icon_Hero_Full_Araha_N01.png', isDefault: true },
@@ -113,6 +114,7 @@ export const CHAR_SKINS = {
     { id: 127, number: 'S02', name: "BunnyGirl", icon: 'UI_Icon_Hero_Samarika_S02.png', fullIcon: 'UI_Icon_Hero_Full_Samarika_S02.png', isDefault: false },
     { id: 128, number: 'S03', name: "Barely-Maid", icon: 'UI_Icon_Hero_Samarika_S03.png', fullIcon: 'UI_Icon_Hero_Full_Samarika_S03.png', isDefault: false },
     { id: 204, number: 'S04', name: "Battlesuit", icon: 'UI_Icon_Hero_Samarika_S04.png', fullIcon: 'UI_Icon_Hero_Full_Samarika_S04.png', isDefault: false },
+    { id: 235, number: 'S05', name: "A Heartfelt Holy Night", icon: 'UI_Icon_Hero_Samarika_S05.png', fullIcon: 'UI_Icon_Hero_Full_Samarika_S05.png', isDefault: false },
   ],
   24: [
     { id: 24, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_T10_BloodMaker_N01.png', fullIcon: 'UI_Icon_Hero_Full_T10_BloodMaker_N01.png', isDefault: true },
@@ -217,7 +219,7 @@ export const CHAR_SKINS = {
   ],
   44: [
     { id: 43, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Berga_N01.png', fullIcon: 'UI_Icon_Hero_Full_Berga_N01.png', isDefault: true },
-    { id: 79, number: 'S01', name: "Traditional", icon: 'UI_Icon_Hero_Berga_S01.png', fullIcon: 'UI_Icon_Hero_Full_Berga_S01.png', isDefault: false },
+    { id: 79, number: 'S01', name: "Torta Traditional Costume", icon: 'UI_Icon_Hero_Berga_S01.png', fullIcon: 'UI_Icon_Hero_Full_Berga_S01.png', isDefault: false },
     { id: 110, number: 'S02', name: "Cowgirl", icon: 'UI_Icon_Hero_Berga_S02.png', fullIcon: 'UI_Icon_Hero_Full_Berga_S02.png', isDefault: false },
   ],
   45: [
@@ -229,7 +231,7 @@ export const CHAR_SKINS = {
     { id: 44, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Nymset_N01.png', fullIcon: 'UI_Icon_Hero_Full_Nymset_N01.png', isDefault: true },
     { id: 82, number: 'S01', name: "Swimsuit", icon: 'UI_Icon_Hero_Nymset_S01.png', fullIcon: 'UI_Icon_Hero_Full_Nymset_S01.png', isDefault: false },
     { id: 71, number: 'S02', name: "BunnyGirl", icon: 'UI_Icon_Hero_Nymset_S02.png', fullIcon: 'UI_Icon_Hero_Full_Nymset_S02.png', isDefault: false },
-    { id: 93, number: 'S03', name: "Bloomers", icon: 'UI_Icon_Hero_Nymset_S03.png', fullIcon: 'UI_Icon_Hero_Full_Nymset_S03.png', isDefault: false },
+    { id: 93, number: 'S03', name: "After-Hours Athletics", icon: 'UI_Icon_Hero_Nymset_S03.png', fullIcon: 'UI_Icon_Hero_Full_Nymset_S03.png', isDefault: false },
     { id: 132, number: 'S04', name: "Uniform", icon: 'UI_Icon_Hero_Nymset_S04.png', fullIcon: 'UI_Icon_Hero_Full_Nymset_S04.png', isDefault: false },
     { id: 182, number: 'S05', name: "Barely-Maid", icon: 'UI_Icon_Hero_Nymset_S05.png', fullIcon: 'UI_Icon_Hero_Full_Nymset_S05.png', isDefault: false },
     { id: 192, number: 'S06', name: "Battle Nun", icon: 'UI_Icon_Hero_Nymset_S06.png', fullIcon: 'UI_Icon_Hero_Full_Nymset_S06.png', isDefault: false },
@@ -286,7 +288,7 @@ export const CHAR_SKINS = {
     { id: 152, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Leah_N01.png', fullIcon: 'UI_Icon_Hero_Full_Leah_N01.png', isDefault: true },
     { id: 154, number: 'S01', name: "Lingerie", icon: 'UI_Icon_Hero_Leah_S01.png', fullIcon: 'UI_Icon_Hero_Full_Leah_S01.png', isDefault: false },
     { id: 184, number: 'S02', name: "Barely-Maid", icon: 'UI_Icon_Hero_Leah_S02.png', fullIcon: 'UI_Icon_Hero_Full_Leah_S02.png', isDefault: false },
-    { id: 216, number: 'S03', name: "Apron", icon: 'UI_Icon_Hero_Leah_S03.png', fullIcon: 'UI_Icon_Hero_Full_Leah_S03.png', isDefault: false },
+    { id: 216, number: 'S03', name: "Kitty in the Kitchen", icon: 'UI_Icon_Hero_Leah_S03.png', fullIcon: 'UI_Icon_Hero_Full_Leah_S03.png', isDefault: false },
   ],
   58: [
     { id: 155, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Kaul_N01.png', fullIcon: 'UI_Icon_Hero_Full_Kaul_N01.png', isDefault: true },
@@ -314,6 +316,8 @@ export const CHAR_SKINS = {
     { id: 14, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Maximilia_N01.png', fullIcon: 'UI_Icon_Hero_Full_Maximilia_N01.png', isDefault: true },
     { id: 189, number: 'S01', name: "Swimsuit", icon: 'UI_Icon_Hero_Maximilia_S01.png', fullIcon: 'UI_Icon_Hero_Full_Maximilia_S01.png', isDefault: false },
     { id: 190, number: 'S02', name: "Hero Costume", icon: 'UI_Icon_Hero_Maximilia_S02.png', fullIcon: 'UI_Icon_Hero_Full_Maximilia_S02.png', isDefault: false },
+    // Staged (Dec 3 2026 build): the game has the row but no name or art yet; the name is a wiki placeholder
+    { id: 238, number: 'S03', name: "Unreleased skin (name not announced)", icon: 'UI_Icon_Hero_Maximilia_S03.png', fullIcon: 'UI_Icon_Hero_Full_Maximilia_S03.png', isDefault: false, staged: true },
   ],
   64: [
     { id: 197, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Marika_N01.png', fullIcon: 'UI_Icon_Hero_Full_Marika_N01.png', isDefault: true },
@@ -323,10 +327,12 @@ export const CHAR_SKINS = {
   65: [
     { id: 200, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Mira_N01.png', fullIcon: 'UI_Icon_Hero_Full_Mira_N01.png', isDefault: true },
     { id: 202, number: 'S01', name: "Qipao", icon: 'UI_Icon_Hero_Mira_S01.png', fullIcon: 'UI_Icon_Hero_Full_Mira_S01.png', isDefault: false },
+    { id: 239, number: 'S02', name: "Unreleased skin (name not announced)", icon: 'UI_Icon_Hero_Mira_S02.png', fullIcon: 'UI_Icon_Hero_Full_Mira_S02.png', isDefault: false, staged: true },
   ],
   66: [
     { id: 201, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Mirana_N01.png', fullIcon: 'UI_Icon_Hero_Full_Mirana_N01.png', isDefault: true },
     { id: 203, number: 'S01', name: "Qipao", icon: 'UI_Icon_Hero_Mirana_S01.png', fullIcon: 'UI_Icon_Hero_Full_Mirana_S01.png', isDefault: false },
+    { id: 240, number: 'S02', name: "Unreleased skin (name not announced)", icon: 'UI_Icon_Hero_Mirana_S02.png', fullIcon: 'UI_Icon_Hero_Full_Mirana_S02.png', isDefault: false, staged: true },
   ],
   67: [
     { id: 210, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Ahram_N01.png', fullIcon: 'UI_Icon_Hero_Full_Ahram_N01.png', isDefault: true },
@@ -334,7 +340,7 @@ export const CHAR_SKINS = {
   ],
   68: [
     { id: 213, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Juza_N01.png', fullIcon: 'UI_Icon_Hero_Full_Juza_N01.png', isDefault: true },
-    { id: 217, number: 'S01', name: "Doll", icon: 'UI_Icon_Hero_Juza_S01.png', fullIcon: 'UI_Icon_Hero_Full_Juza_S01.png', isDefault: false, promo: 'skin-promos/Juza_S01.webp', promoCaption: 'Official announcement art from the game X account' },
+    { id: 217, number: 'S01', name: "Reserved Just for You", icon: 'UI_Icon_Hero_Juza_S01.png', fullIcon: 'UI_Icon_Hero_Full_Juza_S01.png', isDefault: false, promo: 'skin-promos/Juza_S01.webp', promoCaption: 'Official announcement art from the game X account' },
   ],
   69: [
     { id: 212, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_ShiraishiKotoha_N01.png', fullIcon: 'UI_Icon_Hero_Full_ShiraishiKotoha_N01.png', isDefault: true },
@@ -348,10 +354,16 @@ export const CHAR_SKINS = {
     { id: 227, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_MuYingying_N01.png', fullIcon: 'UI_Icon_Hero_Full_MuYingying_N01.png?v=2', isDefault: true },
     { id: 228, number: 'S01', name: "Halloween", icon: 'UI_Icon_Hero_MuYingying_S01.png', fullIcon: 'UI_Icon_Hero_Full_MuYingying_S01.png?v=2', isDefault: false },
   ],
+  72: [
+    { id: 230, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Dorothea_N01.png', fullIcon: 'UI_Icon_Hero_Full_Dorothea_N01.png', isDefault: true },
+    { id: 231, number: 'S01', name: "Dressed for Desire", icon: 'UI_Icon_Hero_Dorothea_S01.png', fullIcon: 'UI_Icon_Hero_Full_Dorothea_S01.png', isDefault: false },
+  ],
   996: [
     { id: 142, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_Player_N01.png', fullIcon: 'UI_Icon_Hero_Full_Player_N01.png', isDefault: true },
     { id: 143, number: 'S01', name: "1st Anniversary", icon: 'UI_Icon_Hero_Player_S01.png', fullIcon: 'UI_Icon_Hero_Full_Player_S01.png', isDefault: false },
     { id: 206, number: 'S02', name: "Swimsuit", icon: 'UI_Icon_Hero_Player_S02.png', fullIcon: 'UI_Icon_Hero_Full_Player_S02.png', isDefault: false },
+    { id: 236, number: 'S03', name: "Discover Special Ops Uniform", icon: 'UI_Icon_Hero_Player_S03.png', fullIcon: 'UI_Icon_Hero_Full_Player_S03.png', isDefault: false },
+    { id: 237, number: 'S04', name: "Unreleased skin (name not announced)", icon: 'UI_Icon_Hero_Player_S04.png', fullIcon: 'UI_Icon_Hero_Full_Player_S04.png', isDefault: false, staged: true },
   ],
   997: [
     { id: 54, number: 'N01', name: "Default", icon: 'UI_Icon_Hero_PuppyStepper_N01.png', fullIcon: 'UI_Icon_Hero_Full_PuppyStepper_N01.png', isDefault: true },

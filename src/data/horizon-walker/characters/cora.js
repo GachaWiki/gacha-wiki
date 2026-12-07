@@ -125,7 +125,7 @@ const rawCoraData = {
         value: '152%',
       },
       description:
-        'Releases pure energy in the form of a heat ray to attack. Deals Heat DMG equal to 152% of magic ATK to enemies within a 1m by 7m rectangular area. This skill cannot be used for a Weakness Attack.',
+        'Releases pure energy in the form of a heat ray to attack. Deals Heat DMG equal to N% of magic ATK to enemies within a 2m by 7m rectangular area. This skill cannot be used for a Weak Point Attack.',
     },
     spatialShift: {
       gameKey: 'SpaceWarp',

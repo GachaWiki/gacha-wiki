@@ -6,29 +6,28 @@ export const horizonWalkerRedeemCodes = {
     title: 'Horizon Walker Redeem Codes - Free Rewards & Gift Codes | GachaWiki',
     description:
       'Working Horizon Walker redeem codes for free rewards, EX character selectors, and items. Updated codes with step-by-step redemption guide.',
-    lastUpdated: new Date('2026-11-05'),
+    lastUpdated: new Date('2026-12-07'),
   },
 
   availableCodes: [
     {
-      id: '26happyhw',
-      code: '26HAPPYHW',
-      rewards:
-        'Soul Shear ×1 + Soul Stone ×3 + FairyNet Multi-Search Ticket ×3 + Large Rift Stone Box ×5 + Legendary Memory-Forged Equipment ×300 + Queen\'s Tiara ×3',
+      // Official lounge event post 8484631 (Steam Top 100 entry commemorative coupon, Nov 19 2026)
+      id: 'in100hwdr',
+      code: 'in100HWDR',
+      rewards: 'EX-Rank Contract Ticket ×1 + SS-Rank Contract Ticket ×1',
       status: 'working',
-      lastChecked: 'November 2026',
-      dateAdded: '2026-11-05',
-      expiryDate: 'November 30, 2026 (KST)',
+      lastChecked: 'December 2026',
+      dateAdded: '2026-12-07',
+      expiryDate: 'December 31, 2026 23:59 (KST)',
     },
     {
-      id: '26happyhwe',
-      code: '26HAPPYHWE',
-      rewards:
-        'Soul Shear ×1 + Soul Stone ×3 + FairyNet Multi-Search Ticket ×3 + Large Rift Stone Box ×5 + Legendary Memory-Forged Equipment ×300 + Queen\'s Tiara ×3',
+      id: 'in100hwdre',
+      code: 'in100HWDRe',
+      rewards: 'EX-Rank Contract Ticket ×1 + SS-Rank Contract Ticket ×1',
       status: 'working',
-      lastChecked: 'November 2026',
-      dateAdded: '2026-11-05',
-      expiryDate: 'November 30, 2026 (KST)',
+      lastChecked: 'December 2026',
+      dateAdded: '2026-12-07',
+      expiryDate: 'December 31, 2026 23:59 (KST)',
       platformNote: 'Erolabs build only',
     },
     {
@@ -86,6 +85,27 @@ export const horizonWalkerRedeemCodes = {
   ],
 
   expiredCodes: [
+    {
+      id: '26happyhw',
+      code: '26HAPPYHW',
+      rewards:
+        'Soul Shear ×1 + Soul Stone ×3 + FairyNet Multi-Search Ticket ×3 + Large Rift Stone Box ×5 + Legendary Memory-Forged Equipment ×300 + Queen\'s Tiara ×3',
+      status: 'expired',
+      lastChecked: 'December 2026',
+      dateAdded: '2026-11-05',
+      expiryDate: 'November 30, 2026 (KST)',
+    },
+    {
+      id: '26happyhwe',
+      code: '26HAPPYHWE',
+      rewards:
+        'Soul Shear ×1 + Soul Stone ×3 + FairyNet Multi-Search Ticket ×3 + Large Rift Stone Box ×5 + Legendary Memory-Forged Equipment ×300 + Queen\'s Tiara ×3',
+      status: 'expired',
+      lastChecked: 'December 2026',
+      dateAdded: '2026-11-05',
+      expiryDate: 'November 30, 2026 (KST)',
+      platformNote: 'Erolabs build only',
+    },
     {
       id: '25merrychrie',
       code: '25merrychrie',

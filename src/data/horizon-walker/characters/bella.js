@@ -99,7 +99,7 @@ const rawBellaData = {
         "Activates the Level 1 passive skill [God's Beloved]. [God's Beloved]: Each time an ally recovers HP, self has a 30% chance to gain 20 AP.",
     },
     revivingBough: {
-      name: 'Reviving Bough',
+      name: 'Resurrecting Branch',
       description:
         'Activates the Level 3 passive skill [Sacred Healing]. [Sacred Healing]: At the start of the round, allies with a lower HP percentage than self recover HP equal to 12% of their Max HP.',
     },
@@ -136,7 +136,7 @@ const rawBellaData = {
       signature: {
         name: "Bella Signature: Devotion of the Goddess",
         type: 'Signature',
-        description: "During combat, increases SPD by 43% and Crush Boost by 86%. At the start of each round, gain 3 stacks of [Devoted Servant]. Gain 1 stack of [Guidance of the Goddess] when using an active healing skill. - [Devoted Servant]: When an ally takes damage and their HP falls below 68.7%, consumes 1 stack to follow up with 'Grace of Healing' on the in-range ally with the lowest HP%. - [Guidance of the Goddess]: Increases Melee ATK by 100% of base Magic ATK, and boosts Crit Rate by 25% and Crit DMG by 50%. Stacks up to 5 times. All stacks are removed upon a successful Basic ATK.",
+        description: "Increases SPD by 43% and Crush Boost by 86% during battle. At the start of each Round, gains 3 stacks of [Devoted Servant]. When using an active healing skill, gains 1 stack of [Guidance of the Goddess]. - [Devoted Servant]: During battle, when an ally other than self has 68.7% HP or lower, performs an additional Response with \"Healing Grace\" on the ally within Range with the lowest HP percentage. - [Guidance of the Goddess]: Increases Melee ATK by 100% of base Magic ATK, Crit Rate by 25%, and Crit DMG by 50%. Stacks up to 5 times. On a successful Basic Attack, removes all stacks.",
       },
     },
     levelStats: {

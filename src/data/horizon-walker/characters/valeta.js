@@ -151,7 +151,7 @@ const rawValetaData = {
    apCost: 45,
    cooldown: 3,
    description:
-    'Channels divine power into the sword through prayer. Grants self a shield effect equal to {200,220,240,260,280,300,320,340,360,380}% of magic ATK for 3R and the [Sword of the Unknown] effect. [Sword of the Unknown]: Basic attacks additionally deal Immaterial DMG equal to {50,55,60,65,70,75,80,85,90,95}% of Melee ATK.',
+    'Channels divine power into the sword through prayer. Grants yourself a Shield equal to {200,220,240,260,280,300,320,340,360,380}% of Magic ATK and [Sword of the Unknown] for 3R. - [Sword of the Unknown]: On a successful hit, additionally deals additional Immaterial DMG equal to {50,55,60,65,70,75,80,85,90,95}% of Melee ATK.',
   },
   exorcistsCrusade: {
    gameKey: 'HolyWarOfExorcism',
@@ -215,7 +215,7 @@ const rawValetaData = {
    signature: {
     name: "Valeta Signature: Thornwhip of Condemnation",
     type: 'Signature',
-    description: "During battle, the AP cost of basic attack skills decreases by 5. Gains 3 stacks of [Judgment] at the start of the battle.",
+    description: "During battle, reduces the AP cost of Basic Skills by 20%. At the start of battle, gains 3 stacks of [Judgment].",
    },
   },
   levelStats: {

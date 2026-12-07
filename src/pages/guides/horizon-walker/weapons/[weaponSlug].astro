@@ -56,6 +56,9 @@ const signatureShortName = weapon.signatureSkill?.name
   ? weapon.signatureSkill.name.replace(/^[^:]+Signature:\s*/, '')
   : '';
 
+// Game names for unique skills carry their own "Unique:" tag; the heading already says "Unique Skill"
+const uniqueTitle = String(weapon.uniqueSkill?.name || '').replace(/^(?:Unique|고유|固有)\s*[:：]\s*/, '');
+
 // SEO metadata
 const title = isExWeapon
   ? `${weapon.name} - ${weapon.character.name}'s Weapon | Horizon Walker Wiki`
@@ -161,7 +164,7 @@ export const prerender = true;
 
             <div class="weapon-block">
               <div class="weapon-exskills-header">
-                <h2 class="weapon-stats-title">Unique Skill: {weapon.uniqueSkill?.name}</h2>
+                <h2 class="weapon-stats-title">Unique Skill: {uniqueTitle}</h2>
               </div>
 
               {hasExVariation ? (

@@ -61,6 +61,16 @@ export const REWORK_ARCHIVE = {
   },
 
   samarika: {
+    date: 'December 3, 2026',
+    patchLabel: 'December 3rd maintenance patch notes',
+    patchHref: '/guides/horizon-walker/updates/update-2026-12-02/',
+    intro:
+      "Samarika and her signature weapon Nocturnal Watcher were adjusted in the December 3, 2026 update, reworking her around Poison zones and the new [Swamp Poison] effect. The sections above show the current version; the pre-adjustment text is preserved below for reference. Values in {} list every raise rank. Her January 15, 2026 class-kit rework is kept in earlierReworks at the end of this entry.",
+    unchangedNote:
+      "Harpe Art and Hunter on the Vine were not changed by this adjustment. The Nocturnal Watcher's weapon stats were not changed either.",
+    earlierReworks: [
+      {
+        date: 'January 15, 2026',
     date: 'January 15, 2026',
     patchLabel: 'January 15th maintenance patch notes',
     patchHref: '/guides/horizon-walker/updates/update-2026-01-14/',
@@ -98,8 +108,107 @@ export const REWORK_ARCHIVE = {
           'At the start of battle, gains 30 AP and increases Slash Boost and Poison Boost by 12% of base Evasion. This bonus can reach up to 30%. When successfully hitting an enemy afflicted with [Slow] during your turn, deal additional Poison DMG equal to 9% of base Melee ATK × the total AP spent on skills that turn. This Additional DMG can Crit. The additional Slash DMG dealt by Fang of the Swamp can also Crit. After using this skill, its cooldown is reduced by 2 rounds and you recover 55 AP. Cooldown reduction and AP recovery effect can trigger once every 2 rounds.',
       },
     ],
+      },
+    ],
+    items: [
+      {
+        title: 'Special Trait: Swamp Hunting',
+        before: "Activates the Level 3 passive skill [Hunter's Intuition]. [Hunter's Intuition]: At the end of a turn in which the user attacks, there is a 90% chance to trigger the Throw Swamp Trap follow-up skill. [Throw Swamp Trap]: Throws a swamp trap at the enemy, dealing Poison DMG equal to 36% of Melee ATK and has a 65% chance to reduce the target's SPD by 40%. Each time this skill is used, the user's Crit Rate increases by 5%, stacking up to 5 times.",
+        after: "Activates the Level 3 passive skill [Hunter's Intuition]. [Hunter's Intuition]: After attacking, performs an Additional Response using [Throw Swamp Trap]. [Throw Swamp Trap]: Throws a swamp trap at the enemy, dealing Poison DMG equal to 36% of Melee ATK and creating a Poison zone with a 2m radius. At the end of each turn, the zone deals additional Poison DMG equal to 100% of Melee ATK and applies [Swamp Poison] and [Slow]. Up to 5 Poison zones can exist at once. When more than 5 zones are created, the oldest zone disappears. Each zone disappears after dealing damage 5 times. [Slow]: Reduces SPD by 40%. [Swamp Poison]: Accumulates a Swamp Poison value equal to 100% of the caster's Evasion. Newly accumulated Swamp Poison values from this effect are affected by the caster's Additional DMG Boost and Poison Boost. At the end of each turn, affected targets take additional Poison DMG equal to 100% of their accumulated Swamp Poison value. Effects of the same name stack up to 20 times.",
+      },
+      {
+        title: "Swamp's Arrest",
+        before: "Leaps over the target while throwing a swamp trap. Deals Slash DMG equal to N% of Melee ATK and has a {55,60,65,70,75,80,85,90,95,100}% chance to apply [Slow] effect for 2R. Weakness attacks cannot be performed with this skill. - [Slow]: Reduces SPD by 40%.",
+        after: "Leaps over the target while throwing a swamp trap. Deals Slash DMG equal to N% of Melee ATK and has a {55,60,65,70,75,80,85,90,95,100}% chance to apply [Slow] for 2R. Then gains [Beast of the Night] for 1R. This skill cannot perform Weak Point Attacks. - [Slow]: Reduces SPD by 40%. - [Beast of the Night]: Increases Evasion by {10,20,30,40,50,60,70,80,90,100}%.",
+      },
+      {
+        title: 'Fang of the Swamp',
+        before: "Leaps low toward the enemy, slashing past them with a deadly dual strike from both Harpes. Deals Slash DMG equal to N% of Melee ATK as the user vaults over the target.If the target is afflicted with [Slow], deals additional Slash DMG equal to {100,110,120,130,140,150,160,170,180,190}% of the user’s combined Melee ATK and Base Evasion.",
+        after: "Leaps low over the enemy, landing a deadly strike with both Harpes. Deals Slash DMG equal to N% of Melee ATK while vaulting over the target. Against a target affected by [Slow], deals additional Slash DMG equal to {100,110,120,130,140,150,160,170,180,190}% of the combined Melee ATK and Evasion.",
+      },
+      {
+        title: 'Demi-God Ascension: Shadow of All Creation',
+        before: "During battle, your Melee ATK increases by {50,55,60,65,70,75,80}%.\n\nWhen attacking an enemy affected by <b>[Slow]</b>, Slash Boost, Poison Boost, and Crit DMG increase by {30,33,36,39,42,45,48}%, and you gain <b>[Shadow Veil]</b> for 1R.\n\n<b>[Shadow Veil]</b>: While active, your attacks ignore all counterattacks. Evasion increases by {100,110,120,130,140,150,160}% and Crit DMG increases by {30,36,42,48,54,60,66}% respectively. Upon successfully evading an attack, performs a Support Counterattack using <b>[Throw Swamp Trap]</b> and gains {4,5,6,7,8,9,10} AP. When making a single-target attack, DMG dealt increases by {40,48,56,64,72,80,88}%.",
+        after: "During battle, increases All ATK by {30,60,90,120,150,180,210}% of Base Evasion.\nIncreases skill range by 3m.\n\nWhen attacking a target affected by <b>[Slow]</b>, the following effects activate:\nUntil the end of the turn, increases Slash Boost, Poison Boost, and Crit DMG by {20,25,30,35,40,45,50}% of Base Evasion and performs a Support ATK.\nRefunds 50% of the AP spent on the skill and reduces the cooldown of all skills by 1R.\nIf the attack targeted a single enemy, additionally increases Final DMG by {30,60,90,120,150,180,210}% until the end of the turn.\nGains <b>[Shadow Veil]</b> for 1R.\n\n<b>[Shadow Veil]</b>: While active, your attacks ignore all Counterattacks, increases Evasion by {30,60,90,120,150,180,210}% and Crit DMG by {30,60,90,120,150,180,210}%.\nOn a successful Evade, gains {4,5,6,7,8,9,10} AP.",
+      },
+      {
+        title: 'Nocturnal Watcher, Unique Skill: Silent Wings',
+        before: "During combat, Crit Rate increases by {20,25,30,35,40}%. While it is your turn, enemies afflicted with [Slow] are visible. If you attack and at least one enemy has the [Slow] effect, your Slash Boost and Poison Boost each increase by {40,50,60,70,80}% until the end of the turn.",
+        after: "During battle, increases Crit Rate by {20,25,30,35,40}%. During your turn, enemies affected by [Slow] are visible. On a successful hit against an enemy affected by [Slow], increases your Slash Boost and Poison Boost by {40,50,60,70,80}% each until the end of the turn.",
+      },
+      {
+        title: 'Samarika Signature: Owl Huntress',
+        before: "At the start of battle, gains 30 AP and increases Slash Boost and Poison Boost by 12% of base Evasion. This bonus can reach up to 30%. When successfully hitting an enemy afflicted with [Slow] during your turn, deal additional Poison DMG equal to 9% of base Melee ATK × the total AP spent on skills that turn. This Additional DMG can Crit. The additional Slash DMG dealt by Fang of the Swamp can also Crit. After using this skill, its cooldown is reduced by 2 rounds and you recover 55 AP. Cooldown reduction and AP recovery effect can trigger once every 2 rounds.",
+        after: "At the start of battle, gains AP equal to 10% of Base Evasion and increases Crit Rate by 10% of Base Evasion. On a successful hit against a target affected by [Slow], deals additional Poison DMG equal to 100% of the combined Melee ATK and Evasion, then applies [Swamp Poison]. On a successful hit against a target affected by [Swamp Poison], deals additional Poison DMG equal to 200% of the accumulated Swamp Poison value. This additional Poison DMG increases based on your Crit DMG. During battle, after using 'Fang of the Swamp', reduces its cooldown by 2R and refunds 55 AP. The cooldown reduction and AP refund can activate up to 2 times per round. [Slow]: Reduces SPD by 40%. [Swamp Poison]: Accumulates a Swamp Poison value equal to 100% of the caster's Evasion. Newly accumulated Swamp Poison values from this effect are affected by the caster's Additional DMG Boost and Poison Boost. At the end of each turn, affected targets take additional Poison DMG equal to 100% of the accumulated Swamp Poison value. Effects of the same name stack up to 20 times.",
+      },
+    ],
   },
-
+  'min-eun-sol': {
+    date: 'November 19, 2026',
+    patchLabel: 'November 19th maintenance patch notes',
+    patchHref: '/guides/horizon-walker/updates/update-2026-11-18/',
+    intro:
+      "Min Eun-sol and her signature weapon The Black Idol were reworked in the November 19, 2026 update (Chapter 5 Part 1 launch). The sections above show the current version; the pre-rework text is preserved below for reference. Values in {} list every raise rank.",
+    unchangedNote:
+      "The Black Idol's Magic ATK weapon rating was not changed. The rework replaced her secondary weapon stat (Max HP with AP Recovery) and added a new skill, Breaking Point, used by her special trait after the Human God dies.",
+    items: [
+      {
+        title: 'Personal Trait: Wholehearted',
+        before: "Activates the Level 1 passive skill [Wholhearted]. [Wholhearted]: Looks solely towards the Human God with blind devotion. If deployed with the Human God, decreases Evasion by 10% but increases Magic ATK by 15%.",
+        after: "Unlocks the Lv. 1 passive skill [Wholehearted]. [Wholehearted]: Her eyes are fixed solely on the Human God in blind devotion. When deployed alongside the Human God, increases Crit Rate by 100% and Magic ATK by 150%.",
+      },
+      {
+        title: 'Special Trait: The Sacrifice Unleashed (previously Mental Bulwark)',
+        before: "Activates the Level 1 passive skill [Mental Bulwark]. [Mental Bulwark]: During battle, increase all allies' Heat, Cold, Electric, Poison, and Immaterial DEF by 50.",
+        after: "When the Human God dies, Min Eun-sol's mind collapses, allowing demonic power to take control of her body After the Human God's death, performs an Additional Response using 'Breaking Point'.Using 'Breaking Point' grants [Mental Breakdown]. [Mental Breakdown]: For 5 turns, HP cannot fall below 1, AP is fixed at 1000, and Magic ATK, Crit Rate, and Crit DMG increase by 300%. While this effect is active, the Human God cannot issue commands, and Min Eun-sol fights on her own. Performs an Additional Response using 'The Gaze of the Dark King' Dies instantly when [Mental Breakdown] ends.",
+      },
+      {
+        title: 'Mental Shock',
+        before: "Inflicts an unavoidable attack by shocking the enemy's mind. Deals Immaterial DMG equal to N% of magic ATK and reduces the target's AP by 5. If the target has the [One Who Disturbed the King's Offering] effect, deals an additional Immaterial DMG equal to {70,77,84,91,98,105,112,119,126,133}% of magic ATK.",
+        after: "Shocks the enemy's mind with an unblockable attack.Deals Immaterial DMG equal to N% of Magic ATK.",
+      },
+      {
+        title: "King's Offering",
+        before: "\\",
+        after: "“This creature is the offering of the Dark King, and none shall covet it.” At the start of each round, increases the Human God's All ATK and Immaterial Boost by {100,110,120,130,140,150,160,170,180,190}% for 1R. From the start to the end of any unit's turn, increases Min Eun-sol's Magic ATK by the sum of the Human God's ATK stats.",
+      },
+      {
+        title: 'Devour Will',
+        before: "The authority of the Dark King devours the enemy's will to survive. Deals unblockable magic ATK equal to N% as Immaterial DMG to an enemy, inflicting [Devour Will] for 2R and [Taunt]. [Devour Will]: Reduces Evasion by {40,44,48,52,56,60,64,68,72,76}% and makes Counterattack impossible.",
+        after: "The Dark King's power devours the enemy's will to survive.Deals Immaterial DMG equal to N% of Magic ATK to the enemy and applies [Loss of Will] for 1R. - [Loss of Will]: Reduces AP by 5 and prevents Evades and Counterattacks.",
+      },
+      {
+        title: "King's Favor",
+        before: "Upon successful attack, gain a shield equal to magic ATK of {50,55,60,65,70,75,80,85,90,95}% lasting for 2R.",
+        after: "From the start to the end of any unit\\",
+      },
+      {
+        title: 'The Gaze of the Dark King (previously The King\'s Wrath)',
+        before: "This skill can only target an enemy with the [Touched the King's Offering] effect originating from yourself that exists on the battlefield. This attack does not trigger a critical hit and must hit as a Weakness Attack if the target has a weakness.",
+        after: "A mysterious gaze watches, its owner unknown. Deals Immaterial DMG equal to N% of Magic ATK to the enemy.",
+      },
+      {
+        title: 'New Skill: Breaking Point (granted by The Sacrifice Unleashed)',
+        before: 'No such skill before the rework. Mental Bulwark only increased all allies\' Heat, Cold, Electric, Poison, and Immaterial DEF by 50 during battle.',
+        after: "[Mental Breakdown]: For 5 turns, HP cannot fall below 1, AP is fixed at 1000, and Magic ATK, Crit Rate, and Crit DMG increase by 300%. While this effect is active, the Human God cannot issue commands, and Min Eun-sol fights on her own.",
+      },
+      {
+        title: 'The Black Idol, Unique Skill: Dark Guardianship',
+        before: "During battle, increases magic ATK by {12,15,18,21,24}% of max HP. Recovers {12,15,18,21,24}% of HP each time an enemy on the battlefield is defeated.",
+        after: "During battle, increases Immaterial Boost by {10,20,30,40,50}%. During battle, increases AP Recovery by {10,20,30,40,50}. At the start of each round, grants all allies Shields equal to {10,20,30,40,50}% of Magic ATK.",
+      },
+      {
+        title: 'Min Eun-sol Signature: Black Pulse',
+        before: "At the start of any turn, if you have the [King's Favor] effect, all allies except yourself gain +1000 to all DEF for the duration of the turn.",
+        after: "From the start to the end of any unit's turn, increases Min Eun-sol's Magic ATK by 100% of the combined Shield values of all allies. At the end of your turn, deals Fixed DMG to allies with Shields equal to their respective Shield values.",
+      },
+      {
+        title: 'The Black Idol, Secondary Stat',
+        before: 'Max HP: +7.7 base, +0.7 per weapon level (+49% at Lv 60).',
+        after: 'AP Recovery: +3.08 base, +0.28 per weapon level (+19.6% at Lv 60).',
+      },
+    ],
+  },
   lisandria: {
     date: 'March 12, 2026',
     patchLabel: 'March 12th maintenance patch notes',

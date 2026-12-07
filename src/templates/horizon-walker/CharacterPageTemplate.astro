@@ -240,6 +240,9 @@ const DEFAULT_LABELS = {
     'Authority skill values increase with EX rarity. EX 7 (full EX) is the highest stage and unlocks the maximum values.',
   demiBanner:
     'Upon Demi-Ascension, this character can replace the leader as party Executor, granting the squad Oblivia immunity. In Total War, deploying her costs {n} Divine Power. In all other content she simply becomes the leader and adds nothing to the 18-point deployment cost.',
+  // shown instead of demiBanner when the Authority is in the game data but has no cost yet
+  demiUnreleasedNote:
+    'Not released yet. This Authority skill is already in the game data, but its Divine Power cost has not been announced.',
   authoritySkillBadge: 'Authority Skill',
   demiStageValuesLabel: 'Ascension stage values:',
   demiStageView: 'Stage {n}',
@@ -346,6 +349,17 @@ const factionOf = (tags?: string[], name?: string): string | null => {
 const heroFaction = factionOf(characterData.tags, characterData.name);
 
 const enName = (characterData as any).nameEn || characterData.name;
+// Game names for unique weapon skills carry their own "Unique:" tag (EN + ko/ja/zh wording). The
+// heading already says "Unique Skill", so drop the tag instead of printing it twice.
+const uniqueTitle = (name: string) => String(name || '').replace(/^(?:Unique|고유|固有)\s*[:：]\s*/, '');
+// Staged skins (in the game data, no art in the client bundles yet) show this neutral placeholder,
+// same idea as CharacterImage.astro's fallback. The normal missing-image chain must not run for
+// them: it ends on the hero's default skin art, which would mislabel it as the new skin.
+const NO_IMAGE_SRC =
+  'data:image/svg+xml;utf8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="150" height="220"><rect width="100%" height="100%" fill="#2a2a2a"/><text x="50%" y="50%" fill="#8a8a8a" font-size="14" text-anchor="middle" dominant-baseline="middle">No Image</text></svg>'
+  );
 const skinDisplayName = (skin: any): string => labels.skinNames[skin.id] || skin.name;
 const itemDisplayName = (name: string): string => labels.itemNames[name] || name;
 const statTypeDisplayName = (name: string): string => labels.statTypeNames[name] || name;
@@ -1545,7 +1559,11 @@ function getSkillCardClasses(skill: any, key: string, isBase: boolean = false, i
 
       <div class="demiskill-info-banner">
         <p class="demiskill-ex-note"><span class="demiskill-ex-note-label">{labels.exRequiredBadge}:</span> {labels.demiExScalingNote}</p>
-        <p>{fill(labels.demiBanner, { n: demiskillData.deploymentCost })}</p>
+        {demiskillData.deploymentCost != null ? (
+          <p>{fill(labels.demiBanner, { n: demiskillData.deploymentCost })}</p>
+        ) : (
+          <p>{labels.demiUnreleasedNote}</p>
+        )}
       </div>
 
       <div class="demiskill-authority-card">
@@ -1732,7 +1750,7 @@ function getSkillCardClasses(skill: any, key: string, isBase: boolean = false, i
               return (
                 <div class={`weapon-skill-card2${isSignature ? ' weapon-skill-card2-sig' : ''}`}>
                   <div class="weapon-skill-head">
-                    <h3 class="weapon-skill-head-title">{isSignature ? `${labels.signatureSkillPrefix}${shortName}` : `${labels.uniqueSkillPrefix}${skill.name}`}</h3>
+                    <h3 class="weapon-skill-head-title">{isSignature ? `${labels.signatureSkillPrefix}${shortName}` : `${labels.uniqueSkillPrefix}${uniqueTitle(skill.name)}`}</h3>
                   </div>
 
                   {!isSignature && (characterData.weapon as any).exLevels && (
@@ -1859,24 +1877,26 @@ function getSkillCardClasses(skill: any, key: string, isBase: boolean = false, i
           <div class={`skin-card${skin.isDefault ? ' skin-default' : ''}`}>
             <div class="skin-icon-wrap">
               <img
-                src={r2Url('horizon-walker', `heroes/${skin.fullIcon || skin.icon}`)}
+                src={skin.staged ? NO_IMAGE_SRC : r2Url('horizon-walker', `heroes/${skin.fullIcon || skin.icon}`)}
                 alt={fill(labels.skinAlt, { name: characterData.name, skin: skinDisplayName(skin) })}
                 width={150}
                 height={220}
                 loading="lazy"
                 data-skin-icon={skin.icon}
-                onerror={`if(this.dataset.step!=='i'){this.dataset.step='i';this.src='${r2Url('horizon-walker', `heroes/${skin.icon}`)}';}else if(this.dataset.step!=='d'){this.dataset.step='d';this.src='${r2Url('horizon-walker', `heroes/${heroSkins[0].icon}`)}';}else{this.onerror=null;}`}
+                onerror={skin.staged ? undefined : `if(this.dataset.step!=='i'){this.dataset.step='i';this.src='${r2Url('horizon-walker', `heroes/${skin.icon}`)}';}else if(this.dataset.step!=='d'){this.dataset.step='d';this.src='${r2Url('horizon-walker', `heroes/${heroSkins[0].icon}`)}';}else{this.onerror=null;}`}
               />
               <span class="skin-number">{skin.number}</span>
-              <img
-                class="skin-face-icon"
-                src={r2Url('horizon-walker', `heroes/${skin.icon}`)}
-                alt={fill(labels.skinPortraitAlt, { name: characterData.name, skin: skinDisplayName(skin) })}
-                width={56}
-                height={56}
-                loading="lazy"
-                onerror={`this.onerror=null;this.style.display='none';`}
-              />
+              {!skin.staged && (
+                <img
+                  class="skin-face-icon"
+                  src={r2Url('horizon-walker', `heroes/${skin.icon}`)}
+                  alt={fill(labels.skinPortraitAlt, { name: characterData.name, skin: skinDisplayName(skin) })}
+                  width={56}
+                  height={56}
+                  loading="lazy"
+                  onerror={`this.onerror=null;this.style.display='none';`}
+                />
+              )}
             </div>
             <p class="skin-name">{skinDisplayName(skin)}</p>
           </div>

@@ -88,7 +88,7 @@ const rawYeonwooData = {
 
  // Character Story
  story:
-  "Born in an ordinary family in Neo Seoul, Yeonwoo lost her family during the Rift crisis that struck downtown Seoul in her childhood. Afterwards, she was raised by her grandmother. Though her noticeable appetite led to bullying at school, her grandmother's warm care allowed her to safely finish her school years. Following her grandmother's passing, Yeonwoo returned to Neo Seoul, as per her final wish, but ended up spending most of the inheritance she received. To cover her tuition, Yeonwoo began livestreaming mukbangs, drawing from the praise she had once received from adults for her hearty appetite. However, after accepting a suspicious invitation and falling asleep, Yeonwoo's life enters a new phase—when she awakens to meet the Human God.",
+  "Born in an ordinary family in Neo Seoul, Yeonwoo lost her family during the Rift crisis that struck downtown Seoul in her childhood. Afterwards, she was raised by her grandmother. Though her noticeable appetite led to bullying at school, her grandmother's warm care allowed her to safely finish her school years. Following her grandmother's passing, Yeonwoo returned to Neo Seoul, as per her final wish, but ended up spending most of the inheritance she received. To cover her tuition, Yeonwoo began livestreaming mukbangs, drawing from the praise she had once received from adults for her hearty appetite. However, after accepting a suspicious invitation and falling asleep, Yeonwoo's life enters a new phase - when she awakens to meet the Human God.",
 
  // Unique Traits
  uniqueTraits: {
@@ -190,7 +190,7 @@ const rawYeonwooData = {
     value: '293%',
    },
    description:
-    "Can only be used when holding 8 or more stacks of [Gluttony]. Draws upon the full power of Gluttony to assume a “form befitting an Apostle of Gluttony.” Grants the [True Gourmand] effect and restores 15 AP. While this effect is active, the skill is replaced with Yum-Yummy Beam!!. While [True Gourmand] is active, using any skill causes you to take Fixed DMG from the [Pact · Nutrition – Gluttony Conversion] effect. After 2 rounds (including the turn this skill is used), all skills except Yum-Yummy Beam!! become unavailable on your turn.",
+    "Can only be used when holding 8 or more stacks of [Gluttony]. Draws upon the full power of Gluttony to assume a “form befitting an Apostle of Gluttony.” Grants the [True Gourmand] effect and restores 15 AP. While this effect is active, the skill is replaced with Yum-Yummy Beam!!. While [True Gourmand] is active, using any skill causes you to take Fixed DMG from the [Pact · Nutrition - Gluttony Conversion] effect. After 2 rounds (including the turn this skill is used), all skills except Yum-Yummy Beam!! become unavailable on your turn.",
   },
   avatarOfGluttony: {
    gameKey: 'TheEmbodimentOfGluttony',
@@ -201,7 +201,7 @@ const rawYeonwooData = {
    apCost: 15,
    cooldown: 0,
    description:
-    'Can only be used when holding 8 or more stacks of [Gluttony]. Draws upon the full power of Gluttony to assume a “form befitting an Apostle of Gluttony.” Grants the [True Gourmand] effect and restores 15 AP. While this effect is active, the skill is replaced with Yum-Yummy Beam!!. While [True Gourmand] is active, using any skill causes you to take Fixed DMG from the [Pact · Nutrition – Gluttony Conversion] effect. After 2 rounds (including the turn this skill is used), all skills except Yum-Yummy Beam!! become unavailable on your turn. Yum-Yummy Beam!! While affected by [True Gourmand · Skill Lock], only this skill can be used. Channels the power of Gluttony into a devastating burst. Deals Crush DMG equal to {121,133,145,157,169,182,194,206,218,230}% of Magic ATK to all enemies in a 90º cone within 6m. This skill does not trigger [Pact · Nutrition – Gluttony Conversion]’s Fixed DMG effect. If used without [True Gourmand · Skill Lock], the transformed Avatar of Gluttony skill will incur a 1-round cooldown after use. Upon attack, Combat Skill DMG is increased by 140%, and for each point of Vitality over 18, Crit DMG increases by 24%. These effects last until the end of the turn. After the attack, [True Gourmand] ends, HP is fully restored, and all stacks of [Gluttony] and [Potential Calories] are reset.',
+    'Can only be used when holding 8 or more stacks of [Gluttony]. Draws upon the full power of Gluttony to assume a “form befitting an Apostle of Gluttony.” Grants the [True Gourmand] effect and restores 15 AP. While this effect is active, the skill is replaced with Yum-Yummy Beam!!. While [True Gourmand] is active, using any skill causes you to take Fixed DMG from the [Pact · Nutrition - Gluttony Conversion] effect. After 2 rounds (including the turn this skill is used), all skills except Yum-Yummy Beam!! become unavailable on your turn. Yum-Yummy Beam!! While affected by [True Gourmand · Skill Lock], only this skill can be used. Channels the power of Gluttony into a devastating burst. Deals Crush DMG equal to {121,133,145,157,169,182,194,206,218,230}% of Magic ATK to all enemies in a 90º cone within 6m. This skill does not trigger [Pact · Nutrition - Gluttony Conversion]’s Fixed DMG effect. If used without [True Gourmand · Skill Lock], the transformed Avatar of Gluttony skill will incur a 1-round cooldown after use. Upon attack, Combat Skill DMG is increased by 140%, and for each point of Vitality over 18, Crit DMG increases by 24%. These effects last until the end of the turn. After the attack, [True Gourmand] ends, HP is fully restored, and all stacks of [Gluttony] and [Potential Calories] are reset.',
   },
   yumYummyBeam: {
    gameKey: 'TheEmbodimentOfGluttony',
@@ -216,7 +216,7 @@ const rawYeonwooData = {
     value: '230%',
    },
    description:
-    "Yum-Yummy Beam!! While affected by [True Gourmand · Skill Lock], only this skill can be used. Channels the power of Gluttony into a devastating burst. Deals Crush DMG equal to {121,133,145,157,169,182,194,206,218,230}% of Magic ATK to all enemies in a 90º cone within 6m. This skill does not trigger [Pact · Nutrition – Gluttony Conversion]’s Fixed DMG effect. If used without [True Gourmand · Skill Lock], the transformed Avatar of Gluttony skill will incur a 1-round cooldown after use. Upon attack, Combat Skill DMG is increased by 140%, and for each point of Vitality over 18, Crit DMG increases by 24%. These effects last until the end of the turn. After the attack, [True Gourmand] ends, HP is fully restored, and all stacks of [Gluttony] and [Potential Calories] are reset.",
+    "Yum-Yummy Beam!! While affected by [True Gourmand · Skill Lock], only this skill can be used. Channels the power of Gluttony into a devastating burst. Deals Crush DMG equal to {121,133,145,157,169,182,194,206,218,230}% of Magic ATK to all enemies in a 90º cone within 6m. This skill does not trigger [Pact · Nutrition - Gluttony Conversion]’s Fixed DMG effect. If used without [True Gourmand · Skill Lock], the transformed Avatar of Gluttony skill will incur a 1-round cooldown after use. Upon attack, Combat Skill DMG is increased by 140%, and for each point of Vitality over 18, Crit DMG increases by 24%. These effects last until the end of the turn. After the attack, [True Gourmand] ends, HP is fully restored, and all stacks of [Gluttony] and [Potential Calories] are reset.",
   },
  },
 
@@ -506,7 +506,7 @@ const rawHighlightPatterns = {
  damage: /\b(?:\d{1,3}%\s+of\s+\w{3,15}\s+ATK|\d{1,3}%\s+as\s+\w{3,15}\s+DMG|\w{3,15}\s+DMG)\b/gi,
  effects: /\[([^[\]]{1,150})]/g,
  buffsDebuffs:
-  /\b(?:The\s+Unrestrained|Stretchy\s+Stomach|Gluttony\s+and\s+the\s+Demon's|Rapid-Fire\s+Food\s+Fight|Human|Gluttony|Room\s+for\s+Snacks|True\s+Gourmand|Pact\s+•\s+Nutrition\s+–\s+Gluttony\s+Conversion|True\s+Gourmand\s+•\s+Skill\s+Lock|Potential\s+Calories|Gained\s+Weight|Avatar\s+of\s+Gluttony|Apostle\s+of\s+Gluttony|mukbang|healing\s+intake)\b/gi,
+  /\b(?:The\s+Unrestrained|Stretchy\s+Stomach|Gluttony\s+and\s+the\s+Demon's|Rapid-Fire\s+Food\s+Fight|Human|Gluttony|Room\s+for\s+Snacks|True\s+Gourmand|Pact\s+•\s+Nutrition\s+ - \s+Gluttony\s+Conversion|True\s+Gourmand\s+•\s+Skill\s+Lock|Potential\s+Calories|Gained\s+Weight|Avatar\s+of\s+Gluttony|Apostle\s+of\s+Gluttony|mukbang|healing\s+intake)\b/gi,
  percentages: /\b(\d{1,3}%)\b/g,
  statChanges: /\b(?:reduces?|increases?|decreases?)\s+(?:\w{1,15}\s+){0,5}by\s+(\d{1,3}%?)\b/gi,
  keywords:

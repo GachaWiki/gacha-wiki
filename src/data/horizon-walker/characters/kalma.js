@@ -89,7 +89,7 @@ const rawKalmaData = {
 
   // Character Story
   story:
-    "Once named heir to the Storm Clan of the Kesak, Kalma showed remarkable brilliance from an early age. She mastered the clan's treasured Storm Cell with ease, and all believed she was destined for greatness. But when the Rift annihilated her people, leaving her the sole survivor, she appeared on Earth with a new dream—no longer to be the Kesak's greatest raider, but to become president of the Federation. Now serving as a Vanguard under the Human God, Kalma sees this as the perfect chance to rise as a political powerhouse. With unshakable ambition, she marches forward, determined to claim the presidency and lead the charge against the Rift.",
+    "Once named heir to the Storm Clan of the Kesak, Kalma showed remarkable brilliance from an early age. She mastered the clan's treasured Storm Cell with ease, and all believed she was destined for greatness. But when the Rift annihilated her people, leaving her the sole survivor, she appeared on Earth with a new dream - no longer to be the Kesak's greatest raider, but to become president of the Federation. Now serving as a Vanguard under the Human God, Kalma sees this as the perfect chance to rise as a political powerhouse. With unshakable ambition, she marches forward, determined to claim the presidency and lead the charge against the Rift.",
 
   // Unique Traits
   uniqueTraits: {
@@ -153,7 +153,7 @@ const rawKalmaData = {
         value: '67%',
       },
       description:
-        'Dashes like lightning in the chosen direction. Charges 7m forward, dealing Electric DMG equal to N% of Magic ATK to enemies within 3m along the path, and gains [Extra Action] once. After using this skill, Magic ATK increases by {47.5,50,52.5,55,57.5,60,62.5,65,67.5,70}% for 1R, and any attack made this turn via [Extra Action] is treated as a Weak Point Attack. This skill is considered a Basic Skill and cannot deal Weak Point Attack on its own.',
+        'Dashes like lightning in the chosen direction. Charges 7m forward, dealing Electric DMG equal to N% of Magic ATK to enemies within a 1.5m radius along the path, and gains 1 [Extra Action]. After using this skill, Magic ATK increases by {47.5,50,52.5,55,57.5,60,62.5,65,67.5,70}% for 1R, and any attack made this turn via [Extra Action] is treated as a Weak Point Attack. This skill is considered a Basic Skill and cannot deal Weak Point Attack on its own.',
     },
     lightningCascade: {
       gameKey: 'SpreadingLightning',

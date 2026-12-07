@@ -78,6 +78,19 @@ export const EVENT_STORY_GROUPS = [
     ],
   },
   {
+    label: 'Night of Lies: Trick or Twin',
+    cgs: [
+      { file: 'story-cg/Events/Halloween2026_01.webp', caption: 'Night of Lies: Trick or Twin CG 1' },
+      { file: 'story-cg/Events/Halloween2026_02.webp', caption: 'Night of Lies: Trick or Twin CG 2' },
+      { file: 'story-cg/Events/Halloween2026_02_LongHair.webp', caption: 'Night of Lies: Trick or Twin CG 2 (long hair variant)' },
+      { file: 'story-cg/Events/Halloween2026_03.webp', caption: 'Night of Lies: Trick or Twin CG 3' },
+      { file: 'story-cg/Events/Halloween2026_04.webp', caption: 'Night of Lies: Trick or Twin CG 4' },
+      { file: 'story-cg/Events/Halloween2026_05.webp', caption: 'Night of Lies: Trick or Twin CG 5' },
+      { file: 'story-cg/Events/Halloween2026_06.webp', caption: 'Night of Lies: Trick or Twin CG 6' },
+      { file: 'story-cg/Events/Halloween2026_Day_001.webp', caption: 'Night of Lies: Trick or Twin CG 1 (daytime)' },
+    ],
+  },
+  {
     label: 'Operation: Steaming HOT Winter',
     cgs: [
       { file: 'story-cg/Events/WinterEvent_001.webp', caption: 'Operation: Steaming HOT Winter CG 1' },
@@ -164,6 +177,26 @@ export const MAIN_STORY_CGS = [
     { file: 'story-cg/Story/SaveChildren.webp', caption: 'Save Children' },
     { file: 'story-cg/Story/side_Mstory_001.webp', caption: 'Side Story 1' },
     { file: 'story-cg/Story/twin_side_001.webp', caption: 'Twin Side Story 1' },
+    { file: 'story-cg/Story/Engineroom_manannan_001.webp', caption: 'Engine Room (Manannan) 1' },
+    { file: 'story-cg/Story/hallway_manannan_001.webp', caption: 'Hallway (Manannan) 1' },
+    { file: 'story-cg/Story/mentalworld_boss_entrance_001.webp', caption: 'Mental World: Boss Entrance 1' },
+    { file: 'story-cg/Story/mentalworld_boss_entrance_002.webp', caption: 'Mental World: Boss Entrance 2' },
+    { file: 'story-cg/Story/mentalworld_boss_entrance_003.webp', caption: 'Mental World: Boss Entrance 3' },
+    { file: 'story-cg/Story/mentalworld_boss_entrance_004.webp', caption: 'Mental World: Boss Entrance 4' },
+    { file: 'story-cg/Story/mentalworld_boss_inside_001.webp', caption: 'Mental World: Boss Inside 1' },
+    { file: 'story-cg/Story/mentalworld_boss_inside_002.webp', caption: 'Mental World: Boss Inside 2' },
+    { file: 'story-cg/Story/mentalworld_boss_inside_003.webp', caption: 'Mental World: Boss Inside 3' },
+    { file: 'story-cg/Story/mentalworld_boss_inside_004.webp', caption: 'Mental World: Boss Inside 4' },
+    { file: 'story-cg/Story/mentalworld_boss_inside_005.webp', caption: 'Mental World: Boss Inside 5' },
+    { file: 'story-cg/Story/min_mentalworld_001.webp', caption: 'Min Eun-sol\'s Mental World 1' },
+    { file: 'story-cg/Story/min_mentalworld_002.webp', caption: 'Min Eun-sol\'s Mental World 2' },
+    { file: 'story-cg/Story/min_mentalworld_003.webp', caption: 'Min Eun-sol\'s Mental World 3' },
+    { file: 'story-cg/Story/min_mentalworld_004.webp', caption: 'Min Eun-sol\'s Mental World 4' },
+    { file: 'story-cg/Story/totalwar_map_nate_001.webp', caption: 'Total War Map: Nate 1' },
+    { file: 'story-cg/Story/upperdeck_001.webp', caption: 'Upper Deck 1' },
+    { file: 'story-cg/Story/upperdeck_002.webp', caption: 'Upper Deck 2' },
+    { file: 'story-cg/Story/upperdeck_003.webp', caption: 'Upper Deck 3' },
+    { file: 'story-cg/Story/upperdeck_manannan_001.webp', caption: 'Upper Deck (Manannan) 1' },
 ];
 
 export const WORLD_ART = [
@@ -271,6 +304,7 @@ export const POPUP_ART = [
     { file: 'story-cg/Popups/KalinaRiver_002.webp', caption: 'Kalina River 2' },
     { file: 'story-cg/Popups/Kalina_WorkOut_001.webp', caption: 'Kalina Workout' },
     { file: 'story-cg/Popups/KalmaPoster_001.webp', caption: 'Kalma Poster' },
+    { file: 'story-cg/Popups/Lugh_001.webp', caption: 'Lugh' },
     { file: 'story-cg/Popups/MagicCircle_001.webp', caption: 'Magic Circle' },
     { file: 'story-cg/Popups/MagicSphere_001.webp', caption: 'Magic Sphere' },
     { file: 'story-cg/Popups/Magical_book_001.webp', caption: 'Magical Book' },
@@ -298,6 +332,8 @@ export const POPUP_ART = [
     { file: 'story-cg/Popups/SoJooheeSNS_001.webp', caption: 'So Joo-hee SNS' },
     { file: 'story-cg/Popups/StudyBroadcast_001.webp', caption: 'Study Broadcast' },
     { file: 'story-cg/Popups/TSMark_001.webp', caption: 'TS Mark' },
+    { file: 'story-cg/Popups/Thoughtform_001.webp', caption: 'Thoughtform' },
+    { file: 'story-cg/Popups/Thoughtform_002.webp', caption: 'Thoughtform 2' },
     { file: 'story-cg/Popups/UnionOfGod_001.webp', caption: 'Union of God' },
     { file: 'story-cg/Popups/VictoriaCake_001.webp', caption: 'Victoria Cake' },
     { file: 'story-cg/Popups/WinterArtifact.webp', caption: 'Winter Artifact' },
@@ -309,6 +345,7 @@ export const POPUP_ART = [
     { file: 'story-cg/Popups/abandoned_GodsFragment_002.webp', caption: 'Abandoned God\'s Fragment 2' },
     { file: 'story-cg/Popups/application_001.webp', caption: 'Application Form' },
     { file: 'story-cg/Popups/coffeecan_001.webp', caption: 'Coffee Can' },
+    { file: 'story-cg/Popups/dreamcatcher_001.webp', caption: 'Dreamcatcher' },
     { file: 'story-cg/Popups/fragments_of_god_01.webp', caption: 'Fragments of God' },
     { file: 'story-cg/Popups/handmirror_001.webp', caption: 'Hand Mirror' },
     { file: 'story-cg/Popups/imagine_001.webp', caption: 'Imagine' },
@@ -316,17 +353,28 @@ export const POPUP_ART = [
     { file: 'story-cg/Popups/irishcoffee_001.webp', caption: 'Irish Coffee' },
     { file: 'story-cg/Popups/koblod_run_001.webp', caption: 'Kobold Run' },
     { file: 'story-cg/Popups/koblod_run_002.webp', caption: 'Kobold Run 2' },
+    { file: 'story-cg/Popups/manannan_001.webp', caption: 'Manannan' },
+    { file: 'story-cg/Popups/memory_input_001.webp', caption: 'Memory Input 1' },
+    { file: 'story-cg/Popups/memory_input_002.webp', caption: 'Memory Input 2' },
+    { file: 'story-cg/Popups/memory_input_003.webp', caption: 'Memory Input 3' },
+    { file: 'story-cg/Popups/memory_input_004.webp', caption: 'Memory Input 4' },
+    { file: 'story-cg/Popups/mentalworld_boss_entrance_001.webp', caption: 'Mental World Boss Entrance' },
     { file: 'story-cg/Popups/paper_airplane_001.webp', caption: 'Paper Airplane' },
+    { file: 'story-cg/Popups/ration_001.webp', caption: 'Ration' },
     { file: 'story-cg/Popups/ricecake_001.webp', caption: 'Rice Cake' },
+    { file: 'story-cg/Popups/runtogether_001.webp', caption: 'Run Together' },
+    { file: 'story-cg/Popups/runtogether_001_LongHair.webp', caption: 'Run Together (long hair variant)' },
+    { file: 'story-cg/Popups/slayer_Lu_001.webp', caption: 'Slayer Lu' },
+    { file: 'story-cg/Popups/strike_snake_001.webp', caption: 'Strike Snake' },
 ];
 
 export const STORY_GALLERY_COUNTS = {
   characters: 99, // from story-cg.js
-  events: 64,
-  story: 15,
+  events: 72,
+  story: 35,
   cutscenes: 24,
   world: 68,
-  popups: 79,
+  popups: 94,
 };
 
 // In-game cutscene videos extracted from the game files (all cinematic movies the client ships).

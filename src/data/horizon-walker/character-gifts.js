@@ -2271,6 +2271,47 @@ export const CHARACTER_GIFT_PREFERENCES = [
       },
     ],
   },
+  {
+    id: 'dorothea',
+    name: 'Dorothea',
+    rarity: 'EX',
+    image: 'Dorothea.jpg',
+    level5Bonus: {
+      type: 'Melee ATK',
+      value: '10%',
+    },
+    favorites: [
+      {
+        id: '300kg-dumbbell',
+        name: '300kg Dumbbell',
+        rarity: 'A',
+        image: '../../assets/images/games/horizon-walker/Gifts/300_KG_Dumbbell_A.jpg',
+        basePoints: 20,
+        bonusPoints: 20,
+        totalPoints: 40,
+      },
+    ],
+    likes: [
+      {
+        id: 'grey-goose-vodka',
+        name: 'Grey Goose Vodka',
+        rarity: 'SS',
+        image: '../../assets/images/games/horizon-walker/Gifts/Grey_Goose_Vodka.jpg',
+        basePoints: 50,
+        bonusPoints: 10,
+        totalPoints: 60,
+      },
+      {
+        id: 'hamburg-steak',
+        name: 'Hamburg Steak',
+        rarity: 'B',
+        image: '../../assets/images/games/horizon-walker/Gifts/Hamburg_Steak.jpg',
+        basePoints: 10,
+        bonusPoints: 10,
+        totalPoints: 20,
+      },
+    ],
+  },
 ];
 export const getCharacterById = characterId => {
   return CHARACTER_GIFT_PREFERENCES.find(char => char.id === characterId);

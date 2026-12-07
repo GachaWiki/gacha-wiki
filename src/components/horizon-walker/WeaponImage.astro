@@ -58,6 +58,7 @@ const weaponImageMap = {
   'Weapon_FullIMG_OneHandSword_ForPantheri': 'ALL_Weapons/Weapon_FullIMG_OneHandSword_ForPantheri.png',
   'Weapon_FullIMG_FirstHeart': 'ALL_Weapons/Weapon_FullIMG_FirstHeart.PNG',
   'Weapon_FullIMG_DualSword_ForSamarika': 'ALL_Weapons/Weapon_FullIMG_DualSword_ForSamarika.png',
+  'Weapon_FullIMG_TwoHandedMaul_ForDorothea': 'ALL_Weapons/Weapon_FullIMG_TwoHandedMaul_ForDorothea.png',
   'Weapon_FullIMG_Fleur_De_Vanite92': 'ALL_Weapons/Weapon_FullIMG_Fleur_De_Vanite92.png',
   'Weapon_FullIMG_AigaionCore': 'ALL_Weapons/Weapon_FullIMG_AigaionCore.png',
   'Weapon_FullIMG_Red_Acacia': 'ALL_Weapons/Weapon_FullIMG_Red_Acacia.png',
@@ -256,13 +257,28 @@ if (!imageKey.includes('.')) {
   imageKey = `${imageKey}.jpg`;
 }
 
+// Staged weapons (Dec 3 2026 build) whose art is not in the client bundles yet. They must never
+// fall through to the generic fallback, which is another character's weapon.
+const NO_ART = new Set([
+  'Weapon_FullIMG_ShardOfSpell_ForRhasadina',
+  'Weapon_FullIMG_ShardOfSpell_ForClara',
+  'Weapon_FullIMG_ShardOfSpell_ForCharlotte',
+]);
+// Same neutral placeholder as CharacterImage.astro's fallback
+const NO_IMAGE_SRC =
+  'data:image/svg+xml;utf8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80"><rect width="100%" height="100%" fill="#2a2a2a"/><text x="50%" y="50%" fill="#8a8a8a" font-size="10" text-anchor="middle" dominant-baseline="middle">No Image</text></svg>'
+  );
+
 // Get the imported image object from the map, fallback to Araha weapon if not found
-const imageSrc = weaponImageMap[imageKey] || weaponImageMap[imageKey.replace(/\.jpg$/, '')] || weaponImageMap['Araha_WP.jpg'];
+const mappedSrc = weaponImageMap[imageKey] || weaponImageMap[imageKey.replace(/\.jpg$/, '')] || weaponImageMap['Araha_WP.jpg'];
+const imageSrc = NO_ART.has(imageKey.replace(/\.jpg$/, '')) ? NO_IMAGE_SRC : mappedSrc;
 import { r2Url } from '../../data/r2-config.js';
 ---
 
 <img
-  src={r2Url('horizon-walker', imageSrc)}
+  src={imageSrc.startsWith('data:') ? imageSrc : r2Url('horizon-walker', imageSrc)}
   alt={alt}
   width={width}
   height={height}
