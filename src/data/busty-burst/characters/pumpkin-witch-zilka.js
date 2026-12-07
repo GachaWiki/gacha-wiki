@@ -41,8 +41,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "Lewd Fiend Halloween Event (Free)"
   },
   "characterId": 2174
 };
@@ -88,7 +88,7 @@ export const skills = {
     },
     {
       "slot": 3,
-      "name": "Gao~... is that okay?",
+      "name": "Rawr~……is it OK?",
       "icon": "skill001/skill0019",
       "description": "Applies Fire Type ATK 20%UP to self for 10 seconds and Magic Attack 15%+30 UP for 10 seconds",
       "descriptionLv1": "Applies Fire Type ATK 20%UP to self for 10 seconds and Magic Attack 15%+30 UP for 10 seconds",
@@ -125,7 +125,7 @@ export const skills = {
   "ultimate": [
     {
       "rank": 1,
-      "name": "The big one is coming!!",
+      "name": "Here Comes the Big One!!",
       "icon": "skill001/skill0012_1",
       "description": "Deals magic damage to the nearest enemy and inflicts Fire Type Damage Taken UP(LV 1) for 8 seconds",
       "effect": "1200% + 700",
@@ -140,7 +140,7 @@ export const skills = {
     },
     {
       "rank": 2,
-      "name": "The big one is coming!!",
+      "name": "Here Comes the Big One!!",
       "icon": "skill001/skill0012_2",
       "description": "Deals magic damage to the nearest enemy and inflicts Fire Type Damage Taken UP(LV 2) for 8 seconds",
       "effect": "1440% + 800",
@@ -155,7 +155,7 @@ export const skills = {
     },
     {
       "rank": 3,
-      "name": "The big one is coming!!",
+      "name": "Here Comes the Big One!!",
       "icon": "skill001/skill0012_3",
       "description": "Deals magic damage to the nearest enemy and inflicts Fire Type Damage Taken UP(LV 3) for 8 seconds",
       "effect": "1620% + 950",
@@ -170,7 +170,7 @@ export const skills = {
     },
     {
       "rank": 4,
-      "name": "The big one is coming!!",
+      "name": "Here Comes the Big One!!",
       "icon": "skill001/skill0012_4",
       "description": "Deals magic damage to the nearest enemy and inflicts Fire Type Damage Taken UP(LV 4) for 8 seconds",
       "effect": "1739% + 1100",
@@ -185,7 +185,7 @@ export const skills = {
     },
     {
       "rank": 5,
-      "name": "The big one is coming!!",
+      "name": "Here Comes the Big One!!",
       "icon": "skill001/skill0012_5",
       "description": "Deals magic damage to the nearest enemy and inflicts Fire Type Damage Taken UP(LV 5) for 8 seconds",
       "effect": "1800% + 1200",

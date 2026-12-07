@@ -6,7 +6,7 @@ export const BUSTY_BURST_TIER_LISTS = {
     name: 'SSR Tier List',
     description:
       'Tier list for SSR characters. Covers general performance across all game modes.',
-    lastUpdated: '2026-11-03',
+    lastUpdated: '2026-12-07',
     tiers: [
       {
         tier: 'SSS',
@@ -39,6 +39,8 @@ export const BUSTY_BURST_TIER_LISTS = {
           'riding-the-big-wave-of-love-priscilla',
           // November 2026 Midsummer Sky Festival release (user verdict: SS; Holy damage taken UP debuff, can tank in front, mostly physical teams but works with magic)
           'swordsman-of-the-sky-festival-raguen',
+          // December 2026 Lewd Fiend Halloween release (user verdict: SS)
+          'plump-succubus-katisha',
         ],
       },
       {
@@ -88,6 +90,8 @@ export const BUSTY_BURST_TIER_LISTS = {
           'skateboarder-nue',
           // November 2026 Midsummer Sky Festival release (user verdict: S; good AoE dealer, some events and maps need her, not game-breaking)
           'fireworks-master-of-the-sky-festival-viatrice',
+          // December 2026 Lewd Fiend Halloween release (user verdict: S)
+          'vampire-of-the-dark-night-nue',
         ],
       },
       {
@@ -120,6 +124,8 @@ export const BUSTY_BURST_TIER_LISTS = {
           'cluul',
           'abigail',
           'american-police-lapis',
+          // December 2026 FANZINE 5th release (user verdict: A)
+          'steaming-dim-sum-lilirara',
         ],
       },
     ],
@@ -128,7 +134,7 @@ export const BUSTY_BURST_TIER_LISTS = {
     name: 'SR Tier List',
     description:
       'Tier list for SR characters in SR Raid mode.',
-    lastUpdated: '2026-11-03',
+    lastUpdated: '2026-12-07',
     tiers: [
       {
         tier: 'SSS',
@@ -167,6 +173,8 @@ export const BUSTY_BURST_TIER_LISTS = {
           'sharik',
           // November 2026 Midsummer Sky Festival SR, free event unit (user verdict: S; nice support that increases crit rate, activates her ultimate quite fast)
           'songstress-of-the-sky-festival-bernadette',
+          // December 2026 Lewd Fiend Halloween SR, free event unit (user verdict: S)
+          'pumpkin-witch-zilka',
         ],
       },
       {

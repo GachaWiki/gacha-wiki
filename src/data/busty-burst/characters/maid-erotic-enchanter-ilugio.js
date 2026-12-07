@@ -41,8 +41,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "Battle Pass"
   },
   "characterId": 2161
 };
@@ -52,11 +52,11 @@ export const skills = {
   "skills": [
     {
       "slot": 2,
-      "name": "Cleaning Machine",
+      "name": "Clean Machine",
       "icon": "skill001/skill0011",
-      "description": "Deals physical damage to the 3 nearest enemies and inflicts Physical Defense -18%-30 DOWN for 6 seconds, 1.5s",
-      "descriptionLv1": "Deals physical damage to the 3 nearest enemies and inflicts Physical Defense -18%-30 DOWN for 6 seconds, 1.5s",
-      "descriptionLv90": "Deals physical damage to the 3 nearest enemies and inflicts Physical Defense -18%-210 DOWN for 6 seconds, 1.5s",
+      "description": "Deals physical damage to the 3 nearest enemies. Also inflicts Physical Defense -18%-30 DOWN for 6 seconds and Dispel for 1.5 seconds",
+      "descriptionLv1": "Deals physical damage to the 3 nearest enemies. Also inflicts Physical Defense -18%-30 DOWN for 6 seconds and Dispel for 1.5 seconds",
+      "descriptionLv90": "Deals physical damage to the 3 nearest enemies. Also inflicts Physical Defense -18%-210 DOWN for 6 seconds and Dispel for 1.5 seconds",
       "target": "Nearest Enemy",
       "castTime": 0.8,
       "damageScaling": "105% ATK",
@@ -89,9 +89,9 @@ export const skills = {
       "slot": 3,
       "name": "Freisetzung,Bumerang",
       "icon": "skill001/skill0011",
-      "description": "Deals physical damage to the nearest enemy and inflicts Block-13 DOWN for 10 seconds, 2s",
-      "descriptionLv1": "Deals physical damage to the nearest enemy and inflicts Block-13 DOWN for 10 seconds, 2s",
-      "descriptionLv90": "Deals physical damage to the nearest enemy and inflicts Block-26 DOWN for 10 seconds, 2s",
+      "description": "Deals physical damage to the nearest enemy. Also inflicts Block-13 DOWN for 10 seconds and Stun for 2 seconds",
+      "descriptionLv1": "Deals physical damage to the nearest enemy. Also inflicts Block-13 DOWN for 10 seconds and Stun for 2 seconds",
+      "descriptionLv90": "Deals physical damage to the nearest enemy. Also inflicts Block-26 DOWN for 10 seconds and Stun for 2 seconds",
       "target": "Nearest Enemy",
       "castTime": 0.8,
       "damageScaling": "340% ATK",
@@ -124,9 +124,9 @@ export const skills = {
   "ultimate": [
     {
       "rank": 1,
-      "name": "I, the sweeping that devours all",
+      "name": "The Final Cleanup",
       "icon": "skill001/skill0003_1",
-      "description": "Deals physical damage to the 5 nearest enemies and inflicts Action Speed DOWN(LV 1) for 10 seconds, before casting an ultimate, self gains 10s Physical Attack UP(LV 1)",
+      "description": "Deals physical damage to the 5 nearest enemies and inflicts Action Speed DOWN(LV 1) for 10 seconds. Apply Physical Attack UP(LV 1) to self for 10 seconds before casting ultimate",
       "effect": "240% + 200",
       "buffEffects": [
         {
@@ -145,9 +145,9 @@ export const skills = {
     },
     {
       "rank": 2,
-      "name": "I, the sweeping that devours all",
+      "name": "The Final Cleanup",
       "icon": "skill001/skill0003_2",
-      "description": "Deals physical damage to the 5 nearest enemies and inflicts Action Speed DOWN(LV 2) for 10 seconds, before casting an ultimate, self gains 10s Physical Attack UP(LV 2)",
+      "description": "Deals physical damage to the 5 nearest enemies and inflicts Action Speed DOWN(LV 2) for 10 seconds. Apply Physical Attack UP(LV 2) to self for 10 seconds before casting ultimate",
       "effect": "290% + 250",
       "buffEffects": [
         {
@@ -166,9 +166,9 @@ export const skills = {
     },
     {
       "rank": 3,
-      "name": "I, the sweeping that devours all",
+      "name": "The Final Cleanup",
       "icon": "skill001/skill0003_3",
-      "description": "Deals physical damage to the 5 nearest enemies and inflicts Action Speed DOWN(LV 3) for 10 seconds, before casting an ultimate, self gains 10s Physical Attack UP(LV 3)",
+      "description": "Deals physical damage to the 5 nearest enemies and inflicts Action Speed DOWN(LV 3) for 10 seconds. Apply Physical Attack UP(LV 3) to self for 10 seconds before casting ultimate",
       "effect": "325% + 300",
       "buffEffects": [
         {
@@ -187,9 +187,9 @@ export const skills = {
     },
     {
       "rank": 4,
-      "name": "I, the sweeping that devours all",
+      "name": "The Final Cleanup",
       "icon": "skill001/skill0003_4",
-      "description": "Deals physical damage to the 5 nearest enemies and inflicts Action Speed DOWN(LV 4) for 10 seconds, before casting an ultimate, self gains 10s Physical Attack UP(LV 4)",
+      "description": "Deals physical damage to the 5 nearest enemies and inflicts Action Speed DOWN(LV 4) for 10 seconds. Apply Physical Attack UP(LV 4) to self for 10 seconds before casting ultimate",
       "effect": "350% + 350",
       "buffEffects": [
         {
@@ -208,9 +208,9 @@ export const skills = {
     },
     {
       "rank": 5,
-      "name": "I, the sweeping that devours all",
+      "name": "The Final Cleanup",
       "icon": "skill001/skill0003_5",
-      "description": "Deals physical damage to the 5 nearest enemies and inflicts Action Speed DOWN(LV 5) for 10 seconds, before casting an ultimate, self gains 10s Physical Attack UP(LV 5)",
+      "description": "Deals physical damage to the 5 nearest enemies and inflicts Action Speed DOWN(LV 5) for 10 seconds. Apply Physical Attack UP(LV 5) to self for 10 seconds before casting ultimate",
       "effect": "365% + 400",
       "buffEffects": [
         {
@@ -233,7 +233,7 @@ export const skills = {
       "slot": 1,
       "name": "Physical Critical Damage+, Holy Type ATK +",
       "icon": "skill001/skill1001",
-      "description": "Gain Physical Critical Damage UP(Medium), after casting an ultimate, self gains 5% Light-type Attack UP(max 15%)",
+      "description": "Gain Physical Critical Damage UP(Medium). Apply 5% Holy property attack up(Max 15%) to self after casting ultimate",
       "effect": "Physical Critical Damage+ (+90%), Holy Type ATK + (+5%)",
       "effectValues": [
         {

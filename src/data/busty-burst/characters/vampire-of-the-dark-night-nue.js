@@ -41,8 +41,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "banner",
+    "source": "Lewd Fiend Halloween Event Summon"
   },
   "characterId": 2173
 };
@@ -52,11 +52,11 @@ export const skills = {
   "skills": [
     {
       "slot": 2,
-      "name": "Jaw Gate - Bloodstained Fang",
+      "name": "Blood teeth",
       "icon": "skill001/skill0002",
-      "description": "Deals physical damage to the nearest enemy and inflicts Bleed (HP −-500 after acting) for 15 seconds, activation beforeself 6s Physical Attack 15%+30 UP, restore 6% of damage dealt as own HP 5%HP",
-      "descriptionLv1": "Deals physical damage to the nearest enemy and inflicts Bleed (HP −-500 after acting) for 15 seconds, activation beforeself 6s Physical Attack 15%+30 UP, restore 6% of damage dealt as own HP 5%HP",
-      "descriptionLv90": "Deals physical damage to the nearest enemy and inflicts Bleed (HP −-5000 after acting) for 15 seconds, activation beforeself 6s Physical Attack 15%+480 UP, restore 6% of damage dealt as own HP 5%HP",
+      "description": "Deals physical damage to the nearest enemy and inflicts Bleed (HP -500 after acting) for 15 seconds. Physical Attack 15%+30 UP to self for 6 seconds before casting skills. Recover self HP equals to dealt damage 5%",
+      "descriptionLv1": "Deals physical damage to the nearest enemy and inflicts Bleed (HP -500 after acting) for 15 seconds. Physical Attack 15%+30 UP to self for 6 seconds before casting skills. Recover self HP equals to dealt damage 5%",
+      "descriptionLv90": "Deals physical damage to the nearest enemy and inflicts Bleed (HP -5000 after acting) for 15 seconds. Physical Attack 15%+480 UP to self for 6 seconds before casting skills. Recover self HP equals to dealt damage 5%",
       "target": "Nearest Enemy",
       "castTime": 0.8,
       "damageScaling": "400% ATK",
@@ -88,11 +88,11 @@ export const skills = {
     },
     {
       "slot": 3,
-      "name": "Demon Eye Release",
+      "name": "Evil eye open",
       "icon": "skill001/skill0011",
-      "description": "1 enemies 5s, 5s, 10s Physical Defense -23%-50 DOWN",
-      "descriptionLv1": "1 enemies 5s, 5s, 10s Physical Defense -23%-50 DOWN",
-      "descriptionLv90": "1 enemies 5s, 5s, 10s Physical Defense -23%-320 DOWN",
+      "description": "Inflicts the nearest enemy Chaos for 5 seconds, Curse for 5 seconds and Physical Defense -23%-50 DOWN for 10 seconds",
+      "descriptionLv1": "Inflicts the nearest enemy Chaos for 5 seconds, Curse for 5 seconds and Physical Defense -23%-50 DOWN for 10 seconds",
+      "descriptionLv90": "Inflicts the nearest enemy Chaos for 5 seconds, Curse for 5 seconds and Physical Defense -23%-320 DOWN for 10 seconds",
       "target": "Nearest Enemy",
       "castTime": 0.95,
       "damageScaling": null,
@@ -132,7 +132,7 @@ export const skills = {
   "ultimate": [
     {
       "rank": 1,
-      "name": "Strange Tale - Mountain of Corpses River of Blood",
+      "name": "Apocrypha: Mountain of Corpses, Bloody River",
       "icon": "skill001/skill0003_1",
       "description": "Deals physical damage to the nearest enemy and inflicts Physical Defense DOWN(LV 1) for 10 seconds and Mind Type Damage Taken UP(LV 1) for 8 seconds",
       "effect": "1100% + 800",
@@ -153,7 +153,7 @@ export const skills = {
     },
     {
       "rank": 2,
-      "name": "Strange Tale - Mountain of Corpses River of Blood",
+      "name": "Apocrypha: Mountain of Corpses, Bloody River",
       "icon": "skill001/skill0003_2",
       "description": "Deals physical damage to the nearest enemy and inflicts Physical Defense DOWN(LV 2) for 10 seconds and Mind Type Damage Taken UP(LV 2) for 8 seconds",
       "effect": "1320% + 1000",
@@ -174,7 +174,7 @@ export const skills = {
     },
     {
       "rank": 3,
-      "name": "Strange Tale - Mountain of Corpses River of Blood",
+      "name": "Apocrypha: Mountain of Corpses, Bloody River",
       "icon": "skill001/skill0003_3",
       "description": "Deals physical damage to the nearest enemy and inflicts Physical Defense DOWN(LV 3) for 10 seconds and Mind Type Damage Taken UP(LV 3) for 8 seconds",
       "effect": "1470% + 1200",
@@ -195,7 +195,7 @@ export const skills = {
     },
     {
       "rank": 4,
-      "name": "Strange Tale - Mountain of Corpses River of Blood",
+      "name": "Apocrypha: Mountain of Corpses, Bloody River",
       "icon": "skill001/skill0003_4",
       "description": "Deals physical damage to the nearest enemy and inflicts Physical Defense DOWN(LV 4) for 10 seconds and Mind Type Damage Taken UP(LV 4) for 8 seconds",
       "effect": "1590% + 1300",
@@ -216,7 +216,7 @@ export const skills = {
     },
     {
       "rank": 5,
-      "name": "Strange Tale - Mountain of Corpses River of Blood",
+      "name": "Apocrypha: Mountain of Corpses, Bloody River",
       "icon": "skill001/skill0003_5",
       "description": "Deals physical damage to the nearest enemy and inflicts Physical Defense DOWN(LV 5) for 10 seconds and Mind Type Damage Taken UP(LV 5) for 8 seconds",
       "effect": "1700% + 1400",
@@ -241,7 +241,7 @@ export const skills = {
       "slot": 1,
       "name": "Action Speed +, Physical Attack +",
       "icon": "skill001/skill1001",
-      "description": "Gain Action Speed UP(Large), after casting an ultimate, self 5%Physical Attack UP(stackable up to 15%)",
+      "description": "Gain Action Speed UP(Large). Apply to self 5% physical damage UP(Max 15%) after casting ultimate",
       "effect": "Action Speed + (+15)",
       "effectValues": [
         {

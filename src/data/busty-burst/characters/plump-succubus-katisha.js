@@ -41,8 +41,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "banner",
+    "source": "Lewd Fiend Halloween Event Summon"
   },
   "characterId": 2172
 };
@@ -87,11 +87,11 @@ export const skills = {
     },
     {
       "slot": 3,
-      "name": "Mm, mmhmm~ mm...!",
+      "name": "mmm, mmmhn~mmm……",
       "icon": "skill001/skill0011",
-      "description": "To 3 nearest enemies 2s and Physical Defense -18%-30 DOWN for 10 seconds, 10s Action Speed -11%DOWN",
-      "descriptionLv1": "To 3 nearest enemies 2s and Physical Defense -18%-30 DOWN for 10 seconds, 10s Action Speed -11%DOWN",
-      "descriptionLv90": "To 3 nearest enemies 2s and Physical Defense -18%-210 DOWN for 10 seconds, 10s Action Speed -11%DOWN",
+      "description": "Inflicts Charm to nearest 3 enemies for 2 seconds, Physical Defense -18%-30 DOWN for 10 seconds and Action Speed -11%DOWN for 10 seconds",
+      "descriptionLv1": "Inflicts Charm to nearest 3 enemies for 2 seconds, Physical Defense -18%-30 DOWN for 10 seconds and Action Speed -11%DOWN for 10 seconds",
+      "descriptionLv90": "Inflicts Charm to nearest 3 enemies for 2 seconds, Physical Defense -18%-210 DOWN for 10 seconds and Action Speed -11%DOWN for 10 seconds",
       "target": "Nearest Enemy",
       "castTime": 1.45,
       "damageScaling": null,
@@ -131,9 +131,9 @@ export const skills = {
   "ultimate": [
     {
       "rank": 1,
-      "name": "Ah wah wah, I'm falling!?",
+      "name": "Ah! Falling!?",
       "icon": "skill001/skill0003_1",
-      "description": "Deals physical damage to the nearest enemy and inflicts Stun for 3 seconds, before casting an ultimate, self 10s Physical Attack UP(LV 1)",
+      "description": "Deals physical damage to the nearest enemy and inflicts Stun for 3 seconds. Before casting ultimate, Physical Attack UP(LV 1) to self for 10 seconds",
       "effect": "1100% + 1000",
       "buffEffects": [
         {
@@ -152,9 +152,9 @@ export const skills = {
     },
     {
       "rank": 2,
-      "name": "Ah wah wah, I'm falling!?",
+      "name": "Ah! Falling!?",
       "icon": "skill001/skill0003_2",
-      "description": "Deals physical damage to the nearest enemy and inflicts Stun for 4 seconds, before casting an ultimate, self 10s Physical Attack UP(LV 2)",
+      "description": "Deals physical damage to the nearest enemy and inflicts Stun for 4 seconds. Before casting ultimate, Physical Attack UP(LV 2) to self for 10 seconds",
       "effect": "1320% + 1200",
       "buffEffects": [
         {
@@ -173,9 +173,9 @@ export const skills = {
     },
     {
       "rank": 3,
-      "name": "Ah wah wah, I'm falling!?",
+      "name": "Ah! Falling!?",
       "icon": "skill001/skill0003_3",
-      "description": "Deals physical damage to the nearest enemy and inflicts Stun for 4 seconds, before casting an ultimate, self 10s Physical Attack UP(LV 3)",
+      "description": "Deals physical damage to the nearest enemy and inflicts Stun for 4 seconds. Before casting ultimate, Physical Attack UP(LV 3) to self for 10 seconds",
       "effect": "1470% + 1350",
       "buffEffects": [
         {
@@ -194,9 +194,9 @@ export const skills = {
     },
     {
       "rank": 4,
-      "name": "Ah wah wah, I'm falling!?",
+      "name": "Ah! Falling!?",
       "icon": "skill001/skill0003_4",
-      "description": "Deals physical damage to the nearest enemy and inflicts Stun for 5 seconds, before casting an ultimate, self 10s Physical Attack UP(LV 4)",
+      "description": "Deals physical damage to the nearest enemy and inflicts Stun for 5 seconds. Before casting ultimate, Physical Attack UP(LV 4) to self for 10 seconds",
       "effect": "1590% + 1500",
       "buffEffects": [
         {
@@ -215,9 +215,9 @@ export const skills = {
     },
     {
       "rank": 5,
-      "name": "Ah wah wah, I'm falling!?",
+      "name": "Ah! Falling!?",
       "icon": "skill001/skill0003_5",
-      "description": "Deals physical damage to the nearest enemy and inflicts Stun for 5 seconds, before casting an ultimate, self 10s Physical Attack UP(LV 5)",
+      "description": "Deals physical damage to the nearest enemy and inflicts Stun for 5 seconds. Before casting ultimate, Physical Attack UP(LV 5) to self for 10 seconds",
       "effect": "1700% + 1600",
       "buffEffects": [
         {
@@ -240,7 +240,7 @@ export const skills = {
       "slot": 1,
       "name": "Accuracy +, MP Recovery",
       "icon": "skill001/skill1001",
-      "description": "Gain Accuracy UP(Medium), after casting an ultimate, self MP Recovery 200",
+      "description": "Gain Accuracy UP(Medium). MP Recovery 200 to self after casting ultimate",
       "effect": "Accuracy + (+20), MP Recovery (+200%)",
       "effectValues": [
         {

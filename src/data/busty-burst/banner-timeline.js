@@ -1,11 +1,209 @@
 /**
  * Busty Burst Banner Timeline Data
  * Chronological record of all summon banners
- * Server: UTC timezone, reset at 03:00 UTC
+ * Server: UTC timezone; rotations switch at 03:00 UTC since Nov 2026 (04:00 UTC from Jun to Oct 2026)
  */
 
 export const bannerTimelineData = [
-  // #49 - "Midsummer Sky Festival" / Viatrice & Raguen (Nov 3 - Nov 17) - CURRENT
+  // #58 - "Vern Founding Festival" rerun / Shamshel & Estiriel (Dec 1 - Dec 8) - CURRENT
+  {
+    id: 'vern-founding-festival-rerun-2026',
+    title: '"Vern Founding Festival" Event Summon (Rerun)',
+    bannerType: 'rerun',
+    featuredPaladins: [
+      {
+        name: '[Festival Empress] Shamshel',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: '[Festival Attire] Estiriel',
+        rarity: 'SSR',
+        type: 'Support',
+      },
+    ],
+    startDate: '2026-12-01T03:00:00Z',
+    endDate: '2026-12-08T03:00:00Z',
+    description:
+      '"Vern Founding Festival" Event Summon rerun! Limited-Time Paladin Rate Up! [Festival Empress] Shamshel and [Festival Attire] Estiriel (SSR). Get 50 extra memories for the corresponding Paladin when you summon a featured Paladin.',
+    note: 'Rerun of the launch banner (first run Dec 4 to Dec 18, 2025). Pickup heroes from game data (2068, 2069). Runs with the 1st Anniversary summons. End time from game data (2026/12/08 03:00 UTC); start from the rotation switch on Dec 1.',
+    status: 'current',
+    image: 'banner-vern-founding-festival-rerun',
+  },
+  // #57 - "1st Anniversary" Special Summon (Dec 1 - Dec 8) - CURRENT
+  {
+    id: '1st-anniversary-special-2026',
+    title: '"1st Anniversary" Special Summon',
+    bannerType: 'event',
+    featuredPaladins: [
+      {
+        name: 'Kaguya',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Ophelio',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Pastel',
+        rarity: 'SSR',
+        type: 'Support',
+      },
+      {
+        name: 'Rosa',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Giselle',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Ruru',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Viatrice',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Priscilla',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Lilirara',
+        rarity: 'SSR',
+        type: 'Tank',
+      },
+      {
+        name: 'Fionore',
+        rarity: 'SSR',
+        type: 'Tank',
+      },
+      {
+        name: 'Raffine',
+        rarity: 'SSR',
+        type: 'Support',
+      },
+      {
+        name: 'Lin',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+    ],
+    startDate: '2026-12-01T03:00:00Z',
+    endDate: '2026-12-08T03:00:00Z',
+    description:
+      '"1st Anniversary" Special Summon! Rate up for twelve SSR Paladins: Kaguya, Ophelio, Pastel, Rosa, Giselle, Ruru, Viatrice, Priscilla, Lilirara, Fionore, Raffine and Lin. Guaranteed SR Paladin when performing a 10-pull.',
+    note: 'Anniversary pickup with no new paladin. Pickup heroes from game data (DrawSetting 118). End time from game data (2026/12/08 03:00 UTC); start from the rotation switch on Dec 1.',
+    status: 'current',
+    image: 'banner-1st-anniversary-special',
+  },
+  // #56 - "1st Anniversary" First Acquisition SSR Guaranteed Summon (Dec 1 - Dec 8) - CURRENT
+  {
+    id: '1st-anniversary-ssr-guaranteed-2026',
+    title: '"1st Anniversary" First Acquisition SSR Guaranteed Summon',
+    bannerType: 'event',
+    featuredPaladins: [],
+    startDate: '2026-12-01T03:00:00Z',
+    endDate: '2026-12-08T03:00:00Z',
+    description:
+      '"1st Anniversary" First Acquisition SSR Guaranteed Summon! Guaranteed to obtain one unsummoned SSR Paladin. Also includes 300 Memories for summoning Paladins.',
+    note: 'Anniversary one-time summon (DrawSetting 117). End time from game data (2026/12/08 03:00 UTC); start from the rotation switch on Dec 1.',
+    status: 'current',
+    image: 'banner-1st-anniversary-ssr',
+  },
+  // #55 - "1st Anniversary" First Acquisition Limited SSR Guaranteed Summon (Dec 1 - Dec 8) - CURRENT
+  {
+    id: '1st-anniversary-limited-ssr-guaranteed-2026',
+    title: '"1st Anniversary" First Acquisition Limited SSR Guaranteed Summon',
+    bannerType: 'event',
+    featuredPaladins: [],
+    startDate: '2026-12-01T03:00:00Z',
+    endDate: '2026-12-08T03:00:00Z',
+    description:
+      '"1st Anniversary" First Acquisition Limited SSR Guaranteed Summon! Guaranteed to obtain one unsummoned SSR Paladin. Also includes 300 Memories for summoning Paladins.',
+    note: 'Anniversary one-time summon (DrawSetting 116). End time from game data (2026/12/08 03:00 UTC); start from the rotation switch on Dec 1.',
+    status: 'current',
+    image: 'banner-1st-anniversary-limited-ssr',
+  },
+  // #54 - "Villain Halloween" rerun / Shaharl & Soltina (Nov 17 - Dec 1) - ENDED
+  {
+    id: 'villain-halloween-rerun-2026',
+    title: '"Villain Halloween" Event Summon (Rerun)',
+    bannerType: 'rerun',
+    featuredPaladins: [
+      {
+        name: '[The Strongest Witch] Shaharl',
+        rarity: 'SSR',
+        type: 'Support',
+      },
+      {
+        name: '[Seductive Vampire] Soltina',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+    ],
+    startDate: '2026-11-17T03:00:00Z',
+    endDate: '2026-12-01T03:00:00Z',
+    description:
+      '"Villain Halloween" Event Summon rerun! Limited-Time Paladin Rate Up! [The Strongest Witch] Shaharl and [Seductive Vampire] Soltina (SSR). Get 50 extra memories for the corresponding Paladin when you summon a featured Paladin.',
+    note: 'Rerun of the March event (first run Mar 24 to Apr 7, 2026). Pickup heroes from game data (2081, 2082). Runs alongside "Lewd Fiend Halloween". End time from game data (2026/12/01 03:00 UTC); start from the rotation switch on Nov 17.',
+    status: 'ended',
+    image: 'banner-villain-halloween-rerun',
+  },
+  // #53 - "Lewd Fiend Halloween" / Katisha & Nue (Nov 17 - Dec 1) - ENDED
+  {
+    id: 'lewd-fiend-halloween-2026',
+    title: '"Lewd Fiend Halloween" Event Summon',
+    bannerType: 'event',
+    featuredPaladins: [
+      {
+        name: '[Plump Succubus] Katisha',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: '[Vampire of the Dark Night] Nue',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+    ],
+    startDate: '2026-11-17T03:00:00Z',
+    endDate: '2026-12-01T03:00:00Z',
+    description:
+      '"Lewd Fiend Halloween" Event Summon! New Paladin Rate Up! [Plump Succubus] Katisha (SSR Wind Physical Attacker), a front-row succubus who charms three enemies and stuns her target, and [Vampire of the Dark Night] Nue (SSR Mind Physical Attacker), a mid-row vampire who bleeds and curses his target and amps Mind damage taken. Guaranteed SR Paladin when performing a 10-pull.',
+    note: 'Katisha (characterId 2172) and Nue (characterId 2173), first banner pickups. Official EN skill text landed in the v1.0.30 APK (their pages previously carried fan translations: Mm, mmhmm~ mm...! / Ah wah wah, I\'m falling!? / Jaw Gate - Bloodstained Fang / Demon Eye Release / Strange Tale - Mountain of Corpses River of Blood renamed officially to mmm, mmmhn~mmm…… / Ah! Falling!? / Blood teeth / Evil eye open / Apocrypha: Mountain of Corpses, Bloody River). The heroes\' Title field reads "2024 Halloween", the JP-era event year. End time from game data (2026/12/01 03:00 UTC); start from the rotation switch on Nov 17.',
+    status: 'ended',
+    image: 'banner-lewd-fiend-halloween',
+  },
+  // #52 - "FANZINE" 5th / Steaming Dim Sum Lilirara (Nov 3 - Nov 17) - ENDED
+  {
+    id: 'fanzine-5th-2026',
+    title: '"FANZINE" 5th Event Summon',
+    bannerType: 'event',
+    featuredPaladins: [
+      {
+        name: '[Steaming Dim Sum] Lilirara',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+    ],
+    startDate: '2026-11-03T03:00:00Z',
+    endDate: '2026-11-17T03:00:00Z',
+    description:
+      '"FANZINE" 5th Event Summon! New Paladin Rate Up! [Steaming Dim Sum] Lilirara (SSR Fire Physical Attacker), a front-row chef who regenerates ally HP, buffs hit-based physical damage and inflicts Burn with Fire damage taken UP on her ultimate. Guaranteed SR Paladin when performing a 10-pull.',
+    note: 'Lilirara (characterId 2160), the 5th EN Fanzine banner pickup after Skateboarder Nue. The in-game banner name carries no ordinal; numbering follows the EN Fanzine series. Official EN skill text landed in the v1.0.30 APK (her page previously carried a fan translation: Lucky Kick / Eat lots, meow~♪ / Lucky Fortune Feast Kick renamed officially to Bringing good fortune / Eat a lot meow~♪ / Good Luck Feast). Two-week run with "Midsummer Sky Festival": end time from game data (2026/11/17 03:00 UTC); the event missions open 2026/11/03 03:00 UTC.',
+    status: 'ended',
+    image: 'banner-fanzine-5th',
+  },
+  // #49 - "Midsummer Sky Festival" / Viatrice & Raguen (Nov 3 - Nov 17) - ENDED
   {
     id: 'midsummer-sky-festival-2026',
     title: '"Midsummer Sky Festival" Event Summon',
@@ -22,7 +220,7 @@ export const bannerTimelineData = [
         type: 'Attacker',
       },
     ],
-    startDate: '2026-11-03T04:00:00Z',
+    startDate: '2026-11-03T03:00:00Z',
     endDate: '2026-11-17T03:00:00Z',
     description:
       '"Midsummer Sky Festival" Event Summon! New Paladin Rate Up! Viatrice (SSR Fire Magical Attacker), a back-row fireworks artisan whose volleys always hit, stun the crowd and shred enemy magic defense, and Raguen (SSR Light Physical Attacker), a front-row festival swordsman who silences targets and charms the nearest enemy. Guaranteed SR Paladin when performing a 10-pull.',
@@ -1160,6 +1358,22 @@ export const bannerTimelineData = [
  */
 export const seasonalCharactersData = [
   {
+    id: 'battle-pass-season-5',
+    name: 'Battle Pass Season 5',
+    // End date follows the quarterly pass schedule (Season 4 ran Sep 1 to Dec 1); not in the v1.0.30 tables
+    startDate: '2026-12-01T03:00:00Z',
+    endDate: '2027-03-01T03:00:00Z',
+    characters: [
+      {
+        name: '[Maid Erotic Enchanter] Ilugio',
+        rarity: 'SSR',
+        type: 'Attack',
+        image: 'banner-battle-pass-season-5',
+      },
+    ],
+    status: 'current',
+  },
+  {
     id: 'battle-pass-season-4',
     name: 'Battle Pass Season 4',
     startDate: '2026-09-01T04:00:00Z',
@@ -1234,7 +1448,137 @@ seasonalCharactersData.forEach(season => {
  * Guild Battle pickup summons, tracked separately from the main timeline.
  */
 export const guildBattleData = [
-  // Competitive Battle WATER pick up (Nov 3 - Nov 17) - CURRENT
+  // Competitive Battle MAGIC pick up (Dec 1 - Dec 15) - CURRENT
+  {
+    id: 'competitive-battle-magic-2026-12',
+    title: 'Competitive Battle・MAGIC Pick Up Summon',
+    bannerType: 'event',
+    featuredPaladins: [
+      {
+        name: '[Magical Princess] Luceria',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: '[Pious Cleric] Ishtovia',
+        rarity: 'SSR',
+        type: 'Support',
+      },
+      {
+        name: 'Frey',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Stenlina',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Sirius',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Irina',
+        rarity: 'SR',
+        type: 'Support',
+      },
+      {
+        name: 'Athena',
+        rarity: 'SR',
+        type: 'Tank',
+      },
+      {
+        name: 'Venus',
+        rarity: 'SR',
+        type: 'Support',
+      },
+      {
+        name: 'Ishtovia',
+        rarity: 'SR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Gracie',
+        rarity: 'SR',
+        type: 'Tank',
+      },
+    ],
+    startDate: '2026-12-01T03:00:00Z',
+    endDate: '2026-12-15T03:00:00Z',
+    description:
+      'Competitive Battle MAGIC support summon! Rate up for Light-attribute paladins Luceria, Ishtovia, Frey, Stenlina and Sirius at SSR, plus Irina, Athena, Venus, Ishtovia and Gracie at SR, ahead of the MAGIC Competitive Battle. Guaranteed SR Paladin when performing a 10-pull.',
+    note: 'Attribute pickup summon for the Competitive Battle MAGIC season, boosting the counter element (Light). Two-week run: end time from game data (2026/12/15 03:00 UTC); start from the rotation switch on Dec 1.',
+    status: 'current',
+    image: 'banner-competitive-battle-magic-dec',
+  },
+  // Competitive Battle WIND pick up (Nov 17 - Dec 1) - ENDED
+  {
+    id: 'competitive-battle-wind-2026-11',
+    title: 'Competitive Battle・WIND Pick Up Summon',
+    bannerType: 'event',
+    featuredPaladins: [
+      {
+        name: 'Artia',
+        rarity: 'SSR',
+        type: 'Tank',
+      },
+      {
+        name: 'Gemini',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Hildis',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Nora',
+        rarity: 'SSR',
+        type: 'Tank',
+      },
+      {
+        name: 'Setsuka',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Gladys',
+        rarity: 'SR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Paia',
+        rarity: 'SR',
+        type: 'Support',
+      },
+      {
+        name: 'Azura',
+        rarity: 'SR',
+        type: 'Tank',
+      },
+      {
+        name: 'Rui',
+        rarity: 'SR',
+        type: 'Attacker',
+      },
+      {
+        name: 'Henrietti',
+        rarity: 'SR',
+        type: 'Support',
+      },
+    ],
+    startDate: '2026-11-17T03:00:00Z',
+    endDate: '2026-12-01T03:00:00Z',
+    description:
+      'Competitive Battle WIND support summon! Rate up for Fire-attribute paladins Artia, Gemini, Hildis, Nora and Setsuka at SSR, plus Gladys, Paia, Azura, Rui and Henrietti at SR, ahead of the WIND Competitive Battle. Guaranteed SR Paladin when performing a 10-pull.',
+    note: 'Attribute pickup summon for the Competitive Battle WIND season (23rd), boosting the counter element (Fire). Two-week run aligned with the season (2026/11/17 to 2026/12/01 03:00 UTC in game data); start from the rotation switch on Nov 17 when the WATER pickup ended.',
+    status: 'ended',
+    image: 'banner-competitive-battle-wind-nov',
+  },
+  // Competitive Battle WATER pick up (Nov 3 - Nov 17) - ENDED
   {
     id: 'competitive-battle-water-2026-11',
     title: 'Competitive Battle・WATER Pick Up Summon',

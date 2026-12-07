@@ -43,6 +43,11 @@
   flex-direction: column;
 }
 
+/* no registered art for this banner yet: let the text take the full card */
+.bb-rec-banner-full:not(:has(.bb-banner-image)) {
+  display: none;
+}
+
 .bb-rec-banner-full .bb-banner-image {
   flex: 1;
   min-height: 0;

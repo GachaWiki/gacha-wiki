@@ -3,6 +3,34 @@
 
 export const summonRecommendations = [
   {
+    bannerId: 'banner-lewd-fiend-halloween',
+    character: 'Katisha & Nue',
+    characterSlug: 'plump-succubus-katisha',
+    bannerType: 'Event Summon',
+    startDate: '2026-11-17',
+    endDate: '2026-12-01',
+    verdict: 'consider',
+    reasons: [
+      'Consider: two single-target physical attackers who also debuff, and the 1st Anniversary summons come right after this banner.',
+      'Katisha (SS): Charm on 3 enemies, Stun plus a self Physical Attack buff on the ultimate, Physical Defense and Action Speed DOWN, MP recovery after the ultimate.',
+      'Vampire Nue (S): Physical Defense DOWN on skill 2 and the ultimate, Mind damage taken UP on the ultimate, plus Bleed, Chaos and Curse.',
+    ],
+  },
+  {
+    bannerId: 'banner-fanzine-5th',
+    character: 'Lilirara',
+    characterSlug: 'steaming-dim-sum-lilirara',
+    bannerType: 'Event Summon',
+    startDate: '2026-11-03',
+    endDate: '2026-11-17',
+    verdict: 'skip',
+    reasons: [
+      'Skip: an A tier support-leaning attacker, all single-target.',
+      'Skill 2 gives all allies HP Regeneration and a 3-hit physical damage UP (plus 10% Fire damage UP through the passive).',
+      'Skill 1 strips Physical Defense and Block; the ultimate adds Burn and Fire damage taken UP. Only worth it for a Fire team.',
+    ],
+  },
+  {
     bannerId: 'banner-midsummer-sky-festival',
     character: 'Viatrice & Raguen',
     characterSlug: 'fireworks-master-of-the-sky-festival-viatrice',

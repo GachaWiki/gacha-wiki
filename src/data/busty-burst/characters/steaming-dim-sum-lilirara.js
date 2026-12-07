@@ -42,8 +42,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "banner",
+    "source": "FANZINE 5th Event Summon"
   },
   "characterId": 2160
 };
@@ -53,7 +53,7 @@ export const skills = {
   "skills": [
     {
       "slot": 2,
-      "name": "Lucky Kick",
+      "name": "Bringing good fortune",
       "icon": "skill001/skill0009",
       "description": "Deals physical damage to the nearest enemy and inflicts Physical Defense -21%-40 DOWN for 6 seconds and Block-9 DOWN for 6 seconds",
       "descriptionLv1": "Deals physical damage to the nearest enemy and inflicts Physical Defense -21%-40 DOWN for 6 seconds and Block-9 DOWN for 6 seconds",
@@ -89,7 +89,7 @@ export const skills = {
     },
     {
       "slot": 3,
-      "name": "Eat lots, meow~♪",
+      "name": "Eat a lot meow~♪",
       "icon": "skill001/skill0019",
       "description": "Applies HP Regeneration 4%+100 to all allies for 10 seconds and Hit-Based Physical Damage UP(40%+450, 3 hit(s)) for 15 seconds",
       "descriptionLv1": "Applies HP Regeneration 4%+100 to all allies for 10 seconds and Hit-Based Physical Damage UP(40%+450, 3 hit(s)) for 15 seconds",
@@ -128,7 +128,7 @@ export const skills = {
   "ultimate": [
     {
       "rank": 1,
-      "name": "Lucky Fortune Feast Kick",
+      "name": "Good Luck Feast",
       "icon": "skill001/skill0003_1",
       "description": "Deals physical damage to the nearest enemy and inflicts Burn(LV 1) for 15 seconds and Fire Type Damage Taken UP(LV 1) for 8 seconds",
       "effect": "1100% + 900",
@@ -149,7 +149,7 @@ export const skills = {
     },
     {
       "rank": 2,
-      "name": "Lucky Fortune Feast Kick",
+      "name": "Good Luck Feast",
       "icon": "skill001/skill0003_2",
       "description": "Deals physical damage to the nearest enemy and inflicts Burn(LV 2) for 15 seconds and Fire Type Damage Taken UP(LV 2) for 8 seconds",
       "effect": "1320% + 1050",
@@ -170,7 +170,7 @@ export const skills = {
     },
     {
       "rank": 3,
-      "name": "Lucky Fortune Feast Kick",
+      "name": "Good Luck Feast",
       "icon": "skill001/skill0003_3",
       "description": "Deals physical damage to the nearest enemy and inflicts Burn(LV 3) for 15 seconds and Fire Type Damage Taken UP(LV 3) for 8 seconds",
       "effect": "1470% + 1200",
@@ -191,7 +191,7 @@ export const skills = {
     },
     {
       "rank": 4,
-      "name": "Lucky Fortune Feast Kick",
+      "name": "Good Luck Feast",
       "icon": "skill001/skill0003_4",
       "description": "Deals physical damage to the nearest enemy and inflicts Burn(LV 4) for 15 seconds and Fire Type Damage Taken UP(LV 4) for 8 seconds",
       "effect": "1590% + 1300",
@@ -212,7 +212,7 @@ export const skills = {
     },
     {
       "rank": 5,
-      "name": "Lucky Fortune Feast Kick",
+      "name": "Good Luck Feast",
       "icon": "skill001/skill0003_5",
       "description": "Deals physical damage to the nearest enemy and inflicts Burn(LV 5) for 15 seconds and Fire Type Damage Taken UP(LV 5) for 8 seconds",
       "effect": "1700% + 1400",
@@ -237,7 +237,7 @@ export const skills = {
       "slot": 1,
       "name": "Healing Received +, Skill Enhancement",
       "icon": "skill001/skill1008",
-      "description": "All allies receive Healing Received UP(Tiny), \"Eat Lots Meow♪\" additional 10s Fire-type Attack 10%UP",
+      "description": "All allies receive Healing Received UP(Tiny). The skill \"Eat a lot meow~♪\" applies fire property damage 10% UP for 10 seconds",
       "effect": "Healing Received + (+10%)",
       "effectValues": [
         {

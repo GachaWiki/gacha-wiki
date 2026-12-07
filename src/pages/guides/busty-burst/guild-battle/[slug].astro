@@ -41,6 +41,12 @@ const formatDate = (dateString: string) => {
 };
 
 const fmt = (n: number) => n.toLocaleString('en-US');
+
+// field mobs are the boss family's 5xxx units (one element and rarity per event)
+const mobInfo = ev.fieldMobInfo ? `${ev.fieldMobInfo.element} ${ev.fieldMobInfo.rarity}` : '';
+// newer seasons pay ranking rewards as coins per hour instead of flat points + titles
+const hourly = ev.rankingRewards?.some(r => r.coinPerHour != null);
+const rankLabel = (rank: string) => (rank === '1' ? '1st' : rank === '2' ? '2nd' : rank === '3' ? '3rd' : rank);
 ---
 
 <BannerTimelineLayout title={pageTitle} description={pageDescription} gameTitle={ev.name}>
@@ -86,7 +92,7 @@ const fmt = (n: number) => n.toLocaleString('en-US');
           <p class="gw-note">
             Ailment immunity: {first.elementProfile.ailmentResist.join(', ')}. Every fight runs
             {first.timeLimitSec} seconds and damage counts even if the timer runs out or the team
-            withdraws. Field mobs during the event: {ev.fieldMobs.length} Water R units
+            withdraws. Field mobs during the event: {ev.fieldMobs.length} {mobInfo} units
             ({ev.fieldMobs.slice(0, 6).join(', ')} and more).
           </p>
         </section>
@@ -162,28 +168,49 @@ const fmt = (n: number) => n.toLocaleString('en-US');
     {ev.rankingRewards?.length > 0 && (
       <section class="gw-panel">
         <h2 class="gw-heading">Ranking Rewards</h2>
-        <p class="gw-note">
-          Final guild placement rewards, paid after the ranking settles. Values are the reward
-          amounts from the game data; top ranks also earn a ranked guild icon.
-        </p>
+        {hourly ? (
+          <p class="gw-note">
+            Coins per hour by guild rank, from the game data (coin_per_hour).
+          </p>
+        ) : (
+          <p class="gw-note">
+            Final guild placement rewards, paid after the ranking settles. Values are the reward
+            amounts from the game data; top ranks also earn a ranked guild icon.
+          </p>
+        )}
         <div class="gw-table-wrap">
           <table class="gw-table">
-            <thead>
-              <tr><th>Rank</th><th>Reward</th><th>Title</th></tr>
-            </thead>
+            {hourly ? (
+              <thead>
+                <tr><th>Rank</th><th>Coins per hour</th></tr>
+              </thead>
+            ) : (
+              <thead>
+                <tr><th>Rank</th><th>Reward</th><th>Title</th></tr>
+              </thead>
+            )}
             <tbody>
-              {ev.rankingRewards.map(r => (
-                <tr>
-                  <td>{r.rank === '1' ? '1st' : r.rank === '2' ? '2nd' : r.rank === '3' ? '3rd' : r.rank}</td>
-                  <td>{r.reward.toLocaleString('en-US')}</td>
-                  <td class="gw-td-icon">
-                    {r.titleIcon && GUILD_WAR_RANK_ICON[r.titleIcon] ? (
-                      <img class="gw-rank-icon" src={`${R2}/${GUILD_WAR_RANK_ICON[r.titleIcon]}`} alt={r.titleName || ''} width="40" height="41" loading="lazy" />
-                    ) : null}
-                    {r.titleName || '-'}
-                  </td>
-                </tr>
-              ))}
+              {hourly ? (
+                ev.rankingRewards.map(r => (
+                  <tr>
+                    <td>{r.rank === '1' || r.rank === '2' || r.rank === '3' ? rankLabel(r.rank) : `Top ${r.rank}`}</td>
+                    <td>{r.coinPerHour}</td>
+                  </tr>
+                ))
+              ) : (
+                ev.rankingRewards.map(r => (
+                  <tr>
+                    <td>{rankLabel(r.rank)}</td>
+                    <td>{r.reward.toLocaleString('en-US')}</td>
+                    <td class="gw-td-icon">
+                      {r.titleIcon && GUILD_WAR_RANK_ICON[r.titleIcon] ? (
+                        <img class="gw-rank-icon" src={`${R2}/${GUILD_WAR_RANK_ICON[r.titleIcon]}`} alt={r.titleName || ''} width="40" height="41" loading="lazy" />
+                      ) : null}
+                      {r.titleName || '-'}
+                    </td>
+                  </tr>
+                ))
+              )}
             </tbody>
           </table>
         </div>

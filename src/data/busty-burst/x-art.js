@@ -280,6 +280,9 @@ export const BB_X_CARDS = {
   "peerless-inventor-pastel": [
     { src: "x/1950489046045847757-1.webp", lang: "jp", date: "2025-07-30", name: "【稀代の発明家】パステル" },
   ],
+  "plump-succubus-katisha": [
+    { src: "x/2122257114517111157-1.webp", lang: "en", date: "2026-11-16", name: "【Plump Succubus】Katisha" },
+  ],
   "possessed-by-the-power-of-high-cut-black-knight": [
     { src: "x/1836336865143853486-1.webp", lang: "jp", date: "2024-09-18", name: "【ハイレグの力に取り込まれし者】黒騎士" },
   ],
@@ -288,6 +291,9 @@ export const BB_X_CARDS = {
   ],
   "purehearted-pâtissière-frey": [
     { src: "x/2020788511490601292-1.webp", lang: "en", date: "2026-02-09", name: "【Innocent Confectioner】Frey" },
+  ],
+  "pumpkin-witch-zilka": [
+    { src: "x/2122254597792350542-1.webp", lang: "en", date: "2026-11-16", name: "【Pumpkin Witch】Zilka" },
   ],
   "queen-of-pies-and-cookies-aphrodia": [
     { src: "x/2000494790975398331-1.webp", lang: "en", date: "2025-12-15", name: "【Queen of Pies and Cookies】Aphrodia" },
@@ -445,6 +451,9 @@ export const BB_X_CARDS = {
   ],
   "underboob-cheerleader-vanessa": [
     { src: "x/2076594984489542019-1.webp", lang: "en", date: "2026-07-13", name: "【Underboob Cheerleader】Vanessa" },
+  ],
+  "vampire-of-the-dark-night-nue": [
+    { src: "x/2122255855441621018-1.webp", lang: "en", date: "2026-11-16", name: "【Vampire of the Dark Night】Nue" },
   ],
   "vanessa": [
     { src: "x/2041330115121230264-1.webp", lang: "en", date: "2026-04-07", name: "Vanessa" },

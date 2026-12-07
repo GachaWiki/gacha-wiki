@@ -32,6 +32,7 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "Banner_Img/banner-cave-lurker.webp", kind: "banner", lang: "en", date: "2026-09-15", caption: "\"The Cave Lurker\" Event Summon (2026-09-15 to 2026-09-29)" },
   ],
   "artemis": [
+    { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
   ],
   "ashley": [
@@ -40,6 +41,9 @@ export const BB_X_GAME_ART_BY_SLUG = {
   "assassin-beer-girl-rui": [
     { src: "x/1992065504521892037-1.webp", kind: "banner", lang: "jp", date: "2025-11-22", caption: "【召喚】 復刻ハロウィンイベント「エルロンの収穫祭」イベント召喚開催！ SSR聖騎士「【恵みのビアガール】デストラ＆エスケルダ」、「【暗殺ビアガール】累」の出現率UP！" },
     { src: "x/1857257224281764011-1.webp", kind: "banner", lang: "jp", date: "2024-11-15", caption: "【召喚】 イベント「エルロンの収穫祭」イベント召喚開催！ 新SSR聖騎士「【恵みのビアガール】デストラ＆エスケルダ」、「【暗殺ビアガール】累」の出現率UP！" },
+  ],
+  "athena": [
+    { src: "Banner_Img/banner-competitive-battle-magic-dec.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-12-01 to 2026-12-15)" },
   ],
   "beautia": [
     { src: "Banner_Img/banner-fat-is-justice.webp", kind: "banner", lang: "en", date: "2026-06-16", caption: "\"Fat is Justice—No, the Devil\" Event Summon (2026-06-16 to 2026-06-23)" },
@@ -86,6 +90,7 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1834426780058517567-1.webp", kind: "banner", lang: "jp", date: "2024-09-13", caption: "【召喚】 イベント「巨大魔獣、襲来」イベント召喚開催！ 新SSR聖騎士「【無敵の皇妃】グラディス」、「【ヴェルン神聖騎士団団長】フリギス」の出現率UP！" },
   ],
   "celestia": [
+    { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
   ],
   "chocolate-is-mine-ange": [
@@ -98,7 +103,7 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "Banner_Img/banner-beast-huntress.webp", kind: "banner", lang: "en", date: "2026-08-01", caption: "\"Beast Huntress\" Event Summon (2026-08-01 to 2026-08-15)" },
   ],
   "constantia": [
-    { src: "Banner_Img/banner-competitive-battle-fire.webp", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
+    { src: "Banner_Img/banner-competitive-battle-fire.webp?v=keigeki20", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
   ],
   "cow-breasted-girl-elaine": [
     { src: "x/1855082894781513762-1.webp", kind: "banner", lang: "jp", date: "2024-11-09", caption: "【召喚】 ピックアップ召喚開催！ 新限定SSR聖騎士「【うし乳娘】エレイン」の出現率UP！" },
@@ -121,18 +126,26 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "Banner_Img/banner-competitive-battle-mind-pickup.webp", kind: "banner", lang: "en", date: "2026-10-20", caption: "Competitive Battle・MIND Pick Up Summon (2026-10-20 to 2026-11-03)" },
   ],
   "estiriel": [
+    { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
   ],
   "eva": [
     { src: "Banner_Img/banner-beast-huntress.webp", kind: "banner", lang: "en", date: "2026-08-01", caption: "\"Beast Huntress\" Event Summon (2026-08-01 to 2026-08-15)" },
   ],
   "farneria": [
-    { src: "Banner_Img/banner-competitive-battle-fire.webp", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
+    { src: "Banner_Img/banner-competitive-battle-fire.webp?v=keigeki20", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
+  ],
+  "festival-attire-estiriel": [
+    { src: "Banner_Img/banner-vern-founding-festival-rerun.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"Vern Founding Festival\" Event Summon (Rerun) (2026-12-01 to 2026-12-08)" },
+  ],
+  "festival-empress-shamshel": [
+    { src: "Banner_Img/banner-vern-founding-festival-rerun.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"Vern Founding Festival\" Event Summon (Rerun) (2026-12-01 to 2026-12-08)" },
   ],
   "festive-china-dress-diana": [
     { src: "x/1834155238259081716-1.webp", kind: "event", lang: "jp", date: "2024-09-12", caption: "【イベント】 イベント「巨大魔獣、襲来」開催！ イベントを進めて、限定SR聖騎士「【祝祭のチャイナドレス】ディアナ」をGET！" },
   ],
   "fionore": [
+    { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
     { src: "Banner_Img/banner-half-anniversary-fionore.webp", kind: "banner", lang: "en", date: "2026-06-02", caption: "\"Half Anniversary\" Event Summon (2026-06-02 to 2026-06-09)" },
   ],
   "fireworks-master-of-the-sky-festival-viatrice": [
@@ -140,6 +153,7 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1826816638278086903-1.webp", kind: "banner", lang: "jp", date: "2024-08-23", caption: "【召喚】 イベント「真夏の大空祭」イベント召喚開催！ 新SSR聖騎士「【大空祭の花火師】ヴィアトリーチェ」、「【大空祭の剣士】ラーグエン」の出現率UP！" },
   ],
   "frey": [
+    { src: "Banner_Img/banner-competitive-battle-magic-dec.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-12-01 to 2026-12-15)" },
     { src: "Banner_Img/banner-competitive-battle-magic.webp", kind: "banner", lang: "en", date: "2026-09-22", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-09-22 to 2026-10-06)" },
   ],
   "geldin": [
@@ -154,6 +168,7 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1796376054258339861-1.webp", kind: "banner", lang: "jp", date: "2024-05-31", caption: "【召喚】 イベント「No more bet」イベント召喚開催！ 新SSR聖騎士「ギル」、「ボニータ」の出現率UP！" },
   ],
   "giselle": [
+    { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
     { src: "Banner_Img/banner-swift-wind-unicorn.webp", kind: "banner", lang: "en", date: "2026-03-31", caption: "\"Swift Wind Unicorn\" Event Summon (2026-03-31 to 2026-04-07)" },
   ],
   "gluttonous-warrior-raoul-and-kurul": [
@@ -167,6 +182,7 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1905454799052566928-1.webp", kind: "banner", lang: "jp", date: "2025-03-28", caption: "【召喚】 イベント「Fanzine」イベント召喚開催！ 新SSR聖騎士「【ゴスロリ乳魔】シュシュ」の出現率UP！" },
   ],
   "gracie": [
+    { src: "Banner_Img/banner-competitive-battle-magic-dec.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-12-01 to 2026-12-15)" },
     { src: "Banner_Img/banner-bloodstained-blade.webp", kind: "banner", lang: "en", date: "2026-02-24", caption: "\"Bloodstained Blade\" Event Summon (2026-02-24 to 2026-03-10)" },
   ],
   "handmade-chocolate-maid-sarka": [
@@ -180,6 +196,7 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "Banner_Img/banner-paladin-introduction-inrine.webp", kind: "banner", lang: "en", date: "2026-04-07", caption: "\"Paladin Introduction\" Event Summon (2026-04-07 to 2026-04-21)" },
   ],
   "hisara": [
+    { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
   ],
   "holy-knight-of-the-binding-staff-katisha": [
@@ -190,9 +207,10 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1867404073185550464-1.webp", kind: "banner", lang: "jp", date: "2024-12-13", caption: "【召喚】 イベント「誰ぞ　聖夜の恵み手よ」イベント召喚開催！ 新SSR聖騎士「【聖夜の乳魔】ルスト」、「【乳魔な恵み手】シュシュ」の出現率UP！" },
   ],
   "holy-night-succubus-yu-rima-elca": [
-    { src: "Banner_Img/holy-night-cookies.webp", kind: "banner", lang: "en", date: "2025-12-16", caption: "Offering Cookies for the Holy Night (2025-12-16 to 2025-12-30)" },
+    { src: "Banner_Img/banner-holy-night-cookies.webp", kind: "banner", lang: "en", date: "2025-12-16", caption: "Offering Cookies for the Holy Night (2025-12-16 to 2025-12-30)" },
   ],
   "hypnotic-dancer-messeria": [
+    { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
   ],
   "ilugio": [
@@ -204,7 +222,7 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "Banner_Img/banner-beast-huntress.webp", kind: "banner", lang: "en", date: "2026-08-01", caption: "\"Beast Huntress\" Event Summon (2026-08-01 to 2026-08-15)" },
   ],
   "inrine": [
-    { src: "Banner_Img/banner-competitive-battle-fire.webp", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
+    { src: "Banner_Img/banner-competitive-battle-fire.webp?v=keigeki20", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
     { src: "Banner_Img/banner-paladin-introduction-inrine.webp", kind: "banner", lang: "en", date: "2026-04-07", caption: "\"Paladin Introduction\" Event Summon (2026-04-07 to 2026-04-21)" },
     { src: "x/1824279917279805620-1.webp", kind: "banner", lang: "jp", date: "2024-08-16", caption: "【召喚】 試練の塔「風、纏いて」イベント召喚開催！ 新限定SSR聖騎士「リン」の出現率UP！" },
   ],
@@ -212,13 +230,20 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1834426780058517567-1.webp", kind: "banner", lang: "jp", date: "2024-09-13", caption: "【召喚】 イベント「巨大魔獣、襲来」イベント召喚開催！ 新SSR聖騎士「【無敵の皇妃】グラディス」、「【ヴェルン神聖騎士団団長】フリギス」の出現率UP！" },
   ],
   "irina": [
+    { src: "Banner_Img/banner-competitive-battle-magic-dec.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-12-01 to 2026-12-15)" },
     { src: "Banner_Img/banner-competitive-battle-magic.webp", kind: "banner", lang: "en", date: "2026-09-22", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-09-22 to 2026-10-06)" },
+  ],
+  "ishtovia": [
+    { src: "Banner_Img/banner-competitive-battle-magic-dec.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-12-01 to 2026-12-15)" },
+  ],
+  "kaguya": [
+    { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
   ],
   "katisha": [
     { src: "Banner_Img/banner-paladin-introduction-trish.webp", kind: "banner", lang: "en", date: "2026-04-21", caption: "\"Paladin Introduction\" Event Summon (2026-04-21 to 2026-05-05)" },
   ],
   "lapis": [
-    { src: "Banner_Img/banner-competitive-battle-fire.webp", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
+    { src: "Banner_Img/banner-competitive-battle-fire.webp?v=keigeki20", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
     { src: "Banner_Img/banner-lapis.webp", kind: "banner", lang: "en", date: "2026-02-17", caption: "New Paladin - Rate Up! (2026-02-17 to 2026-02-24)" },
   ],
   "legendary-hero-gemini": [
@@ -228,12 +253,14 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "Banner_Img/banner-competitive-battle-holy.webp", kind: "banner", lang: "en", date: "2026-09-15", caption: "Competitive Battle・HOLY Pick Up Summon (2026-09-15 to 2026-09-22)" },
   ],
   "lilirara": [
+    { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
     { src: "Banner_Img/banner-lilirara.webp", kind: "banner", lang: "en", date: "2026-05-26", caption: "Lilirara Rate Up Summon (2026-05-26 to 2026-06-02)" },
   ],
   "lilith": [
     { src: "Banner_Img/banner-lilith.webp", kind: "banner", lang: "en", date: "2026-05-19", caption: "Lilith Rate Up Summon (2026-05-19 to 2026-05-26)" },
   ],
   "lin": [
+    { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
     { src: "Banner_Img/banner-entwined-with-the-wind.webp", kind: "banner", lang: "en", date: "2026-10-27", caption: "\"Entwined with the Wind\" Event Summon (2026-10-27 to 2026-11-03)" },
     { src: "x/1824279917279805620-1.webp", kind: "banner", lang: "jp", date: "2024-08-16", caption: "【召喚】 試練の塔「風、纏いて」イベント召喚開催！ 新限定SSR聖騎士「リン」の出現率UP！" },
   ],
@@ -249,11 +276,13 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1880087660259123502-1.webp", kind: "banner", lang: "jp", date: "2025-01-17", caption: "【召喚】 イベント「３姉妹は崖っぷち」イベント召喚開催！ 新SSR聖騎士「ノワ」、「ルイーズ」の出現率UP！" },
   ],
   "luca": [
+    { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
   ],
   "lucie": [
+    { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
-    { src: "Banner_Img/blade-of-judgment.webp", kind: "banner", lang: "en", date: "2026-01-27", caption: "\"Blade of Judgment\" Event Summon (2026-01-27 to 2026-02-10)" },
+    { src: "Banner_Img/banner-blade-of-judgment.webp", kind: "banner", lang: "en", date: "2026-01-27", caption: "\"Blade of Judgment\" Event Summon (2026-01-27 to 2026-02-10)" },
   ],
   "lust": [
     { src: "Banner_Img/banner-lust-raguen.webp", kind: "banner", lang: "en", date: "2026-02-24", caption: "\"Lust & Raguen\" Event Summon (2026-02-24 to 2026-03-10)" },
@@ -265,28 +294,31 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "Banner_Img/banner-bloodstained-blade.webp", kind: "banner", lang: "en", date: "2026-02-24", caption: "\"Bloodstained Blade\" Event Summon (2026-02-24 to 2026-03-10)" },
   ],
   "magdalena": [
+    { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
-    { src: "Banner_Img/magdalena-2108.webp", kind: "banner", lang: "en", date: "2026-04-28", caption: "Magdalena Rate Up Summon (2026-04-28 to 2026-05-05)" },
+    { src: "Banner_Img/banner-magdalena.webp", kind: "banner", lang: "en", date: "2026-04-28", caption: "Magdalena Rate Up Summon (2026-04-28 to 2026-05-05)" },
   ],
   "mage-of-bastinton-sobrina": [
     { src: "Banner_Img/banner-competitive-battle-holy.webp", kind: "banner", lang: "en", date: "2026-09-15", caption: "Competitive Battle・HOLY Pick Up Summon (2026-09-15 to 2026-09-22)" },
   ],
   "magical-holy-night-festival-kaguya": [
-    { src: "Banner_Img/holy-night-cookies.webp", kind: "banner", lang: "en", date: "2025-12-16", caption: "Offering Cookies for the Holy Night (2025-12-16 to 2025-12-30)" },
+    { src: "Banner_Img/banner-holy-night-cookies.webp", kind: "banner", lang: "en", date: "2025-12-16", caption: "Offering Cookies for the Holy Night (2025-12-16 to 2025-12-30)" },
   ],
   "maid-erotic-enchanter-ilugio": [
     { src: "x/1833339625135370560-1.webp", kind: "banner", lang: "jp", date: "2024-09-10", caption: "【シーズンパス】 シーズンパス開催！ パスLvを上げて、新限定SSR聖騎士「【メイドエロチャンター】イルーギオ」をGET！" },
   ],
   "marina": [
-    { src: "Banner_Img/banner-competitive-battle-fire.webp", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
+    { src: "Banner_Img/banner-competitive-battle-fire.webp?v=keigeki20", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
   ],
   "medusa": [
     { src: "Banner_Img/banner-competitive-battle-mind-pickup.webp", kind: "banner", lang: "en", date: "2026-10-20", caption: "Competitive Battle・MIND Pick Up Summon (2026-10-20 to 2026-11-03)" },
   ],
   "meinias": [
+    { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
   ],
   "messeria": [
+    { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
   ],
   "moran": [
@@ -296,9 +328,10 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1854720508283257150-1.webp", kind: "banner", lang: "jp", date: "2024-11-08", caption: "【召喚】 新イベント疾走討伐戦「俺の妹は水兵さん」イベント召喚開催！ 新限定SSR聖騎士「【俺の妹は水兵さん】ボニータ」の出現率UP！" },
   ],
   "natasha": [
-    { src: "Banner_Img/banner-competitive-battle-fire.webp", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
+    { src: "Banner_Img/banner-competitive-battle-fire.webp?v=keigeki20", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
   ],
   "nerys": [
+    { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
   ],
   "new-years-first-sketch-pastel": [
@@ -306,11 +339,12 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1877913332981657869-1.webp", kind: "banner", lang: "jp", date: "2025-01-11", caption: "【召喚】 復刻正月イベント「新春の邪竜」イベント召喚開催中！ SSR聖騎士「【ドラゴン粉砕】メデューサ」、「【新年筆下ろし】パステル」の出現率UP！" },
   ],
   "nina": [
-    { src: "Banner_Img/banner-competitive-battle-fire.webp", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
+    { src: "Banner_Img/banner-competitive-battle-fire.webp?v=keigeki20", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
     { src: "Banner_Img/banner-twin-witches.webp", kind: "banner", lang: "en", date: "2026-06-30", caption: "\"Twin Witches\" Event Summon (2026-06-30 to 2026-07-07)" },
   ],
   "ophelio": [
-    { src: "Banner_Img/beauty-witch-party-people.webp", kind: "banner", lang: "en", date: "2026-01-06", caption: "\"Beauty Witch Party People\" Event Summon (2026-01-06 to 2026-01-13)" },
+    { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
+    { src: "Banner_Img/banner-beauty-witch-party-people.webp", kind: "banner", lang: "en", date: "2026-01-06", caption: "\"Beauty Witch Party People\" Event Summon (2026-01-06 to 2026-01-13)" },
     { src: "x/1994964613843022024-1.webp", kind: "banner", lang: "jp", date: "2025-11-30", caption: "【召喚】 「覚醒解放記念」ピックアップ召喚開催中！ 覚醒解放された聖騎士「オフィーリオ」の出現率UP！" },
   ],
   "parasol-bride-reiki": [
@@ -318,28 +352,33 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1933358668658913671-1.webp", kind: "banner", lang: "jp", date: "2025-06-13", caption: "【召喚】 イベント「恵みの雨は、降り注ぎ」イベント召喚開催！ 新SSR聖騎士「【困惑の花嫁】マグダレーナ」、「【日傘の花嫁】麗鬼」の出現率UP！" },
   ],
   "pastel": [
-    { src: "Banner_Img/infinite-subjugation-pastel.webp", kind: "banner", lang: "en", date: "2026-01-20", caption: "\"Beat them down with fiery passion\" Event Summon (2026-01-20 to 2026-01-27)" },
+    { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
+    { src: "Banner_Img/banner-infinite-subjugation.webp", kind: "banner", lang: "en", date: "2026-01-20", caption: "\"Beat them down with fiery passion\" Event Summon (2026-01-20 to 2026-01-27)" },
   ],
   "peerless-inventor-pastel": [
     { src: "x/1951115683494051995-1.webp", kind: "banner", lang: "jp", date: "2025-08-01", caption: "【召喚】 イベント「Fanzine」イベント召喚開催！ 新SSR聖騎士「【稀代の発明家】パステル」の出現率UP！" },
   ],
   "pious-cleric-ishtovia": [
+    { src: "Banner_Img/banner-competitive-battle-magic-dec.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-12-01 to 2026-12-15)" },
     { src: "Banner_Img/banner-competitive-battle-magic.webp", kind: "banner", lang: "en", date: "2026-09-22", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-09-22 to 2026-10-06)" },
   ],
   "possessed-by-the-power-of-high-cut-black-knight": [
     { src: "x/1836963500209438938-1.webp", kind: "banner", lang: "jp", date: "2024-09-20", caption: "【召喚】 人気上位特典聖騎士ピックアップ召喚開催！ 新SSR聖騎士「【ハイレグの力に取り込まれし者】黒騎士」の出現率UP！" },
   ],
   "priscilla": [
+    { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
     { src: "Banner_Img/banner-priscilla.webp", kind: "banner", lang: "en", date: "2026-05-12", caption: "Priscilla Rate Up Summon (2026-05-12 to 2026-05-19)" },
   ],
   "queen-of-pies-and-cookies-aphrodia": [
-    { src: "Banner_Img/holy-night-cookies.webp", kind: "banner", lang: "en", date: "2025-12-16", caption: "Offering Cookies for the Holy Night (2025-12-16 to 2025-12-30)" },
+    { src: "Banner_Img/banner-holy-night-cookies.webp", kind: "banner", lang: "en", date: "2025-12-16", caption: "Offering Cookies for the Holy Night (2025-12-16 to 2025-12-30)" },
   ],
   "raffine": [
+    { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
     { src: "Banner_Img/banner-heaven-and-hentai.webp", kind: "banner", lang: "en", date: "2026-09-15", caption: "\"Heaven and Hentai\" Event Summon (2026-09-15 to 2026-09-29)" },
     { src: "x/1811596355204247736-1.webp", kind: "banner", lang: "jp", date: "2024-07-12", caption: "【召喚】 無限討伐戦「天と痴と」イベント召喚開催！ 新限定聖騎士「ラフィーネ」の出現率UP！" },
   ],
   "raguen": [
+    { src: "Banner_Img/banner-midsummer-sky-festival.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "\"Midsummer Sky Festival\" Event Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-lust-raguen.webp", kind: "banner", lang: "en", date: "2026-02-24", caption: "\"Lust & Raguen\" Event Summon (2026-02-24 to 2026-03-10)" },
   ],
   "raoul": [
@@ -357,15 +396,17 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1816669774153167193-1.webp", kind: "banner", lang: "jp", date: "2024-07-26", caption: "【召喚】 イベント「タコ帝国の逆襲」イベント召喚開催！ 新SSR聖騎士「【キミのハートを狙い撃ち♪】シャティ」、「【恋のビッグウェーブライド】プリシラ」の出現率UP！" },
   ],
   "rosa": [
+    { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
     { src: "Banner_Img/banner-rosa.webp", kind: "banner", lang: "en", date: "2026-02-03", caption: "Tower of Trials Limited-timed Paladin - Rate Up! (2026-02-03 to 2026-02-10)" },
   ],
   "roxanne": [
     { src: "x/1966335976860422169-1.webp", kind: "banner", lang: "jp", date: "2025-09-12", caption: "【召喚】 イベント「追想のプディング」イベント召喚開催！ 新SSR聖騎士「【母乳の皇妃】ロクサーヌ」、「【目覚めし雷槍】テレシア」の出現率UP！" },
   ],
   "rui": [
-    { src: "Banner_Img/blade-of-judgment.webp", kind: "banner", lang: "en", date: "2026-01-27", caption: "\"Blade of Judgment\" Event Summon (2026-01-27 to 2026-02-10)" },
+    { src: "Banner_Img/banner-blade-of-judgment.webp", kind: "banner", lang: "en", date: "2026-01-27", caption: "\"Blade of Judgment\" Event Summon (2026-01-27 to 2026-02-10)" },
   ],
   "ruru": [
+    { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
     { src: "Banner_Img/banner-infinite-subjugation-ruru.webp", kind: "banner", lang: "en", date: "2026-03-17", caption: "\"Infinite Subjugation Battle\" Event Summon (2026-03-17 to 2026-03-24)" },
   ],
   "sarka": [
@@ -381,12 +422,14 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1821441463332245531-1.webp", kind: "event", lang: "jp", date: "2024-08-08", caption: "【イベント】 イベント「太陽と月」開催！ イベントを進めて、限定SR聖騎士「シャリク」をGET！" },
   ],
   "shaty": [
+    { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
   ],
   "shushu": [
     { src: "x/1866785004916724152-1.webp", kind: "misc", lang: "jp", date: "2024-12-11", caption: "【キャスト変更のご報告】 日頃よりご愛顧を賜り、誠にありがとうございます。 この度、「シュシュ」役はキャスト様のご都合により、新たに結城ほのか様が務めさせていただくことになりました" },
   ],
   "sirius": [
+    { src: "Banner_Img/banner-competitive-battle-magic-dec.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-12-01 to 2026-12-15)" },
     { src: "Banner_Img/banner-competitive-battle-magic.webp", kind: "banner", lang: "en", date: "2026-09-22", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-09-22 to 2026-10-06)" },
     { src: "Banner_Img/banner-main-story-12.webp", kind: "banner", lang: "en", date: "2026-08-25", caption: "\"Main Story Chapter 12 Open\" Event Summon (2026-08-25 to 2026-09-01)" },
     { src: "x/1801449490550833215-1.webp", kind: "banner", lang: "jp", date: "2024-06-14", caption: "【召喚】 メインストーリー第12章解放記念ピックアップ召喚開催！ 新SSR聖騎士「シリウス」の出現率UP！" },
@@ -414,6 +457,7 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1829353350808387730-1.webp", kind: "banner", lang: "jp", date: "2024-08-30", caption: "【召喚】 イベント「Fanzine」イベント召喚開催！ 新SSR聖騎士「【ホカホカ点心】リリララ」の出現率UP！" },
   ],
   "stenlina": [
+    { src: "Banner_Img/banner-competitive-battle-magic-dec.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-12-01 to 2026-12-15)" },
     { src: "Banner_Img/banner-competitive-battle-magic.webp", kind: "banner", lang: "en", date: "2026-09-22", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-09-22 to 2026-10-06)" },
   ],
   "super-bust-dirndl-adrienne": [
@@ -430,6 +474,10 @@ export const BB_X_GAME_ART_BY_SLUG = {
   ],
   "swift-wind-kunoichi-lin": [
     { src: "x/1935895387132617172-1.webp", kind: "banner", lang: "jp", date: "2025-06-20", caption: "【召喚】 イベント「Fanzine」イベント召喚開催！ 新SSR聖騎士「【疾風のくノ一】リン」の出現率UP！" },
+  ],
+  "swordsman-of-the-sky-festival-raguen": [
+    { src: "x/1959088205531422926-1.webp", kind: "banner", lang: "jp", date: "2025-08-23", caption: "【召喚】 復刻イベント「真夏の大空祭」イベント召喚開催中！ SSR聖騎士「【大空祭の花火師】ヴィアトリーチェ」、「【大空祭の剣士】ラーグエン」の出現率UP！" },
+    { src: "x/1826816638278086903-1.webp", kind: "banner", lang: "jp", date: "2024-08-23", caption: "【召喚】 イベント「真夏の大空祭」イベント召喚開催！ 新SSR聖騎士「【大空祭の花火師】ヴィアトリーチェ」、「【大空祭の剣士】ラーグエン」の出現率UP！" },
   ],
   "tempting-naked-apron-diana": [
     { src: "x/1793839336674201757-1.webp", kind: "banner", lang: "jp", date: "2024-05-24", caption: "【召喚】 「Fanzine」イベント召喚開催！ 新SSR聖騎士「【誘惑の裸エプロン】ディアナ」の出現率UP！" },
@@ -476,10 +524,15 @@ export const BB_X_GAME_ART_BY_SLUG = {
   "vanessa": [
     { src: "Banner_Img/banner-paladin-introduction-inrine.webp", kind: "banner", lang: "en", date: "2026-04-07", caption: "\"Paladin Introduction\" Event Summon (2026-04-07 to 2026-04-21)" },
   ],
+  "venus": [
+    { src: "Banner_Img/banner-competitive-battle-magic-dec.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-12-01 to 2026-12-15)" },
+  ],
   "veronica": [
-    { src: "Banner_Img/banner-competitive-battle-fire.webp", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
+    { src: "Banner_Img/banner-competitive-battle-fire.webp?v=keigeki20", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
   ],
   "viatrice": [
+    { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
+    { src: "Banner_Img/banner-midsummer-sky-festival.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "\"Midsummer Sky Festival\" Event Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-paladin-introduction-viatrice.webp", kind: "banner", lang: "en", date: "2026-04-14", caption: "\"Paladin Introduction\" Event Summon (2026-04-14 to 2026-04-21)" },
   ],
   "wisdom-and-courage-athena": [
