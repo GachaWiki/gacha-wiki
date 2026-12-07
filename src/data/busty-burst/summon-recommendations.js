@@ -3,17 +3,15 @@
 
 export const summonRecommendations = [
   {
-    bannerId: 'banner-lewd-fiend-halloween',
-    character: 'Katisha & Nue',
-    characterSlug: 'plump-succubus-katisha',
+    bannerId: 'banner-1st-anniversary-special',
+    character: '1st Anniversary Special',
     bannerType: 'Event Summon',
-    startDate: '2026-11-17',
-    endDate: '2026-12-01',
-    verdict: 'consider',
+    startDate: '2026-12-01',
+    endDate: '2026-12-08',
+    verdict: 'skip',
     reasons: [
-      'Consider: two single-target physical attackers who also debuff, and the 1st Anniversary summons come right after this banner.',
-      'Katisha (SS): Charm on 3 enemies, Stun plus a self Physical Attack buff on the ultimate, Physical Defense and Action Speed DOWN, MP recovery after the ultimate.',
-      'Vampire Nue (S): Physical Defense DOWN on skill 2 and the ultimate, Mind damage taken UP on the ultimate, plus Bleed, Chaos and Curse.',
+      'Skip unless you have tons of gems.',
+      'No new Paladin: twelve existing SSRs share the rate up, so the odds of any specific one are diluted.',
     ],
   },
   {
