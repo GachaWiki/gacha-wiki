@@ -1,3 +1,6 @@
+// Nazuna Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Nazuna = {
   "id": 156,
   "name": "Nazuna",
@@ -49,6 +52,12 @@ export const Nazuna = {
       "icon": "DatingSPCG_156302",
       "clue": "Visit the Port to unlock",
       "secondChoice": "How about doing some night fishing?"
+    },
+    {
+      "name": "Raffle Support",
+      "icon": "DatingSPCG_156303",
+      "clue": "Visit the Dessert Shop to unlock",
+      "secondChoice": "Take part in the raffle inside the store."
     }
   ],
   "giftPreferences": {
@@ -72,7 +81,7 @@ export const Nazuna = {
   "normalAttack": {
     "name": "Laid-back Shots",
     "icon": "Icon/Skill/15601_Normal",
-    "description": "Shoots consecutively with the crossbow, each shot dealing <color=#fb8037>&Param1& of ATK</color> as Terra DMG. Stores up to 6 arrows.",
+    "description": "Shoots consecutively with the crossbow, each shot dealing <color=#fb8037>&Param1&</color> of ATK as Terra Auto Attack DMG. Stores up to 6 arrows.",
     "shortDescription": "Shoots consecutively with the crossbow.",
     "params": [
       "17%/19.6%/22.1%/29.8%/32.2%/34.6%/39.3%/41.4%/43.4%/47.5%/50.9%/54.3%/57.7%"
@@ -82,7 +91,7 @@ export const Nazuna = {
   "skill": {
     "name": "Plushie Dance",
     "icon": "Icon/Skill/15601_Skill_Main",
-    "description": "Generates a penguin plushie that keeps moving toward the target and explodes in 3s, dealing <color=#fb8037>&Param1& of ATK</color> as AoE Terra DMG and inflicting ##Terra Mark: Earth Vein#2029#. When the penguin plushie deals DMG, the target's &Param2& increases by <color=#fb8037>&Param3&</color> for &Param4&s.",
+    "description": "Generates a penguin plushie that keeps moving toward the target and explodes in 3s, dealing <color=#fb8037>&Param1&</color> of ATK as AoE Terra Skill DMG and inflicting ##Terra Mark: Earth Vein#2029#. When the penguin plushie deals DMG, the target's &Param2& increases by <color=#fb8037>&Param3&</color> for &Param4&s.",
     "shortDescription": "Generates a penguin plushie that will explode.",
     "params": [
       "152%/174%/197%/265%/286%/308%/350%/368%/386%/423%/453%/483%/514%",
@@ -103,11 +112,11 @@ export const Nazuna = {
   "supportSkill": {
     "name": "Bingo Crush",
     "icon": "Icon/Skill/15601_Skill_Support",
-    "description": "Raffles 5 times and follows the main Trekker.\u000bFull penguins: Throws the plushie and generates a penguin statue, dealing <color=#fb8037>&Param1& of ATK x7</color> as AoE Terra DMG. Full hearts: Shoots a heart arrow that restores the main Trekker's HP by <color=#fb8037>&Param2&</color> and explodes, dealing <color=#fb8037>&Param3& of ATK</color> as AoE Terra DMG. Hearts and penguins: Shoots in a sweeping motion, dealing <color=#fb8037>&Param4& of ATK x6</color> as Terra DMG. All these attacks inflict ##Terra Mark: Earth Vein#2029#.\u000bMore penguins than hearts: The squad receive Kiss of Penguin, which increases &Param5& by <color=#fb8037>&Param6&</color> for &Param7&s. More hearts than penguins: The squad receive Kiss of Love, which increases &Param8& by <color=#fb8037>&Param9&</color> for &Param10&s.",
+    "description": "Raffles 5 times and follows the main Trekker.\u000bFull penguins: Throws the plushie and generates a penguin statue, dealing <color=#fb8037>&Param1& x7</color> of ATK as AoE Terra Skill DMG. Full hearts: Shoots a heart arrow that restores the main Trekker's HP by <color=#fb8037>&Param2&</color> and explodes, dealing <color=#fb8037>&Param3&</color> of ATK as AoE Terra Skill DMG. Hearts and penguins: Shoots in a sweeping motion, dealing <color=#fb8037>&Param4& x6</color> of ATK as Terra Skill DMG. All these attacks inflict ##Terra Mark: Earth Vein#2029#.\u000bMore penguins than hearts: The squad receives Kiss of Penguin, which increases &Param5& by <color=#fb8037>&Param6&</color> for &Param7&s. More hearts than penguins: The squad receives Kiss of Love, which increases &Param8& by <color=#fb8037>&Param9&</color> for &Param10&s.",
     "shortDescription": "Raffles several times and follows the main Trekker, attacking in different ways based on the raffle results and gaining bonuses.",
     "params": [
       "12%/13.3%/15.1%/20.3%/21.9%/23.5%/26.8%/28.2%/29.6%/32.3%/34.7%/37%/39.3%",
-      "5.9%",
+      "5.9%/5.9%/5.9%/5.9%/5.9%/5.9%/5.9%/5.9%/5.9%/5.9%/5.9%/5.9%/5.9%",
       "41%/47%/53%/71%/77%/82%/94%/99%/103%/113%/121%/129%/137%",
       "19%/22%/24.8%/33.4%/36.1%/38.7%/44.1%/46.4%/48.7%/53.3%/57.1%/60.9%/64.7%",
       "ATK",
@@ -130,7 +139,7 @@ export const Nazuna = {
   "ultimate": {
     "name": "Dream Spiral",
     "icon": "Icon/Skill/15601_Ultra",
-    "description": "Rides a shopping cart and spins rapidly. Moves to any direction while the skill is active, dealing <color=#fb8037>&Param1& of ATK x11</color> as AoE Terra DMG and inflicting ##Terra Mark: Earth Vein#2029#. When the shopping cart explodes, increases the squad's &Param2& by <color=#fb8037>&Param3&</color> for &Param4&s.",
+    "description": "Rides a shopping cart and spins rapidly. Moves to any direction while the skill is active, dealing <color=#fb8037>&Param1& x11</color> of ATK as AoE Terra Ultimate DMG and inflicting ##Terra Mark: Earth Vein#2029#. When the shopping cart explodes, increases the squad's &Param2& by <color=#fb8037>&Param3&</color> for &Param4&s.",
     "shortDescription": "Rides a shopping cart and spins rapidly, dealing multiple phases of DMG.",
     "params": [
       "54%/62%/70%/94%/101%/109%/124%/130%/136%/149%/160%/171%/181%",

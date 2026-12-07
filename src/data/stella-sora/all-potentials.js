@@ -62,7 +62,7 @@ export const allPotentials = {
         {
           name: 'Dominant Firepower',
           icon: '510301',
-          description: 'After casting Fireworks Jam (Main Skill), immediately reloads <color=#0abec5>36</color> rounds in the magazine. \nIncreases Auto Attack DMG by <color=#0abec5>&Param1&</color> before the magazine is depleted.',
+          description: 'After casting Fireworks Jam (Main Skill), immediately reloads <color=#0abec5>36</color> rounds in the magazine. \u000bIncreases Auto Attack DMG by <color=#0abec5>&Param1&</color> before the magazine is depleted.',
           shortDescription: 'After casting the Main Skill, increases Magazine Capacity and Auto Attack DMG.',
           params: [
             '50%'
@@ -75,10 +75,10 @@ export const allPotentials = {
         {
           name: 'Bullet Storm',
           icon: '510302',
-          description: 'After casting Fireworks Jam (Main Skill), immediately <color=#0abec5>fully reloads</color> the magazine. \nAuto Attacks become AoE Attacks before the magazine is depleted, and deal <color=#0abec5>&Param1&</color> of ATK as AoE Ignis Auto Attack DMG.',
+          description: 'After casting Fireworks Jam (Main Skill), immediately <color=#0abec5>fully reloads</color> the magazine. \u000bAuto Attacks become AoE Attacks before the magazine is depleted, and deal <color=#0abec5>&Param1&</color> of ATK as AoE Ignis Auto Attack DMG.',
           shortDescription: 'After casting the Main Skill, Auto Attacks become AoE Attacks.',
           params: [
-            '12%/14%/15%/19%/20%/22%/24%/25%/27%/29%/31%/32%/33%'
+            '12.9%/14.2%/15.5%/19.4%/20.7%/22%/24.6%/25.9%/27.2%/29.7%/31%/32.3%/33.6%'
           ],
           rarity: 1,
           stype: 42,
@@ -88,7 +88,7 @@ export const allPotentials = {
         {
           name: 'Precise Temperature Control',
           icon: '510303',
-          description: 'Within <color=#0abec5>2s</color> after casting Fireworks Jam (Main Skill), can immediately cast again.\nWhen Fireworks Jam triggers an ##Ignis Mark: Sacred Flame#2013#, casting the Skill again increases its DMG Multiplier by <color=#0abec5>&Param1&</color>.',
+          description: 'Within <color=#0abec5>2s</color> after casting Fireworks Jam (Main Skill), can immediately cast again.\u000bWhen Fireworks Jam triggers an ##Ignis Mark: Sacred Flame#2013#, casting the Skill again increases its DMG Multiplier by <color=#0abec5>&Param1&</color>.',
           shortDescription: 'After casting the Main Skill, can immediately cast again.',
           params: [
             '65%'
@@ -100,14 +100,14 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Echo of Hospitality',
           icon: '510304',
-          description: 'When Fireworks Jam (Main Skill) hits a target, deals an additional <color=#0abec5>&Param1& of ATK</color> as AoE Ignis Skill DMG. \nThis effect can only be triggered <color=#0abec5>5</color> times/s.',
+          description: 'When Fireworks Jam (Main Skill) hits a target, deals an additional <color=#0abec5>&Param1& of ATK</color> as AoE Ignis Skill DMG. \u000bThis effect can only be triggered <color=#0abec5>5</color> times/s.',
           shortDescription: 'When the Main Skill hits a target, deals extra AoE DMG.',
           params: [
             '27%/29%/32%/40%/43%/46%/51%/54%/56%/62%/64%/67%/70%'
@@ -122,7 +122,7 @@ export const allPotentials = {
         {
           name: 'Greed Gunfire',
           icon: '510305',
-          description: 'When Amber lands &Param4& Crit Hits, immediately fully reloads the magazine, and increases Auto Attack DMG by <color=#ec6d21>&Param1&</color> for &Param2&s.\nThis effect can only be triggered once every &Param3&s.',
+          description: 'When Amber lands &Param4& Crit Hits, immediately fully reloads the magazine, and increases Auto Attack DMG by <color=#ec6d21>&Param1&</color> for &Param2&s.\u000bThis effect can only be triggered once every &Param3&s.',
           shortDescription: 'When Amber lands multiple Crit Hits, increases Auto Attack DMG.',
           params: [
             '13%/21%/29%/37%/45%/53%/61%/69%/76%',
@@ -154,8 +154,8 @@ export const allPotentials = {
         {
           name: 'Fiery Rhythm',
           icon: '510311',
-          description: 'Amber can dodge one more time.\nWhen Amber deals DMG to an elite or boss target, increases her ATK by <color=#ec6d21>&Param1&</color> for &Param2&s.\nThis effect can only be triggered once every &Param3&s.',
-          shortDescription: 'Amber can dodge one more time.\nWhen Amber deals DMG to an elite or boss target, increases her ATK.',
+          description: 'Amber can dodge one more time.\u000bWhen Amber deals DMG to an elite or boss target, increases her ATK by <color=#ec6d21>&Param1&</color> for &Param2&s.\u000bThis effect can only be triggered once every &Param3&s.',
+          shortDescription: 'Amber can dodge one more time.\u000bWhen Amber deals DMG to an elite or boss target, increases her ATK.',
           params: [
             '15%/20%/25%/30%/35%/40%/45%/50%/55%',
             '8/8/8/8/8/8/8/8/8',
@@ -245,7 +245,7 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -267,7 +267,7 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -279,7 +279,7 @@ export const allPotentials = {
           description: 'While casting Bullet Waltz (Support Skill), Amber <color=#0abec5>follows</color> the target, dealing <color=#0abec5>&Param1& of ATK</color> as Ignis Skill DMG for 6s.',
           shortDescription: 'The Support Skill locks onto and follow the targets.',
           params: [
-            '22%/24%/27%/33%/35%/38%/42%/44%/47%/51%/53%/56%/58%'
+            '22.5%/24.7%/27%/33.7%/35.9%/38.2%/42.7%/44.9%/47.2%/51.7%/53.9%/56.2%/58.4%'
           ],
           rarity: 1,
           stype: 42,
@@ -289,10 +289,10 @@ export const allPotentials = {
         {
           name: 'Scattering Waltz',
           icon: '510322',
-          description: 'While casting Bullet Waltz (Support Skill), generates <color=#0abec5>2</color> Shadows every <color=#0abec5>2</color>s. \nShadows deal <color=#0abec5>&Param1& of ATK</color> as AoE Ignis Skill DMG every 0.25s for a total of 2.5s.',
+          description: 'While casting Bullet Waltz (Support Skill), generates <color=#0abec5>2</color> Shadows every <color=#0abec5>2</color>s. \u000bShadows deal <color=#0abec5>&Param1& of ATK</color> as AoE Ignis Skill DMG every 0.25s for a total of 2.5s.',
           shortDescription: 'Constantly generates Shadows while casting the Support Skill.',
           params: [
-            '2%/2%/2%/3%/3%/3%/3%/4%/4%/4%/4%/5%/5%'
+            '2%/2.2%/2.4%/3%/3.2%/3.4%/3.9%/4.1%/4.3%/4.7%/4.9%/5.1%/5.3%'
           ],
           rarity: 1,
           stype: 42,
@@ -302,10 +302,10 @@ export const allPotentials = {
         {
           name: 'Echoing Waltz',
           icon: '510323',
-          description: 'After casting Bullet Waltz (Support Skill), there is a <color=#0abec5>&Param1&</color> chance to <color=#0abec5>automatically</color> cast it again. \nIncreasing Amber\'s Crit Hit can improve this effect\'s trigger chance.',
+          description: 'After casting Bullet Waltz (Support Skill), there is a <color=#0abec5>&Param1&</color> chance to <color=#0abec5>automatically</color> cast it again. \u000bIncreasing Amber\'s Crit Hit can improve this effect\'s trigger chance.',
           shortDescription: 'The Support Skill has a chance to automatically cast again.',
           params: [
-            '200000'
+            '20%'
           ],
           rarity: 1,
           stype: 42,
@@ -343,7 +343,7 @@ export const allPotentials = {
         {
           name: 'Lingering Gunfire',
           icon: '510328',
-          description: 'After casting Bullet Waltz (Support Skill), Amber gains 10 stacks of buff. Each stack increases &Param3& by <color=#ec6d21>&Param1&</color>, up to &Param2& stacks. \nThe buff will decay by 1 stack/s.',
+          description: 'After casting Bullet Waltz (Support Skill), Amber gains 10 stacks of buff. Each stack increases &Param3& by <color=#ec6d21>&Param1&</color>, up to &Param2& stacks. \u000bThe buff will decay by 1 stack/s.',
           shortDescription: 'After casting the Support Skill, increases Amber\'s &Param3&, which decays over time.',
           params: [
             '1.4%/2.2%/3%/3.8%/4.6%/5.4%/6.2%/7%/7.8%',
@@ -372,7 +372,7 @@ export const allPotentials = {
         {
           name: 'Crescendo Beat',
           icon: '510326',
-          description: 'Every 4s, increases the Skill DMG of Bullet Waltz (Support Skill) by <color=#ec6d21>&Param1&</color>, up to 4 stacks.\nResets when the Support Skill ends.',
+          description: 'Every 4s, increases the Skill DMG of Bullet Waltz (Support Skill) by <color=#ec6d21>&Param1&</color>, up to 4 stacks.\u000bResets when the Support Skill ends.',
           shortDescription: 'The Support Skill\'s DMG increases with time.',
           params: [
             '3%/5%/7%/9%/11%/13%/15%/17%/19%'
@@ -415,7 +415,7 @@ export const allPotentials = {
         {
           name: 'Bullet Echoes',
           icon: '510327',
-          description: 'When casting Bullet Waltz (Support Skill), increases Amber\'s &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s. \nThis effect can only be triggered once every &Param3&s.',
+          description: 'When casting Bullet Waltz (Support Skill), increases Amber\'s &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s. \u000bThis effect can only be triggered once every &Param3&s.',
           shortDescription: 'When casting the Support Skill, increases Amber\'s &Param4&.',
           params: [
             '16%/25%/35%/44%/54%/63%/73%/82%/92%',
@@ -431,7 +431,7 @@ export const allPotentials = {
         {
           name: 'Sky Splitter',
           icon: '510330',
-          description: 'Each time Amber hits a target with ##Ignis Mark: Sacred Flame#2013#, increases her &Param3& by <color=#ec6d21>&Param1&</color>, stacking up to &Param2& times.\nThis effect can only be triggered once every 2s. Resets after casting her Ultimate.',
+          description: 'Each time Amber hits a target with ##Ignis Mark: Sacred Flame#2013#, increases her &Param3& by <color=#ec6d21>&Param1&</color>, stacking up to &Param2& times.\u000bThis effect can only be triggered once every 2s. Resets after casting her Ultimate.',
           shortDescription: 'When Amber hits a target with ##Ignis Mark: Sacred Flame#2013#, increases her &Param3&.',
           params: [
             '5%/7%/10%/13%/15%/18%/21%/23%/26%',
@@ -445,7 +445,7 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -498,7 +498,7 @@ export const allPotentials = {
         {
           name: 'Soul-Hunting Spark',
           icon: '510343',
-          description: 'Within &Param1&s after Amber hit but didn\'t kill a target with Spark of Finality (Ultimate), increases her Ignis DMG dealt to the target by <color=#ec6d21>&Param2&</color>. \nIf she kills the target during this period, gains &Param3& Energy.',
+          description: 'Within &Param1&s after Amber hit but didn\'t kill a target with Spark of Finality (Ultimate), increases her Ignis DMG dealt to the target by <color=#ec6d21>&Param2&</color>. \u000bIf she kills the target during this period, gains &Param3& Energy.',
           shortDescription: 'When Amber attacks a target that survives her Ultimate, increases her DMG dealt to the target.',
           params: [
             '5',
@@ -588,14 +588,14 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Perfect Triangle Formation',
           icon: '510702',
-          description: 'When Tilia is immune to DMG in Fortify Stance, she gains 3 Aegis when the stance ends, lasting for <color=#0abec5>8</color>s. \nWhen taking DMG, consumes 1 Aegis to grant <color=#0abec5>immunity</color> to that DMG.',
+          description: 'When Tilia is immune to DMG in Fortify Stance, she gains 3 Aegis when the stance ends, lasting for <color=#0abec5>8</color>s. \u000bWhen taking DMG, consumes 1 Aegis to grant <color=#0abec5>immunity</color> to that DMG.',
           shortDescription: 'When Tilia is immune to DMG in Fortify Stance, she gains Aegis that grants immunity.',
           params: [
             'Aegis Protection'
@@ -612,7 +612,7 @@ export const allPotentials = {
           shortDescription: 'When Tilia is in Fortify Stance, deals DMG over time and increases Lux DMG taken by the target.',
           params: [
             'Aegis Protection',
-            '10%/11%/12%/15%/16%/17%/19%/20%/21%/23%/24%/25%/26%',
+            '10.1%/11.1%/12.1%/15.1%/16.1%/17.1%/19.1%/20.1%/21.1%/23.2%/24.2%/25.2%/26.2%',
             '3.2%',
             '8',
             '10',
@@ -665,7 +665,7 @@ export const allPotentials = {
           shortDescription: 'When the Main Skill deals DMG, there is a chance to increase the squad\'s &Param6&.',
           params: [
             'Aegis Protection',
-            '500000',
+            '50%',
             '1.8%/2.9%/4%/5.1%/6.2%/7.3%/8.4%/9.5%/10.6%',
             '10',
             '5',
@@ -694,7 +694,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -768,7 +768,7 @@ export const allPotentials = {
           shortDescription: 'When Tilia takes fatal DMG, grants immunity to the DMG and restores a portion of her Max HP.',
           params: [
             'Aegis Protection',
-            '30/40/50/60/70/80/90/100/100'
+            '30%/40%/50%/60%/70%/80%/90%/100%/100%'
           ],
           rarity: 1,
           stype: 41,
@@ -795,7 +795,7 @@ export const allPotentials = {
         {
           name: 'Holy Inscription',
           icon: '510721',
-          description: 'When Aegis of Light hits a target, summons a Lux sphere lasting for 8s, up to 4 Lux spheres can be created. \nIncreases the Lux DMG taken by targets within the sphere by <color=#0abec5>&Param2&</color> and inflicts ##Lux Mark: Radiance#2016# on them.',
+          description: 'When Aegis of Light hits a target, summons a Lux sphere lasting for 8s, up to 4 Lux spheres can be created. \u000bIncreases the Lux DMG taken by targets within the sphere by <color=#0abec5>&Param2&</color> and inflicts ##Lux Mark: Radiance#2016# on them.',
           shortDescription: 'When Aegis of Light hits a target, summons a Lux sphere. Increases the Lux DMG taken by targets within the sphere and inflicts ##Radiance#2016# on them.',
           params: [
             'Aegis Intervention',
@@ -809,7 +809,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -831,11 +831,11 @@ export const allPotentials = {
         {
           name: 'Perfect Spiral',
           icon: '510723',
-          description: 'Aegis of Light shields the main Trekker and then ricochets.\nWhen it hits the main Trekker, deals <color=#0abec5>&Param2& of Tilia\'s ATK</color> as AoE Lux Skill DMG and increases the Skill DMG taken by nearby enemies by <color=#0abec5>&Param3&</color>, lasting for &Param4&s, up to &Param5& stacks.',
+          description: 'Aegis of Light shields the main Trekker and then ricochets.\u000bUpon hitting the main Trekker, it creates a Lightning Array: Deals <color=#0abec5>&Param2& of Tilia\'s ATK</color> as AoE Lux Skill DMG and increases the Skill DMG taken by nearby enemies by <color=#0abec5>&Param3&</color>, lasting for &Param4&s. Stacks up to &Param5& times.',
           shortDescription: 'Aegis of Light ricochets with the main Trekker and deals AoE DMG, while increasing the Skill DMG Taken by nearby targets.',
           params: [
             'Aegis Intervention',
-            '8%/9%/10%/13%/14%/14%/16%/17%/18%/20%/21%/21%/22%',
+            '8.8%/9.6%/10.5%/13.1%/14%/14.9%/16.7%/17.5%/18.4%/20.2%/21%/21.9%/22.8%',
             '4.6%',
             '10',
             '4',
@@ -868,7 +868,7 @@ export const allPotentials = {
           shortDescription: 'When Aegis of Light hits a target immune to stun, deals AoE DMG and increases the Lux DMG taken by the target.',
           params: [
             'Aegis Intervention',
-            '5%/7%/9%/11%/13%/15%/17%/19%/20%',
+            '5.7%/7.6%/9.5%/11.4%/13.3%/15.2%/17.1%/19%/20.9%',
             '14%/23%/31%/40%/48%/57%/65%/74%/82%',
             '10',
             '1',
@@ -927,7 +927,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -981,17 +981,17 @@ export const allPotentials = {
         {
           name: 'Revealed Flaw',
           icon: '510730',
-          description: 'Aegis of Light deals an additional &Param3& of ATK as AoE Lux Skill DMG to targets whose HP are below <color=#ec6d21>&Param2&</color>. Also increases the Skill DMG they take by &Param4& for &Param5&s, stacking up to &Param6& times.\nThis effect can only be triggered once every &Param8&s.',
+          description: 'When Aegis of Light hits a target with HP below <color=#ec6d21>&Param2&</color>, it creates a Lightning Array: Deals &Param3& of Tilia\'s ATK as AoE Lux Skill DMG and increases the Skill DMG they take by &Param4& for &Param5&s, stacking up to &Param6& times.\u000bThis effect can only be triggered once every &Param8&s.',
           shortDescription: 'Aegis of Light deals additional AoE DMG to targets with low HP and increases the Skill DMG they take.',
           params: [
             'Aegis Intervention',
-            '',
-            '8%/9%/10%/13%/14%/14%/16%/17%/18%/20%/21%/21%/22%',
+            '35%/45%/55%/65%/75%/85%/95%/95%/95%',
+            '8.8%/9.6%/10.5%/13.1%/14%/14.9%/16.7%/17.5%/18.4%/20.2%/21%/21.9%/22.8%',
             '4.6%',
             '10',
             '4',
             'Skill DMG Taken',
-            ''
+            '7'
           ],
           rarity: 2,
           stype: 41,
@@ -1140,7 +1140,7 @@ export const allPotentials = {
           shortDescription: 'When Incendiary Shells deal DMG, inflicts burn on targets hit.',
           params: [
             '',
-            '10%/11%/12%/15%/16%/17%/20%/21%/22%/24%/25%/26%/27%',
+            '10.5%/11.6%/12.6%/15.8%/16.8%/17.9%/20%/21%/22.1%/24.2%/25.2%/26.3%/27.3%',
             '10'
           ],
           rarity: 1,
@@ -1154,7 +1154,7 @@ export const allPotentials = {
           description: 'Increases the number of uses for Banishing Barrage (Main Skill) to <color=#0abec5>5</color>. When casting the Main Skill, there is a <color=#0abec5>&Param1&</color> chance to grant <color=#0abec5>2</color> Incendiary Shells.',
           shortDescription: 'Increases the number of uses for the Main Skill. Each reload has a chance to grant extra Incendiary Shells.',
           params: [
-            '150000'
+            '15%'
           ],
           rarity: 1,
           stype: 42,
@@ -1209,7 +1209,7 @@ export const allPotentials = {
           description: 'When Kasimira\'s HP is above &Param1&, increases her &Param3& by <color=#ec6d21>&Param2&</color>.',
           shortDescription: 'When Kasimira\'s HP is above &Param1&, increases her &Param3&.',
           params: [
-            '800000',
+            '80%',
             '20%/32%/43%/55%/67%/79%/91%/102%/114%',
             'Skill DMG'
           ],
@@ -1221,7 +1221,7 @@ export const allPotentials = {
         {
           name: 'Incendiary Ember',
           icon: '510806',
-          description: 'After casting Banishing Barrage (Main Skill), increases the Skill DMG of the next shot by <color=#ec6d21>&Param1&</color>.\nThis effect can only be triggered once every 4s.',
+          description: 'After casting Banishing Barrage (Main Skill), increases the Skill DMG of the next shot by <color=#ec6d21>&Param1&</color>.\u000bThis effect can only be triggered once every 4s.',
           shortDescription: 'After casting the Main Skill, increases the DMG of the next shot.',
           params: [
             '39%/63%/86%/110%/133%/157%/180%/204%/227%'
@@ -1284,7 +1284,7 @@ export const allPotentials = {
           shortDescription: 'Increases the DMG of Incendiary Shells. After firing multiple Incendiary Shells, reduces Main Skill Cooldown.',
           params: [
             '10%/16%/22%/28%/33%/39%/45%/51%/57%',
-            '',
+            '1/1/1/1/1/1/1/1/1',
             'Skill DMG'
           ],
           rarity: 2,
@@ -1311,7 +1311,7 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -1323,7 +1323,7 @@ export const allPotentials = {
           description: 'After casting Precision Strike (Support Skill), a burning bomb crater remains on the battlefield, dealing <color=#0abec5>&Param1& of ATK</color> as AoE Ignis Skill DMG every <color=#0abec5>0.5</color>s for a total of 8s, and inflicting ##Ignis Mark: Sacred Flame#2013#.',
           shortDescription: 'After casting the Support Skill, a bomb crater remains, dealing DMG over time.',
           params: [
-            '8%/9%/9%/12%/13%/14%/15%/16%/17%/18%/19%/20%/21%'
+            '8.2%/9.1%/9.9%/12.3%/13.2%/14%/15.6%/16.5%/17.3%/18.9%/19.7%/20.6%/21.4%'
           ],
           rarity: 1,
           stype: 42,
@@ -1332,7 +1332,7 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -1353,7 +1353,7 @@ export const allPotentials = {
         {
           name: 'Preemptive Strike',
           icon: '510823',
-          description: 'Precision Strike (Support Skill) can <color=#0abec5>stun</color> the target for &Param1&s. \nIncreases Skill DMG by <color=#0abec5>&Param2&</color>.',
+          description: 'Precision Strike (Support Skill) can <color=#0abec5>stun</color> the target for &Param1&s. \u000bIncreases Skill DMG by <color=#0abec5>&Param2&</color>.',
           shortDescription: 'Increases Skill DMG and stuns the target.',
           params: [
             '3',
@@ -1396,18 +1396,18 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Surprise Gift',
           icon: '510828',
-          description: 'After casting Precision Strike (Support Skill), there is a &Param2& chance to reset Skill Cooldown. \nIncreases Kasimira\'s Skill DMG by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'After casting the Support Skill, there is a chance to reset Skill Cooldown. \nIncreases Kasimira\'s Skill DMG.',
+          description: 'After casting Precision Strike (Support Skill), there is a &Param2& chance to reset Skill Cooldown. \u000bIncreases Kasimira\'s Skill DMG by <color=#ec6d21>&Param1&</color>.',
+          shortDescription: 'After casting the Support Skill, there is a chance to reset Skill Cooldown. \u000bIncreases Kasimira\'s Skill DMG.',
           params: [
             '6%/9%/12%/15%/19%/22%/25%/29%/32%',
-            '',
+            '30%/30%/30%/30%/30%/30%/30%/30%/30%',
             'Skill DMG'
           ],
           rarity: 2,
@@ -1418,10 +1418,10 @@ export const allPotentials = {
         {
           name: 'Gradual Heat-Up',
           icon: '510831',
-          description: 'Sweeping Blast (Ultimate) can inflict ##Ignis Mark: Sacred Flame#2013#. \nAlso increases Kasimira\'s &Param3& by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'The Ultimate can inflict ##Ignis Mark: Sacred Flame#2013#. \nAlso increases Kasimira\'s &Param3&.',
+          description: 'Sweeping Blast (Ultimate) can inflict ##Ignis Mark: Sacred Flame#2013#. \u000bAlso increases Kasimira\'s &Param3& by <color=#ec6d21>&Param2&</color>.',
+          shortDescription: 'The Ultimate can inflict ##Ignis Mark: Sacred Flame#2013#. \u000bAlso increases Kasimira\'s &Param3&.',
           params: [
-            '',
+            '100%/100%/100%/100%/100%/100%/100%/100%/100%',
             '13%/20%/28%/36%/43%/51%/58%/66%/74%',
             'Ultimate DMG'
           ],
@@ -1432,7 +1432,7 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -1455,11 +1455,11 @@ export const allPotentials = {
         {
           name: 'Lucky Blast',
           icon: '510829',
-          description: 'When casting Precision Strike (Support Skill), there is a &Param2& chance to call in a second round of bombardment. \nIncreases Kasimira\'s Skill DMG by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'When casting the Support Skill, there is a chance to automatically cast again. \nIncreases Kasimira\'s Skill DMG.',
+          description: 'When casting Precision Strike (Support Skill), there is a &Param2& chance to call in a second round of bombardment. \u000bIncreases Kasimira\'s Skill DMG by <color=#ec6d21>&Param1&</color>.',
+          shortDescription: 'When casting the Support Skill, there is a chance to automatically cast again. \u000bIncreases Kasimira\'s Skill DMG.',
           params: [
             '8%/13%/18%/23%/28%/33%/38%/42%/47%',
-            '',
+            '30%/30%/30%/30%/30%/30%/30%/30%/30%',
             'Skill DMG'
           ],
           rarity: 1,
@@ -1607,18 +1607,18 @@ export const allPotentials = {
     },
     potentials: {
       mainCore: [
-{
-          name: 'Step Kicking',
-          icon: '511001',
-          description: 'When casting Elegant Parade (Main Skill), Firenze deals an additional <color=#0abec5>&Param1& x3</color> of ATK as AoE Umbra Skill DMG.',
-          shortDescription: 'The Main Skill deals additional damage.',
-          params: ['55%/63%/71%/95%/103%/111%/126%/133%/139%/152%/163%/174%/185%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
+        {
+                  name: 'Step Kicking',
+                  icon: '511001',
+                  description: 'When casting Elegant Parade (Main Skill), Firenze deals an additional <color=#0abec5>&Param1& x3</color> of ATK as AoE Umbra Skill DMG.',
+                  shortDescription: 'The Main Skill deals additional damage.',
+                  params: ['55%/63%/71%/95%/103%/111%/126%/133%/139%/152%/163%/174%/185%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
           name: 'Nimble Step',
           icon: '511002',
           description: 'After Firenze\'s Elegant Parade (Main Skill) deals DMG <color=#0abec5>6</color> times, it creates a domain for &Param1&s, dealing <color=#0abec5>&Param2&</color> of ATK as AoE Umbra Skill DMG every 0.5s and increases Firenze\'s &Param3& by <color=#0abec5>&Param4&</color>. The domain\'s DMG can trigger ##Umbra Mark#1019#.',
@@ -1631,14 +1631,14 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
+        {
           name: 'Phantom Waltz',
           icon: '511003',
-          description: 'Firenze generates <color=#0abec5>1</color> ##Shadow Clone#4002# every <color=#0abec5>5</color>s.\nWhen casting Elegant Parade (Main Skill), increases the number of ##Shadow Clones#4002# summoned by <color=#0abec5>&Param1&</color>.',
+          description: 'Firenze generates <color=#0abec5>1</color> ##Shadow Clone#4002# every <color=#0abec5>5</color>s.\u000bWhen casting Elegant Parade (Main Skill), increases the number of ##Shadow Clones#4002# summoned by <color=#0abec5>&Param1&</color>.',
           shortDescription: 'Firenze automatically summons ##Shadow Clones#4002#. When casting the Main Skill, increases the number of ##Shadow Clones#4002# summoned.',
           params: ['1'],
           rarity: 1,
@@ -1651,10 +1651,10 @@ export const allPotentials = {
             }
           }
         },
-{
+        {
           name: 'Shadow Step',
           icon: '511004',
-          description: 'Upon vanishing, Firenze\'s ##Shadow Clones#4002# will explode, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Minion DMG.\nThe max limit of ##Shadow Clones#4002# increases by <color=#0abec5>&Param2&</color> for every other Umbra Trekker in the squad.',
+          description: 'Upon vanishing, Firenze\'s ##Shadow Clones#4002# will explode, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Minion DMG.\u000bThe max limit of ##Shadow Clones#4002# increases by <color=#0abec5>&Param2&</color> for every other Umbra Trekker in the squad.',
           shortDescription: 'Upon vanishing, Firenze\'s ##Shadow Clones#4002# will explode, dealing AoE DMG. The max limit of ##Shadow Clones#4002# increases for every other Umbra Trekker in the squad.',
           params: ['117%/135%/152%/205%/221%/238%/271%/285%/299%/327%/350%/374%/397%', '1'],
           rarity: 1,
@@ -1669,12 +1669,12 @@ export const allPotentials = {
         }
       ],
       mainNormal: [
-{
+        {
           name: 'High Risk',
           icon: '511005',
           description: 'When Firenze deals Skill DMG, there is a &Param2& chance to deal an additional <color=#ec6d21>&Param1&</color> of ATK as Umbra Skill DMG. The chance is increased to &Param3& if the target is inflicted with ##Umbra Burn#2028#. This effect can only be triggered &Param4& times every second.',
           shortDescription: 'When Firenze deals Skill DMG, there is a chance to deal additional DMG.',
-          params: ['64%/103%/141%/180%/218%/256%/295%/333%/372%', '400000', '800000', '2'],
+          params: ['64%/103%/141%/180%/218%/256%/295%/333%/372%', '40%', '80%', '2'],
           rarity: 1,
           stype: 41,
           corner: 1,
@@ -1686,34 +1686,34 @@ export const allPotentials = {
             }
           }
         },
-{
-          name: 'Gloomy Veil',
-          icon: '511008',
-          description: 'Increases ##Shadow Clone#4002#\'s max limit by &Param1& and &Param2& by <color=#ec6d21>&Param3&</color>.',
-          shortDescription: 'Increases ##Shadow Clone#4002#\'s max limit and &Param2&.',
-          params: ['1', 'Umbra DMG', '14%/22%/31%/39%/47%/55%/64%/72%/80%'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {
-            4002: {
-              id: 4002,
-              name: 'Shadow Clone'
-            }
-          }
-        },
-{
-          name: 'Hunting Command',
-          icon: '511011',
-          description: 'For each Umbra Trekker in the squad, increases Firenze\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'Each Umbra Trekker in the squad increases Firenze\'s &Param1&.',
-          params: ['Umbra DMG', '7%/11%/15%/19%/23%/27%/31%/35%/39%'],
-          rarity: 1,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
+        {
+                  name: 'Gloomy Veil',
+                  icon: '511008',
+                  description: 'Increases ##Shadow Clone#4002#\'s max limit by &Param1& and &Param2& by <color=#ec6d21>&Param3&</color>.',
+                  shortDescription: 'Increases ##Shadow Clone#4002#\'s max limit and &Param2&.',
+                  params: ['1', 'Umbra DMG', '14%/22%/31%/39%/47%/55%/64%/72%/80%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {
+                    4002: {
+                      id: 4002,
+                      name: 'Shadow Clone'
+                    }
+                  }
+                },
+        {
+                  name: 'Hunting Command',
+                  icon: '511011',
+                  description: 'For each Umbra Trekker in the squad, increases Firenze\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
+                  shortDescription: 'Each Umbra Trekker in the squad increases Firenze\'s &Param1&.',
+                  params: ['Umbra DMG', '7%/11%/15%/19%/23%/27%/31%/35%/39%'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
           name: 'Dark Pirouette',
           icon: '511006',
           description: 'When Firenze triggers an ##Umbra Mark#1019#, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
@@ -1726,16 +1726,16 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
+        {
           name: 'Extended Shift',
           icon: '511009',
           description: '##Shadow Clone#4002# lasts <color=#ec6d21>&Param1&</color>s longer on the battlefield. Also increases &Param2& by <color=#ec6d21>&Param3&</color>.',
           shortDescription: '##Shadow Clone#4002# lasts longer on the battlefield. Also increases &Param2&.',
-          params: ['', 'Minion DMG', '19%/31%/43%/54%/66%/77%/89%/101%/112%'],
+          params: ['1/1/1/2/2/3/3/3/4', 'Minion DMG', '19%/31%/43%/54%/66%/77%/89%/101%/112%'],
           rarity: 1,
           stype: 41,
           corner: 2,
@@ -1746,10 +1746,10 @@ export const allPotentials = {
             }
           }
         },
-{
+        {
           name: 'Clone Trick',
           icon: '511012',
-          description: 'Firenze can dodge through barriers.\nIncreases ##Shadow Clone#4002#\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
+          description: 'Firenze can dodge through barriers.\u000bIncreases ##Shadow Clone#4002#\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
           shortDescription: 'Firenze can dodge through barriers. Increases ##Shadow Clone#4002#\'s DMG.',
           params: ['Minion DMG', '8%/13%/17%/22%/27%/31%/36%/41%/46%'],
           rarity: 2,
@@ -1762,21 +1762,21 @@ export const allPotentials = {
             }
           }
         },
-{
-          name: 'Flash Break',
-          icon: '511007',
-          description: 'When Firenze deals DMG with an Auto Attack, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to <color=#ec6d21>&Param4&</color> times. The effect ends if Elegant Parade (Main Skill) is cast.',
-          shortDescription: 'When Firenze deals DMG with an Auto Attack, increases her &Param1&. The effect ends if the Main Skill is cast.',
-          params: ['Skill DMG', '4%/6%/9%/11%/13%/15%/18%/20%/22%', '5', '3'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
+        {
+                  name: 'Flash Break',
+                  icon: '511007',
+                  description: 'When Firenze deals DMG with an Auto Attack, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to <color=#ec6d21>&Param4&</color> times. The effect ends if Elegant Parade (Main Skill) is cast.',
+                  shortDescription: 'When Firenze deals DMG with an Auto Attack, increases her &Param1&. The effect ends if the Main Skill is cast.',
+                  params: ['Skill DMG', '4%/6%/9%/11%/13%/15%/18%/20%/22%', '5', '3'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
           name: 'Accurate Coincidence',
           icon: '511010',
-          description: 'After Firenze casts Elegant Parade (Main Skill), her next Auto Attack directly casts the last strike.\nAlso increases ##Shadow Clone#4002#\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
+          description: 'After Firenze casts Elegant Parade (Main Skill), her next Auto Attack directly casts the last strike.\u000bAlso increases ##Shadow Clone#4002#\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
           shortDescription: 'After Firenze casts the Main Skill, her next Auto Attack starts with the 4th strike. Also increases ##Shadow Clone#4002#\'s &Param1&.',
           params: ['Minion DMG', '13%/20%/28%/35%/43%/50%/58%/65%/73%'],
           rarity: 2,
@@ -1789,10 +1789,10 @@ export const allPotentials = {
             }
           }
         },
-{
+        {
           name: 'Announcement Time',
           icon: '511013',
-          description: 'Firenze can dodge one more time.\nWhen dodging, increases Firenze\'s &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s.',
+          description: 'Firenze can dodge one more time.\u000bWhen dodging, increases Firenze\'s &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s.',
           shortDescription: 'Firenze can dodge one more time. Increases her &Param3& when dodging.',
           params: ['4%/6%/9%/11%/13%/15%/18%/20%/22%', '6', 'ATK'],
           rarity: 2,
@@ -1858,10 +1858,10 @@ export const allPotentials = {
         }
       ],
       supportNormal: [
-{
+        {
           name: 'Drinking Party',
           icon: '511025',
-          description: 'When cane DMG triggers an ##Umbra Mark#1019#, reduces Reign of Night (Support Skill)\'s Cooldown by &Param3&s. This effect can only be triggered &Param4& times per cast.\nAlso increases DMG dealt by the cane by <color=#ec6d21>&Param1&</color>.',
+          description: 'When cane DMG triggers an ##Umbra Mark#1019#, reduces Reign of Night (Support Skill)\'s Cooldown by &Param3&s. This effect can only be triggered &Param4& times per cast.\u000bAlso increases DMG dealt by the cane by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'When cane DMG triggers an ##Umbra Mark#1019#, reduces Support Skill Cooldown. Also increases the cane\'s DMG.',
           params: ['10%/16%/22%/29%/35%/41%/47%/53%/59%', 'Skill DMG', '1', '4'],
           rarity: 1,
@@ -1871,16 +1871,16 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
+        {
           name: 'Step Sync',
           icon: '511028',
           description: 'Increases ##Shadow Clone#4002#\'s &Param3& by <color=#ec6d21>&Param2&</color>. Reduces the intervals between their sprint attacks by <color=#ec6d21>&Param1&%</color>.',
           shortDescription: 'Increases ##Shadow Clone#4002#\'s &Param3&. Reduces the intervals between their sprint attacks.',
-          params: ['', '5%/9%/12%/15%/18%/21%/25%/28%/31%', 'Minion DMG'],
+          params: ['10/10/20/20/20/30/30/30/40', '5%/9%/12%/15%/18%/21%/25%/28%/31%', 'Minion DMG'],
           rarity: 1,
           stype: 41,
           corner: 1,
@@ -1891,134 +1891,134 @@ export const allPotentials = {
             }
           }
         },
-{
-          name: 'Shadow Waltz',
-          icon: '511031',
-          description: 'Increases ##Shadow Clone#4002#\'s &Param2& by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Increases ##Shadow Clone#4002#\'s DMG.',
-          params: ['18%/28%/39%/49%/60%/70%/81%/91%/102%', 'Minion DMG'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {
-            4002: {
-              id: 4002,
-              name: 'Shadow Clone'
-            }
-          }
-        },
-{
-          name: 'Typical Case',
-          icon: '511026',
-          description: 'Increases the cane\'s Umbra DMG to targets inflicted with ##Dark Burn#2028# by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Increases the cane\'s Umbra DMG to targets inflicted with ##Dark Burn#2028#.',
-          params: ['10%/16%/22%/29%/35%/41%/47%/53%/59%', 'Umbra DMG'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {
-            2028: {
-              id: 2028,
-              name: 'Dark Burn',
-              description: 'After some Umbra Trekkers trigger the Umbra Mark, deal damage and trigger Dark Burn, dealing DOT.'
-            }
-          }
-        },
-{
-          name: 'Dark Resurgence',
-          icon: '511029',
-          description: 'Upon vanishing, ##Shadow Clones#4002# will explode, dealing <color=#ec6d21>&Param1&</color> of ATK as AoE Umbra Minion DMG.',
-          shortDescription: 'Upon vanishing, Firenze\'s ##Shadow Clones#4002# will explode, dealing AoE DMG.',
-          params: ['35%/55%/76%/97%/118%/138%/159%/180%/201%'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {
-            4002: {
-              id: 4002,
-              name: 'Shadow Clone'
-            }
-          }
-        },
-{
-          name: 'Prime Stance',
-          icon: '511032',
-          description: 'Increases Firenze\'s &Param2& by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Increases Firenze\'s &Param2&.',
-          params: ['16%/26%/36%/46%/56%/65%/75%/85%/95%', 'ATK'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
-          name: 'Joyous Whip',
-          icon: '511027',
-          description: 'When the cane deals DMG, increases Firenze\'s &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s, up to &Param4& stacks.',
-          shortDescription: 'When the cane deals DMG, increases Firenze\'s &Param3&.',
-          params: ['3%/4%/6%/8%/9%/11%/12%/14%/16%', '10', 'ATK', '3'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
-          name: 'Flexible Operation',
-          icon: '511030',
-          description: 'When a ##Shadow Clone#4002# deals damage, increases all present ##Shadow Clones#4002#\' &Param3& by <color=#ec6d21>&Param1&</color>, up to &Param4& stacks.',
-          shortDescription: 'When a ##Shadow Clone#4002# deals DMG, increases all ##Shadow Clones#4002#\' &Param3& on the battlefield.',
-          params: ['2.9%/4.6%/6.3%/8%/9.7%/11.4%/13.1%/14.8%/16.5%', '6', 'Minion DMG', '6'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {
-            4002: {
-              id: 4002,
-              name: 'Shadow Clone'
-            }
-          }
-        },
-{
-          name: 'Special Care',
-          icon: '511033',
-          description: 'Increases all Umbra Trekkers\' &Param2& by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Increases all Umbra Trekkers\' &Param2&.',
-          params: ['11%/17%/23%/29%/36%/42%/48%/55%/61%', 'Umbra DMG'],
-          rarity: 1,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        }
+        {
+                  name: 'Shadow Waltz',
+                  icon: '511031',
+                  description: 'Increases ##Shadow Clone#4002#\'s &Param2& by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Increases ##Shadow Clone#4002#\'s DMG.',
+                  params: ['18%/28%/39%/49%/60%/70%/81%/91%/102%', 'Minion DMG'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {
+                    4002: {
+                      id: 4002,
+                      name: 'Shadow Clone'
+                    }
+                  }
+                },
+        {
+                  name: 'Typical Case',
+                  icon: '511026',
+                  description: 'Increases the cane\'s Umbra DMG to targets inflicted with ##Dark Burn#2028# by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Increases the cane\'s Umbra DMG to targets inflicted with ##Dark Burn#2028#.',
+                  params: ['10%/16%/22%/29%/35%/41%/47%/53%/59%', 'Umbra DMG'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {
+                    2028: {
+                      id: 2028,
+                      name: 'Dark Burn',
+                      description: 'After some Umbra Trekkers trigger the Umbra Mark, deal damage and trigger Dark Burn, dealing DOT.'
+                    }
+                  }
+                },
+        {
+                  name: 'Dark Resurgence',
+                  icon: '511029',
+                  description: 'Upon vanishing, ##Shadow Clones#4002# will explode, dealing <color=#ec6d21>&Param1&</color> of ATK as AoE Umbra Minion DMG.',
+                  shortDescription: 'Upon vanishing, Firenze\'s ##Shadow Clones#4002# will explode, dealing AoE DMG.',
+                  params: ['35%/55%/76%/97%/118%/138%/159%/180%/201%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {
+                    4002: {
+                      id: 4002,
+                      name: 'Shadow Clone'
+                    }
+                  }
+                },
+        {
+                  name: 'Prime Stance',
+                  icon: '511032',
+                  description: 'Increases Firenze\'s &Param2& by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Increases Firenze\'s &Param2&.',
+                  params: ['16%/26%/36%/46%/56%/65%/75%/85%/95%', 'ATK'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'Joyous Whip',
+                  icon: '511027',
+                  description: 'When the cane deals DMG, increases Firenze\'s &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s, up to &Param4& stacks.',
+                  shortDescription: 'When the cane deals DMG, increases Firenze\'s &Param3&.',
+                  params: ['3%/4%/6%/8%/9%/11%/12%/14%/16%', '10', 'ATK', '3'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
+                  name: 'Flexible Operation',
+                  icon: '511030',
+                  description: 'When a ##Shadow Clone#4002# deals damage, increases all present ##Shadow Clones#4002#\' &Param3& by <color=#ec6d21>&Param1&</color>, up to &Param4& stacks.',
+                  shortDescription: 'When a ##Shadow Clone#4002# deals DMG, increases all ##Shadow Clones#4002#\' &Param3& on the battlefield.',
+                  params: ['2.9%/4.6%/6.3%/8%/9.7%/11.4%/13.1%/14.8%/16.5%', '6', 'Minion DMG', '6'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {
+                    4002: {
+                      id: 4002,
+                      name: 'Shadow Clone'
+                    }
+                  }
+                },
+        {
+                  name: 'Special Care',
+                  icon: '511033',
+                  description: 'Increases all Umbra Trekkers\' &Param2& by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Increases all Umbra Trekkers\' &Param2&.',
+                  params: ['11%/17%/23%/29%/36%/42%/48%/55%/61%', 'Umbra DMG'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                }
       ],
       common: [
-{
-          name: 'Instant Liquidation',
-          icon: '511041',
-          description: 'Firenze absorbs all ##Shadow Clones#4002# when casting Personal Tuition (Ultimate). Each ##Shadow Clone#4002# absorbed increases Ultimate DMG by <color=#ec6d21>&Param1&</color>, up to &Param2& stacks.',
-          shortDescription: 'When Firenze casts her Ultimate, each ##Shadow Clone#4002# on the battlefield increases her Ultimate DMG.',
-          params: ['35%/55%/76%/97%/117%/138%/159%/179%/200%', '5', 'Ultimate DMG'],
-          rarity: 2,
-          stype: 41,
-          corner: null,
-          hints: {
-            4002: {
-              id: 4002,
-              name: 'Shadow Clone'
-            }
-          }
-        },
-{
-          name: 'Instant Peak',
-          icon: '511042',
-          description: 'When Firenze deals DMG, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
-          shortDescription: 'When Firenze deals DMG, increases &Param1&.',
-          params: ['Ultimate Crit Rate', '5%/7%/8%/10%/11%/13%/15%/16%/20%', '5'],
-          rarity: 2,
-          stype: 41,
-          corner: null,
-          hints: {}
-        },
-{
+        {
+                  name: 'Instant Liquidation',
+                  icon: '511041',
+                  description: 'Firenze absorbs all ##Shadow Clones#4002# when casting Personal Tuition (Ultimate). Each ##Shadow Clone#4002# absorbed increases Ultimate DMG by <color=#ec6d21>&Param1&</color>, up to &Param2& stacks.',
+                  shortDescription: 'When Firenze casts her Ultimate, each ##Shadow Clone#4002# on the battlefield increases her Ultimate DMG.',
+                  params: ['35%/55%/76%/97%/117%/138%/159%/179%/200%', '5', 'Ultimate DMG'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: null,
+                  hints: {
+                    4002: {
+                      id: 4002,
+                      name: 'Shadow Clone'
+                    }
+                  }
+                },
+        {
+                  name: 'Instant Peak',
+                  icon: '511042',
+                  description: 'When Firenze deals DMG, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+                  shortDescription: 'When Firenze deals DMG, increases &Param1&.',
+                  params: ['Ultimate Crit Rate', '5%/7%/8%/10%/11%/13%/15%/16%/20%', '5'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: null,
+                  hints: {}
+                },
+        {
           name: 'Place Your Bets',
           icon: '511043',
           description: 'When Firenze triggers an ##Umbra Mark#1019#, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks. The effect ends if Personal Tuition (Ultimate) is cast.',
@@ -2031,7 +2031,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -2097,13 +2097,19 @@ export const allPotentials = {
         {
           name: 'Vector: Solidifying',
           icon: '511101',
-          description: 'When Iris hits a target with an Auto Attack, increases the Skill DMG of the next Skill by <color=#0abec5>&Param1&</color>, stacking up to &Param2& times.\nAt &Param2& stacks, Iris\'s next Main Skill are replaced by &Param4&, dealing <color=#0abec5>&Param3& of ATK</color> as AoE Aqua Skill DMG.',
+          description: 'When Iris hits a target with an Auto Attack, increases the Skill DMG of the next Skill by <color=#0abec5>&Param1&</color>, stacking up to &Param2& times.\u000bAt &Param2& stacks, Iris\'s next Main Skill are replaced by &Param4&, dealing <color=#0abec5>&Param3& of ATK</color> as AoE Aqua Skill DMG.',
           shortDescription: 'When Iris hits a target with an Auto Attack, increases the DMG of the next Main Skill. Once fully stacked, enhances the next Main Skill.',
           params: [
             '1%',
             '20',
             '147%/161%/176%/220%/235%/249%/279%/293%/308%/323%/337%/352%/367%',
-            'Wall of Frost'
+            'Wall of Frost',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Frozen Path'
           ],
           rarity: 1,
           stype: 42,
@@ -2113,7 +2119,7 @@ export const allPotentials = {
         {
           name: 'Vector: Shatter',
           icon: '511102',
-          description: 'When &Param10& (Main Skill) hits a target, deals an additional <color=#0abec5>&Param1& of ATK</color> as AoE Aqua Skill DMG. \nWhen &Param4& hits a target, deals an additional <color=#0abec5>&Param2& of ATK</color> as AoE Aqua Skill DMG and inflicts ##Frozen#1002# to the target for &Param3&s. \nThis effect can only be triggered once every 12s.',
+          description: 'When &Param10& (Main Skill) hits a target, deals an additional <color=#0abec5>&Param1& of ATK</color> as AoE Aqua Skill DMG. \u000bWhen &Param4& hits a target, deals an additional <color=#0abec5>&Param2& of ATK</color> as AoE Aqua Skill DMG and inflicts ##Frozen#1002# to the target for &Param3&s. \u000bThis effect can only be triggered once every 12s.',
           shortDescription: 'When the Main Skill hits a target, deals additional AoE DMG.',
           params: [
             '122%/134%/147%/183%/195%/208%/232%/244%/256%/269%/281%/293%/305%',
@@ -2125,7 +2131,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Frozen Path'
           ],
           rarity: 1,
           stype: 42,
@@ -2144,8 +2150,8 @@ export const allPotentials = {
           description: 'When Iris casts &Param10& (Main Skill), there is a <color=#0abec5>&Param1&</color> chance to activate the second phase strike, &Param3&, launching multiple ice arrows, dealing <color=#0abec5>&Param2& of ATK</color> as Aqua Skill DMG, lasting for 5s.',
           shortDescription: 'Casting the Main Skill has a chance to activate Frostflare, dealing damage over time.',
           params: [
-            '500000',
-            '9%/10%/11%/14%/15%/16%/18%/18%/19%/20%/21%/22%/23%',
+            '50%',
+            '9.5%/10.4%/11.4%/14.2%/15.2%/16.1%/18%/18.9%/19.9%/20.8%/21.8%/22.7%/23.7%',
             'Frostflare',
             '',
             '',
@@ -2153,7 +2159,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Frozen Path'
           ],
           rarity: 1,
           stype: 42,
@@ -2166,7 +2172,7 @@ export const allPotentials = {
           description: 'When &Param10& (Main Skill) triggers an ##Aqua Mark: Torrent#2008#, marks the target and deals an additional <color=#0abec5>&Param1& of ATK</color> as Aqua Skill DMG every 0.5s for a total of 2s.',
           shortDescription: 'When the Main Skill triggers a Mark, marks the target and deals additional DMG over time.',
           params: [
-            '11%/13%/14%/17%/18%/20%/22%/23%/24%/26%/27%/28%/29%',
+            '11.8%/13%/14.2%/17.7%/18.9%/20.1%/22.4%/23.6%/24.8%/26%/27.1%/28.3%/29.5%',
             '',
             '',
             '',
@@ -2175,7 +2181,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Frozen Path'
           ],
           rarity: 1,
           stype: 42,
@@ -2184,7 +2190,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -2196,7 +2202,16 @@ export const allPotentials = {
           description: 'Increases Frost Arrows\' Auto Attack DMG by <color=#ec6d21>&Param1&</color>, allowing them to pierce through targets.',
           shortDescription: 'Increases Frost Arrows\' DMG, allowing them to pierce through targets.',
           params: [
-            '40%/64%/87%/111%/135%/159%/183%/206%/230%'
+            '40%/64%/87%/111%/135%/159%/183%/206%/230%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Frozen Path'
           ],
           rarity: 2,
           stype: 41,
@@ -2209,7 +2224,16 @@ export const allPotentials = {
           description: 'When Iris\'s Main Skill lands a Crit Hit, deals an additional <color=#ec6d21>&Param1& of ATK</color> as Aqua Skill DMG.',
           shortDescription: 'When Iris\'s Main Skill lands a Crit Hit, deals additional DMG.',
           params: [
-            '4%/6%/7%/9%/11%/12%/14%/15%/17%'
+            '4.7%/6.3%/7.8%/9.4%/11%/12.6%/14.1%/15.7%/17.3%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Frozen Path'
           ],
           rarity: 2,
           stype: 41,
@@ -2224,7 +2248,14 @@ export const allPotentials = {
           params: [
             '92%/123%/154%/184%/215%/246%/276%/307%/338%',
             '3',
-            '12'
+            '12',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Frozen Path'
           ],
           rarity: 1,
           stype: 41,
@@ -2243,7 +2274,16 @@ export const allPotentials = {
           description: 'Doubles the number of Frost Arrows fired in the third strike of Iris\'s Auto Attack and increases their Auto Attack DMG by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'Fires more Frost Arrows and increases their DMG.',
           params: [
-            '93%/149%/205%/261%/317%/373%/429%/484%/540%'
+            '93%/149%/205%/261%/317%/373%/429%/484%/540%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Frozen Path'
           ],
           rarity: 2,
           stype: 41,
@@ -2256,7 +2296,16 @@ export const allPotentials = {
           description: 'While Iris\'s Main Skill is active, grants Super Armor and increases her ATK by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'While Iris\'s Main Skill is active, increases her ATK and grants Super Armor.',
           params: [
-            '17%/27%/38%/48%/58%/69%/79%/89%/100%'
+            '17%/27%/38%/48%/58%/69%/79%/89%/100%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Frozen Path'
           ],
           rarity: 1,
           stype: 41,
@@ -2270,8 +2319,15 @@ export const allPotentials = {
           shortDescription: 'When Iris attacks with her school bag, increases DMG, with a chance to stun the target.',
           params: [
             '60%/95%/131%/167%/202%/238%/274%/309%/345%',
-            '250000',
-            '2'
+            '25%',
+            '2',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Frozen Path'
           ],
           rarity: 2,
           stype: 41,
@@ -2285,7 +2341,15 @@ export const allPotentials = {
           shortDescription: 'Every few seconds, increases the DMG of Iris\'s next Main Skill.',
           params: [
             '12',
-            '23%/37%/50%/64%/78%/91%/105%/119%/133%'
+            '23%/37%/50%/64%/78%/91%/105%/119%/133%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Frozen Path'
           ],
           rarity: 1,
           stype: 41,
@@ -2302,7 +2366,12 @@ export const allPotentials = {
             '11%/14%/18%/21%/25%/28%/32%/35%/39%',
             '6',
             'Frozen Path',
-            'Skill Crit Rate'
+            'Skill Crit Rate',
+            '',
+            '',
+            '',
+            '',
+            'Frozen Path'
           ],
           rarity: 2,
           stype: 41,
@@ -2325,7 +2394,7 @@ export const allPotentials = {
           description: '&Param10& (Ultimate) can trigger ##Aqua Mark: Torrent#2008#, dealing &Param1& of ATK as AoE Aqua Mark DMG and inflicting ##Chill#1027#. Triggering this effect will increase Iris\' ATK by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.',
           shortDescription: 'The Ultimate can trigger ##Aqua Mark: Torrent#2022# and inflict ##Chill#1027#. Triggering this effect will increase Iris\' ATK.',
           params: [
-            '21%/26%/30%/35%/39%/43%/48%/52%/57%',
+            '21.9%/26.3%/30.7%/35.1%/39.4%/43.8%/48.2%/52.6%/57%',
             '5%/7%/10%/13%/16%/19%/21%/24%/27%',
             '20',
             '6',
@@ -2334,7 +2403,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Arctic Vortex'
           ],
           rarity: 2,
           stype: 41,
@@ -2343,7 +2412,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             },
             1027: {
               id: 1027,
@@ -2359,7 +2428,16 @@ export const allPotentials = {
           description: 'Increases Glacier Array\'s Attack Range by <color=#0abec5>50%</color> and its Skill DMG by <color=#0abec5>&Param1&</color>.',
           shortDescription: 'Increases Glacier Array\'s Attack Range and DMG.',
           params: [
-            '15%'
+            '15%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Iceberg Surge'
           ],
           rarity: 1,
           stype: 42,
@@ -2372,7 +2450,16 @@ export const allPotentials = {
           description: 'Glacier Array can <color=#0abec5>constantly</color> pull in targets within range, also increasing its Skill DMG by <color=#0abec5>&Param1&</color>.',
           shortDescription: 'Glacier Array can pull in targets, increasing its DMG.',
           params: [
-            '20%'
+            '20%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Iceberg Surge'
           ],
           rarity: 1,
           stype: 42,
@@ -2386,7 +2473,15 @@ export const allPotentials = {
           shortDescription: 'When Glacier Array is created, deals additional DMG and stuns the target.',
           params: [
             '184%/202%/221%/276%/294%/313%/349%/368%/386%/405%/423%/441%/460%',
-            '2'
+            '2',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Iceberg Surge'
           ],
           rarity: 1,
           stype: 42,
@@ -2399,7 +2494,16 @@ export const allPotentials = {
           description: 'When Glacier Array vanishes, deals an additional <color=#0abec5>&Param1& of ATK</color> as AoE Aqua Skill DMG and sends the targets back flying.',
           shortDescription: 'When Glacier Array vanishes, deals additional DMG and sends the targets back flying.',
           params: [
-            '189%/208%/227%/284%/303%/322%/359%/378%/397%/416%/435%/454%/473%'
+            '189%/208%/227%/284%/303%/322%/359%/378%/397%/416%/435%/454%/473%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Iceberg Surge'
           ],
           rarity: 1,
           stype: 42,
@@ -2414,7 +2518,16 @@ export const allPotentials = {
           description: 'Increases Glacier Array\'s Skill DMG by <color=#ec6d21>&Param1&</color>, and reduces its Attack Interval by 50%.',
           shortDescription: 'Increases Glacier Array\'s DMG and reduces its Attack Interval.',
           params: [
-            '8%/13%/18%/23%/28%/33%/38%/43%/48%'
+            '8%/13%/18%/23%/28%/33%/38%/43%/48%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Iceberg Surge'
           ],
           rarity: 2,
           stype: 41,
@@ -2436,7 +2549,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Iceberg Surge'
           ],
           rarity: 2,
           stype: 41,
@@ -2449,7 +2562,16 @@ export const allPotentials = {
           description: 'Increases Iris\' Skill DMG by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'Increases Iris\' Skill DMG.',
           params: [
-            '10%/15%/21%/27%/32%/38%/44%/49%/55%'
+            '10%/15%/21%/27%/32%/38%/44%/49%/55%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Iceberg Surge'
           ],
           rarity: 2,
           stype: 41,
@@ -2462,7 +2584,16 @@ export const allPotentials = {
           description: 'Increases the duration of Glacier Array by 50% and its Skill DMG by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'Increases the duration and DMG of Glacier Array.',
           params: [
-            '6%/9%/12%/16%/19%/23%/26%/29%/33%'
+            '6%/9%/12%/16%/19%/23%/26%/29%/33%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Iceberg Surge'
           ],
           rarity: 2,
           stype: 41,
@@ -2484,7 +2615,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Iceberg Surge'
           ],
           rarity: 1,
           stype: 41,
@@ -2512,7 +2643,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Arctic Vortex'
           ],
           rarity: 2,
           stype: 41,
@@ -2521,7 +2652,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -2540,7 +2671,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Iceberg Surge'
           ],
           rarity: 1,
           stype: 41,
@@ -2567,7 +2698,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Iceberg Surge'
           ],
           rarity: 2,
           stype: 41,
@@ -2589,7 +2720,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Iceberg Surge'
           ],
           rarity: 1,
           stype: 41,
@@ -2613,7 +2744,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Arctic Vortex'
           ],
           rarity: 2,
           stype: 41,
@@ -2635,7 +2766,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Arctic Vortex'
           ],
           rarity: 2,
           stype: 41,
@@ -2649,7 +2780,15 @@ export const allPotentials = {
           shortDescription: 'Increases Iris\'s &Param2& and that of her squadmates if they are within her Ultimate\'s Attack Range.',
           params: [
             '23%/37%/51%/65%/79%/93%/107%/121%/135%',
-            'ATK'
+            'ATK',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Arctic Vortex'
           ],
           rarity: 2,
           stype: 41,
@@ -2732,10 +2871,10 @@ export const allPotentials = {
         {
           name: 'Slash: Chain Slash!',
           icon: '511202',
-          description: 'Increases Noya\'s &Param3& by <color=#0abec5>&Param2&</color>.\nAfter casting Sonic Slash (Main Skill) or Dragon Slash, Noya immediately casts Devastating Wind, dealing <color=#0abec5>&Param1& of ATK x4</color> as Ventus Skill DMG.',
+          description: 'Increases Noya\'s &Param3& by <color=#0abec5>&Param2&</color>.\u000bAfter casting Sonic Slash (Main Skill) or Dragon Slash, Noya immediately casts Devastating Wind, dealing <color=#0abec5>&Param1& of ATK x4</color> as Ventus Skill DMG.',
           shortDescription: 'Increases Noya\'s &Param3&. After casting the Main Skill, automatically casts Devastating Wind.',
           params: [
-            '20%/22%/24%/30%/32%/34%/38%/40%/42%/46%/48%/50%/52%',
+            '20.1%/22.1%/24.1%/30.2%/32.2%/34.2%/38.2%/40.2%/42.2%/46.2%/48.2%/50.3%/52.3%',
             '11.3%',
             'Skill DMG'
           ],
@@ -2750,7 +2889,7 @@ export const allPotentials = {
           description: 'When Noya deals DMG with an Auto Attack, there is a 30% chance to cast ##Multi Sword Aura#1054#, dealing <color=#0abec5>&Param1& of ATK x5</color> as Ventus Auto Attack DMG and granting Noya &Param2& Energy. This effect can only be triggered once per second.',
           shortDescription: 'When Noya deals DMG with an Auto Attack, there is a chance to cast ##Multi Sword Aura#1054#.',
           params: [
-            '7%/7%/8%/10%/11%/11%/13%/13%/14%/16%/16%/17%/18%',
+            '7%/7.7%/8.4%/10.5%/11.2%/11.9%/13.2%/13.9%/14.6%/16%/16.7%/17.4%/18.1%',
             '1.93'
           ],
           rarity: 1,
@@ -2770,7 +2909,7 @@ export const allPotentials = {
           description: 'After casting Sonic Slash (Main Skill), Auto Attacks become sword aura Attacks for 6s. Each sword aura deals <color=#0abec5>&Param1& of ATK</color> as Ventus Auto Attack DMG.',
           shortDescription: 'After casting the Main Skill, Auto Attacks become sword aura Attacks for a period of time.',
           params: [
-            '11%/13%/14%/17%/19%/20%/22%/23%/24%/27%/28%/29%/30%'
+            '11.9%/13.1%/14.2%/17.8%/19%/20.2%/22.6%/23.7%/24.9%/27.3%/28.5%/29.7%/30.9%'
           ],
           rarity: 1,
           stype: 42,
@@ -2785,7 +2924,7 @@ export const allPotentials = {
           description: 'When Noya launches the final strike of Auto Attack or Devastating Wind, unleashes multiple sword auras.\nEach sword aura deals <color=#ec6d21>&Param1& of ATK</color> as Ventus Skill DMG.',
           shortDescription: 'Noya will unleash extra sword auras during the final strike of Auto Attack and Devastating Wind.',
           params: [
-            '8%/11%/13%/16%/19%/22%/24%/27%/30%'
+            '8.3%/11%/13.8%/16.5%/19.3%/22%/24.8%/27.5%/30.3%'
           ],
           rarity: 2,
           stype: 41,
@@ -2814,7 +2953,7 @@ export const allPotentials = {
           description: 'When Noya deals DMG, reduces the target\'s Resilience by <color=#ec6d21>&Param1&</color>. This effect can only be triggered once every 10s.',
           shortDescription: 'When Noya deals DMG, reduces the target\'s Resilience.',
           params: [
-            ''
+            '4.8%/6.4%/8%/9.6%/11.2%/12.8%/14.4%/16%/17.6%'
           ],
           rarity: 2,
           stype: 41,
@@ -2827,7 +2966,7 @@ export const allPotentials = {
           description: 'When casting Sonic Slash (Main Skill) or Dragon Slash, unleashes multiple sword auras.\nEach sword aura deals <color=#ec6d21>&Param1& of ATK</color> as Ventus Skill DMG.',
           shortDescription: 'Skills can unleash extra sword auras.',
           params: [
-            '11%/15%/19%/22%/26%/30%/34%/38%/42%'
+            '11.5%/15.3%/19.1%/22.9%/26.8%/30.6%/34.4%/38.2%/42%'
           ],
           rarity: 1,
           stype: 41,
@@ -2850,7 +2989,7 @@ export const allPotentials = {
         {
           name: 'Hero\'s Instinct',
           icon: '511212',
-          description: 'Noya can dodge one more time.\nIncreases her &Param2& to nearby targets by <color=#ec6d21>&Param1&</color>.',
+          description: 'Noya can dodge one more time.\u000bIncreases her &Param2& to nearby targets by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'Noya can dodge one more time. Increases her &Param2& to nearby targets.',
           params: [
             '12%/19%/26%/33%/40%/47%/55%/62%/69%',
@@ -2895,7 +3034,7 @@ export const allPotentials = {
         {
           name: 'Blade Dominance',
           icon: '511213',
-          description: 'Noya can dodge through barriers.\nIncreases her &Param2& to distant targets by <color=#ec6d21>&Param1&</color>.',
+          description: 'Noya can dodge through barriers.\u000bIncreases her &Param2& to distant targets by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'Noya can dodge through barriers. Increases her &Param2& to distant targets.',
           params: [
             '17%/27%/38%/48%/58%/69%/79%/89%/100%',
@@ -2938,7 +3077,7 @@ export const allPotentials = {
           description: 'When the minor sword aura deals DMG for the first time, it splits into <color=#0abec5>3</color> even smaller sword auras, each dealing <color=#0abec5>&Param1& of ATK</color> as Ventus Skill DMG.',
           shortDescription: 'When the minor sword aura deals DMG for the first time, it splits into even smaller sword auras.',
           params: [
-            '2%/2%/2%/3%/3%/3%/3%/4%/4%/4%/4%/5%/5%'
+            '2%/2.2%/2.4%/3.1%/3.3%/3.5%/3.9%/4.1%/4.3%/4.7%/4.9%/5.1%/5.3%'
           ],
           rarity: 1,
           stype: 42,
@@ -2974,7 +3113,7 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -2994,7 +3133,7 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -3015,7 +3154,7 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -3036,7 +3175,7 @@ export const allPotentials = {
         {
           name: 'Dancing Airflow',
           icon: '511229',
-          description: 'Increases &Param2& of Gale Storm (Support Skill) by <color=#ec6d21>&Param1&</color>.\nNoya casts minor sword auras faster.',
+          description: 'Increases &Param2& of Gale Storm (Support Skill) by <color=#ec6d21>&Param1&</color>.\u000bNoya casts minor sword auras faster.',
           shortDescription: 'Increases the Support Skill\'s &Param2&. Casts minor sword auras faster.',
           params: [
             '21%/34%/47%/60%/73%/85%/98%/111%/124%',
@@ -3078,10 +3217,10 @@ export const allPotentials = {
         {
           name: 'Fierce Essence',
           icon: '511230',
-          description: 'Increases Noya\'s &Param3& by <color=#ec6d21>&Param2&</color>.\nWhen Gale Storm (Support Skill) kills a target, its cooldown is reduced by <color=#ec6d21>&Param1&</color>s.',
+          description: 'Increases Noya\'s &Param3& by <color=#ec6d21>&Param2&</color>.\u000bWhen Gale Storm (Support Skill) kills a target, its cooldown is reduced by <color=#ec6d21>&Param1&</color>s.',
           shortDescription: 'Increases Noya\'s &Param3&. When killing a target with the Support Skill, reduces its Cooldown.',
           params: [
-            '',
+            '4/4/5/5/7/7/8/8/9',
             '10%/16%/22%/28%/34%/40%/46%/52%/58%',
             'Skill DMG'
           ],
@@ -3096,7 +3235,7 @@ export const allPotentials = {
           description: 'When Noya triggers ##Ventus Mark: Breeze#2017#, restores <color=#ec6d21>&Param1&</color> Energy for a random support Trekker. This effect can only be triggered once every 7s.',
           shortDescription: 'When Noya triggers ##Ventus Mark: Breeze#2017#, restores Energy for a random support Trekker.',
           params: [
-            ''
+            '8/11/14/17/19/22/25/28/31'
           ],
           rarity: 1,
           stype: 41,
@@ -3105,7 +3244,7 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         }
@@ -3117,7 +3256,7 @@ export const allPotentials = {
           description: 'When Skyshatter Rend kills a target, Noya gains <color=#ec6d21>&Param1&</color> Energy. This effect can only be triggered 5 times per Ultimate cast.',
           shortDescription: 'When the Ultimate kills a target, gains Energy.',
           params: [
-            ''
+            '7/9/12/14/16/19/21/23/25'
           ],
           rarity: 2,
           stype: 41,
@@ -3237,7 +3376,7 @@ export const allPotentials = {
           shortDescription: 'When casting the Main Skill, Shimiao unleashes water blades instead, dealing increased &Param4& to elite or higher-tier targets.',
           params: [
             '64%/70%/77%/96%/102%/109%/122%/128%/134%/147%/154%/160%/166%',
-            '18%/19%/21%/27%/29%/30%/34%/36%/38%/41%/43%/45%/47%',
+            '18.1%/19.9%/21.8%/27.2%/29%/30.8%/34.4%/36.3%/38.1%/41.7%/43.5%/45.3%/47.1%',
             '18%',
             'Skill DMG'
           ],
@@ -3249,7 +3388,7 @@ export const allPotentials = {
         {
           name: 'Torrent Plunge',
           icon: '511303',
-          description: 'Increases the <color=#0abec5>Attack Range</color> of Rising Tides (Main Skill).\nIncreases &Param5& of Phase 2 by <color=#0abec5>&Param6&</color>.\nWith each new target hit in Phase 1, increases &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          description: 'Increases the <color=#0abec5>Attack Range</color> of Rising Tides (Main Skill).\u000bIncreases &Param5& of Phase 2 by <color=#0abec5>&Param6&</color>.\u000bWith each new target hit in Phase 1, increases &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
           shortDescription: 'Increases the Main Skill\'s Attack Range. Increases &Param5& of Phase 2. When hitting different targets in Phase 1, increases &Param1&.',
           params: [
             'Crit Rate',
@@ -3267,7 +3406,7 @@ export const allPotentials = {
         {
           name: 'Gurgling Streams',
           icon: '511304',
-          description: 'When casting Rising Tides (Main Skill), for every <color=#0abec5>2</color> spins, Shimiao creates a water ripple, dealing <color=#0abec5>&Param1& of ATK</color> as Aqua Skill DMG. \nThe water ripples can trigger ##Aqua Mark: Torrent#2008#.',
+          description: 'When casting Rising Tides (Main Skill), for every <color=#0abec5>2</color> spins, Shimiao creates a water ripple, dealing <color=#0abec5>&Param1& of ATK</color> as Aqua Skill DMG. \u000bThe water ripples can trigger ##Aqua Mark: Torrent#2008#.',
           shortDescription: 'When casting the Main Skill, creates water ripples based on the number of spins. The water ripples deal DMG and can trigger ##Aqua Mark: Torrent#2008#.',
           params: [
             '50%/55%/60%/74%/79%/84%/94%/99%/104%/114%/119%/124%/129%'
@@ -3279,7 +3418,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -3314,9 +3453,9 @@ export const allPotentials = {
             '95%/150%/205%/260%/315%/370%/469%/524%/259%',
             '114%/180%/246%/312%/378%/444%/565%/631%/297%',
             '133%/210%/287%/364%/441%/518%/661%/738%/335%',
-            '',
-            '',
-            ''
+            '152%/240%/328%/416%/504%/592%/757%/845%/373%',
+            '171%/270%/369%/468%/567%/666%/853%/952%/411%',
+            'Skill DMG'
           ],
           rarity: 2,
           stype: 41,
@@ -3336,7 +3475,7 @@ export const allPotentials = {
         {
           name: 'Raining Ripples',
           icon: '511309',
-          description: 'When Shimiao deals DMG, there is a 15% chance to create water ripples, dealing <color=#ec6d21>&Param1& of ATK</color> as Aqua Skill DMG. This effect can only be triggered once every 5s.\nThe water ripples can trigger ##Aqua Mark: Torrent#2008#.',
+          description: 'When Shimiao deals DMG, there is a 15% chance to create water ripples, dealing <color=#ec6d21>&Param1& of ATK</color> as Aqua Skill DMG. This effect can only be triggered once every 5s.\u000bThe water ripples can trigger ##Aqua Mark: Torrent#2008#.',
           shortDescription: 'When Shimiao deals DMG, she creates water ripples that can trigger ##Aqua Mark: Torrent#2008#.',
           params: [
             '64%/85%/107%/128%/150%/171%/192%/214%/235%'
@@ -3348,7 +3487,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -3372,7 +3511,7 @@ export const allPotentials = {
           description: 'If Phase 2 is activated but not cast, reduces Skill Cooldown by <color=#ec6d21>&Param1&</color>s, and increases the &Param3& of the next Rising Tides Phase 1 by <color=#ec6d21>&Param2&</color>.',
           shortDescription: 'If Phase 2 is activated but not cast, reduces Skill Cooldown and increases the next Phase 1\'s &Param3&.',
           params: [
-            '',
+            '3/3/3/4/4/4/5/5/5',
             '30%/48%/66%/84%/103%/121%/139%/157%/175%',
             'Skill DMG'
           ],
@@ -3384,10 +3523,10 @@ export const allPotentials = {
         {
           name: 'Silent Rain',
           icon: '511310',
-          description: 'When casting a Skill or dodging, Shimiao creates small water puddles, dealing <color=#ec6d21>&Param1& of ATK</color> as Aqua Skill DMG per sec for a total of 10s.\nThis effect can only be triggered once every 10s.',
+          description: 'When casting a Skill or dodging, Shimiao creates small water puddles, dealing <color=#ec6d21>&Param1& of ATK</color> as Aqua Skill DMG per sec for a total of 10s.\u000bThis effect can only be triggered once every 10s.',
           shortDescription: 'When casting a skill or dodging, Shimiao creates small water puddles.',
           params: [
-            '10%/13%/17%/20%/24%/27%/31%/34%/38%'
+            '10.5%/13.9%/17.4%/20.9%/24.4%/27.9%/31.3%/34.8%/38.3%'
           ],
           rarity: 2,
           stype: 41,
@@ -3397,14 +3536,14 @@ export const allPotentials = {
         {
           name: 'Relenting Rain',
           icon: '511308',
-          description: 'When Shimiao casts Rising Tides Phase 2 and kills a target with ##Frozen#1002#, the Skill can be cast again immediately. Also increases &Param1& by &Param2& for &Param3&s, up to <color=#ec6d21>&Param4&</color> stacks. \nThis effect can only be triggered <color=#ec6d21>&Param5&</color> times per Skill cast.',
+          description: 'When Shimiao casts Rising Tides Phase 2 and kills a target with ##Frozen#1002#, the Skill can be cast again immediately. Also increases &Param1& by &Param2& for &Param3&s, up to <color=#ec6d21>&Param4&</color> stacks. \u000bThis effect can only be triggered <color=#ec6d21>&Param5&</color> times per Skill cast.',
           shortDescription: 'When Shimiao casts Rising Tides Phase 2 and kills a target with ##Frozen#1002#, the Skill can be cast again immediately. Also increases &Param1&.',
           params: [
             'Skill DMG',
             '116%',
             '6/6/6/6/6/6/6/6/6',
             '1/2/3/4/5/6/7/8/9',
-            ''
+            '1/2/3/4/5/6/7/8/9'
           ],
           rarity: 1,
           stype: 41,
@@ -3448,7 +3587,7 @@ export const allPotentials = {
         {
           name: 'Sky-Washing Shower',
           icon: '511313',
-          description: 'Increases &Param1& of Rising Tides (Main Skill) by <color=#ec6d21>&Param2&</color> against targets with ##Chill#1027#.\nIf the target also has ##Broken Resilience#1006#, increases &Param3& by <color=#ec6d21>&Param4&</color>.',
+          description: 'Increases &Param1& of Rising Tides (Main Skill) by <color=#ec6d21>&Param2&</color> against targets with ##Chill#1027#.\u000bIf the target also has ##Broken Resilience#1006#, increases &Param3& by <color=#ec6d21>&Param4&</color>.',
           shortDescription: 'The Main Skill applies a bonus effect to targets with ##Chill#1027#.',
           params: [
             'Resilience Break Efficiency',
@@ -3476,12 +3615,12 @@ export const allPotentials = {
         {
           name: 'Rain Whisper: Gentle',
           icon: '511321',
-          description: 'When casting Aqua Aide (Support Skill), Shimiao unleashes more water blades, and her &Param1& is increased by <color=#0abec5>&Param2&</color>. \nFor every 3 water blades fired, unleashes an additional medium water blade, dealing <color=#0abec5>&Param3& of ATK</color> as Aqua Skill DMG.',
+          description: 'When casting Aqua Aide (Support Skill), Shimiao unleashes more water blades, and her &Param1& is increased by <color=#0abec5>&Param2&</color>. \u000bFor every 3 water blades fired, unleashes an additional medium water blade, dealing <color=#0abec5>&Param3& of ATK</color> as Aqua Skill DMG.',
           shortDescription: 'Increases the number and &Param1& of the Support Skill\'s water blades.',
           params: [
             'Skill DMG',
             '12%',
-            '10%/11%/13%/16%/17%/18%/20%/21%/22%/24%/26%/27%/28%'
+            '10.8%/11.9%/13%/16.2%/17.3%/18.4%/20.6%/21.6%/22.7%/24.9%/26%/27%/28.1%'
           ],
           rarity: 1,
           stype: 42,
@@ -3494,7 +3633,7 @@ export const allPotentials = {
           description: 'Casting Aqua Aide (Support Skill) has a 50% chance to fire additional water pellets along with the water blades, dealing <color=#0abec5>&Param1& of ATK</color> as Aqua Skill DMG. Also increases Shimiao\'s &Param5& by <color=#0abec5>&Param2&</color> for &Param3&s, up to &Param4& stacks.',
           shortDescription: 'The Support Skill has a chance to fire additional water pellets when shooting water blades, dealing DMG. Also increases Shimiao\'s &Param5&.',
           params: [
-            '5%/5%/6%/7%/8%/8%/9%/10%/10%/11%/12%/13%/13%',
+            '5.2%/5.7%/6.2%/7.8%/8.3%/8.8%/9.9%/10.4%/10.9%/11.9%/12.5%/13%/13.5%',
             '3%',
             '5',
             '20',
@@ -3508,8 +3647,8 @@ export const allPotentials = {
         {
           name: 'Rain Whisper: Pouring',
           icon: '511323',
-          description: 'When casting Aqua Aide (Support Skill), unleashes one major water blade that pierces through the target, dealing <color=#0abec5>&Param3& of ATK</color> as Aqua Skill DMG. \nAlso increases all water blades\' &Param1& by <color=#0abec5>&Param2&</color>.',
-          shortDescription: 'Increases &Param1& of the Support Skill\'s water blades.\nAqua Aide (Support Skill) deals DMG with a major water blade that can pierce through targets.',
+          description: 'When casting Aqua Aide (Support Skill), unleashes one major water blade that pierces through the target, dealing <color=#0abec5>&Param3& of ATK</color> as Aqua Skill DMG. \u000bAlso increases all water blades\' &Param1& by <color=#0abec5>&Param2&</color>.',
+          shortDescription: 'Increases &Param1& of the Support Skill\'s water blades.\u000bAqua Aide (Support Skill) deals DMG with a major water blade that can pierce through targets.',
           params: [
             'Skill DMG',
             '17%',
@@ -3571,10 +3710,10 @@ export const allPotentials = {
         {
           name: 'Secretary Duty',
           icon: '511329',
-          description: 'When Shimiao is on the battlefield, she creates water ripples, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Aqua Skill DMG. This effect can only be triggered once every 5s. \nThe water ripples can trigger ##Aqua Mark: Torrent#2008#.',
+          description: 'When Shimiao is on the battlefield, she creates water ripples, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Aqua Skill DMG. This effect can only be triggered once every 5s. \u000bThe water ripples can trigger ##Aqua Mark: Torrent#2008#.',
           shortDescription: 'When Shimiao is on the battlefield, she creates water ripples that can trigger ##Aqua Mark: Torrent#2008#.',
           params: [
-            '25%/33%/42%/50%/58%/67%/75%/83%/92%'
+            '25.2%/33.6%/42%/50.4%/58.7%/67.1%/75.5%/83.9%/92.3%'
           ],
           rarity: 1,
           stype: 41,
@@ -3583,14 +3722,14 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Efficiency Boost',
           icon: '511331',
-          description: 'Increases &Param1& of Aqua Aide (Support Skill) by <color=#ec6d21>&Param2&</color> against targets with ##Chill#1027#.\nIf the target also has ##Broken Resilience#1006#, increases &Param3& by <color=#ec6d21>&Param4&</color>.',
+          description: 'Increases &Param1& of Aqua Aide (Support Skill) by <color=#ec6d21>&Param2&</color> against targets with ##Chill#1027#.\u000bIf the target also has ##Broken Resilience#1006#, increases &Param3& by <color=#ec6d21>&Param4&</color>.',
           shortDescription: 'The Support Skill applies a bonus effect to targets with ##Chill#1027#.',
           params: [
             'Resilience Break Efficiency',
@@ -3616,7 +3755,7 @@ export const allPotentials = {
         {
           name: 'Full Preparation',
           icon: '511326',
-          description: 'Aqua Aide (Support Skill) can slow targets. When there are 2 or more slowed targets around Shimiao, increases her &Param4& by <color=#ec6d21>&Param5&</color> for &Param6&s.',
+          description: 'Aqua Aide (Support Skill) can slow targets. When there are more than 2 slowed targets around Shimiao, increases her &Param4& by <color=#ec6d21>&Param5&</color> for &Param6&s.',
           shortDescription: 'Aqua Aide (Support Skill) can slow targets and its &Param4& is increased.',
           params: [
             'Movement SPD',
@@ -3650,10 +3789,10 @@ export const allPotentials = {
         {
           name: 'Field Review',
           icon: '511330',
-          description: 'When Shimiao kills a target, she creates water ripples, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Aqua Skill DMG. This effect can only be triggered once every 5s.\nThe water ripples can trigger ##Aqua Mark: Torrent#2008#.',
+          description: 'When Shimiao kills a target, she creates water ripples, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Aqua Skill DMG. This effect can only be triggered once every 5s.\u000bThe water ripples can trigger ##Aqua Mark: Torrent#2008#.',
           shortDescription: 'When Shimiao kills a target, she creates water ripples that can trigger ##Aqua Mark: Torrent#2008#.',
           params: [
-            '23%/31%/38%/46%/54%/62%/69%/77%/85%'
+            '23.2%/31%/38.7%/46.5%/54.2%/62%/69.7%/77.5%/85.2%'
           ],
           rarity: 1,
           stype: 41,
@@ -3662,7 +3801,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -3672,7 +3811,7 @@ export const allPotentials = {
           description: 'When Shimiao kills a target with ##Aqua Mark: Torrent#2008#/##Chill#1027#/##Frozen#1002#, she gains <color=#ec6d21>&Param1&</color> Energy. This effect can only be triggered 3 times every 5s.',
           shortDescription: 'When Shimiao kills a target with ##Aqua Mark: Torrent#2008#/##Chill#1027#/##Frozen#1002#, she gains Energy.',
           params: [
-            ''
+            '1/2/3/4/5/6/7/8/9'
           ],
           rarity: 2,
           stype: 41,
@@ -3681,7 +3820,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             },
             1027: {
               id: 1027,
@@ -3727,7 +3866,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             },
             1027: {
               id: 1027,
@@ -3753,9 +3892,9 @@ export const allPotentials = {
             '45%/70%/100%/125%/150%/175%/205%/230%/255%',
             '54%/84%/120%/150%/180%/210%/246%/276%/306%',
             '63%/98%/140%/175%/210%/245%/287%/322%/357%',
-            '',
-            '',
-            ''
+            '72%/112%/160%/200%/240%/280%/328%/368%/408%',
+            '81%/126%/180%/225%/270%/315%/369%/414%/459%',
+            'Ultimate DMG'
           ],
           rarity: 2,
           stype: 41,
@@ -3847,10 +3986,10 @@ export const allPotentials = {
         {
           name: 'Area Explosion',
           icon: '511401',
-          description: 'Each time a Bouncing Bomb lands, it deals an additional <color=#0abec5>&Param1&</color> of ATK as AoE Ignis Skill DMG.\nIncreases the &Param2& dealt by the Bouncing Bomb by <color=#0abec5>&Param3&</color>.',
-          shortDescription: 'Each time a Bouncing Bomb lands, it deals additional AoE DMG.\nIncreases the &Param2& dealt by the Bouncing Bomb.',
+          description: 'Each time a Bouncing Bomb lands, it deals an additional <color=#0abec5>&Param1&</color> of ATK as AoE Ignis Skill DMG.\u000bIncreases the &Param2& dealt by the Bouncing Bomb by <color=#0abec5>&Param3&</color>.',
+          shortDescription: 'Each time a Bouncing Bomb lands, it deals additional AoE DMG.\u000bIncreases the &Param2& dealt by the Bouncing Bomb.',
           params: [
-            '7%/8%/9%/13%/14%/15%/17%/18%/18%/20%/22%/23%/25%',
+            '7.4%/8.5%/9.7%/13%/14%/15.1%/17.2%/18%/18.9%/20.7%/22.2%/23.7%/25.2%',
             'Skill DMG',
             '25%'
           ],
@@ -3862,8 +4001,8 @@ export const allPotentials = {
         {
           name: 'Overwhelming Throw',
           icon: '511402',
-          description: 'When holding &Param1& (Main Skill), Chaton throws <color=#0abec5>2</color> additional Bouncing Bombs.\nIncreases the &Param2& dealt by the Bouncing Bomb by <color=#0abec5>&Param3&</color>.',
-          shortDescription: 'When holding the Main Skill button, Chaton throws more Bouncing Bombs.\nIncreases the &Param2& dealt by the Bouncing Bomb.',
+          description: 'When holding &Param1& (Main Skill), Chaton throws <color=#0abec5>2</color> additional Bouncing Bombs.\u000bIncreases the &Param2& dealt by the Bouncing Bomb by <color=#0abec5>&Param3&</color>.',
+          shortDescription: 'When holding the Main Skill button, Chaton throws more Bouncing Bombs.\u000bIncreases the &Param2& dealt by the Bouncing Bomb.',
           params: [
             'Sniper Operation',
             'Skill DMG',
@@ -3877,8 +4016,8 @@ export const allPotentials = {
         {
           name: 'Meowth\'s Curse',
           icon: '511403',
-          description: 'Reduces Dark Mark\'s Attack Interval by <color=#0abec5>50%</color>.\nIncreases Chaton\'s &Param1& to targets inflicted with Dark Mark by <color=#0abec5>&Param2&</color>.',
-          shortDescription: 'Reduces Dark Mark\'s Attack Interval.\nIncreases Chaton\'s &Param1& to targets inflicted with Dark Mark.',
+          description: 'Reduces Dark Mark\'s Attack Interval by <color=#0abec5>50%</color>.\u000bIncreases Chaton\'s &Param1& to targets inflicted with Dark Mark by <color=#0abec5>&Param2&</color>.',
+          shortDescription: 'Reduces Dark Mark\'s Attack Interval.\u000bIncreases Chaton\'s &Param1& to targets inflicted with Dark Mark.',
           params: [
             'Skill DMG',
             '10%'
@@ -3891,13 +4030,13 @@ export const allPotentials = {
         {
           name: 'Reincarnation of Darkness',
           icon: '511404',
-          description: 'Increases the &Param2& dealt by ##Dark Ray#4036# by <color=#0abec5>&Param3&</color>.\nEnhances Dark Mark when the laser hits a target inflicted with Dark Mark, increasing the DMG Multiplier dealt by Dark Mark by <color=#0abec5>&Param4&</color>, stacking up to 3 times.',
-          shortDescription: 'Increases the &Param2& dealt by ##Dark Ray#4036#.\nIncreases Dark Mark\'s DMG when the laser hits a target inflicted with Dark Mark.',
+          description: 'Increases the &Param2& dealt by ##Dark Ray#4036# by <color=#0abec5>&Param3&</color>.\u000bEnhances Dark Mark when the laser hits a target inflicted with Dark Mark, increasing the DMG Multiplier dealt by Dark Mark by <color=#0abec5>&Param4&</color>, stacking up to 3 times.',
+          shortDescription: 'Increases the &Param2& dealt by ##Dark Ray#4036#.\u000bIncreases Dark Mark\'s DMG when the laser hits a target inflicted with Dark Mark.',
           params: [
             'Sniper Operation',
             'Skill DMG',
             '10%',
-            '850000'
+            '85%'
           ],
           rarity: 1,
           stype: 42,
@@ -3914,8 +4053,8 @@ export const allPotentials = {
         {
           name: 'Chain Bounce',
           icon: '511405',
-          description: 'The Bouncing Bomb bounces 1 more time.\nIncreases the &Param1& when a Bouncing Bomb deals DMG by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'Increases a Bouncing Bomb\'s bounce count.\nIncreases the &Param1& when a Bouncing Bomb deals DMG.',
+          description: 'The Bouncing Bomb bounces 1 more time.\u000bIncreases the &Param1& when a Bouncing Bomb deals DMG by <color=#ec6d21>&Param2&</color>.',
+          shortDescription: 'Increases a Bouncing Bomb\'s bounce count.\u000bIncreases the &Param1& when a Bouncing Bomb deals DMG.',
           params: [
             'ATK',
             '28.5%/45.6%/62.7%/79.8%/96.9%/114%/131.1%/148.2%/165.3%'
@@ -3928,8 +4067,8 @@ export const allPotentials = {
         {
           name: 'Mark of Darkness',
           icon: '511408',
-          description: 'Increases the &Param1& dealt by ##Dark Ray#4036# by <color=#ec6d21>&Param2&</color>.\nChaton\'s Auto Attack deals an additional <color=#ec6d21>&Param3&</color> of ATK as Ignis Skill DMG to targets inflicted with Dark Mark. This effect can be triggered once per second.',
-          shortDescription: 'Increases the &Param1& dealt by ##Dark Ray#4036#.\nChaton\'s Auto Attacks deal additional DMG to targets inflicted with Dark Mark.',
+          description: 'Increases the &Param1& dealt by ##Dark Ray#4036# by <color=#ec6d21>&Param2&</color>.\u000bChaton\'s Auto Attack deals an additional <color=#ec6d21>&Param3&</color> of ATK as Ignis Skill DMG to targets inflicted with Dark Mark. This effect can be triggered once per second.',
+          shortDescription: 'Increases the &Param1& dealt by ##Dark Ray#4036#.\u000bChaton\'s Auto Attacks deal additional DMG to targets inflicted with Dark Mark.',
           params: [
             'Skill DMG',
             '15%/24%/33%/42%/51%/60%/69%/78%/87%',
@@ -3949,8 +4088,8 @@ export const allPotentials = {
         {
           name: 'Mobile Combat',
           icon: '511411',
-          description: 'Chaton can dodge one more time.\nWhen Chaton casts &Param1& (Main Skill), increases her &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.',
-          shortDescription: 'Increases Chaton\'s dodges.\nWhen Chaton casts the Main Skill, increases her &Param2&.',
+          description: 'Chaton can dodge one more time.\u000bWhen Chaton casts &Param1& (Main Skill), increases her &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.',
+          shortDescription: 'Increases Chaton\'s dodges.\u000bWhen Chaton casts the Main Skill, increases her &Param2&.',
           params: [
             'Sniper Operation',
             'Ignis DMG',
@@ -3965,8 +4104,8 @@ export const allPotentials = {
         {
           name: 'Efficient Use',
           icon: '511406',
-          description: 'When a Bouncing Bomb runs out of bounces, it returns to Chaton and grants her Spark.\nWhen holding &Param1& (Main Skill), Chaton consumes Spark to increase her &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s and throws an Explosive Bomb at the target, dealing <color=#ec6d21>&Param5&</color> of ATK as AoE Ignis Skill DMG.\nThe Explosive Bomb cannot bounce.',
-          shortDescription: 'When a Bouncing Bomb runs out of bounces, it returns to Chaton and grants her Spark.\nWhen holding the Main Skill button, consumes Spark to increase Chaton\'s &Param2& and deals additional DMG to the target.',
+          description: 'When a Bouncing Bomb runs out of bounces, it returns to Chaton and grants her Spark.\u000bWhen holding &Param1& (Main Skill), Chaton consumes Spark to increase her &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s and throws an Explosive Bomb at the target, dealing <color=#ec6d21>&Param5&</color> of ATK as AoE Ignis Skill DMG.\u000bThe Explosive Bomb cannot bounce.',
+          shortDescription: 'When a Bouncing Bomb runs out of bounces, it returns to Chaton and grants her Spark.\u000bWhen holding the Main Skill button, consumes Spark to increase Chaton\'s &Param2& and deals additional DMG to the target.',
           params: [
             'Sniper Operation',
             'Skill Crit DMG',
@@ -3982,8 +4121,8 @@ export const allPotentials = {
         {
           name: 'Lucky Bullet',
           icon: '511409',
-          description: 'Increases the &Param1& of ##Dark Ray#4036# by <color=#ec6d21>&Param2&</color>.\nWhen the laser lands a Crit Hit, resets the Main Skill\'s Cooldown and increases the &Param3& dealt by ##Dark Ray#4036# by <color=#ec6d21>&Param4&</color> for &Param7&s. This effect can be triggered once every &Param6&s.',
-          shortDescription: 'Increases the &Param1& of ##Dark Ray#4036#.\nWhen the laser lands a Crit Hit, resets the Main Skill\'s Cooldown and increases the &Param3& dealt by ##Dark Ray#4036#.',
+          description: 'Increases the &Param1& of ##Dark Ray#4036# by <color=#ec6d21>&Param2&</color>.\u000bWhen the laser lands a Crit Hit, resets the Main Skill\'s Cooldown and increases the &Param3& dealt by ##Dark Ray#4036# by <color=#ec6d21>&Param4&</color> for &Param7&s. This effect can be triggered once every &Param6&s.',
+          shortDescription: 'Increases the &Param1& of ##Dark Ray#4036#.\u000bWhen the laser lands a Crit Hit, resets the Main Skill\'s Cooldown and increases the &Param3& dealt by ##Dark Ray#4036#.',
           params: [
             'Skill DMG',
             '14%/23%/32%/40%/49%/58%/66%/75%/84%',
@@ -4006,8 +4145,8 @@ export const allPotentials = {
         {
           name: 'Dominant Firepower',
           icon: '511412',
-          description: 'Activates the rapid-fire mode for Chaton\'s &Param1& (Auto Attack), increasing her attack frequency. When Chaton is in the ##Evil Eye Unleashed#4035# state, this effect changes to increasing her &Param6& by &Param7&.\nWhen Chaton triggers a mark, increases her &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s, stacking up to &Param5& times.',
-          shortDescription: 'Activates the rapid-fire mode for Chaton\'s Auto Attack, increasing her attack frequency.\nWhen Chaton triggers a mark, increases her &Param2&.',
+          description: 'Activates the rapid-fire mode for Chaton\'s &Param1& (Auto Attack), increasing her attack frequency. When Chaton is in the ##Evil Eye Unleashed#4035# state, this effect changes to increasing her &Param6& by &Param7&.\u000bWhen Chaton triggers a mark, increases her &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s, stacking up to &Param5& times.',
+          shortDescription: 'Activates the rapid-fire mode for Chaton\'s Auto Attack, increasing her attack frequency.\u000bWhen Chaton triggers a mark, increases her &Param2&.',
           params: [
             'Full-Auto Trigger',
             'ATK',
@@ -4031,8 +4170,8 @@ export const allPotentials = {
         {
           name: 'Deadly Verdict',
           icon: '511407',
-          description: 'Increases a Bouncing Bomb\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nWhen a Bouncing Bomb lands a Crit Hit, increases the &Param3& the target takes from it by <color=#ec6d21>&Param4&</color> for &Param5&s, stacking up to &Param6& times.',
-          shortDescription: 'Increases Bouncing Bomb\'s &Param1&.\nWhen a Bouncing Bomb lands a Crit Hit, increases the &Param3& the target takes from it.',
+          description: 'Increases a Bouncing Bomb\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bWhen a Bouncing Bomb lands a Crit Hit, increases the &Param3& the target takes from it by <color=#ec6d21>&Param4&</color> for &Param5&s, stacking up to &Param6& times.',
+          shortDescription: 'Increases Bouncing Bomb\'s &Param1&.\u000bWhen a Bouncing Bomb lands a Crit Hit, increases the &Param3& the target takes from it.',
           params: [
             'Crit DMG',
             '8%/12%/17%/21%/26%/30%/35%/39%/44%',
@@ -4082,13 +4221,13 @@ export const allPotentials = {
         {
           name: 'Ambush Operation',
           icon: '511421',
-          description: 'When each shot of &Param1& (Support Skill) hits its first target, inflicts Tier 1 Lock and deals an additional <color=#0abec5>&Param2&</color> of ATK as AoE Ignis Skill DMG.\nWhen a target is already inflicted with Tier 1 Lock, the effect upgrades to Tier 2 Lock, dealing <color=#0abec5>&Param3&</color> of ATK as AoE Ignis Skill DMG.\nWhen a target is already inflicted with Tier 2 Lock, the effect upgrades to Tier 3 Lock, dealing <color=#0abec5>&Param4&</color> of ATK as AoE Ignis Skill DMG.',
+          description: 'When each shot of &Param1& (Support Skill) hits its first target, inflicts Tier 1 Lock and deals an additional <color=#0abec5>&Param2&</color> of ATK as AoE Ignis Skill DMG.\u000bWhen a target is already inflicted with Tier 1 Lock, the effect upgrades to Tier 2 Lock, dealing <color=#0abec5>&Param3&</color> of ATK as AoE Ignis Skill DMG.\u000bWhen a target is already inflicted with Tier 2 Lock, the effect upgrades to Tier 3 Lock, dealing <color=#0abec5>&Param4&</color> of ATK as AoE Ignis Skill DMG.',
           shortDescription: 'When each shot of the Support Skill hits its first target, deals additional DMG.',
           params: [
             'Blitz Assault',
-            '125%/144%/163%/220%/237%/255%/290%/305%/320%/350%/375%/401%/426%',
-            '167%/192%/217%/293%/316%/340%/387%/407%/427%/467%/501%/534%/568%',
-            '188%/216%/245%/330%/356%/382%/435%/458%/480%/526%/563%/601%/639%'
+            '125.7%/144.6%/163.4%/220%/237.6%/255.2%/290.4%/305.4%/320.5%/350.7%/375.8%/401%/426.1%',
+            '167.6%/192.7%/217.9%/293.3%/316.8%/340.3%/387.2%/407.3%/427.4%/467.6%/501.1%/534.6%/568.2%',
+            '188.6%/216.9%/245.2%/330.1%/356.5%/382.9%/435.7%/458.3%/480.9%/526.2%/563.9%/601.7%/639.4%'
           ],
           rarity: 1,
           stype: 42,
@@ -4098,8 +4237,8 @@ export const allPotentials = {
         {
           name: 'Strike While the Iron is Hot',
           icon: '511422',
-          description: 'Increases the &Param2& of &Param1& (Support Skill) by <color=#0abec5>&Param3&</color>.\nWhen Penetrating Bullet lands a Crit Hit, &Param1& (Support Skill) fires 1 additional shot. This effect can be triggered <color=#0abec5>2</color> times per Support Skill cast.',
-          shortDescription: 'Increases the &Param2& of the Support Skill.\nWhen Penetrating Bullet lands a Crit Hit, the Support Skill fires 1 additional shot.',
+          description: 'Increases the &Param2& of &Param1& (Support Skill) by <color=#0abec5>&Param3&</color>.\u000bWhen Penetrating Bullet lands a Crit Hit, &Param1& (Support Skill) fires 1 additional shot. This effect can be triggered <color=#0abec5>2</color> times per Support Skill cast.',
+          shortDescription: 'Increases the &Param2& of the Support Skill.\u000bWhen Penetrating Bullet lands a Crit Hit, the Support Skill fires 1 additional shot.',
           params: [
             'Blitz Assault',
             'Skill DMG',
@@ -4113,8 +4252,8 @@ export const allPotentials = {
         {
           name: 'Combat Frenzy',
           icon: '511423',
-          description: 'Increases the &Param2& dealt by &Param1& (Support Skill) by <color=#0abec5>&Param3&</color>.\nEach time the Support Skill fires, shoots <color=#0abec5>2</color> additional Penetrating Bullets.',
-          shortDescription: 'Increases the &Param2& dealt by &Param1& (Support Skill).\nEach time the Support Skill fires, shoots more Penetrating Bullets.',
+          description: 'Increases the &Param2& dealt by &Param1& (Support Skill) by <color=#0abec5>&Param3&</color>.\u000bEach time the Support Skill fires, shoots <color=#0abec5>2</color> additional Penetrating Bullets.',
+          shortDescription: 'Increases the &Param2& dealt by &Param1& (Support Skill).\u000bEach time the Support Skill fires, shoots more Penetrating Bullets.',
           params: [
             'Blitz Assault',
             'Skill DMG',
@@ -4128,13 +4267,13 @@ export const allPotentials = {
         {
           name: 'Core Blast',
           icon: '511424',
-          description: 'Increases the &Param2& of &Param1& (Support Skill) by <color=#0abec5>&Param3&</color>.\nWhen Penetrating Bullet deals DMG, it splits into <color=#0abec5>12</color> Small Penetrating Bullets, dealing <color=#0abec5>&Param4&</color> of ATK as Ignis Skill DMG. It splits up to &Param5& times per Tumbling Shot.',
-          shortDescription: 'Increases the &Param2& of the Support Skill.\nWhen Penetrating Bullet deals DMG, it splits into many Small Penetrating Bullets that also deal DMG.',
+          description: 'Increases the &Param2& of &Param1& (Support Skill) by <color=#0abec5>&Param3&</color>.\u000bWhen Penetrating Bullet deals DMG, it splits into <color=#0abec5>12</color> Small Penetrating Bullets, dealing <color=#0abec5>&Param4&</color> of ATK as Ignis Skill DMG. It splits up to &Param5& times per Tumbling Shot.',
+          shortDescription: 'Increases the &Param2& of the Support Skill.\u000bWhen Penetrating Bullet deals DMG, it splits into many Small Penetrating Bullets that also deal DMG.',
           params: [
             'Blitz Assault',
             'Skill DMG',
             '12%',
-            '9%/10%/11%/15%/17%/18%/20%/21%/22%/25%/26%/28%/30%',
+            '9%/10.3%/11.7%/15.7%/17%/18.2%/20.7%/21.8%/22.9%/25.1%/26.8%/28.6%/30.4%',
             '3'
           ],
           rarity: 1,
@@ -4147,13 +4286,13 @@ export const allPotentials = {
         {
           name: 'Evil Eye Gaze',
           icon: '511425',
-          description: 'Increases the &Param2& of &Param1& (Support Skill) by <color=#ec6d21>&Param3&</color>.\nWhen casting the Support Skill, Evil Eye locks onto the target\'s current position, dealing <color=#ec6d21>&Param4&</color> of ATK as AoE Ignis Skill DMG every 0.4s for 8s.',
-          shortDescription: 'Increases the &Param2& of the Support Skill.\nWhen casting the Support Skill, Evil Eye locks onto the target\'s current position, dealing AoE DMG over time.',
+          description: 'Increases the &Param2& of &Param1& (Support Skill) by <color=#ec6d21>&Param3&</color>.\u000bWhen casting the Support Skill, Evil Eye locks onto the target\'s current position, dealing <color=#ec6d21>&Param4&</color> of ATK as AoE Ignis Skill DMG every 0.4s for 8s.',
+          shortDescription: 'Increases the &Param2& of the Support Skill.\u000bWhen casting the Support Skill, Evil Eye locks onto the target\'s current position, dealing AoE DMG over time.',
           params: [
             'Blitz Assault',
             'Skill DMG',
             '6%/9.6%/13.2%/16.8%/20.4%/24%/27.6%/31.2%/34.8%',
-            '17%/28%/38%/49%/59%/70%/80%/91%/101%/0%/0%/0%/0%'
+            '17.5%/28.1%/38.6%/49.1%/59.6%/70.1%/80.7%/91.2%/101.7%'
           ],
           rarity: 1,
           stype: 41,
@@ -4163,13 +4302,13 @@ export const allPotentials = {
         {
           name: 'One Stone Two Birds',
           icon: '511428',
-          description: 'Increases Chaton\'s &Param2& by <color=#ec6d21>&Param3&</color>.\nEach time &Param1& (Support Skill) fires, shoots 2 additional Meow Bombs.\nThe bombs shoot forward in a straight line 3 times, dealing <color=#ec6d21>&Param4&</color> of ATK as AoE Ignis Skill DMG each time.',
-          shortDescription: 'Increases Chaton\'s &Param2&.\nEach time the Support Skill fires, shoots additional Meow Bombs, dealing DMG.',
+          description: 'Increases Chaton\'s &Param2& by <color=#ec6d21>&Param3&</color>.\u000bEach time &Param1& (Support Skill) fires, shoots 2 additional Meow Bombs.\u000bThe bombs shoot forward in a straight line 3 times, dealing <color=#ec6d21>&Param4&</color> of ATK as AoE Ignis Skill DMG each time.',
+          shortDescription: 'Increases Chaton\'s &Param2&.\u000bEach time the Support Skill fires, shoots additional Meow Bombs, dealing DMG.',
           params: [
             'Blitz Assault',
             'Skill DMG',
             '6%/9.6%/13.2%/16.8%/20.4%/24%/27.6%/31.2%/34.8%',
-            '18%/30%/41%/52%/63%/75%/86%/97%/109%/0%/0%/0%/0%'
+            '18.8%/30.1%/41.3%/52.6%/63.9%/75.2%/86.4%/97.7%/109%'
           ],
           rarity: 1,
           stype: 41,
@@ -4255,8 +4394,8 @@ export const allPotentials = {
         {
           name: 'Minor Fling',
           icon: '511430',
-          description: '&Param1& (Support Skill) instantly eliminates normal targets with HP below &Param2&.\nIncreases the &Param3& dealt to elite or boss targets with HP below &Param5& by <color=#ec6d21>&Param4&</color>.',
-          shortDescription: 'The Support Skill instantly eliminates normal targets with low HP.\nIncreases the &Param3& dealt to elite or boss targets with low HP.',
+          description: '&Param1& (Support Skill) instantly eliminates normal targets with HP below &Param2&.\u000bIncreases the &Param3& dealt to elite or boss targets with HP below &Param5& by <color=#ec6d21>&Param4&</color>.',
+          shortDescription: 'The Support Skill instantly eliminates normal targets with low HP.\u000bIncreases the &Param3& dealt to elite or boss targets with low HP.',
           params: [
             'Blitz Assault',
             '30%',
@@ -4292,7 +4431,7 @@ export const allPotentials = {
           shortDescription: 'The Ultimate and Dark Burst deal additional DMG to targets inflicted with Cat Eye Mark.',
           params: [
             'Dark Evil Eye',
-            '14%/22%/30%/39%/47%/55%/64%/72%/81%'
+            '14%/22.4%/30.7%/39.1%/47.5%/55.9%/64.3%/72.6%/81%'
           ],
           rarity: 2,
           stype: 41,
@@ -4308,8 +4447,8 @@ export const allPotentials = {
         {
           name: 'Penetrating Bullet',
           icon: '511442',
-          description: 'Increases the duration of ##Evil Eye Unleashed#4035# to &Param3&s.\nIncreases Chaton\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nAllows bullets fired by Dark Burst to penetrate targets.',
-          shortDescription: 'Increases the duration of ##Evil Eye Unleashed#4035#.\nIncreases Chaton\'s &Param1&.\nAllows bullets fired by Dark Burst to penetrate targets.',
+          description: 'Increases the duration of ##Evil Eye Unleashed#4035# to &Param3&s.\u000bIncreases Chaton\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bAllows bullets fired by Dark Burst to penetrate targets.',
+          shortDescription: 'Increases the duration of ##Evil Eye Unleashed#4035#.\u000bIncreases Chaton\'s &Param1&.\u000bAllows bullets fired by Dark Burst to penetrate targets.',
           params: [
             'Ultimate DMG',
             '43%/68%/94%/119%/145%/170%/196%/222%/247%',
@@ -4402,11 +4541,11 @@ export const allPotentials = {
         {
           name: 'Firefly Glow: Radiance',
           icon: '511501',
-          description: 'Avalanche: Floating Cannons now attack the target simultaneously, dealing <color=#0abec5>&Param2& x4</color> of ATK as Lux Auto ATK DMG every 0.5s. Can trigger ##Lux Mark#1015#.\nIncreasing Firefly\'s ATK SPD reduces the interval between attacks.',
+          description: 'Avalanche: Floating Cannons now attack the target simultaneously, dealing <color=#0abec5>&Param2& x4</color> of ATK as Lux Auto ATK DMG every 0.5s. Can trigger ##Lux Mark#1015#.\u000bIncreasing Firefly\'s ATK SPD reduces the interval between attacks.',
           shortDescription: 'Avalanche: Floating Cannons attack the target simultaneously, dealing DMG. Can trigger ##Lux Mark#1015#.',
           params: [
             'Star Barrage',
-            '11%/13%/15%/20%/22%/24%/27%/29%/30%/33%/35%/38%/40%'
+            '11.9%/13.7%/15.5%/20.9%/22.6%/24.2%/27.6%/29%/30.4%/33.3%/35.7%/38.1%/40.5%'
           ],
           rarity: 1,
           stype: 42,
@@ -4415,7 +4554,7 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -4443,7 +4582,7 @@ export const allPotentials = {
         {
           name: 'Firefly Glow: Convergence',
           icon: '511503',
-          description: 'When dealing DMG, Avalanche: Floating Cannons generate Scorching Sunray that continuously attacks the target\'s position, dealing <color=#0abec5>&Param2&</color> of ATK as Lux Skill DMG every 0.4s for 2s. Can trigger ##Lux Mark#1015#.\nScorching Sunray can only be triggered once on each target every 10s. Up to 4 Scorching Sunray can exist at once.',
+          description: 'When dealing DMG, Avalanche: Floating Cannons generate Scorching Sunray that continuously attacks the target\'s position, dealing <color=#0abec5>&Param2&</color> of ATK as Lux Skill DMG every 0.4s for 2s. Can trigger ##Lux Mark#1015#.\u000bScorching Sunray can only be triggered once on each target every 10s. Up to 4 Scorching Sunray can exist at once.',
           shortDescription: 'When dealing DMG, Avalanche: Floating Cannons generate Scorching Sunray that continuously attacks the target\'s position. Can trigger ##Lux Mark#1015#.',
           params: [
             'Star Barrage',
@@ -4456,18 +4595,18 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Firefly Glow: Scatter Beam',
           icon: '511504',
-          description: 'The beams fired by Avalanche: Floating Cannons can refract up to 4 times, dealing <color=#0abec5>&Param2&</color> of ATK as Lux Skill DMG. Can trigger ##Lux Mark#1015#.\nThe same target cannot be hit by refracted beams more than once.',
+          description: 'The beams fired by Avalanche: Floating Cannons can refract up to 4 times, dealing <color=#0abec5>&Param2&</color> of ATK as Lux Skill DMG. Can trigger ##Lux Mark#1015#.\u000bThe same target cannot be hit by refracted beams more than once.',
           shortDescription: 'The beams fired by Avalanche: Floating Cannons can refract, simultaneously dealing DMG to multiple targets. Can trigger ##Lux Mark#1015#.',
           params: [
             'Star Barrage',
-            '5%/6%/7%/10%/11%/11%/13%/14%/14%/16%/17%/18%/19%'
+            '5.9%/6.7%/7.6%/10.3%/11.1%/11.9%/13.5%/14.2%/14.9%/16.4%/17.5%/18.7%/19.9%'
           ],
           rarity: 1,
           stype: 42,
@@ -4476,7 +4615,7 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -4516,15 +4655,15 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Blazing Radiance',
           icon: '511511',
-          description: 'Increases Firefly\'s &Param2& by <color=#ec6d21>&Param1&</color>.\nEvery time Firefly triggers ##Lux Mark#1015#, increases her &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s, stacking up to &Param6& times.',
-          shortDescription: 'Increases Firefly\'s &Param2&.\nEvery time Firefly triggers ##Lux Mark#1015#, increases own &Param3&.',
+          description: 'Increases Firefly\'s &Param2& by <color=#ec6d21>&Param1&</color>.\u000bEvery time Firefly triggers ##Lux Mark#1015#, increases her &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s, stacking up to &Param6& times.',
+          shortDescription: 'Increases Firefly\'s &Param2&.\u000bEvery time Firefly triggers ##Lux Mark#1015#, increases own &Param3&.',
           params: [
             '13%/20%/28%/35%/43%/50%/58%/65%/73%',
             'Mark DMG',
@@ -4540,14 +4679,14 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Radiant Rainfall',
           icon: '511506',
-          description: 'While Firefly is in ##Artillery Form#4030#, Avalanche: Floating Cannons fire a volley at the target every 6s, dealing <color=#ec6d21>&Param2& x4</color> of ATK as Lux Auto Attack DMG.\nUpon hitting the target, the volley triggers an explosion, dealing <color=#ec6d21>&Param3&</color> of ATK as AoE Lux Auto Attack DMG. Can trigger ##Lux Mark#1015#.',
+          description: 'While Firefly is in ##Artillery Form#4030#, Avalanche: Floating Cannons fire a volley at the target every 6s, dealing <color=#ec6d21>&Param2& x4</color> of ATK as Lux Auto Attack DMG.\u000bUpon hitting the target, the volley triggers an explosion, dealing <color=#ec6d21>&Param3&</color> of ATK as AoE Lux Auto Attack DMG. Can trigger ##Lux Mark#1015#.',
           shortDescription: 'While Firefly is in ##Artillery Form#4030#, Avalanche: Floating Cannons periodically fire a volley at the target, dealing bonus DMG. Can trigger ##Lux Mark#1015#.',
           params: [
             'Star Barrage',
@@ -4566,14 +4705,14 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Luminous Rhythm',
           icon: '511509',
-          description: 'Increases &Param3& dealt by Avalanche: Floating Cannons\' next attack by <color=#ec6d21>&Param2&</color> every 4s.\nEach Avalanche: Floating Cannon has its own timer.',
+          description: 'Increases &Param3& dealt by Avalanche: Floating Cannons\' next attack by <color=#ec6d21>&Param2&</color> every 4s.\u000bEach Avalanche: Floating Cannon has its own timer.',
           shortDescription: 'Increases &Param3& dealt by Avalanche: Floating Cannons at set intervals.',
           params: [
             'Star Barrage',
@@ -4588,11 +4727,11 @@ export const allPotentials = {
         {
           name: 'Absolute Brilliance',
           icon: '511512',
-          description: '&Param1& (Ultimate) can trigger ##Lux Mark#1015# and summon a ##Lucent#4028#, dealing &Param2& of ATK as Lux Mark DMG.\nWhen the mark is triggered, increases own &Param6& by <color=#ec6d21>&Param3&</color> for &Param4&s, stacking up to &Param5& times.',
+          description: '&Param1& (Ultimate) can trigger ##Lux Mark#1015# and summon a ##Lucent#4028#, dealing &Param2& of ATK as Lux Mark DMG.\u000bWhen the mark is triggered, increases own &Param6& by <color=#ec6d21>&Param3&</color> for &Param4&s, stacking up to &Param5& times.',
           shortDescription: 'The Ultimate can trigger ##Lux Mark#1015#. When the mark is triggered, increases own &Param6&.',
           params: [
             'Stellar Torrent',
-            '17%/22%/27%/32%/37%/42%/47%/52%/57%',
+            '17%/22%/27.1%/32.2%/37.2%/42.3%/47.4%/52.5%/57.5%',
             '6%/9%/13%/16%/20%/23%/27%/30%/34%',
             '20',
             '3',
@@ -4605,7 +4744,7 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             4028: {
               id: 4028,
@@ -4646,15 +4785,15 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Phantom Blast',
           icon: '511513',
-          description: 'Firefly can dodge one more time.\nWhen Firefly dodges, she leaves behind a Shadow that deals <color=#ec6d21>&Param1&</color> of ATK as Lux Skill DMG to nearby targets and stuns them for &Param2&s. This effect can only be triggered once every &Param3&s. Can trigger ##Lux Mark#1015#.',
-          shortDescription: 'Increases the number of times Firefly can dodge.\nAfter dodging, Firefly deals Lux DMG to nearby targets and stuns them. Can trigger ##Lux Mark#1015#.',
+          description: 'Firefly can dodge one more time.\u000bWhen Firefly dodges, she leaves behind a Shadow that deals <color=#ec6d21>&Param1&</color> of ATK as Lux Skill DMG to nearby targets and stuns them for &Param2&s. This effect can only be triggered once every &Param3&s. Can trigger ##Lux Mark#1015#.',
+          shortDescription: 'Increases the number of times Firefly can dodge.\u000bAfter dodging, Firefly deals Lux DMG to nearby targets and stuns them. Can trigger ##Lux Mark#1015#.',
           params: [
             '49%/79%/108%/138%/167%/197%/227%/256%/286%',
             '3',
@@ -4667,7 +4806,7 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -4676,14 +4815,14 @@ export const allPotentials = {
         {
           name: 'Radiance Blade: Twin Shadow',
           icon: '511521',
-          description: 'In an all-Lux squad, casting &Param1& (Support Skill) grants additional Avalanche: Flying Blades and increases ATK frequency afterwards.\nWhenever Avalanche: Flying Blade deals DMG, increases Avalanche: Flying Blade\'s &Param4& by <color=#0abec5>&Param5&</color> and increases &Param2& by <color=#0abec5>&Param3&</color> while this ##Sword Form#4031# is active, stacking up to &Param6& times.',
-          shortDescription: 'In an all-Lux squad, casting the Support Skill grants additional Avalanche: Flying Blades.\nWhenever Avalanche: Flying Blade deals DMG, increases own &Param2& and &Param4&.',
+          description: 'In an all-Lux squad, casting &Param1& (Support Skill) grants additional Avalanche: Flying Blades and increases ATK frequency afterwards.\u000bWhenever Avalanche: Flying Blade deals DMG, increases Avalanche: Flying Blade\'s &Param4& by <color=#0abec5>&Param5&</color> and increases &Param2& by <color=#0abec5>&Param3&</color> while this ##Sword Form#4031# is active, stacking up to &Param6& times.',
+          shortDescription: 'In an all-Lux squad, casting the Support Skill grants additional Avalanche: Flying Blades.\u000bWhenever Avalanche: Flying Blade deals DMG, increases own &Param2& and &Param4&.',
           params: [
             'Starflare Pursuit',
             'Skill DMG',
-            '',
-            '',
-            '',
+            '3%',
+            'Skill Crit Rate',
+            '0.3%',
             '20'
           ],
           rarity: 1,
@@ -4700,8 +4839,8 @@ export const allPotentials = {
         {
           name: 'Radiance Blade: Firefly',
           icon: '511522',
-          description: 'Increases the &Param1& of Avalanche: Flying Blade by <color=#0abec5>&Param2&</color> when it deals DMG.\nWhenever Avalanche: Flying Blade deals DMG, it deals an additional <color=#0abec5>&Param3&</color> of ATK as AoE Lux Skill DMG and inflicts ##Lux Mark: Radiance#2016#.',
-          shortDescription: 'Increases the &Param1& of Avalanche: Flying Blade when it deals DMG.\nWhenever Avalanche: Flying Blade deals DMG, it deals additional AoE DMG and inflicts ##Lux Mark: Radiance#2016#.',
+          description: 'Increases the &Param1& of Avalanche: Flying Blade by <color=#0abec5>&Param2&</color> when it deals DMG.\u000bWhenever Avalanche: Flying Blade deals DMG, it deals an additional <color=#0abec5>&Param3&</color> of ATK as AoE Lux Skill DMG and inflicts ##Lux Mark: Radiance#2016#.',
+          shortDescription: 'Increases the &Param1& of Avalanche: Flying Blade when it deals DMG.\u000bWhenever Avalanche: Flying Blade deals DMG, it deals additional AoE DMG and inflicts ##Lux Mark: Radiance#2016#.',
           params: [
             'Skill Crit Rate',
             '15%',
@@ -4714,15 +4853,15 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Radiance Blade: Blazing Edge',
           icon: '511523',
-          description: 'In an all-Lux squad, extends the attack range of Avalanche: Giant Sword and increases its &Param2& by <color=#0abec5>&Param3&</color>.\nWhenever Avalanche: Giant Sword attacks, it triggers an additional attack, dealing <color=#0abec5>&Param1&</color> of ATK as Lux Auto ATK DMG and inflicting ##Lux Mark: Radiance#2016#.',
-          shortDescription: 'In an all-Lux squad, increases the attack range and &Param2& of Avalanche: Giant Sword.\nWhenever Avalanche: Giant Sword attacks, it triggers an additional attack, dealing DMG and inflicting ##Lux Mark: Radiance#2016#.',
+          description: 'In an all-Lux squad, extends the attack range of Avalanche: Giant Sword and increases its &Param2& by <color=#0abec5>&Param3&</color>.\u000bWhenever Avalanche: Giant Sword attacks, it triggers an additional attack, dealing <color=#0abec5>&Param1&</color> of ATK as Lux Auto ATK DMG and inflicting ##Lux Mark: Radiance#2016#.',
+          shortDescription: 'In an all-Lux squad, increases the attack range and &Param2& of Avalanche: Giant Sword.\u000bWhenever Avalanche: Giant Sword attacks, it triggers an additional attack, dealing DMG and inflicting ##Lux Mark: Radiance#2016#.',
           params: [
             '163%/188%/212%/285%/308%/331%/377%/396%/416%/455%/488%/520%/553%',
             'Auto Attack DMG',
@@ -4735,7 +4874,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -4756,7 +4895,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -4765,7 +4904,7 @@ export const allPotentials = {
         {
           name: 'Lightforged Blade',
           icon: '511525',
-          description: 'When the Main Trekker triggers ##Lux Mark#1015#, Firefly gains 1 stack of Glow. When ##Lucent#4028# is generated afterwards, Firefly gains 1 stack of Halo. Both effects can stack up to &Param7& times.\nWhen casting &Param1& (Support Skill), Firefly consumes all stacks of Glow and Halo. For the current ##Sword Form#4031#\'s active duration, increases Avalanche: Flying Blade\'s &Param3& by <color=#ec6d21>&Param2&</color> for each stack of Glow consumed; increases Avalanche: Flying Blade\'s &Param6& by <color=#ec6d21>&Param5&</color> for each stack of Halo consumed.',
+          description: 'When the Main Trekker triggers ##Lux Mark#1015#, Firefly gains 1 stack of Glow. When ##Lucent#4028# is generated afterwards, Firefly gains 1 stack of Halo. Both effects can stack up to &Param7& times.\u000bWhen casting &Param1& (Support Skill), Firefly consumes all stacks of Glow and Halo. For the current ##Sword Form#4031#\'s active duration, increases Avalanche: Flying Blade\'s &Param3& by <color=#ec6d21>&Param2&</color> for each stack of Glow consumed; increases Avalanche: Flying Blade\'s &Param6& by <color=#ec6d21>&Param5&</color> for each stack of Halo consumed.',
           shortDescription: 'After the Lux Main Trekker triggers ##Lux Mark#1015# and generates ##Lucent#4028#, increases the &Param3& and &Param6& of Avalanche: Flying Blade the next time Firefly is in ##Sword Form#4031#.',
           params: [
             'Starflare Pursuit',
@@ -4783,7 +4922,7 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             4028: {
               id: 4028,
@@ -4800,8 +4939,8 @@ export const allPotentials = {
         {
           name: 'Blade Flash',
           icon: '511528',
-          description: 'While Firefly is in ##Sword Form#4031#, increases the &Param3& dealt by Avalanche: Giant Sword by <color=#ec6d21>&Param1&</color>, stacking up to &Param2& times.\nIncreases Firefly\'s Movement SPD by &Param4& when she is too far from her target or has no target.',
-          shortDescription: 'While Firefly is in ##Sword Form#4031#, increases the &Param3& dealt by Avalanche: Giant Sword over time.\nIncreases Firefly\'s Movement SPD when she is too far from her target or has no target.',
+          description: 'While Firefly is in ##Sword Form#4031#, increases the &Param3& dealt by Avalanche: Giant Sword by <color=#ec6d21>&Param1&</color>, stacking up to &Param2& times.\u000bIncreases Firefly\'s Movement SPD by &Param4& when she is too far from her target or has no target.',
+          shortDescription: 'While Firefly is in ##Sword Form#4031#, increases the &Param3& dealt by Avalanche: Giant Sword over time.\u000bIncreases Firefly\'s Movement SPD when she is too far from her target or has no target.',
           params: [
             '4.1%/6.6%/9.1%/11.6%/14.1%/16.6%/19.1%/21.6%/24.1%',
             '15',
@@ -4822,8 +4961,8 @@ export const allPotentials = {
         {
           name: 'Sanctuary of Light',
           icon: '511531',
-          description: '&Param1& (Ultimate) can inflict ##Lux Mark: Radiance#2016#.\nWhen Firefly casts the Ultimate, the Lux Main Trekker gains a shield equal to <color=#ec6d21>&Param2&</color> of Firefly\'s Base Max HP for &Param3&s.',
-          shortDescription: 'Firefly\'s Ultimate can inflict ##Lux Mark: Radiance#2016#.\nWhen Firefly casts the Ultimate, the Lux Main Trekker gains a shield.',
+          description: '&Param1& (Ultimate) can inflict ##Lux Mark: Radiance#2016#.\u000bWhen Firefly casts the Ultimate, the Lux Main Trekker gains a shield equal to <color=#ec6d21>&Param2&</color> of Firefly\'s Base Max HP for &Param3&s.',
+          shortDescription: 'Firefly\'s Ultimate can inflict ##Lux Mark: Radiance#2016#.\u000bWhen Firefly casts the Ultimate, the Lux Main Trekker gains a shield.',
           params: [
             'Stellar Torrent',
             '14%/18%/23%/27%/32%/36%/41%/45%/50%',
@@ -4836,18 +4975,18 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Stellar Crash',
           icon: '511526',
-          description: 'When the Lux Main Trekker deals Skill DMG, generates 1 Avalanche: Flying Blade to strike the target, dealing <color=#ec6d21>&Param2&</color> of Firefly\'s ATK as Lux Skill DMG and inflicting ##Lux Mark: Radiance#2016#. When this Avalanche: Flying Blade deals DMG, it increases the target\'s &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s based on the number of ##Light Curtain#4029# stacks on the target, stacking up to &Param6& times.\nThis effect can only be triggered once every &Param7&s, and Firefly does not need to be on the battlefield.',
-          shortDescription: 'When the Lux Main Trekker deals Skill DMG, generates Avalanche: Flying Blade to strike the target, dealing additional DMG and inflicting ##Lux Mark: Radiance#2016#.\nWhen this Avalanche: Flying Blade deals DMG, it increases the target\'s &Param3& based on the number of ##Light Curtain#4029# stacks on the target.',
+          description: 'When the Lux Main Trekker deals Skill DMG, generates 1 Avalanche: Flying Blade to strike the target, dealing <color=#ec6d21>&Param2&</color> of Firefly\'s ATK as Lux Skill DMG and inflicting ##Lux Mark: Radiance#2016#. When this Avalanche: Flying Blade deals DMG, it increases the target\'s &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s based on the number of ##Light Curtain#4029# stacks on the target, stacking up to &Param6& times.\u000bThis effect can only be triggered once every &Param7&s, and Firefly does not need to be on the battlefield.',
+          shortDescription: 'When the Lux Main Trekker deals Skill DMG, generates Avalanche: Flying Blade to strike the target, dealing additional DMG and inflicting ##Lux Mark: Radiance#2016#.\u000bWhen this Avalanche: Flying Blade deals DMG, it increases the target\'s &Param3& based on the number of ##Light Curtain#4029# stacks on the target.',
           params: [
             'Starflare Pursuit',
-            '19%/31%/43%/55%/67%/79%/90%/102%/114%',
+            '19.8%/31.6%/43.5%/55.3%/67.2%/79.1%/90.9%/102.8%/114.6%',
             'Lux DMG Taken',
             '0.5%/0.8%/1.1%/1.4%/1.7%/2%/2.3%/2.6%/2.9%',
             '10',
@@ -4861,7 +5000,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             4029: {
               id: 4029,
@@ -4889,7 +5028,7 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             4027: {
               id: 4027,
@@ -4918,8 +5057,8 @@ export const allPotentials = {
         {
           name: 'Blade of Falling Petals',
           icon: '511527',
-          description: 'When ##Sword Form#4031# ends, Firefly commands all ##Avalanches#4032# to strike targets around her. Each ##Avalanche#4032# deals <color=#ec6d21>&Param1& x2</color> of ATK as AoE Lux Skill DMG and inflicts ##Lux Mark: Radiance#2016#.\nIncreases Firefly\'s &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s each time this effect deals DMG, stacking up to &Param5& times.',
-          shortDescription: 'When ##Sword Form#4031# ends, Firefly commands all ##Avalanches#4032# to strike targets around her, dealing AoE DMG and inflicting ##Lux Mark: Radiance#2016#.\nIncreases Firefly\'s &Param2& each time this effect deals DMG.',
+          description: 'When ##Sword Form#4031# ends, Firefly commands all ##Avalanches#4032# to strike targets around her. Each ##Avalanche#4032# deals <color=#ec6d21>&Param1& x2</color> of ATK as AoE Lux Skill DMG and inflicts ##Lux Mark: Radiance#2016#.\u000bIncreases Firefly\'s &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s each time this effect deals DMG, stacking up to &Param5& times.',
+          shortDescription: 'When ##Sword Form#4031# ends, Firefly commands all ##Avalanches#4032# to strike targets around her, dealing AoE DMG and inflicting ##Lux Mark: Radiance#2016#.\u000bIncreases Firefly\'s &Param2& each time this effect deals DMG.',
           params: [
             '34%/55%/76%/96%/117%/138%/158%/179%/200%',
             'Skill Crit DMG',
@@ -4944,14 +5083,14 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Radiant Ripple',
           icon: '511530',
-          description: 'When Avalanche: Giant Sword deals DMG, it deals an additional <color=#ec6d21>&Param1&</color> of ATK as AoE Auto ATK DMG and inflicts ##Lux Mark: Radiance#2016#.\nThis effect can only be triggered once every &Param2&s.',
+          description: 'When Avalanche: Giant Sword deals DMG, it deals an additional <color=#ec6d21>&Param1&</color> of ATK as AoE Auto ATK DMG and inflicts ##Lux Mark: Radiance#2016#.\u000bThis effect can only be triggered once every &Param2&s.',
           shortDescription: 'When Avalanche: Giant Sword deals DMG, it deals additional AoE DMG and inflicts ##Lux Mark: Radiance#2016#.',
           params: [
             '185%/295%/406%/517%/627%/738%/849%/960%/1070%',
@@ -4964,15 +5103,15 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Domain of Purity',
           icon: '511533',
-          description: 'Increases the squad\'s &Param3& by <color=#ec6d21>&Param1&</color> in an all-Lux squad.\nWhen Firefly is on the battlefield, increases the squad\'s &Param3& by an additional <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'Increases the squad\'s &Param3& in an all-Lux squad.\nWhen Firefly is on the battlefield, additionally increases the squad\'s &Param3&.',
+          description: 'Increases the squad\'s &Param3& by <color=#ec6d21>&Param1&</color> in an all-Lux squad.\u000bWhen Firefly is on the battlefield, increases the squad\'s &Param3& by an additional <color=#ec6d21>&Param2&</color>.',
+          shortDescription: 'Increases the squad\'s &Param3& in an all-Lux squad.\u000bWhen Firefly is on the battlefield, additionally increases the squad\'s &Param3&.',
           params: [
             '10%/16%/22%/28%/34%/40%/46%/52%/58%',
             '8%/13%/18%/22%/27%/32%/37%/42%/46%',
@@ -5023,7 +5162,7 @@ export const allPotentials = {
           shortDescription: 'Increases the &Param4& dealt by Firefly\'s Ultimate to targets with low HP.',
           params: [
             'Stellar Torrent',
-            '800000',
+            '80%',
             '39%/63%/86%/110%/133%/157%/180%/204%/227%',
             'Ultimate DMG'
           ],
@@ -5110,7 +5249,7 @@ export const allPotentials = {
           description: 'Seeds from Bean Cyclone (Main Skill) will transform into Bean Shooters, which continuously throw seeds to deal <color=#0abec5>&Param1& of ATK</color> as Terra Skill DMG for 8s.',
           shortDescription: 'Seeds from the Main Skill will transform into Bean Shooters, which continuously throw seeds to deal DMG.',
           params: [
-            '11%/12%/13%/16%/17%/18%/21%/22%/23%/25%/26%/27%/28%'
+            '11.1%/12.2%/13.3%/16.7%/17.8%/18.9%/21.1%/22.2%/23.3%/25.5%/26.7%/27.8%/28.9%'
           ],
           rarity: 1,
           stype: 42,
@@ -5238,7 +5377,7 @@ export const allPotentials = {
           name: 'Twin Sprouts',
           icon: '511607',
           description: 'Increases Ridge\'s &Param1& by <color=#ec6d21>&Param2&</color>. Bean Cyclone and Bean Shooter have a 50% chance to toss 1 additional seed.',
-          shortDescription: 'Increases Ridge\'s &Param1&.\nThe Main Skill and Bean Shooter have a chance to toss more seeds.',
+          shortDescription: 'Increases Ridge\'s &Param1&.\u000bThe Main Skill and Bean Shooter have a chance to toss more seeds.',
           params: [
             'Skill DMG',
             '11%/17%/24%/30%/37%/43%/50%/56%/63%'
@@ -5251,7 +5390,7 @@ export const allPotentials = {
         {
           name: 'Wild Growth',
           icon: '511610',
-          description: 'Increases Ridge\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nBean Cyclone (Main Skill)\'s Auto Attack Enhancement lasts 50% longer.',
+          description: 'Increases Ridge\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bBean Cyclone (Main Skill)\'s Auto Attack Enhancement lasts 50% longer.',
           shortDescription: 'Increases Ridge\'s &Param1& and the duration of her Main Skill\'s Auto Attack Enhancement.',
           params: [
             'Auto Attack DMG',
@@ -5265,8 +5404,8 @@ export const allPotentials = {
         {
           name: 'Verdant Vigor',
           icon: '511613',
-          description: 'Harvest Rhapsody (Ultimate) can trigger ##Terra Mark: Earth Vein#2029#.\nWhen the Ultimate triggers ##Terra Mark: Earth Vein#2029#, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
-          shortDescription: 'The Ultimate can trigger ##Terra Mark: Earth Vein#2029#.\nWhen the Ultimate triggers ##Terra Mark: Earth Vein#2029#, increases her &Param1&.',
+          description: 'Harvest Rhapsody (Ultimate) can trigger ##Terra Mark: Earth Vein#2029#.\u000bWhen the Ultimate triggers ##Terra Mark: Earth Vein#2029#, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          shortDescription: 'The Ultimate can trigger ##Terra Mark: Earth Vein#2029#.\u000bWhen the Ultimate triggers ##Terra Mark: Earth Vein#2029#, increases her &Param1&.',
           params: [
             'ATK',
             '10%/15%/21%/27%/33%/39%/44%/50%/56%',
@@ -5280,7 +5419,7 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         }
@@ -5327,7 +5466,7 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -5378,8 +5517,8 @@ export const allPotentials = {
         {
           name: 'Ensnaring Ground',
           icon: '511631',
-          description: 'Increases Ridge\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nHarvest Rhapsody (Ultimate) can inflict ##Terra Mark: Earth Vein#2029#.',
-          shortDescription: 'Increases Ridge\'s &Param1&.\nThe Ultimate can inflict ##Terra Mark: Earth Vein#2029#.',
+          description: 'Increases Ridge\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bHarvest Rhapsody (Ultimate) can inflict ##Terra Mark: Earth Vein#2029#.',
+          shortDescription: 'Increases Ridge\'s &Param1&.\u000bThe Ultimate can inflict ##Terra Mark: Earth Vein#2029#.',
           params: [
             'Ultimate DMG',
             '62%/100%/137%/175%/212%/249%/287%/324%/362%'
@@ -5391,7 +5530,7 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -5456,12 +5595,12 @@ export const allPotentials = {
         {
           name: 'Cone Bomb',
           icon: '511630',
-          description: 'Increases &Param1& of Seed Orb by <color=#ec6d21>&Param2&</color>.\nWhen Seed Orb deals DMG, fires 1 seed to the nearest target, dealing <color=#ec6d21>&Param3& of ATK</color> as Terra Skill DMG.',
-          shortDescription: 'Increases Seed Orb\'s &Param1&.\nWhen Seed Orb deals DMG, fires 1 seed to the nearest target.',
+          description: 'Increases &Param1& of Seed Orb by <color=#ec6d21>&Param2&</color>.\u000bWhen Seed Orb deals DMG, fires 1 seed to the nearest target, dealing <color=#ec6d21>&Param3& of ATK</color> as Terra Skill DMG.',
+          shortDescription: 'Increases Seed Orb\'s &Param1&.\u000bWhen Seed Orb deals DMG, fires 1 seed to the nearest target.',
           params: [
             'Skill DMG',
             '14%/23%/31%/40%/48%/57%/65%/74%/82%',
-            '9%/13%/16%/19%/23%/26%/29%/32%/36%/0%/0%/0%/0%'
+            '9.9%/13.2%/16.5%/19.7%/23%/26.3%/29.6%/32.9%/36.2%'
           ],
           rarity: 1,
           stype: 41,
@@ -5593,11 +5732,11 @@ export const allPotentials = {
         {
           name: 'Energy Storage: Bind',
           icon: '511701',
-          description: 'Reduces the Cooldown of &Param1& (Main Skill) by <color=#0abec5>&Param2&</color>s. \nCasting the Main Skill will automatically launch continuous attacks on the target until available charges run out.',
-          shortDescription: 'Reduces Main Skill Cooldown. \nAutomatically launch continuous attacks until available charges run out.',
+          description: 'Reduces the Cooldown of &Param1& (Main Skill) by <color=#0abec5>&Param2&</color>s. \u000bCasting the Main Skill will automatically launch continuous attacks on the target until available charges run out.',
+          shortDescription: 'Reduces Main Skill Cooldown. \u000bAutomatically launch continuous attacks until available charges run out.',
           params: [
             'Thunder Strike',
-            '-2'
+            '-200%'
           ],
           rarity: 1,
           stype: 42,
@@ -5607,7 +5746,7 @@ export const allPotentials = {
         {
           name: 'Energy Storage: Knot',
           icon: '511702',
-          description: 'After casting &Param1& (Main Skill), increases the DMG Multiplier of the next Skill by <color=#0abec5>&Param2&</color>, up to 3 stacks.\nAt 3 stacks, casting the Main Skill again will remove the buff.',
+          description: 'After casting &Param1& (Main Skill), increases the DMG Multiplier of the next Skill by <color=#0abec5>&Param2&</color>, up to 3 stacks.\u000bAt 3 stacks, casting the Main Skill again will remove the buff.',
           shortDescription: 'After casting the Main Skill, increases the DMG of the next Main Skill.',
           params: [
             'Thunder Strike',
@@ -5627,7 +5766,7 @@ export const allPotentials = {
           shortDescription: 'When the Main Skill deals DMG to a target with ##Lux Mark: Radiance#2016#, summons Chain Lightning.',
           params: [
             'Thunder Strike',
-            '11%/12%/13%/17%/18%/19%/21%/22%/23%/26%/27%/28%/29%',
+            '11.4%/12.5%/13.6%/17%/18.2%/19.3%/21.6%/22.7%/23.9%/26.1%/27.3%/28.4%/29.6%',
             '34%/37%/41%/51%/55%/58%/65%/68%/72%/78%/82%/85%/89%'
           ],
           rarity: 1,
@@ -5637,7 +5776,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -5648,7 +5787,7 @@ export const allPotentials = {
           shortDescription: 'After casting the Main Skill, deals additional DMG per second.',
           params: [
             'Thunder Strike',
-            '19%/21%/23%/29%/31%/33%/37%/38%/40%/44%/46%/48%/50%'
+            '19.5%/21.4%/23.4%/29.2%/31.1%/33.1%/37%/38.9%/40.9%/44.8%/46.7%/48.7%/50.6%'
           ],
           rarity: 1,
           stype: 42,
@@ -5673,7 +5812,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -5695,14 +5834,14 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Leakage Protection',
           icon: '511711',
-          description: '&Param1& (Ultimate) can trigger ##Lux Mark: Radiance#2016# and summon a Thunderbolt, dealing &Param2& of ATK as Lux Mark DMG.\nWhen the mark is triggered, increases &Param6& by <color=#ec6d21>&Param3&</color> for &Param4&s, up to &Param5& stacks.',
+          description: '&Param1& (Ultimate) can trigger ##Lux Mark: Radiance#2016# and summon a Thunderbolt, dealing &Param2& of ATK as Lux Mark DMG.\u000bWhen the mark is triggered, increases &Param6& by <color=#ec6d21>&Param3&</color> for &Param4&s, up to &Param5& stacks.',
           shortDescription: 'The Ultimate can trigger ##Lux Mark: Radiance#2016# and summon a Thunderbolt. When the mark is triggered, increases &Param6&.',
           params: [
             'Roar of the Qilin',
@@ -5719,7 +5858,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -5757,7 +5896,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -5826,7 +5965,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -5943,7 +6082,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -5970,7 +6109,7 @@ export const allPotentials = {
           shortDescription: 'When the Lightning Domain deals DMG, there is a chance to increase the main Trekker\'s &Param5&.',
           params: [
             'Static Discharge',
-            '300000',
+            '30%',
             '9%/15%/21%/26%/32%/37%/43%/49%/54%',
             '8',
             'ATK'
@@ -6089,7 +6228,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -6155,7 +6294,7 @@ export const allPotentials = {
         {
           name: 'Shadow Reaper\'s Dance',
           icon: '511801',
-          description: 'Sleight of Scythe (Main Skill) will launch <color=#0abec5>4</color> more strikes.\nIncreases &Param2& by <color=#0abec5>&Param1&</color>.',
+          description: 'Sleight of Scythe (Main Skill) will launch <color=#0abec5>4</color> more strikes.\u000bIncreases &Param2& by <color=#0abec5>&Param1&</color>.',
           shortDescription: 'Increases the Main Skill\'s DMG and number of slashes.',
           params: [
             '27.2%',
@@ -6169,7 +6308,7 @@ export const allPotentials = {
         {
           name: 'Soul Splitter',
           icon: '511802',
-          description: 'When casting Sleight of Scythe (Main Skill), each strike becomes more powerful. \nEach strike increases Skill DMG by <color=#0abec5>&Param1&</color> and Attack Range by <color=#0abec5>30%</color> for a total of 3 times.',
+          description: 'When casting Sleight of Scythe (Main Skill), each strike becomes more powerful. \u000bEach strike increases Skill DMG by <color=#0abec5>&Param1&</color> and Attack Range by <color=#0abec5>30%</color> for a total of 3 times.',
           shortDescription: 'When casting Sleight of Scythe (Main Skill), each strike becomes more powerful.',
           params: [
             '10%',
@@ -6183,7 +6322,7 @@ export const allPotentials = {
         {
           name: 'Shadow Invasion',
           icon: '511803',
-          description: 'When casting Sleight of Scythe (Main Skill), gains <color=#0abec5>2</color> stacks of ##Necro Energy#4014#.\nEach Auto Attack will automatically consume 2 stacks of ##Necro Energy#4014# to launch 3 Shadow Scythes, dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Auto Attack DMG.',
+          description: 'When casting Sleight of Scythe (Main Skill), gains <color=#0abec5>2</color> stacks of ##Necro Energy#4014#.\u000bEach Auto Attack will automatically consume 2 stacks of ##Necro Energy#4014# to launch 3 Shadow Scythes, dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Auto Attack DMG.',
           shortDescription: 'Casting the Main Skill grants ##Necro Energy#4014#. Auto Attacks consume ##Necro Energy#4014# to unleash Shadow Scythes.',
           params: [
             '77%/85%/92%/115%/123%/131%/146%/154%/162%/177%/185%/192%/200%'
@@ -6202,7 +6341,7 @@ export const allPotentials = {
         {
           name: 'Phantom Blade',
           icon: '511804',
-          description: 'When launching the final strike of Midnight Cleave, gains <color=#0abec5>1</color> stack of ##Necro Energy#4014#.\nEach Auto Attack will automatically consume 2 stacks of ##Necro Energy#4014# to launch 3 Shadow Scythes, each dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Auto Attack DMG.',
+          description: 'When launching the final strike of Midnight Cleave, gains <color=#0abec5>1</color> stack of ##Necro Energy#4014#.\u000bEach Auto Attack will automatically consume 2 stacks of ##Necro Energy#4014# to launch 3 Shadow Scythes, each dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Auto Attack DMG.',
           shortDescription: 'The last strike of Auto Attack grants ##Necro Energy#4014#. Auto Attacks consume ##Necro Energy#4014# to unleash Shadow Scythes.',
           params: [
             '77%/85%/92%/115%/123%/131%/146%/154%/162%/177%/185%/192%/200%'
@@ -6223,7 +6362,7 @@ export const allPotentials = {
         {
           name: 'Night Cruise',
           icon: '511805',
-          description: 'Casting Sleight of Scythe (Main Skill) increases Coronis\' Movement SPD. \nAlso increases &Param2& by <color=#ec6d21>&Param1&</color>.',
+          description: 'Casting Sleight of Scythe (Main Skill) increases Coronis\' Movement SPD. \u000bAlso increases &Param2& by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'Increases &Param2& and Movement SPD while casting the Main Skill.',
           params: [
             '13%/20%/28%/35%/43%/51%/58%/66%/73%',
@@ -6237,7 +6376,7 @@ export const allPotentials = {
         {
           name: 'Roaming Spectre',
           icon: '511808',
-          description: 'Shadow Scythes will release venom when dealing DMG, dealing <color=#ec6d21>&Param2& of ATK</color> as AoE Umbra Auto Attack DMG every 0.5s for 6s.\nIncreases Coronis\'s &Param3& by <color=#ec6d21>&Param1&</color>.',
+          description: 'Shadow Scythes will release venom when dealing DMG, dealing <color=#ec6d21>&Param2& of ATK</color> as AoE Umbra Auto Attack DMG every 0.5s for 6s.\u000bIncreases Coronis\'s &Param3& by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'Shadow Scythes will release venom when dealing DMG. Increases Coronis\'s &Param3&.',
           params: [
             '4%/7%/9%/12%/14%/17%/19%/22%/24%',
@@ -6265,7 +6404,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -6305,14 +6444,14 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
         {
           name: 'Shadow Escape',
           icon: '511812',
-          description: 'Coronis can dodge through barriers.\nIncreases her &Param1& by <color=#ec6d21>&Param2&</color>.',
+          description: 'Coronis can dodge through barriers.\u000bIncreases her &Param1& by <color=#ec6d21>&Param2&</color>.',
           shortDescription: 'Coronis can dodge through barriers. Increases her &Param1&.',
           params: [
             'ATK',
@@ -6360,7 +6499,7 @@ export const allPotentials = {
         {
           name: 'Shadow Dash',
           icon: '511813',
-          description: 'Coronis can dodge one more time.\nWhen dodging, increases her &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s.',
+          description: 'Coronis can dodge one more time.\u000bWhen dodging, increases her &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s.',
           shortDescription: 'Coronis can dodge one more time. Increases her &Param3& when dodging.',
           params: [
             '45/60/76/91/106/121/136/151/166',
@@ -6377,10 +6516,10 @@ export const allPotentials = {
         {
           name: 'Skeleton Sculpture',
           icon: '511821',
-          description: 'When launching a horizontal sweep with Bone Chain (Support Skill), unleashes 3 Shadow Scythes, dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Skill DMG and inflicting ##Umbra Mark: Gloom#2018#.\nWhile casting Bone Chain (Support Skill), increases the &Param3& of the horizontal sweep and Shadow Scythes by <color=#0abec5>&Param2&</color>.',
+          description: 'When launching a horizontal sweep with Bone Chain (Support Skill), unleashes 3 Shadow Scythes, dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Skill DMG and inflicting ##Umbra Mark: Gloom#2018#.\u000bWhile casting Bone Chain (Support Skill), increases the &Param3& of the horizontal sweep and Shadow Scythes by <color=#0abec5>&Param2&</color>.',
           shortDescription: 'The Support Skill unleashes multiple Shadow Scythes. Increases the &Param3& of horizontal sweeps and Shadow Scythes.',
           params: [
-            '25%/27%/30%/37%/40%/42%/47%/50%/52%/57%/60%/62%/65%',
+            '25%/27.5%/30%/37.5%/40%/42.5%/47.5%/50%/52.5%/57.5%/60%/62.5%/65%',
             '60%',
             'Resilience Break Efficiency'
           ],
@@ -6391,17 +6530,17 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
         {
           name: 'Skeleton Frenzy',
           icon: '511822',
-          description: 'When Coronis breaks the chains with Bone Chain (Support Skill), unleashes 3 Shadow Scythes to the opposite direction, dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Skill DMG and inflicting ##Umbra Mark: Gloom#2018#.\nWhile casting Bone Chain (Support Skill), increases the &Param3& of the horizontal sweep and Shadow Scythes by <color=#0abec5>&Param2&</color>.',
+          description: 'When Coronis breaks the chains with Bone Chain (Support Skill), unleashes 3 Shadow Scythes to the opposite direction, dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Skill DMG and inflicting ##Umbra Mark: Gloom#2018#.\u000bWhile casting Bone Chain (Support Skill), increases the &Param3& of the horizontal sweep and Shadow Scythes by <color=#0abec5>&Param2&</color>.',
           shortDescription: 'The Support Skill unleashes multiple Shadow Scythes to the opposite direction. Increases the &Param3& of horizontal sweeps and Shadow Scythes.',
           params: [
-            '25%/27%/30%/37%/40%/42%/47%/50%/52%/57%/60%/62%/65%',
+            '25%/27.5%/30%/37.5%/40%/42.5%/47.5%/50%/52.5%/57.5%/60%/62.5%/65%',
             '60%',
             'Resilience Break Efficiency'
           ],
@@ -6412,7 +6551,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -6438,7 +6577,7 @@ export const allPotentials = {
           description: 'When Coronis breaks the chains with Bone Chain (Support Skill), releases venom that deals <color=#0abec5>&Param1& of ATK</color> as AoE Umbra Skill DMG every 0.5s for a total of 6s. Venom DMG can inflict ##Umbra Mark: Gloom#2018#.',
           shortDescription: 'Releases venom when breaking the chains with the Support Skill.',
           params: [
-            '20%/22%/24%/30%/33%/35%/39%/41%/43%/47%/49%/51%/53%'
+            '20.6%/22.7%/24.7%/30.9%/33%/35%/39.1%/41.2%/43.3%/47.4%/49.4%/51.5%/53.6%'
           ],
           rarity: 1,
           stype: 42,
@@ -6447,7 +6586,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         }
@@ -6456,7 +6595,7 @@ export const allPotentials = {
         {
           name: 'Spiritual Tome',
           icon: '511825',
-          description: 'When Coronis deals DMG to a target with the horizontal sweep of the Support Skill Bone Chain, launches a second sweep, dealing <color=#ec6d21>&Param1& of ATK</color> as Umbra Skill DMG.\nWhile casting the Support Skill Bone Chain, increases the &Param3& of the horizontal sweep and Shadow Scythes by <color=#ec6d21>&Param2&</color>.',
+          description: 'When Coronis deals DMG to a target with the horizontal sweep of the Support Skill Bone Chain, launches a second sweep, dealing <color=#ec6d21>&Param1& of ATK</color> as Umbra Skill DMG.\u000bWhile casting the Support Skill Bone Chain, increases the &Param3& of the horizontal sweep and Shadow Scythes by <color=#ec6d21>&Param2&</color>.',
           shortDescription: 'Launches a second sweep after dealing DMG to a target inflicted with the Support Skill\'s horizontal sweep. Increases the &Param3& of horizontal sweeps and Shadow Scythes.',
           params: [
             '51%/68%/85%/102%/119%/136%/153%/170%/187%',
@@ -6498,7 +6637,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -6520,7 +6659,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -6541,7 +6680,7 @@ export const allPotentials = {
         {
           name: 'Medical Research',
           icon: '511832',
-          description: 'When Coronis deals DMG with Bone Chain (Support Skill), reduces the target\'s Resilience by &Param2&. This effect can only be triggered once every 12s.\nIncreases Coronis\'s &Param3& by <color=#ec6d21>&Param1&</color>.',
+          description: 'When Coronis deals DMG with Bone Chain (Support Skill), reduces the target\'s Resilience by &Param2&. This effect can only be triggered once every 12s.\u000bIncreases Coronis\'s &Param3& by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'When the Support Skill deals DMG, reduces the target\'s Resilience. Increases Coronis\' &Param3&.',
           params: [
             '9%/14%/20%/25%/31%/36%/41%/47%/52%',
@@ -6603,7 +6742,7 @@ export const allPotentials = {
         {
           name: 'Night Reaper',
           icon: '511841',
-          description: 'For each target the horizontal slash hits during Void Reaper (Ultimate), increases the DMG of this hit by <color=#ec6d21>&Param2&</color>, up to 3 stacks. \nIncreases Void Reaper\'s &Param3& by &Param1&.',
+          description: 'For each target the horizontal slash hits during Void Reaper (Ultimate), increases the DMG of this hit by <color=#ec6d21>&Param2&</color>, up to 3 stacks. \u000bIncreases Void Reaper\'s &Param3& by &Param1&.',
           shortDescription: 'Increases the Ultimate\'s &Param3&. The more targets the final horizontal slash hits, the higher the DMG will be.',
           params: [
             '30%',
@@ -6680,75 +6819,75 @@ export const allPotentials = {
     },
     potentials: {
       mainCore: [
-{
+        {
           name: 'Growth Tempest',
           icon: '511901',
           description: 'After Nanoha deals DMG with Auto Attacks <color=#0abec5>3</color> times, deals an additional <color=#0abec5>&Param1& of ATK</color> as AoE Ventus Auto Attack DMG.',
           shortDescription: 'After Nanoha deals multiple instances of Auto Attack DMG, deals additional AoE Ventus Auto Attack DMG.',
-          params: ['13%/15%/16%/22%/24%/26%/30%/31%/33%/36%/38%/41%/44%'],
+          params: ['13%/15%/16.9%/22.9%/24.7%/26.5%/30.1%/31.7%/33.2%/36.3%/38.9%/41.6%/44.2%'],
           rarity: 1,
           stype: 42,
           corner: null,
           hints: {}
         },
-{
+        {
           name: 'Blossom Flurry',
           icon: '511902',
           description: 'Within 10s after casting Flowers Dance (Main Skill), Nanoha fires <color=#0abec5>3</color> additional shurikens with her Auto Attacks that can pierce through the target, each dealing <color=#0abec5>&Param1& of ATK</color> as Ventus Auto Attack DMG.',
           shortDescription: 'After casting the Main Skill, Nanoha fires additional shurikens with her Auto Attacks.',
-          params: ['4%/5%/6%/8%/9%/9%/11%/11%/12%/13%/14%/15%/16%'],
+          params: ['4.8%/5.5%/6.4%/8.4%/9.1%/9.8%/11.2%/11.8%/12.3%/13.6%/14.5%/15.5%/16.5%'],
           rarity: 1,
           stype: 42,
           corner: null,
           hints: {}
         },
-{
-          name: 'Whirling Blade',
-          icon: '511903',
-          description: 'The sunflower shuriken of Flowers Dance (Main Skill) deals DMG multiple times, hitting targets once every <color=#0abec5>0.15</color>s.',
-          shortDescription: 'The sunflower shuriken can deal DMG multiple times.',
-          params: [],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
-          name: 'Bloom Dance',
-          icon: '511904',
-          description: 'Increases the Attack Range of Flowers Dance (Main Skill)\'s sunflower shuriken by <color=#0abec5>50%</color> and its &Param1& by <color=#0abec5>&Param2&</color>.',
-          shortDescription: 'Increases sunflower shuriken\'s DMG and Attack Range.',
-          params: ['Skill DMG', '66.7%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        }
+        {
+                  name: 'Whirling Blade',
+                  icon: '511903',
+                  description: 'The sunflower shuriken of Flowers Dance (Main Skill) deals DMG multiple times, hitting targets once every <color=#0abec5>0.15</color>s.',
+                  shortDescription: 'The sunflower shuriken can deal DMG multiple times.',
+                  params: [],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
+                  name: 'Bloom Dance',
+                  icon: '511904',
+                  description: 'Increases the Attack Range of Flowers Dance (Main Skill)\'s sunflower shuriken by <color=#0abec5>50%</color> and its &Param1& by <color=#0abec5>&Param2&</color>.',
+                  shortDescription: 'Increases sunflower shuriken\'s DMG and Attack Range.',
+                  params: ['Skill DMG', '66.7%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                }
       ],
       mainNormal: [
-{
-          name: 'Gale Rage',
-          icon: '511905',
-          description: 'Each time Nanoha throws the sunflower shuriken during Flowers Dance (Main Skill), increases &Param5& by <color=#ec6d21>&Param1&</color>, and &Param6& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
-          shortDescription: 'Each time Nanoha throws the sunflower shuriken, increases &Param5& and &Param6&.',
-          params: ['2.7%/3.6%/4.5%/5.4%/6.3%/7.2%/8.1%/9%/10%', '6%/10%/13%/17%/20%/24%/28%/31%/35%', '5', '3', 'ATK SPD', 'Auto Attack DMG'],
-          rarity: 1,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
-          name: 'Distant Prayer',
-          icon: '511908',
-          description: 'When the sunflower shuriken cast by Flowers Dance (Main Skill) is farther from Nanoha, increases the &Param1& it deals by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'The farther the sunflower shuriken is from Nanoha, increases the &Param1& it deals.',
-          params: ['Skill DMG', '40%/65%/90%/115%/140%/163%/188%/213%/238%'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
+        {
+                  name: 'Gale Rage',
+                  icon: '511905',
+                  description: 'Each time Nanoha throws the sunflower shuriken during Flowers Dance (Main Skill), increases &Param5& by <color=#ec6d21>&Param1&</color>, and &Param6& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+                  shortDescription: 'Each time Nanoha throws the sunflower shuriken, increases &Param5& and &Param6&.',
+                  params: ['2.7%/3.6%/4.5%/5.4%/6.3%/7.2%/8.1%/9%/10%', '6%/10%/13%/17%/20%/24%/28%/31%/35%', '5', '3', 'ATK SPD', 'Auto Attack DMG'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
+                  name: 'Distant Prayer',
+                  icon: '511908',
+                  description: 'When the sunflower shuriken cast by Flowers Dance (Main Skill) is farther from Nanoha, increases the &Param1& it deals by <color=#ec6d21>&Param2&</color>.',
+                  shortDescription: 'The farther the sunflower shuriken is from Nanoha, increases the &Param1& it deals.',
+                  params: ['Skill DMG', '40%/65%/90%/115%/140%/163%/188%/213%/238%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
           name: 'Blooming Flowers',
           icon: '511912',
           description: 'When Nanoha triggers ##Ventus Mark#1017#, increases her &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s, stacking up to &Param4& times.',
@@ -6761,22 +6900,22 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Phantom Follower',
-          icon: '511906',
-          description: 'Increases Nanoha\'s &Param2& by <color=#ec6d21>&Param1&</color> for each active clone, stacking up to &Param3& times. Increases Nanoha\'s &Param4& by <color=#ec6d21>&Param5&</color> while Flowers Thrice (Ultimate) is on cooldown.',
-          shortDescription: 'Increases Nanoha\'s &Param2& for each active clone. Increases Nanoha\'s &Param4& while her Ultimate is on cooldown.',
-          params: ['12%/18%/25%/32%/39%/46%/53%/60%/67%', 'Auto Attack DMG', '2', 'Auto Attack DMG', '14%/23%/32%/40%/49%/57%/66%/75%/83%'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
+        {
+                  name: 'Phantom Follower',
+                  icon: '511906',
+                  description: 'Increases Nanoha\'s &Param2& by <color=#ec6d21>&Param1&</color> for each active clone, stacking up to &Param3& times. Increases Nanoha\'s &Param4& by <color=#ec6d21>&Param5&</color> while Flowers Thrice (Ultimate) is on cooldown.',
+                  shortDescription: 'Increases Nanoha\'s &Param2& for each active clone. Increases Nanoha\'s &Param4& while her Ultimate is on cooldown.',
+                  params: ['12%/18%/25%/32%/39%/46%/53%/60%/67%', 'Auto Attack DMG', '2', 'Auto Attack DMG', '14%/23%/32%/40%/49%/57%/66%/75%/83%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
           name: 'Splendid Vortex',
           icon: '511909',
           description: 'When Flowers Dance (Main Skill) triggers a ##Ventus Mark#1017#, increases &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s, stacking up to &Param3& times.',
@@ -6789,47 +6928,47 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Sky Piercer',
-          icon: '511911',
-          description: 'When casting Flowers Dance (Main Skill), increases &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s.',
-          shortDescription: 'When casting the Main Skill, increases &Param3&.',
-          params: ['15%/24%/33%/42%/51%/60%/69%/78%/87%', '10', 'ATK'],
-          rarity: 1,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
-          name: 'Sun Chaser',
-          icon: '511907',
-          description: 'When Nanoha deals DMG, there is a 30% chance to increase her &Param4& by <color=#ec6d21>&Param1&</color> and &Param5& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
-          shortDescription: 'When Nanoha deals DMG, there is a chance to increase her &Param4& and &Param5&.',
-          params: ['20%/20%/27%/27%/33%/33%/40%/40%/45%', '10%/16%/21%/27%/33%/39%/45%/50%/56%', '5', 'ATK SPD', 'ATK'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
-          name: 'Blossom Shower',
-          icon: '511910',
-          description: 'When casting Flowers Dance (Main Skill), up to 2 active clones fire non-returning sunflower shurikens, each dealing <color=#ec6d21>&Param1&</color> of Nanoha\'s ATK as Ventus Skill DMG. Casting Flowers Thrice (Ultimate) increases Nanoha\'s &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.',
-          shortDescription: 'When casting the Main Skill, the clones fire sunflower shurikens. Casting Flowers Thrice (Ultimate) increases Nanoha\'s &Param2&.',
-          params: ['316%/506%/695%/885%/1074%/1264%/1453%/1643%/1833%', 'Skill DMG', '18%/29%/40%/50%/61%/72%/83%/94%/104%', '30'],
-          rarity: 1,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
+        {
+                  name: 'Sky Piercer',
+                  icon: '511911',
+                  description: 'When casting Flowers Dance (Main Skill), increases &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s.',
+                  shortDescription: 'When casting the Main Skill, increases &Param3&.',
+                  params: ['15%/24%/33%/42%/51%/60%/69%/78%/87%', '10', 'ATK'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'Sun Chaser',
+                  icon: '511907',
+                  description: 'When Nanoha deals DMG, there is a 30% chance to increase her &Param4& by <color=#ec6d21>&Param1&</color> and &Param5& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+                  shortDescription: 'When Nanoha deals DMG, there is a chance to increase her &Param4& and &Param5&.',
+                  params: ['20%/20%/27%/27%/33%/33%/40%/40%/45%', '10%/16%/21%/27%/33%/39%/45%/50%/56%', '5', 'ATK SPD', 'ATK'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
+                  name: 'Blossom Shower',
+                  icon: '511910',
+                  description: 'When casting Flowers Dance (Main Skill), up to 2 active clones fire non-returning sunflower shurikens, each dealing <color=#ec6d21>&Param1&</color> of Nanoha\'s ATK as Ventus Skill DMG. Casting Flowers Thrice (Ultimate) increases Nanoha\'s &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.',
+                  shortDescription: 'When casting the Main Skill, the clones fire sunflower shurikens. Casting Flowers Thrice (Ultimate) increases Nanoha\'s &Param2&.',
+                  params: ['316%/506%/695%/885%/1074%/1264%/1453%/1643%/1833%', 'Skill DMG', '18%/29%/40%/50%/61%/72%/83%/94%/104%', '30'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
           name: 'Starlit Dash',
           icon: '511913',
-          description: 'Nanoha can dodge one more time.\nWhen dodging, increases her &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s.',
+          description: 'Nanoha can dodge one more time.\u000bWhen dodging, increases her &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s.',
           shortDescription: 'Nanoha can dodge one more time. Increases her &Param3& when dodging.',
           params: ['9.3%/14.9%/20.5%/26.1%/31.7%/37.3%/42.9%/48.5%/54.1%', '4', 'ATK'],
           rarity: 2,
@@ -6839,10 +6978,10 @@ export const allPotentials = {
         }
       ],
       supportCore: [
-{
+        {
           name: 'Revitalizing Nourishment',
           icon: '511921',
-          description: 'When casting Flowers Bloom (Support Skill), if the first round of shurikens deals DMG to <color=#0abec5>3 or more</color> targets, Nanoha will fire <color=#0abec5>1</color> additional round of shurikens.\nThis effect can only be triggered once per cast.',
+          description: 'When casting Flowers Bloom (Support Skill), if the first round of shurikens deals DMG to <color=#0abec5>3 or more</color> targets, Nanoha will fire <color=#0abec5>1</color> additional round of shurikens.\u000bThis effect can only be triggered once per cast.',
           shortDescription: 'When the Support Skill deals DMG to multiple targets, fires an additional round of shurikens.',
           params: [],
           rarity: 1,
@@ -6850,12 +6989,12 @@ export const allPotentials = {
           corner: null,
           hints: {}
         },
-{
+        {
           name: 'Gentle Thaw',
           icon: '511922',
-          description: 'When Flowers Bloom (Support Skill) triggers ##Ventus Mark#1017#, causes an explosion that deals <color=#0abec5>&Param1&</color> Ventus Skill DMG and reduces Skill Cooldown by <color=#0abec5>&Param2&</color>s.\nThis effect can only be triggered <color=#0abec5>&Param3&</color> times per Skill cast.',
+          description: 'When Flowers Bloom (Support Skill) triggers ##Ventus Mark#1017#, causes an explosion that deals <color=#0abec5>&Param1&</color> Ventus Skill DMG and reduces Skill Cooldown by <color=#0abec5>&Param2&</color>s.\u000bThis effect can only be triggered <color=#0abec5>&Param3&</color> times per Skill cast.',
           shortDescription: 'When the Support Skill triggers a ##Ventus Mark#1017#, causes an explosion and reduces Skill Cooldown.',
-          params: ['14%/16%/18%/24%/26%/28%/32%/34%/36%/39%/42%/45%/48%', '3', '1'],
+          params: ['14.2%/16.3%/18.5%/24.9%/26.9%/28.8%/32.8%/34.5%/36.2%/39.7%/42.5%/45.3%/48.2%', '3', '1'],
           rarity: 1,
           stype: 42,
           corner: null,
@@ -6863,27 +7002,27 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Floral Nexus',
-          icon: '511923',
-          description: 'Shurikens from Flowers Bloom (Support Skill) <color=#0abec5>follow</color> their targets, with Skill DMG increased by <color=#0abec5>&Param1&</color>.',
-          shortDescription: 'Shurikens from the Support Skill follow their targets, dealing increased Skill DMG.',
-          params: ['27.3%', 'Skill DMG'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
+        {
+                  name: 'Floral Nexus',
+                  icon: '511923',
+                  description: 'Shurikens from Flowers Bloom (Support Skill) <color=#0abec5>follow</color> their targets, with Skill DMG increased by <color=#0abec5>&Param1&</color>.',
+                  shortDescription: 'Shurikens from the Support Skill follow their targets, dealing increased Skill DMG.',
+                  params: ['27.3%', 'Skill DMG'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
           name: 'Unfulfilled Enthusiasm',
           icon: '511924',
-          description: 'Shurikens from Flowers Bloom (Support Skill) inflict Marks additionally, stacking up to <color=#0abec5>12</color> times.\nWhen the exploding sunflower disappears, it detonates all Marks, dealing <color=#0abec5>&Param1& of ATK</color> as Ventus Skill DMG. Each stack increases the DMG by <color=#0abec5>&Param2&</color>.',
+          description: 'Shurikens from Flowers Bloom (Support Skill) inflict Marks additionally, stacking up to <color=#0abec5>12</color> times.\u000bWhen the exploding sunflower disappears, it detonates all Marks, dealing <color=#0abec5>&Param1& of ATK</color> as Ventus Skill DMG. Each stack increases the DMG by <color=#0abec5>&Param2&</color>.',
           shortDescription: 'The Support Skill can inflict Marks. When the exploding sunflower disappears, it detonates all Marks to deal DMG.',
-          params: ['56%/64%/73%/98%/106%/114%/129%/136%/143%/156%/168%/179%/190%', '15%'],
+          params: ['56.2%/64.6%/73%/98.3%/106.2%/114%/129.8%/136.5%/143.2%/156.7%/168%/179.2%/190.4%', '15%'],
           rarity: 1,
           stype: 42,
           corner: null,
@@ -6891,95 +7030,95 @@ export const allPotentials = {
         }
       ],
       supportNormal: [
-{
+        {
           name: 'Tender Nurture',
           icon: '511925',
           description: 'When casting Flowers Bloom (Support Skill), increases &Param3& dealt to targets with HP above <color=#ec6d21>&Param1&%</color> by <color=#ec6d21>&Param2&</color>.',
           shortDescription: 'Increases the Support Skill\'s &Param3& dealt to targets with higher HP.',
-          params: ['', '22%/35%/48%/61%/74%/87%/101%/114%/127%', 'Skill DMG'],
+          params: ['90/90/70/70/50/50/30/30/30', '22%/35%/48%/61%/74%/87%/101%/114%/127%', 'Skill DMG'],
           rarity: 2,
           stype: 41,
           corner: 1,
           hints: {}
         },
-{
-          name: 'VIP Focus',
-          icon: '511928',
-          description: 'Increases the &Param1& Flowers Bloom (Support Skill) dealt to elite or higher-tier targets by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'Increases the Support Skill\'s &Param1& dealt to elite or higher-tier targets.',
-          params: ['Skill DMG', '20%/33%/45%/57%/69%/81%/94%/106%/118%'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
-          name: 'Dance of Scattering Petals',
-          icon: '511931',
-          description: 'When the main Trekker casts the Main Skill, increases Nanoha\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
-          shortDescription: 'When the main Trekker casts the Main Skill, increases Nanoha\'s &Param1&.',
-          params: ['ATK', '10%/16%/22%/28%/34%/40%/46%/52%/58%', '6'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
-          name: 'Troubleshooting',
-          icon: '511926',
-          description: 'When Flowers Bloom (Support Skill) deals DMG for the first time, increases Nanoha\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
-          shortDescription: 'When the Support Skill deals DMG for the first time, increases Nanoha\'s &Param1&.',
-          params: ['Skill DMG', '3.7%/5.9%/8.1%/10.3%/12.5%/14.7%/16.9%/19.1%/21.3%', '5', '5'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
-          name: 'Regular Trim',
-          icon: '511929',
-          description: 'Increases the &Param2& of Flowers Bloom (Support Skill) by an additional <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Increases the Support Skill\'s &Param2&.',
-          params: ['51%/68%/85%/102%/119%/136%/153%/170%/187%', 'Resilience Break Efficiency'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
-          name: 'Tender Trap',
-          icon: '511932',
-          description: 'When an ally has full Energy, increases the &Param3& of Flowers Bloom (Support Skill) by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'When an ally has full Energy, increases Nanoha\'s Support Skill &Param3&.',
-          params: ['22%/35%/48%/61%/74%/87%/101%/114%/127%', '', 'Skill DMG'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
+        {
+                  name: 'VIP Focus',
+                  icon: '511928',
+                  description: 'Increases the &Param1& Flowers Bloom (Support Skill) dealt to elite or higher-tier targets by <color=#ec6d21>&Param2&</color>.',
+                  shortDescription: 'Increases the Support Skill\'s &Param1& dealt to elite or higher-tier targets.',
+                  params: ['Skill DMG', '20%/33%/45%/57%/69%/81%/94%/106%/118%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
+                  name: 'Dance of Scattering Petals',
+                  icon: '511931',
+                  description: 'When the main Trekker casts the Main Skill, increases Nanoha\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+                  shortDescription: 'When the main Trekker casts the Main Skill, increases Nanoha\'s &Param1&.',
+                  params: ['ATK', '10%/16%/22%/28%/34%/40%/46%/52%/58%', '6'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
+                  name: 'Troubleshooting',
+                  icon: '511926',
+                  description: 'When Flowers Bloom (Support Skill) deals DMG for the first time, increases Nanoha\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+                  shortDescription: 'When the Support Skill deals DMG for the first time, increases Nanoha\'s &Param1&.',
+                  params: ['Skill DMG', '3.7%/5.9%/8.1%/10.3%/12.5%/14.7%/16.9%/19.1%/21.3%', '5', '5'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'Regular Trim',
+                  icon: '511929',
+                  description: 'Increases the &Param2& of Flowers Bloom (Support Skill) by an additional <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Increases the Support Skill\'s &Param2&.',
+                  params: ['51%/68%/85%/102%/119%/136%/153%/170%/187%', 'Resilience Break Efficiency'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'Tender Trap',
+                  icon: '511932',
+                  description: 'When an ally has full Energy, increases the &Param3& of Flowers Bloom (Support Skill) by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'When an ally has full Energy, increases Nanoha\'s Support Skill &Param3&.',
+                  params: ['22%/35%/48%/61%/74%/87%/101%/114%/127%', '', 'Skill DMG'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
           name: 'Shift Duty',
           icon: '511927',
           description: 'When an exploding sunflower is conjured, the clones fire 12 shurikens at nearby targets, each dealing <color=#ec6d21>&Param1&</color> of Nanoha\'s ATK as Ventus Minion DMG.',
           shortDescription: 'When an exploding sunflower is conjured, the clones fire multiple small shurikens at nearby targets.',
-          params: ['21%/33%/46%/59%/71%/84%/97%/109%/122%'],
+          params: ['21.1%/33.8%/46.5%/59.2%/71.9%/84.5%/97.2%/109.9%/122.6%'],
           rarity: 1,
           stype: 41,
           corner: 3,
           hints: {}
         },
-{
+        {
           name: 'Tender Care',
           icon: '511930',
           description: 'When an exploding sunflower disappears, the clones fire 5 shurikens forward, each dealing <color=#ec6d21>&Param1& of Nanoha\'s ATK</color> as Ventus Skill DMG.',
           shortDescription: 'When an exploding sunflower disappears, the clones fire multiple shurikens forward.',
-          params: ['22%/35%/48%/62%/75%/88%/102%/115%/128%'],
+          params: ['22.2%/35.5%/48.8%/62.1%/75.4%/88.7%/102.1%/115.4%/128.7%'],
           rarity: 1,
           stype: 41,
           corner: 3,
           hints: {}
         },
-{
+        {
           name: 'United in Times',
           icon: '511933',
           description: 'When Flowers Bloom (Support Skill) triggers a ##Ventus Mark#1017#, increases the squad\'s &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s.',
@@ -6992,16 +7131,16 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
       ],
       common: [
-{
+        {
           name: 'Blossom Rhyme',
           icon: '511941',
-          description: 'The clones now follow the main Trekker into combat.\nIncreases the clones\' &Param2& by <color=#ec6d21>&Param1&</color>.',
+          description: 'The clones now follow the main Trekker into combat.\u000bIncreases the clones\' &Param2& by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'The clones now follow the main Trekker into combat, their &Param2& increased.',
           params: ['10%/16%/22%/28%/34%/39%/45%/51%/57%', 'ATK'],
           rarity: 2,
@@ -7009,10 +7148,10 @@ export const allPotentials = {
           corner: null,
           hints: {}
         },
-{
+        {
           name: 'Infinite Shade',
           icon: '511942',
-          description: 'Increases Nanoha\'s &Param2& by <color=#ec6d21>&Param1&</color>.\nFlowers Thrice (Ultimate) will summon one additional mirror image. Up to 3 mirror images can exist at the same time.',
+          description: 'Increases Nanoha\'s &Param2& by <color=#ec6d21>&Param1&</color>.\u000bFlowers Thrice (Ultimate) will summon one additional mirror image. Up to 3 mirror images can exist at the same time.',
           shortDescription: 'Increases Nanoha\'s &Param2&. The Ultimate will summon more mirror images.',
           params: ['34%/54%/75%/95%/116%/136%/156%/177%/197%', 'Ultimate DMG'],
           rarity: 2,
@@ -7020,12 +7159,12 @@ export const allPotentials = {
           corner: null,
           hints: {}
         },
-{
+        {
           name: 'Wind Whispers',
           icon: '511943',
-          description: 'Increases Nanoha\'s &Param3& by <color=#ec6d21>&Param2&</color>. \nAlso increases the duration of mirror images by <color=#ec6d21>&Param1&</color>s.',
+          description: 'Increases Nanoha\'s &Param3& by <color=#ec6d21>&Param2&</color>. \u000bAlso increases the duration of mirror images by <color=#ec6d21>&Param1&</color>s.',
           shortDescription: 'Increases Nanoha\'s &Param3& and the duration of mirror images.',
-          params: ['', '7%/12%/16%/21%/25%/29%/34%/38%/43%', 'ATK'],
+          params: ['1/2/3/4/5/6/7/7/7', '7%/12%/16%/21%/25%/29%/34%/38%/43%', 'ATK'],
           rarity: 2,
           stype: 41,
           corner: null,
@@ -7128,11 +7267,11 @@ export const allPotentials = {
         {
           name: 'Positive Score',
           icon: '512004',
-          description: 'When Canace casts Verdant Shroud (Main Skill), she gains 5 <color=#0abec5>Vortex Energy</color>. When a squadmate casts a Support Skill, she gains 3 <color=#0abec5>Vortex Energy</color>, capped at 5. \nWhen performing an Auto Attack, consumes 1 <color=#0abec5>Vortex Energy</color> to increase &Param3& by <color=#0abec5>&Param4&</color>.',
+          description: 'When Canace casts Verdant Shroud (Main Skill), she gains 5 <color=#0abec5>Vortex Energy</color>. When a squadmate casts a Support Skill, she gains 3 <color=#0abec5>Vortex Energy</color>, capped at 5. \u000bWhen performing an Auto Attack, consumes 1 <color=#0abec5>Vortex Energy</color> to increase &Param3& by <color=#0abec5>&Param4&</color>.',
           shortDescription: 'When Canace casts the Main Skill or when squadmate casts a Support Skill, Canace gains <color=#0abec5>Vortex Energy</color> and &Param3& is increased.',
           params: [
-            '11%/12%/13%/16%/17%/18%/21%/22%/23%/25%/26%/27%/28%',
-            '16%/18%/20%/25%/27%/28%/32%/33%/35%/38%/40%/42%/43%',
+            '11.1%/12.2%/13.3%/16.7%/17.8%/18.9%/21.1%/22.2%/23.3%/25.6%/26.7%/27.8%/28.9%',
+            '16.9%/18.6%/20.3%/25.3%/27%/28.7%/32.1%/33.8%/35.4%/38.8%/40.5%/42.2%/43.9%',
             'Auto Attack DMG',
             '300%'
           ],
@@ -7191,15 +7330,15 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
         {
           name: 'Strength Leverage',
           icon: '512006',
-          description: 'Increases Canace\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nReduces the &Param3& of targets caught in the Attack Range of Flying Leaves by &Param4&.',
-          shortDescription: 'Increases Canace\'s &Param1&.\nReduces the &Param3& of targets caught in the Attack Range of Flying Leaves.',
+          description: 'Increases Canace\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bReduces the &Param3& of targets caught in the Attack Range of Flying Leaves by &Param4&.',
+          shortDescription: 'Increases Canace\'s &Param1&.\u000bReduces the &Param3& of targets caught in the Attack Range of Flying Leaves.',
           params: [
             'ATK',
             '7%/11%/15%/19%/23%/27%/31%/36%/40%',
@@ -7227,7 +7366,7 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -7240,7 +7379,7 @@ export const allPotentials = {
             'Ventus DMG Taken',
             '14%/22%/30%/38%/46%/54%/62%/70%/78%',
             '8',
-            '300000'
+            '30%'
           ],
           rarity: 2,
           stype: 41,
@@ -7279,7 +7418,7 @@ export const allPotentials = {
         {
           name: 'Shadow Stride',
           icon: '512013',
-          description: 'Canace can dodge one more time.\nAfter dodging, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          description: 'Canace can dodge one more time.\u000bAfter dodging, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
           shortDescription: 'Canace can dodge one more time. Increases her &Param1& after dodging.',
           params: [
             'ATK',
@@ -7324,7 +7463,7 @@ export const allPotentials = {
         {
           name: 'Grants Speedup Notion',
           icon: '512023',
-          description: 'Increases Canace\'s Skill DMG by <color=#0abec5>&Param2&</color>.\nIncreases the rotation speed of the Laurel Wreath by <color=#0abec5>50%</color>.',
+          description: 'Increases Canace\'s Skill DMG by <color=#0abec5>&Param2&</color>.\u000bIncreases the rotation speed of the Laurel Wreath by <color=#0abec5>50%</color>.',
           shortDescription: 'Increases Canace\'s Skill DMG and the rotation speed of the Laurel Wreath.',
           params: [
             'Skill DMG',
@@ -7350,7 +7489,7 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         }
@@ -7402,7 +7541,7 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -7500,7 +7639,7 @@ export const allPotentials = {
         {
           name: 'Storm Suppression',
           icon: '512041',
-          description: 'Increases Canace\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nThe Ultimate will attack 17x2 times instead of 9x2 times.',
+          description: 'Increases Canace\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bThe Ultimate will attack 17x2 times instead of 9x2 times.',
           shortDescription: 'Increases Canace\'s &Param1& and the number of attacks.',
           params: [
             'Ultimate DMG',
@@ -7604,10 +7743,10 @@ export const allPotentials = {
         {
           name: 'Wind\'s Breath',
           icon: '512301',
-          description: 'When ##Bubble#4013# is on the battlefield, if Ann deals DMG, there is a <color=#0abec5>25%</color> chance to create a Wind Burst.\nWhen a Wind Burst is created, increases the squad\'s &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s.',
+          description: 'When ##Bubble#4013# is on the battlefield, if Ann deals DMG, there is a <color=#0abec5>25%</color> chance to create a Wind Burst.\u000bWhen a Wind Burst is created, increases the squad\'s &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s.',
           shortDescription: 'When ##Bubble#4013# is on the battlefield, if Ann deals DMG, there is a chance to create a Wind Burst. When a Wind Burst is created, increases the squad\'s &Param2&.',
           params: [
-            '13%/15%/16%/20%/21%/23%/26%/27%/28%/31%/32%/34%/35%',
+            '13.7%/15.1%/16.4%/20.5%/21.9%/23.3%/26%/27.4%/28.8%/31.5%/32.9%/34.2%/35.6%',
             'Mark DMG',
             '51.6%',
             '6'
@@ -7644,7 +7783,7 @@ export const allPotentials = {
           description: 'After ##Bubble#4013# is summoned, it will fire a laser beam within <color=#0abec5>5</color>s, dealing <color=#0abec5>&Param1&</color> of ATK as Ventus Minion DMG and inflicting ##Ventus Mark: Breeze#2017#.',
           shortDescription: 'After ##Bubble#4013# is summoned, it will fire a laser beam for a short duration.',
           params: [
-            '26%/28%/31%/39%/41%/44%/49%/52%/54%/60%/62%/65%/67%'
+            '26.1%/28.7%/31.3%/39.1%/41.7%/44.3%/49.6%/52.2%/54.8%/60%/62.6%/65.2%/67.8%'
           ],
           rarity: 1,
           stype: 42,
@@ -7658,20 +7797,20 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
         {
           name: 'Grand Debut',
           icon: '512304',
-          description: 'When summoning ##Bubble#4013#, increases the squad\'s &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s.\nWhen a squadmate triggers a ##Ventus Mark#1017#, ##Bubble#4013# will fire an additional laser beam, dealing <color=#0abec5>&Param4&</color> of ATK as Ventus Minion DMG.',
+          description: 'When summoning ##Bubble#4013#, increases the squad\'s &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s.\u000bWhen a squadmate triggers a ##Ventus Mark#1017#, ##Bubble#4013# will fire an additional laser beam, dealing <color=#0abec5>&Param4&</color> of ATK as Ventus Minion DMG.',
           shortDescription: 'When summoning ##Bubble#4013#, increases the squad\'s &Param1&. When a squadmate triggers a ##Ventus Mark#1017#, ##Bubble#4013# will fire an additional laser beam.',
           params: [
             'Mark DMG',
             '31.6%',
             '5',
-            '26%/28%/31%/39%/41%/44%/49%/52%/54%/60%/62%/65%/67%'
+            '26.1%/28.7%/31.3%/39.1%/41.7%/44.3%/49.6%/52.2%/54.8%/60%/62.6%/65.2%/67.8%'
           ],
           rarity: 1,
           stype: 42,
@@ -7685,7 +7824,7 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -7732,7 +7871,7 @@ export const allPotentials = {
         {
           name: 'Tall Tree Attracts Wind',
           icon: '512311',
-          description: 'Ann can dodge one more time.\nWhen dodging, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          description: 'Ann can dodge one more time.\u000bWhen dodging, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
           shortDescription: 'Ann can dodge one more time. Increases her &Param1& when dodging.',
           params: [
             'DEF',
@@ -7772,7 +7911,7 @@ export const allPotentials = {
           description: 'When any Trekker in the squad triggers a ##Ventus Mark#1017#, there is a 30% chance to restore <color=#ec6d21>&Param1&</color> HP to Ann. This effect can only be triggered once every 5s.',
           shortDescription: 'When any Trekker in the squad triggers a ##Ventus Mark#1017#, there is a chance to restore Ann\'s HP.',
           params: [
-            '3.8/5.1/6.4/7.7/9/10.3/11.6/12.9/14.2'
+            '3.8%/5.1%/6.4%/7.7%/9%/10.3%/11.6%/12.9%/14.2%'
           ],
           rarity: 2,
           stype: 41,
@@ -7781,14 +7920,14 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Wind\'s Track',
           icon: '512312',
-          description: 'Ann can dodge through barriers.\nWhen Ann dodges through barriers, increases all other friendly units\' &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          description: 'Ann can dodge through barriers.\u000bWhen Ann dodges through barriers, increases all other friendly units\' &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
           shortDescription: 'When Ann dodges through barriers, increases all other friendly units\' &Param1&.',
           params: [
             'Skill DMG',
@@ -7806,7 +7945,7 @@ export const allPotentials = {
           description: 'There is <color=#ec6d21>&Param1&</color> more chance to generate a Wind Burst.',
           shortDescription: 'The Wind Burst is more likely to be generated.',
           params: [
-            ''
+            '3.5%/7%/10.5%/14%/17.5%/21%/24.5%/28%/31.5%'
           ],
           rarity: 2,
           stype: 41,
@@ -7819,7 +7958,7 @@ export const allPotentials = {
           description: 'When any Trekker in the squad triggers a ##Ventus Mark#1017#, there is a <color=#ec6d21>&Param1&</color> chance to reduce Puffloon Spits\' Cooldown by 1s, up to a total of 10s.',
           shortDescription: 'When any Trekker in the squad triggers a ##Ventus Mark#1017#, there is a chance to reduce Skill Cooldown.',
           params: [
-            ''
+            '20%/30%/40%/50%/60%/70%/80%/90%/100%'
           ],
           rarity: 2,
           stype: 41,
@@ -7828,7 +7967,7 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -7838,7 +7977,7 @@ export const allPotentials = {
           description: 'When dodging, Ann creates 2 Wind Bursts and increases squadmates\' &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.',
           shortDescription: 'When dodging, Ann creates Wind Bursts and increases squadmates\' &Param2&.',
           params: [
-            '13%/15%/16%/20%/21%/23%/26%/27%/28%/31%/32%/34%/35%',
+            '13.7%/15.1%/16.4%/20.5%/21.9%/23.3%/26%/27.4%/28.8%/31.5%/32.9%/34.2%/35.6%',
             'ATK',
             '11%/17%/24%/30%/36%/43%/49%/56%/62%',
             '4'
@@ -7864,7 +8003,7 @@ export const allPotentials = {
         {
           name: 'Warm Wind Guard',
           icon: '512322',
-          description: 'After passing through the wall of wind, the main Trekker gains a shield equal to <color=#0abec5>&Param1&</color> of Ann\'s Base Max HP, and their &Param4& is increased by <color=#0abec5>&Param3&</color> for &Param2&s. \nThis effect can only be triggered once every 2s.',
+          description: 'After passing through the wall of wind, the main Trekker gains a shield equal to <color=#0abec5>&Param1&</color> of Ann\'s Base Max HP, and their &Param4& is increased by <color=#0abec5>&Param3&</color> for &Param2&s. \u000bThis effect can only be triggered once every 2s.',
           shortDescription: 'After passing through the wall of wind, the main Trekker gains a shield and &Param4& is increased.',
           params: [
             '10%',
@@ -7883,7 +8022,7 @@ export const allPotentials = {
           description: 'The wall of wind will constantly deal AoE DMG, with each hit dealing <color=#0abec5>&Param1& of ATK</color> as Ventus Skill DMG. Also increases the targets\' &Param4& by <color=#0abec5>&Param2&</color> for &Param3&s.',
           shortDescription: 'The wall of wind will constantly attack nearby targets. Also increases their &Param4&.',
           params: [
-            '17%/18%/20%/25%/27%/29%/32%/34%/35%/39%/41%/42%/44%',
+            '17.1%/18.8%/20.5%/25.6%/27.3%/29%/32.4%/34.1%/35.8%/39.3%/41%/42.7%/44.4%',
             '16%',
             '6',
             'Ventus DMG Taken'
@@ -8062,7 +8201,7 @@ export const allPotentials = {
         {
           name: 'Mountain\'s Entice',
           icon: '512342',
-          description: 'Increases Ann\'s &Param2& by <color=#ec6d21>&Param1&</color>. \nCall of the Wild (Ultimate) can pull in nearby targets.',
+          description: 'Increases Ann\'s &Param2& by <color=#ec6d21>&Param1&</color>. \u000bCall of the Wild (Ultimate) can pull in nearby targets.',
           shortDescription: 'Increases Ann\'s &Param2&. The Ultimate can pull in nearby targets.',
           params: [
             '34%/54%/74%/95%/115%/135%/156%/176%/196%',
@@ -8079,7 +8218,7 @@ export const allPotentials = {
           description: 'When Call of the Wild (Ultimate) blocks hostile projectiles, the main Trekker gains <color=#ec6d21>&Param1&</color> Energy.',
           shortDescription: 'When the Ultimate blocks hostile projectiles, the main Trekker gains Energy.',
           params: [
-            ''
+            '8/11/14/17/19/22/25/28/31'
           ],
           rarity: 2,
           stype: 41,
@@ -8160,7 +8299,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Freezing Swirl'
           ],
           rarity: 1,
           stype: 42,
@@ -8170,7 +8309,7 @@ export const allPotentials = {
         {
           name: 'Rapid Verdict',
           icon: '512502',
-          description: '&Param10& (Main Skill) cannot be charged. \nWhen it ends, deals <color=#0abec5>&Param1& of ATK</color> as AoE Aqua Skill DMG. For each target hit, reduces Skill Cooldown by <color=#0abec5>2</color>s, up to a total of <color=#0abec5>6</color>s.',
+          description: '&Param10& (Main Skill) cannot be charged. \u000bWhen it ends, deals <color=#0abec5>&Param1& of ATK</color> as AoE Aqua Skill DMG. For each target hit, reduces Skill Cooldown by <color=#0abec5>2</color>s, up to a total of <color=#0abec5>6</color>s.',
           shortDescription: 'The Main Skill cannot be charged. When it ends, deals additional DMG.',
           params: [
             '64%/74%/83%/112%/121%/130%/148%/156%/163%/179%/192%/204%/217%',
@@ -8182,7 +8321,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Freezing Swirl'
           ],
           rarity: 1,
           stype: 42,
@@ -8204,7 +8343,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Freezing Swirl'
           ],
           rarity: 1,
           stype: 42,
@@ -8214,7 +8353,7 @@ export const allPotentials = {
         {
           name: 'Unstoppable March',
           icon: '512504',
-          description: 'While casting &Param10& (Main Skill), Freesia is <color=#0abec5>immune to control</color>, and her Attack Range is increased by <color=#0abec5>50%</color>. \nWhen she deals damage, increases Skill DMG by <color=#0abec5>&Param1&</color>, up to &Param2& stacks.',
+          description: 'While casting &Param10& (Main Skill), Freesia is <color=#0abec5>immune to control</color>, and her Attack Range is increased by <color=#0abec5>50%</color>. \u000bWhen she deals damage, increases Skill DMG by <color=#0abec5>&Param1&</color>, up to &Param2& stacks.',
           shortDescription: 'While casting the Main Skill, Freesia is immune to control, and her Attack Range and Skill DMG are increased.',
           params: [
             '4.6%',
@@ -8226,7 +8365,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Freezing Swirl'
           ],
           rarity: 1,
           stype: 42,
@@ -8250,7 +8389,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Freezing Swirl'
           ],
           rarity: 2,
           stype: 41,
@@ -8260,10 +8399,10 @@ export const allPotentials = {
         {
           name: 'Frost Gift',
           icon: '512508',
-          description: 'When &Param10& (Main Skill) deals DMG to a normal target with ##Frozen#1002#, there is a &Param1& chance to trigger ##Shattered Ice#2007#.\nWhen dealing DMG to an elite or boss target with ##Chill#1027#/##Frozen#1002#, there is a &Param1& chance to increase the DMG dealt by <color=#ec6d21>&Param2&</color>.',
+          description: 'When &Param10& (Main Skill) deals DMG to a normal target with ##Frozen#1002#, there is a &Param1& chance to trigger ##Shattered Ice#2007#.\u000bWhen &Param10& (Main Skill) deals DMG to an elite or boss target with ##Chill#1027#/##Frozen#1002#, there is a &Param1& chance to increase the DMG dealt by <color=#ec6d21>&Param2&</color>.',
           shortDescription: 'The Main Skill has a chance to trigger ##Shattered Ice#2007# or increase the DMG dealt.',
           params: [
-            '500000',
+            '50%',
             '19%/31%/42%/54%/65%/77%/88%/100%/111%',
             '',
             '',
@@ -8272,7 +8411,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Freezing Swirl'
           ],
           rarity: 2,
           stype: 41,
@@ -8300,8 +8439,16 @@ export const allPotentials = {
           description: 'When Freesia triggers ##Aqua Mark: Torrent#1018#, if she is in ##Berserk#2014#, extends the duration of her Berserk by <color=#ec6d21>&Param1&</color>s. This effect can only be triggered <color=#ec6d21>&Param2&</color> times.',
           shortDescription: 'When Freesia triggers ##Aqua Mark#1018#, if she is in ##Berserk#2014#, extends the duration of her Berserk.',
           params: [
+            '1/2/2/3/3/4/4/5/5',
+            '1/1/2/2/3/3/4/4/5',
             '',
-            ''
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Freezing Swirl'
           ],
           rarity: 1,
           stype: 41,
@@ -8310,7 +8457,7 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             2014: {
               id: 2014,
@@ -8332,8 +8479,8 @@ export const allPotentials = {
             '',
             '',
             '',
-            '',
-            ''
+            'Elegy of Frost',
+            'Freezing Swirl'
           ],
           rarity: 1,
           stype: 41,
@@ -8360,7 +8507,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Freezing Swirl'
           ],
           rarity: 1,
           stype: 41,
@@ -8382,7 +8529,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Elegy of Frost'
           ],
           rarity: 2,
           stype: 41,
@@ -8391,7 +8538,7 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             1027: {
               id: 1027,
@@ -8414,7 +8561,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Freezing Swirl'
           ],
           rarity: 2,
           stype: 41,
@@ -8441,7 +8588,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Freezing Swirl'
           ],
           rarity: 2,
           stype: 41,
@@ -8456,11 +8603,19 @@ export const allPotentials = {
         {
           name: 'Desperate Counterattack',
           icon: '512513',
-          description: 'Freesia can dodge one more time.\nWhen Freesia triggers ##Aqua Mark: Torrent#1018#, she gains <color=#ec6d21>&Param1&</color> Energy. This effect can only be triggered once every &Param2&s.',
-          shortDescription: 'Freesia can dodge one more time.\nWhen Freesia triggers ##Aqua Mark#1018#, she gains Energy.',
+          description: 'Freesia can dodge one more time.\u000bWhen Freesia triggers ##Aqua Mark: Torrent#1018#, she gains <color=#ec6d21>&Param1&</color> Energy. This effect can only be triggered once every &Param2&s.',
+          shortDescription: 'Freesia can dodge one more time.\u000bWhen Freesia triggers ##Aqua Mark#1018#, she gains Energy.',
           params: [
+            '5/6/7/8/9/11/12/13/14',
+            '5',
             '',
-            '5'
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Freezing Swirl'
           ],
           rarity: 2,
           stype: 41,
@@ -8469,7 +8624,7 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -8490,7 +8645,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Frost Bloom'
           ],
           rarity: 1,
           stype: 42,
@@ -8512,7 +8667,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Frost Bloom'
           ],
           rarity: 1,
           stype: 42,
@@ -8534,7 +8689,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Frost Bloom'
           ],
           rarity: 1,
           stype: 42,
@@ -8552,7 +8707,16 @@ export const allPotentials = {
           description: 'When Freesia hits targets inflicted with ##Chill#1027#/##Frozen#1002#, deals an additional <color=#0abec5>&Param1& of ATK</color> as AoE Aqua Skill DMG.',
           shortDescription: 'When Freesia hits targets inflicted with ##Chill#1027#/##Frozen#1002#, deals additional DMG.',
           params: [
-            '80%/92%/105%/141%/152%/163%/186%/195%/205%/224%/240%/256%/273%'
+            '80%/92%/105%/141%/152%/163%/186%/195%/205%/224%/240%/256%/273%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Frost Bloom'
           ],
           rarity: 1,
           stype: 42,
@@ -8586,7 +8750,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Frost Bloom'
           ],
           rarity: 2,
           stype: 41,
@@ -8601,7 +8765,14 @@ export const allPotentials = {
           params: [
             '3.4%/5.4%/7.4%/9.4%/11.4%/13.4%/15.4%/17.4%/19.4%',
             '3',
-            '10'
+            '10',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Frost Bloom'
           ],
           rarity: 1,
           stype: 41,
@@ -8628,7 +8799,16 @@ export const allPotentials = {
           description: 'When Freesia squads up with Aqua Trekkers only, increases the squad\'s Crit Rate by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'When Freesia squads up with Aqua Trekkers only, increases the squad\'s Crit Rate.',
           params: [
-            '5%/7%/9%/10%/12%/14%/15%/17%/19%'
+            '5%/7%/9%/10%/12%/14%/15%/17%/19%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Frost Bloom'
           ],
           rarity: 2,
           stype: 41,
@@ -8650,7 +8830,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Frost Bloom'
           ],
           rarity: 1,
           stype: 41,
@@ -8664,7 +8844,15 @@ export const allPotentials = {
           shortDescription: 'When Freesia is on the battlefield, increases her ATK over time.',
           params: [
             '2%/3%/4%/5%/6%/7%/8%/9%/10%',
-            '25'
+            '25',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Frost Bloom'
           ],
           rarity: 2,
           stype: 41,
@@ -8686,7 +8874,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Elegy of Frost'
           ],
           rarity: 2,
           stype: 41,
@@ -8695,7 +8883,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -8714,7 +8902,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Frost Bloom'
           ],
           rarity: 2,
           stype: 41,
@@ -8736,7 +8924,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Frost Bloom'
           ],
           rarity: 2,
           stype: 41,
@@ -8754,7 +8942,7 @@ export const allPotentials = {
           description: 'After casting &Param10& (Support Skill), there is a <color=#ec6d21>&Param1&</color> chance to increase the squad\'s &Param5& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
           shortDescription: 'After casting the Support Skill, there is a chance to increase the squad\'s &Param5&.',
           params: [
-            '',
+            '25%/25%/38%/38%/50%/50%/60%/60%/70%',
             '30%/48%/66%/84%/102%/120%/138%/156%/174%',
             '15',
             '2',
@@ -8763,7 +8951,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Frost Bloom'
           ],
           rarity: 1,
           stype: 41,
@@ -8775,7 +8963,7 @@ export const allPotentials = {
         {
           name: 'Ice Vortex',
           icon: '512541',
-          description: 'Increases the &Param3& of &Param10& (Ultimate) by <color=#ec6d21>&Param4&</color>.\nWhile Freesia is in ##Berserk#2014#, every time the Ultimate hits a target, increases Freesia\'s Crit DMG by <color=#ec6d21>&Param1&</color>, stacking up to &Param2& times.',
+          description: 'Increases the &Param3& of &Param10& (Ultimate) by <color=#ec6d21>&Param4&</color>.\u000bWhile Freesia is in ##Berserk#2014#, every time the Ultimate hits a target, increases Freesia\'s Crit DMG by <color=#ec6d21>&Param1&</color>, stacking up to &Param2& times.',
           shortDescription: 'Increases Ultimate DMG. While Freesia is in ##Berserk#2014#, every time the Ultimate hits a target, increases Freesia\'s Crit DMG.',
           params: [
             '20%/32%/44%/56%/69%/81%/93%/105%/117%',
@@ -8787,7 +8975,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Elegy of Frost'
           ],
           rarity: 2,
           stype: 41,
@@ -8807,7 +8995,14 @@ export const allPotentials = {
           params: [
             '26%/41%/57%/72%/88%/103%/119%/134%/150%',
             '15',
-            '3'
+            '3',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Elegy of Frost'
           ],
           rarity: 2,
           stype: 41,
@@ -8822,13 +9017,19 @@ export const allPotentials = {
         {
           name: 'Frost Slash',
           icon: '512543',
-          description: 'When Freesia enters the ##Berserk#2014# status, she inflicts ##Frozen#1002# on nearby targets for &Param1&s.\nWithin &Param2&s after casting the Ultimate, Auto Attack DMG dealt on an elite or boss target with ##Chill#1027#/##Frozen#1002# have a &Param3& chance to increase by <color=#ec6d21>&Param4&</color>.\nAuto Attack DMG dealt on a normal target with ##Frozen#1002# have a &Param3& chance to trigger ##Shattered Ice#2007#.',
+          description: 'When Freesia enters the ##Berserk#2014# status, she inflicts ##Frozen#1002# on nearby targets for &Param1&s.\u000bWithin &Param2&s after casting the Ultimate, Auto Attack DMG dealt on an elite or boss target with ##Chill#1027#/##Frozen#1002# have a &Param3& chance to increase by <color=#ec6d21>&Param4&</color>.\u000bAuto Attack DMG dealt on a normal target with ##Frozen#1002# have a &Param3& chance to trigger ##Shattered Ice#2007#.',
           shortDescription: 'When Freesia enters the ##Berserk#2014# status, she inflicts ##Frozen#1002# on nearby targets. After casting the Ultimate, Freesia\'s Auto Attacks have a chance to trigger ##Shattered Ice#2007# or increase DMG.',
           params: [
             '3',
             '10',
-            '500000',
-            '62%/100%/137%/175%/212%/249%/287%/324%/362%'
+            '50%',
+            '62%/100%/137%/175%/212%/249%/287%/324%/362%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Elegy of Frost'
           ],
           rarity: 2,
           stype: 41,
@@ -8919,7 +9120,7 @@ export const allPotentials = {
           description: 'When casting Hat Toss (Main Skill), throws <color=#0abec5>2</color> additional top hats, dealing <color=#0abec5>&Param1& of ATK</color> as Ignis Skill DMG every 0.25s.',
           shortDescription: 'When casting the Main Skill, throws two extra top hats.',
           params: [
-            '13%/15%/16%/20%/21%/23%/26%/27%/28%/31%/32%/34%/35%'
+            '13.7%/15%/16.4%/20.5%/21.9%/23.3%/26%/27.4%/28.7%/31.5%/32.8%/34.2%/35.6%'
           ],
           rarity: 1,
           stype: 42,
@@ -8929,8 +9130,8 @@ export const allPotentials = {
         {
           name: 'Ending Song',
           icon: '512602',
-          description: 'Increases Flora\'s Skill DMG by <color=#0abec5>&Param1&</color>.\nHat Toss now has two strikes. When launching the second strike or when the top hat reaches its max distance, it will return to Flora instantly.',
-          shortDescription: 'Increases Flora\'s Skill DMG.\nHat Toss now has two strikes. When launching the second strike or when the top hat reaches its max distance, it will return to Flora instantly.',
+          description: 'Increases Flora\'s Skill DMG by <color=#0abec5>&Param1&</color>.\u000bHat Toss now has two strikes. When launching the second strike or when the top hat reaches its max distance, it will return to Flora instantly.',
+          shortDescription: 'Increases Flora\'s Skill DMG.\u000bHat Toss now has two strikes. When launching the second strike or when the top hat reaches its max distance, it will return to Flora instantly.',
           params: [
             '10%',
             'Skill DMG'
@@ -8956,7 +9157,7 @@ export const allPotentials = {
         {
           name: 'Other Self',
           icon: '512604',
-          description: 'When casting Hat Toss (Main Skill), summons a clone. \nThe clone has <color=#0abec5>33%</color> of Flora\'s ATK, deals Auto Attack DMG, and lasts for 8s.',
+          description: 'When casting Hat Toss (Main Skill), summons a clone. \u000bThe clone has <color=#0abec5>33%</color> of Flora\'s ATK, deals Auto Attack DMG, and lasts for 8s.',
           shortDescription: 'When casting the Skill, summons a clone.',
           params: [],
           rarity: 1,
@@ -8999,8 +9200,8 @@ export const allPotentials = {
         {
           name: 'Rhythm Surge',
           icon: '512611',
-          description: 'Increases Flora\'s &Param4& by <color=#ec6d21>&Param1&</color>.\nAfter casting Hat Toss (Main Skill), increases her ATK SPD by &Param2& for &Param3&s.',
-          shortDescription: 'Increases Flora\'s &Param4&.\nAfter casting the Main Skill, increases her ATK SPD.',
+          description: 'Increases Flora\'s &Param4& by <color=#ec6d21>&Param1&</color>.\u000bAfter casting Hat Toss (Main Skill), increases her ATK SPD by &Param2& for &Param3&s.',
+          shortDescription: 'Increases Flora\'s &Param4&.\u000bAfter casting the Main Skill, increases her ATK SPD.',
           params: [
             '11%/17%/23%/29%/36%/42%/48%/55%/61%',
             '50%',
@@ -9052,7 +9253,7 @@ export const allPotentials = {
           params: [
             '40%',
             '2.5',
-            ''
+            '10/9/8/7/6/5/4/4/4'
           ],
           rarity: 2,
           stype: 41,
@@ -9076,8 +9277,8 @@ export const allPotentials = {
         {
           name: 'Chekhov\'s Arm',
           icon: '512610',
-          description: 'Increases Flora\'s &Param2& by <color=#ec6d21>&Param1&</color>.\nThe fiery bird from her Auto Attacks can pierce through targets and has a 50% chance to inflict ##Ignis Mark: Sacred Flame#2013# after dealing DMG.',
-          shortDescription: 'Increases Flora\'s &Param2&.\nThe fiery bird from her Auto Attacks can pierce through targets and has a chance to inflict ##Ignis Mark: Sacred Flame#2013#.',
+          description: 'Increases Flora\'s &Param2& by <color=#ec6d21>&Param1&</color>.\u000bThe fiery bird from her Auto Attacks can pierce through targets and has a 50% chance to inflict ##Ignis Mark: Sacred Flame#2013# after dealing DMG.',
+          shortDescription: 'Increases Flora\'s &Param2&.\u000bThe fiery bird from her Auto Attacks can pierce through targets and has a chance to inflict ##Ignis Mark: Sacred Flame#2013#.',
           params: [
             '18%/29%/40%/50%/61%/72%/83%/94%/104%',
             'ATK'
@@ -9089,7 +9290,7 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -9109,7 +9310,7 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -9118,8 +9319,8 @@ export const allPotentials = {
         {
           name: 'Ember of Tomorrow',
           icon: '512621',
-          description: 'Spawns <color=#0abec5>2</color> more Soulflare Butterflies. \nEach stack of ##Butterfly Mark#2021# increases the target\'s &Param3& by an additional <color=#0abec5>&Param1&</color>.',
-          shortDescription: 'Spawns more Soulflare Butterflies. \nEach stack of ##Butterfly Mark#2021# increases the target\'s &Param3&.',
+          description: 'Spawns <color=#0abec5>2</color> more Soulflare Butterflies. \u000bEach stack of ##Butterfly Mark#2021# increases the target\'s &Param3& by an additional <color=#0abec5>&Param1&</color>.',
+          shortDescription: 'Spawns more Soulflare Butterflies. \u000bEach stack of ##Butterfly Mark#2021# increases the target\'s &Param3&.',
           params: [
             '8%',
             '',
@@ -9142,7 +9343,7 @@ export const allPotentials = {
           shortDescription: 'When the main Ignis Trekker deals DMG to a target with Butterfly Mark, there is a chance to spawn a Soulflare Butterfly.',
           params: [
             '',
-            '17%/19%/21%/26%/28%/30%/34%/35%/37%/41%/43%/44%/46%'
+            '17.9%/19.7%/21.5%/26.9%/28.7%/30.5%/34.1%/35.9%/37.6%/41.2%/43%/44.8%/46.6%'
           ],
           rarity: 1,
           stype: 42,
@@ -9157,7 +9358,7 @@ export const allPotentials = {
         {
           name: 'Ashes of the Past',
           icon: '512623',
-          description: 'Spawns <color=#0abec5>2</color> more Mindflare Butterflies.\nWhile Mindflare Butterflies are present, increases the main Ignis Trekker\'s &Param2& by <color=#0abec5>&Param1&</color>.',
+          description: 'Spawns <color=#0abec5>2</color> more Mindflare Butterflies.\u000bWhile Mindflare Butterflies are present, increases the main Ignis Trekker\'s &Param2& by <color=#0abec5>&Param1&</color>.',
           shortDescription: 'Spawns more Mindflare Butterflies. Increases the main Ignis Trekker\'s &Param2&.',
           params: [
             '12%',
@@ -9175,7 +9376,7 @@ export const allPotentials = {
           shortDescription: 'Mindflare Butterfly has a chance to increase the main Ignis Trekker\'s DMG and spawn a ##Scorched Butterfly#2019#.',
           params: [
             '14%',
-            '11%/12%/13%/17%/18%/19%/21%/23%/24%/26%/27%/28%/29%',
+            '11.47%/12.6%/13.8%/17.2%/18.4%/19.5%/21.8%/23%/24.1%/26.4%/27.5%/28.7%/29.8%',
             'Ignis DMG'
           ],
           rarity: 1,
@@ -9280,7 +9481,7 @@ export const allPotentials = {
           description: 'When an ally lands a Crit Hit, the main Trekker\'s HP is restored by <color=#ec6d21>&Param1&</color>. This effect can only be triggered once every 6s.',
           shortDescription: 'When an ally lands a Crit Hit, restores the main Trekker\'s HP.',
           params: [
-            '1.6/2.1/2.7/3.2/3.7/4.3/4.8/5.3/5.9'
+            '1.6%/2.1%/2.7%/3.2%/3.7%/4.3%/4.8%/5.3%/5.9%'
           ],
           rarity: 1,
           stype: 41,
@@ -9290,12 +9491,12 @@ export const allPotentials = {
         {
           name: 'Perfect Acting',
           icon: '512627',
-          description: 'When casting Flutter Flare (Support Skill), increases the main Trekker\'s &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s. \nWhen the main Trekker lands a Crit Hit, spawns a ##Scorched Butterfly#2019#, dealing <color=#ec6d21>&Param3& of ATK</color> as Ignis Skill DMG. This effect can only be triggered once per second.',
-          shortDescription: 'When casting the Support Skill, increases the main Trekker\'s &Param4&. \nWhen the main Trekker lands a Crit Hit, spawns a ##Scorched Butterfly#2019#.',
+          description: 'When casting Flutter Flare (Support Skill), increases the main Trekker\'s &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s. \u000bWhen the main Trekker lands a Crit Hit, spawns a ##Scorched Butterfly#2019#, dealing <color=#ec6d21>&Param3& of ATK</color> as Ignis Skill DMG. This effect can only be triggered once per second.',
+          shortDescription: 'When casting the Support Skill, increases the main Trekker\'s &Param4&. \u000bWhen the main Trekker lands a Crit Hit, spawns a ##Scorched Butterfly#2019#.',
           params: [
             '18%/28%/39%/49%/60%/71%/81%/92%/102%',
             '10',
-            '8%/11%/14%/17%/20%/23%/26%/29%/32%',
+            '8.9%/11.8%/14.8%/17.8%/20.7%/23.7%/26.6%/29.6%/32.6%',
             'ATK'
           ],
           rarity: 1,
@@ -9315,7 +9516,7 @@ export const allPotentials = {
           description: 'When Mindflare Butterflies die, they will transform into ##Scorched Butterflies#2019#, each dealing <color=#ec6d21>&Param1& of ATK</color> as Ignis Skill DMG.',
           shortDescription: 'When Mindflare Butterflies die, they will transform into ##Scorched Butterflies#2019#.',
           params: [
-            '14%/19%/24%/29%/33%/38%/43%/48%/53%'
+            '14.5%/19.4%/24.2%/29%/33.9%/38.7%/43.6%/48.4%/53.2%'
           ],
           rarity: 2,
           stype: 41,
@@ -9376,7 +9577,7 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -9468,14 +9669,14 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Stream: True Charged Strike',
           icon: '512702',
-          description: 'Adds a second phase to the Skill, dealing <color=#0abec5>&Param1& of ATK x2</color>, <color=#0abec5>&Param2& of ATK</color>, and <color=#0abec5>&Param7& of ATK</color> as Aqua Skill DMG.\nIf the second phase is cast after a 0.3s delay, increases its Attack Range by 30% and boosts the target\'s &Param5& by <color=#0abec5>&Param3&</color> for &Param4&s.',
+          description: 'Adds a second phase to the Skill, dealing <color=#0abec5>&Param1& of ATK x2</color>, <color=#0abec5>&Param2& of ATK</color>, and <color=#0abec5>&Param7& of ATK</color> as Aqua Skill DMG.\u000bIf the second phase is cast after a 0.3s delay, increases its Attack Range by 30% and boosts the target\'s &Param5& by <color=#0abec5>&Param3&</color> for &Param4&s.',
           shortDescription: 'Adds a second phase to the Skill. When cast at the right moment, applies a bonus effect.',
           params: [
             '32%/36%/39%/48%/52%/55%/61%/65%/68%/71%/74%/77%/81%',
@@ -9506,7 +9707,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -9525,7 +9726,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -9581,7 +9782,7 @@ export const allPotentials = {
         {
           name: 'Muddy Engulf',
           icon: '512706',
-          description: 'When Teresa deals Skill DMG, increases the target\'s &Param3& by <color=#ec6d21>&Param1&</color> for &Param4&s.\nIf the target does not have broken resilience, increases their &Param3& by <color=#ec6d21>&Param2&</color> instead.',
+          description: 'When Teresa deals Skill DMG, increases the target\'s &Param3& by <color=#ec6d21>&Param1&</color> for &Param4&s.\u000bIf the target does not have broken resilience, increases their &Param3& by <color=#ec6d21>&Param2&</color> instead.',
           shortDescription: 'When Teresa deals Skill DMG, increases the target\'s &Param3&.',
           params: [
             '9%/14%/19%/24%/30%/34%/40%/45%/50%',
@@ -9597,8 +9798,8 @@ export const allPotentials = {
         {
           name: 'Magic Sword Siphoning',
           icon: '512709',
-          description: 'Increases &Param4& by <color=#ec6d21>&Param2&</color>. \nWhen a squadmate hits a target with ##Aqua Mark: Torrent#2008#, reduces the Cooldown of Limpid Stream (Main Skill) by &Param1&s. This effect can only be triggered once every 4s.',
-          shortDescription: 'Increases &Param4&. \nWhen a squadmate hits a target with ##Aqua Mark: Torrent#2008#, reduces the Cooldown of Limpid Stream (Main Skill).',
+          description: 'Increases &Param4& by <color=#ec6d21>&Param2&</color>. \u000bWhen a squadmate hits a target with ##Aqua Mark: Torrent#2008#, reduces the Cooldown of Limpid Stream (Main Skill) by &Param1&s. This effect can only be triggered once every 4s.',
+          shortDescription: 'Increases &Param4&. \u000bWhen a squadmate hits a target with ##Aqua Mark: Torrent#2008#, reduces the Cooldown of Limpid Stream (Main Skill).',
           params: [
             '1',
             '10%/16%/22%/28%/34%/40%/46%/52%/58%',
@@ -9612,7 +9813,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -9622,7 +9823,7 @@ export const allPotentials = {
           description: 'Any of Teresa\'s attacks can stun targets for 2s. This effect can only be triggered once every <color=#ec6d21>&Param1&</color>s.',
           shortDescription: 'Any of Teresa\'s attacks can stun targets.',
           params: [
-            ''
+            '30/27/24/21/18/15/12/9/6'
           ],
           rarity: 2,
           stype: 41,
@@ -9678,8 +9879,8 @@ export const allPotentials = {
         {
           name: 'Surge: Infinite',
           icon: '512721',
-          description: '<color=#0abec5>Doubles</color> the duration of Surging Shield. \nWhile Surging Shield is active, increases the Aqua main Trekker\'s &Param1& by <color=#0abec5>&Param2&</color>.',
-          shortDescription: 'Increases the duration of Surging Shield. \nWhile Surging Shield is active, increases the Aqua main Trekker\'s &Param1&.',
+          description: '<color=#0abec5>Doubles</color> the duration of Surging Shield. \u000bWhile Surging Shield is active, increases the Aqua main Trekker\'s &Param1& by <color=#0abec5>&Param2&</color>.',
+          shortDescription: 'Increases the duration of Surging Shield. \u000bWhile Surging Shield is active, increases the Aqua main Trekker\'s &Param1&.',
           params: [
             'ATK',
             '21.9%'
@@ -9704,7 +9905,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -9725,7 +9926,7 @@ export const allPotentials = {
           description: 'Increases Tidal Domain\'s DMG Multiplier by <color=#0abec5>&Param2&</color>, and can knock back targets repeatedly.',
           shortDescription: 'Increases Tidal Domain\'s DMG Multiplier, and can knock back targets repeatedly.',
           params: [
-            '0%/0%/0%/0%/0%/0%/0%/0%/0%/0%/0%/0%/0%',
+            '0%',
             '44%'
           ],
           rarity: 1,
@@ -9754,8 +9955,8 @@ export const allPotentials = {
         {
           name: 'Stay Away!',
           icon: '512728',
-          description: 'Reduces Tidal Domain\'s Attack Interval by 50%.\nWhen Tidal Domain deals DMG, increases the main Trekker\'s &Param2& by <color=#ec6d21>&Param1&</color> for &Param3&s, stacking up to &Param4& times. This effect can only be triggered once every 0.5s.',
-          shortDescription: 'Reduces Tidal Domain\'s Attack Interval. \nWhen Tidal Domain deals DMG, increases the main Trekker\'s &Param2&.',
+          description: 'Reduces Tidal Domain\'s Attack Interval by 50%.\u000bWhen Tidal Domain deals DMG, increases the main Trekker\'s &Param2& by <color=#ec6d21>&Param1&</color> for &Param3&s, stacking up to &Param4& times. This effect can only be triggered once every 0.5s.',
+          shortDescription: 'Reduces Tidal Domain\'s Attack Interval. \u000bWhen Tidal Domain deals DMG, increases the main Trekker\'s &Param2&.',
           params: [
             '1.5%/2%/2.5%/3%/3.5%/4%/4.5%/5%/5.5%',
             'ATK',
@@ -9784,8 +9985,8 @@ export const allPotentials = {
         {
           name: 'Hold On!',
           icon: '512726',
-          description: 'While Surging Shield is active, increases the main Trekker\'s &Param2& by <color=#ec6d21>&Param1&</color>.\nWhen the main Trekker is attacked, reduces the Cooldown of Billowing Tide (Support Skill) by 1s. This effect can only be triggered once every 4s.',
-          shortDescription: 'While Surging Shield is active, increases the main Trekker\'s &Param2&. \nWhen the main Trekker is attacked, reduces the Cooldown of Billowing Tide (Support Skill).',
+          description: 'While Surging Shield is active, increases the main Trekker\'s &Param2& by <color=#ec6d21>&Param1&</color>.\u000bWhen the main Trekker is attacked, reduces the Cooldown of Billowing Tide (Support Skill) by 1s. This effect can only be triggered once every 4s.',
+          shortDescription: 'While Surging Shield is active, increases the main Trekker\'s &Param2&. \u000bWhen the main Trekker is attacked, reduces the Cooldown of Billowing Tide (Support Skill).',
           params: [
             '12%/16%/19%/23%/27%/31%/35%/39%/43%',
             'ATK'
@@ -9845,7 +10046,7 @@ export const allPotentials = {
           description: 'When the main Aqua Trekker within Tidal Domain deals DMG, there is a 50% chance to create a geyser at the target\'s location, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Aqua Skill DMG and inflicting ##Aqua Mark: Torrent#2008#.',
           shortDescription: 'When the main Aqua Trekker within Tidal Domain deals DMG, there is a chance to create a geyser at the target\'s location, dealing AoE Aqua Skill DMG and inflicting ##Aqua Mark: Torrent#2008#.',
           params: [
-            '14%/18%/23%/28%/32%/37%/42%/46%/51%'
+            '14%/18.7%/23.3%/28%/32.6%/37.3%/42%/46.6%/51.3%'
           ],
           rarity: 2,
           stype: 41,
@@ -9854,7 +10055,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -9920,7 +10121,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             },
             1027: {
               id: 1027,
@@ -9995,11 +10196,19 @@ export const allPotentials = {
         {
           name: 'Condensation Orbs',
           icon: '513001',
-          description: 'When the ##Advertising Doll#4017# disappears, extends the duration of ##Agile#2015# State by <color=#0abec5>&Param2&</color>s.\nWhile ##Agile#2015# State is active, every 10 Auto Attacks generate 1 water orb, accumulating up to <color=#0abec5>7</color> orbs. When ##Agile#2015# State ends, the next Auto Attack fires all water orbs to pierce through the target, with each orb dealing <color=#0abec5>&Param1&</color> of ATK as Aqua Skill DMG.',
-          shortDescription: 'Extends the duration of Donna\'s ##Agile#2015# State.\nWhile ##Agile#2015# State is active, Auto Attacks accumulate water orbs which will all be fired to deal DMG after ##Agile#2015# State ends.',
+          description: 'When the ##Advertising Doll#4017# disappears, extends the duration of ##Agile#2015# State by <color=#0abec5>&Param2&</color>s.\u000bWhile ##Agile#2015# State is active, every 10 Auto Attacks generate 1 water orb, accumulating up to <color=#0abec5>7</color> orbs. When ##Agile#2015# State ends, the next Auto Attack fires all water orbs to pierce through the target, with each orb dealing <color=#0abec5>&Param1&</color> of ATK as Aqua Skill DMG.',
+          shortDescription: 'Extends the duration of Donna\'s ##Agile#2015# State.\u000bWhile ##Agile#2015# State is active, Auto Attacks accumulate water orbs which will all be fired to deal DMG after ##Agile#2015# State ends.',
           params: [
             '51%/59%/67%/90%/97%/104%/119%/125%/131%/143%/154%/164%/174%',
-            '3'
+            '3',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Rain Call: Volley Chase'
           ],
           rarity: 1,
           stype: 42,
@@ -10022,7 +10231,16 @@ export const allPotentials = {
           description: 'While Donna is in ##Agile#2015# State, she fires <color=#0abec5>4</color> additional ice spikes with each Auto Attack, each spike dealing <color=#0abec5>&Param1&</color> of ATK as Aqua Skill DMG.',
           shortDescription: 'While Donna is in ##Agile#2015# State, her Auto Attacks deal additional DMG.',
           params: [
-            '4%/5%/6%/8%/8%/9%/10%/11%/11%/12%/13%/14%/15%'
+            '4.6%/5.3%/6%/8.1%/8.7%/9.4%/10.7%/11.2%/11.8%/12.9%/13.8%/14.7%/15.6%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Rain Call: Volley Chase'
           ],
           rarity: 1,
           stype: 42,
@@ -10040,7 +10258,16 @@ export const allPotentials = {
           description: 'When Donna\'s Auto Attack hits a target near the ##Advertising Doll#4017#, the doll unleashes waves, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Aqua Minion DMG.',
           shortDescription: 'When Donna\'s Auto Attack hits a target near the ##Advertising Doll#4017#, deals AoE DMG.',
           params: [
-            '115%/132%/150%/201%/218%/234%/266%/280%/294%/321%/344%/367%/390%'
+            '115%/132%/150%/201%/218%/234%/266%/280%/294%/321%/344%/367%/390%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Rain Call: Volley Chase'
           ],
           rarity: 1,
           stype: 42,
@@ -10056,17 +10283,19 @@ export const allPotentials = {
         {
           name: 'Bubble Finale',
           icon: '513004',
-          description: 'Increases the Max HP of the ##Advertising Doll#4017# by <color=#0abec5>&Param1&</color>.\nWhen the doll disappears, deals <color=#0abec5>&Param2&</color> of ATK as AoE Aqua Minion DMG and creates a Bubble Pool that deals <color=#0abec5>&Param5&</color> of ATK as AoE Aqua Minion DMG every 0.5s for 4s. When the ##Advertising Doll#4017# is present, each of its attacks increases own &Param6& by <color=#0abec5>&Param7&</color>, stacking up to &Param8& times.',
-          shortDescription: 'Increases the Max HP of the ##Advertising Doll#4017#.\nWhen the ##Advertising Doll#4017# disappears, deals AoE DMG over time.',
+          description: 'Increases the Max HP of the ##Advertising Doll#4017# by <color=#0abec5>&Param1&</color>.\u000bWhen the doll disappears, deals <color=#0abec5>&Param2&</color> of ATK as AoE Aqua Minion DMG and creates a Bubble Pool that deals <color=#0abec5>&Param5&</color> of ATK as AoE Aqua Minion DMG every 0.5s for 4s. When the ##Advertising Doll#4017# is present, each of its attacks increases own &Param6& by <color=#0abec5>&Param7&</color>, stacking up to &Param8& times.',
+          shortDescription: 'Increases the Max HP of the ##Advertising Doll#4017#.\u000bWhen the ##Advertising Doll#4017# disappears, deals AoE DMG over time.',
           params: [
             '50%',
-            '12%/14%/16%/22%/23%/25%/29%/30%/32%/35%/37%/40%/42%',
+            '12.6%/14.4%/16.3%/22%/23.7%/25.5%/29%/30.5%/32%/35%/37.6%/40.1%/42.6%',
             '',
             '7',
-            '14%/16%/18%/24%/26%/28%/32%/34%/36%/39%/42%/45%/47%',
+            '14.1%/16.3%/18.4%/24.7%/26.7%/28.7%/32.7%/34.4%/36.1%/39.4%/42.3%/45.1%/47.9%',
             'Minion DMG',
             '3.5%',
-            ''
+            '7',
+            '',
+            'Rain Call: Volley Chase'
           ],
           rarity: 1,
           stype: 42,
@@ -10090,7 +10319,13 @@ export const allPotentials = {
             'Aqua DMG Taken',
             '0.4%/0.6%/0.8%/1%/1.2%/1.4%/1.6%/1.8%/2%',
             '4',
-            '25'
+            '25',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Rain Call: Volley Chase'
           ],
           rarity: 2,
           stype: 41,
@@ -10109,7 +10344,15 @@ export const allPotentials = {
           shortDescription: 'Increases the ##Advertising Doll#4017#\'s Attack Range and &Param2&.',
           params: [
             '19%/30%/41%/52%/63%/74%/85%/96%/107%',
-            'Minion DMG'
+            'Minion DMG',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Rain Call: Volley Chase'
           ],
           rarity: 2,
           stype: 41,
@@ -10137,7 +10380,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Rain Call: Volley Chase'
           ],
           rarity: 2,
           stype: 41,
@@ -10153,7 +10396,13 @@ export const allPotentials = {
             '0.3%/0.5%/0.7%/0.9%/1.1%/1.3%/1.5%/1.7%/1.9%',
             '2',
             '36',
-            'ATK'
+            'ATK',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Rain Call: Volley Chase'
           ],
           rarity: 2,
           stype: 41,
@@ -10162,7 +10411,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             },
             1027: {
               id: 1027,
@@ -10177,15 +10426,19 @@ export const allPotentials = {
         {
           name: 'Cloud Piercer',
           icon: '513009',
-          description: 'When Donna or the ##Advertising Doll#4017# hits a target, restores &Param1& HP of the doll and increases its &Param6& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.\nThis effect can only be triggered once every &Param5&s.',
+          description: 'When Donna or the ##Advertising Doll#4017# hits a target, restores &Param1& HP of the doll and increases its &Param6& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.\u000bThis effect can only be triggered once every &Param5&s.',
           shortDescription: 'When Donna or the ##Advertising Doll#4017# hits a target, heals the Doll and increases its &Param6&.',
           params: [
-            '15',
+            '15%',
             '5.8%/9.3%/12.8%/16.3%/19.8%/23.3%/26.8%/30.3%/33.8%',
             '12',
             '4',
             '2',
-            'Minion DMG'
+            'Minion DMG',
+            '',
+            '',
+            '',
+            'Rain Call: Volley Chase'
           ],
           rarity: 2,
           stype: 41,
@@ -10205,7 +10458,15 @@ export const allPotentials = {
           shortDescription: 'When Donna remains stationary, increases her &Param2&. Resets when she moves.',
           params: [
             '10%/16%/22%/28%/34%/40%/46%/52%/58%',
-            'ATK'
+            'ATK',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Rain Call: Volley Chase'
           ],
           rarity: 1,
           stype: 41,
@@ -10218,9 +10479,16 @@ export const allPotentials = {
           description: 'While Donna is in ##Agile#2015# State, her Auto Attacks immediately defeat normal targets with HP below &Param1&. She also deals <color=#ec6d21>&Param2&</color> more &Param3& to elite or higher-tier targets with HP below &Param1&.',
           shortDescription: 'While Donna is in ##Agile#2015# State, her Auto Attacks immediately defeat targets with low HP. She also deals increased DMG to elites and bosses with low HP.',
           params: [
-            '350000',
+            '35%',
             '40%/64%/88%/112%/136%/160%/184%/208%/232%',
-            'Skill DMG'
+            'Skill DMG',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Rain Call: Volley Chase'
           ],
           rarity: 1,
           stype: 41,
@@ -10235,12 +10503,19 @@ export const allPotentials = {
         {
           name: 'Hazy Curtain',
           icon: '513010',
-          description: 'The ##Advertising Doll#4017# gains a shield equal to <color=#ec6d21>&Param1&</color> of its base HP for &Param2&s.\nWhen the shield disappears, the doll deals <color=#ec6d21>&Param3&</color> of ATK as AoE Aqua Minion DMG.',
+          description: 'The ##Advertising Doll#4017# gains a shield equal to <color=#ec6d21>&Param1&</color> of its base HP for &Param2&s.\u000bWhen the shield disappears, the doll deals <color=#ec6d21>&Param3&</color> of ATK as AoE Aqua Minion DMG.',
           shortDescription: 'The ##Advertising Doll#4017# gains a shield. When the shield disappears, deals AoE DMG.',
           params: [
             '20%/26%/33%/39%/46%/52%/59%/65%/72%',
             '8',
-            '242%/387%/532%/677%/822%/967%/1112%/1257%/1402%'
+            '242%/387%/532%/677%/822%/967%/1112%/1257%/1402%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Rain Call: Volley Chase'
           ],
           rarity: 1,
           stype: 41,
@@ -10268,7 +10543,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Argent Cascade'
           ],
           rarity: 2,
           stype: 41,
@@ -10277,7 +10552,7 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             4017: {
               id: 4017,
@@ -10303,7 +10578,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Tide Threader'
           ],
           rarity: 1,
           stype: 42,
@@ -10313,7 +10588,7 @@ export const allPotentials = {
         {
           name: 'Arrowfall Reckoning',
           icon: '513022',
-          description: 'When a Snow-Piercing Arrow deals DMG to Donna\'s target, 1 arrow tail is left on the target, up to <color=#0abec5>&Param3&</color>.\nWhen Snow-Piercing Arrow deals DMG to a target with arrow tails, it deals <color=#0abec5>&Param4&</color> of ATK as Aqua Skill DMG.\nWhen &Param10& (Support Skill) ends, pulls out all arrow tails to deal <color=#0abec5>&Param1&</color> of ATK as Aqua Skill DMG. Each arrow tail on the target increases this DMG by <color=#0abec5>&Param2&</color>.',
+          description: 'When a Snow-Piercing Arrow deals DMG to Donna\'s target, 1 arrow tail is left on the target, up to <color=#0abec5>&Param3&</color>.\u000bWhen Snow-Piercing Arrow deals DMG to a target with arrow tails, it deals <color=#0abec5>&Param4&</color> of ATK as Aqua Skill DMG.\u000bWhen &Param10& (Support Skill) ends, pulls out all arrow tails to deal <color=#0abec5>&Param1&</color> of ATK as Aqua Skill DMG. Each arrow tail on the target increases this DMG by <color=#0abec5>&Param2&</color>.',
           shortDescription: 'When Snow-Piercing Arrow deals DMG, the arrow tail is left on the target. When the skill ends, pulls out the arrow tail to deal DMG.',
           params: [
             '218%/251%/284%/382%/413%/443%/504%/530%/557%/609%/653%/696%/740%',
@@ -10325,7 +10600,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Tide Threader'
           ],
           rarity: 1,
           stype: 42,
@@ -10335,8 +10610,8 @@ export const allPotentials = {
         {
           name: 'Wave-Chasing String',
           icon: '513023',
-          description: 'Increases Frost Wave\'s Attack Range by <color=#0abec5>50%</color> and Skill DMG dealt by <color=#0abec5>&Param2&</color>.\nWhen the entire squad consists of Aqua Trekkers, &Param10& (Support Skill) generates 1 Frost Wave for every <color=#0abec5>3</color> shots fired.',
-          shortDescription: 'Increases Frost Wave\'s DMG and Attack Range.\nWhen the entire squad consists of Aqua Trekkers, the Support Skill generates more Frost Waves.',
+          description: 'Increases Frost Wave\'s Attack Range by <color=#0abec5>50%</color> and Skill DMG dealt by <color=#0abec5>&Param2&</color>.\u000bWhen the entire squad consists of Aqua Trekkers, &Param10& (Support Skill) generates 1 Frost Wave for every <color=#0abec5>3</color> shots fired.',
+          shortDescription: 'Increases Frost Wave\'s DMG and Attack Range.\u000bWhen the entire squad consists of Aqua Trekkers, the Support Skill generates more Frost Waves.',
           params: [
             '437%/502%/567%/764%/825%/886%/1008%/1061%/1113%/1218%/1305%/1393%/1480%',
             '16%',
@@ -10347,7 +10622,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Tide Threader'
           ],
           rarity: 1,
           stype: 42,
@@ -10357,7 +10632,7 @@ export const allPotentials = {
         {
           name: 'Stray Arrow',
           icon: '513024',
-          description: 'Each time &Param10& (Support Skill) generates a Frost Wave, creates <color=#0abec5>3</color> Frost Wave Orbs that track the target. Upon hit, they deal <color=#0abec5>&Param1&</color> of ATK as AoE Aqua Skill DMG.\nFrost Wave Orbs prioritize attacking different targets, with each distinct target increasing their Skill DMG dealt by <color=#0abec5>&Param2&</color>.',
+          description: 'Each time &Param10& (Support Skill) generates a Frost Wave, creates <color=#0abec5>3</color> Frost Wave Orbs that track the target. Upon hit, they deal <color=#0abec5>&Param1&</color> of ATK as AoE Aqua Skill DMG.\u000bFrost Wave Orbs prioritize attacking different targets, with each distinct target increasing their Skill DMG dealt by <color=#0abec5>&Param2&</color>.',
           shortDescription: 'Each time the Support Skill generates a Frost Wave, additionally creates Frost Wave Orbs that track the target and deal AoE DMG.',
           params: [
             '84%/97%/109%/147%/159%/171%/195%/205%/215%/235%/252%/269%/285%',
@@ -10369,7 +10644,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Tide Threader'
           ],
           rarity: 1,
           stype: 42,
@@ -10381,12 +10656,19 @@ export const allPotentials = {
         {
           name: 'Arrow Pursuit',
           icon: '513025',
-          description: 'Increases Snow-Piercing Arrow\'s &Param2& by <color=#ec6d21>&Param3&</color>. Upon dealing 3 instances of DMG to Donna\'s target, deals an additional <color=#ec6d21>&Param1&</color> of ATK as Aqua Skill DMG.\nThis DMG can only be triggered once every 0.2s.',
+          description: 'Increases Snow-Piercing Arrow\'s &Param2& by <color=#ec6d21>&Param3&</color>. Upon dealing 3 instances of DMG to Donna\'s target, deals an additional <color=#ec6d21>&Param1&</color> of ATK as Aqua Skill DMG.\u000bThis DMG can only be triggered once every 0.2s.',
           shortDescription: 'When Snow-Piercing Arrow deals multiple instances of DMG to Donna\'s target, deals additional DMG.',
           params: [
             '83%/133%/183%/233%/283%/333%/382%/432%/482%',
             'Skill DMG',
-            '20%/32%/43%/55%/67%/80%/91%/102%/114%'
+            '20%/32%/43%/55%/67%/80%/91%/102%/114%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Tide Threader'
           ],
           rarity: 1,
           stype: 41,
@@ -10396,8 +10678,8 @@ export const allPotentials = {
         {
           name: 'Coast Crusher',
           icon: '513028',
-          description: 'Increases Frost Wave\'s Crit Rate by &Param1& and &Param9& by <color=#ec6d21>&Param8&</color>.\nWhen Frost Wave lands a Crit Hit, increases the &Param2& of Aqua Trekkers in the squad by <color=#ec6d21>&Param3&</color> for &Param6&s, stacking up to &Param7& times.',
-          shortDescription: 'Increases Frost Wave\'s Crit Rate and DMG.\nWhen Frost Wave lands a Crit Hit, increases the &Param2& of Aqua Trekkers in the squad.',
+          description: 'Increases Frost Wave\'s Crit Rate by &Param1& and &Param9& by <color=#ec6d21>&Param8&</color>.\u000bWhen Frost Wave lands a Crit Hit, increases the &Param2& of Aqua Trekkers in the squad by <color=#ec6d21>&Param3&</color> for &Param6&s, stacking up to &Param7& times.',
+          shortDescription: 'Increases Frost Wave\'s Crit Rate and DMG.\u000bWhen Frost Wave lands a Crit Hit, increases the &Param2& of Aqua Trekkers in the squad.',
           params: [
             '10%',
             'ATK',
@@ -10406,8 +10688,9 @@ export const allPotentials = {
             '',
             '7',
             '4',
-            '',
-            ''
+            '12%/19%/26%/33%/40%/47%/54%/61%/68%',
+            'Skill DMG',
+            'Tide Threader'
           ],
           rarity: 2,
           stype: 41,
@@ -10417,8 +10700,8 @@ export const allPotentials = {
         {
           name: 'Messenger Arrow',
           icon: '513031',
-          description: 'When casting &Param10& (Support Skill), delivers a letter near the main Aqua Trekker.\nWhen the main Trekker picks up the letter, increases their &Param4& by <color=#ec6d21>&Param2&</color> for &Param1&s.',
-          shortDescription: 'When casting &Param10& (Support Skill), delivers a letter near the main Aqua Trekker.\nWhen the main Trekker picks up the letter, increases their &Param4&.',
+          description: 'When casting &Param10& (Support Skill), delivers a letter near the main Aqua Trekker.\u000bWhen the main Trekker picks up the letter, increases their &Param4& by <color=#ec6d21>&Param2&</color> for &Param1&s.',
+          shortDescription: 'When casting &Param10& (Support Skill), delivers a letter near the main Aqua Trekker.\u000bWhen the main Trekker picks up the letter, increases their &Param4&.',
           params: [
             '12',
             '12%/18%/25%/32%/39%/46%/53%/60%/67%',
@@ -10429,7 +10712,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Tide Threader'
           ],
           rarity: 2,
           stype: 41,
@@ -10445,7 +10728,13 @@ export const allPotentials = {
             'Aqua DMG Taken',
             '1.8%/2.9%/4%/5.1%/6.2%/7.3%/8.4%/9.5%/10.6%',
             '6',
-            '9'
+            '9',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Tide Threader'
           ],
           rarity: 2,
           stype: 41,
@@ -10461,7 +10750,13 @@ export const allPotentials = {
             'Aqua DMG',
             '20%/32%/44%/56%/68%/80%/92%/104%/116%',
             '10',
-            '3'
+            '3',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Tide Threader'
           ],
           rarity: 2,
           stype: 41,
@@ -10471,8 +10766,8 @@ export const allPotentials = {
         {
           name: 'Wave Resonance',
           icon: '513032',
-          description: 'When &Param10& (Ultimate) deals DMG, inflicts ##Aqua Mark: Torrent#2008#.\nDuring the rain of arrows, when any Trekker triggers an ##Aqua Mark: Torrent#2008#, increases Donna\'s &Param2& by <color=#ec6d21>&Param1&</color> for &Param3&s, stacking up to &Param4& times.',
-          shortDescription: 'The Ultimate can inflict ##Aqua Mark: Torrent#2008#.\nWhile casting the Ultimate, when a Trekker triggers ##Aqua Mark: Torrent#2008#, increases Donna\'s &Param2&.',
+          description: 'When &Param10& (Ultimate) deals DMG, inflicts ##Aqua Mark: Torrent#2008#.\u000bDuring the rain of arrows, when any Trekker triggers an ##Aqua Mark: Torrent#2008#, increases Donna\'s &Param2& by <color=#ec6d21>&Param1&</color> for &Param3&s, stacking up to &Param4& times.',
+          shortDescription: 'The Ultimate can inflict ##Aqua Mark: Torrent#2008#.\u000bWhile casting the Ultimate, when a Trekker triggers ##Aqua Mark: Torrent#2008#, increases Donna\'s &Param2&.',
           params: [
             '9%/15%/20%/26%/31%/37%/42%/48%/53%',
             'Aqua DMG',
@@ -10483,7 +10778,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Argent Cascade'
           ],
           rarity: 2,
           stype: 41,
@@ -10492,19 +10787,26 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Dead Shot',
           icon: '513027',
-          description: 'Snow-Piercing Arrow immediately defeats normal targets with HP below &Param1&.\nAlso, deals <color=#ec6d21>&Param2&</color> more &Param3& to elite or higher-tier targets with HP below &Param1&.',
+          description: 'Snow-Piercing Arrow immediately defeats normal targets with HP below &Param1&.\u000bAlso, deals <color=#ec6d21>&Param2&</color> more &Param3& to elite or higher-tier targets with HP below &Param1&.',
           shortDescription: 'Snow-Piercing Arrow immediately defeats targets with low HP and deals increased DMG to elites and bosses with low HP.',
           params: [
-            '300000',
+            '30%',
             '22%/34%/47%/60%/73%/86%/99%/112%/125%',
-            'Skill DMG'
+            'Skill DMG',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Tide Threader'
           ],
           rarity: 2,
           stype: 41,
@@ -10514,8 +10816,8 @@ export const allPotentials = {
         {
           name: 'Chilling Onslaught',
           icon: '513030',
-          description: 'Upon its first shot, &Param10& (Support Skill) creates a Frost Wave.\nIncreases the &Param1& dealt by Frost Wave by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'Upon its first shot, the Support Skill creates a Frost Wave.\nIncreases the &Param1& dealt by Frost Wave.',
+          description: 'Upon its first shot, &Param10& (Support Skill) creates a Frost Wave.\u000bIncreases the &Param1& dealt by Frost Wave by <color=#ec6d21>&Param2&</color>.',
+          shortDescription: 'Upon its first shot, the Support Skill creates a Frost Wave.\u000bIncreases the &Param1& dealt by Frost Wave.',
           params: [
             'Skill DMG',
             '36%/58%/80%/102%/124%/145%/167%/189%/211%',
@@ -10526,7 +10828,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Tide Threader'
           ],
           rarity: 1,
           stype: 41,
@@ -10541,7 +10843,14 @@ export const allPotentials = {
           params: [
             '15%/24%/33%/42%/51%/60%/69%/78%/87%',
             '',
-            'ATK'
+            'ATK',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Tide Threader'
           ],
           rarity: 1,
           stype: 41,
@@ -10553,7 +10862,7 @@ export const allPotentials = {
         {
           name: 'Rushing Tide',
           icon: '513041',
-          description: 'Increases &Param10& (Ultimate)\'s Attack Range by 50%.\nIncreases Donna\'s &Param2& by <color=#ec6d21>&Param1&</color>.',
+          description: 'Increases &Param10& (Ultimate)\'s Attack Range by 50%.\u000bIncreases Donna\'s &Param2& by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'Increases the Ultimate\'s Attack Range and DMG.',
           params: [
             '25%/39%/54%/69%/84%/99%/113%/128%/143%',
@@ -10565,7 +10874,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Argent Cascade'
           ],
           rarity: 2,
           stype: 41,
@@ -10587,7 +10896,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Argent Cascade'
           ],
           rarity: 2,
           stype: 41,
@@ -10609,7 +10918,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Argent Cascade'
           ],
           rarity: 2,
           stype: 41,
@@ -10661,10 +10970,10 @@ export const allPotentials = {
     },
     potentials: {
       mainCore: [
-{
+        {
           name: 'Ultimatum',
           icon: '513201',
-          description: 'Adds a third phase to the Main Skill: Three Base Hit. Deals <color=#0abec5>&Param2& of ATK x2</color>/<color=#0abec5>&Param3& of ATK</color> as AoE Lux Skill DMG. \nDuring this phase, Minova becomes <color=#0abec5>immune</color> to damage.',
+          description: 'Adds a third phase to the Main Skill: Three Base Hit. Deals <color=#0abec5>&Param2& of ATK x2</color>/<color=#0abec5>&Param3& of ATK</color> as AoE Lux Skill DMG. \u000bDuring this phase, Minova becomes <color=#0abec5>immune</color> to damage.',
           shortDescription: 'Adds a third phase to the Main Skill: Three Base Hit.',
           params: ['Syou: Pulsar Streak', '115%/132%/149%/201%/217%/233%/265%/278%/292%/320%/343%/366%/388%', '172%/198%/223%/301%/325%/349%/397%/418%/438%/479%/514%/548%/583%'],
           rarity: 1,
@@ -10672,11 +10981,11 @@ export const allPotentials = {
           corner: null,
           hints: {}
         },
-{
+        {
           name: 'Clan Clash Artistry',
           icon: '513202',
-          description: 'Increases the DMG Multiplier of Three Base Hit from Ultimatum (Potential) by <color=#0abec5>&Param2&</color>.\nAfter &Param1& (Main Skill) triggers ##Lux Mark#1015#, increases the DMG Multiplier of Two Base Hit by <color=#0abec5>&Param2&</color> and reduces its Attack Interval by <color=#0abec5>30%</color>. Three Base Hit from Ultimatum also deals an additional <color=#0abec5>&Param4&</color> of ATK as AoE Lux Skill DMG.',
-          shortDescription: 'Increases the DMG Multiplier of Three Base Hit from Ultimatum (Potential).\nAfter the Main Skill triggers ##Lux Mark#1015#, enhances Three Base Hit from Ultimatum and Two Base Hit.',
+          description: 'Increases the DMG Multiplier of Three Base Hit from Ultimatum (Potential) by <color=#0abec5>&Param2&</color>.\u000bAfter &Param1& (Main Skill) triggers ##Lux Mark#1015#, increases the DMG Multiplier of Two Base Hit by <color=#0abec5>&Param2&</color> and reduces its Attack Interval by <color=#0abec5>30%</color>. Three Base Hit from Ultimatum also deals an additional <color=#0abec5>&Param4&</color> of ATK as AoE Lux Skill DMG.',
+          shortDescription: 'Increases the DMG Multiplier of Three Base Hit from Ultimatum (Potential).\u000bAfter the Main Skill triggers ##Lux Mark#1015#, enhances Three Base Hit from Ultimatum and Two Base Hit.',
           params: ['Syou: Pulsar Streak', '64.4%', '115%/132%/149%/201%/217%/233%/265%/278%/292%/320%/343%/366%/388%', '376%/432%/488%/657%/710%/763%/868%/913%/958%/1048%/1123%/1198%/1274%'],
           rarity: 1,
           stype: 42,
@@ -10685,14 +10994,14 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
+        {
           name: 'Board Tricks',
           icon: '513203',
-          description: 'Increases the DMG Multiplier of &Param1& (Main Skill) by <color=#0abec5>&Param2&</color>.\nWhen ##Lux Mark#1015# is triggered, increases the Skill DMG taken by the target by <color=#0abec5>&Param3&</color> for &Param4&s.',
+          description: 'Increases the DMG Multiplier of &Param1& (Main Skill) by <color=#0abec5>&Param2&</color>.\u000bWhen ##Lux Mark#1015# is triggered, increases the Skill DMG taken by the target by <color=#0abec5>&Param3&</color> for &Param4&s.',
           shortDescription: 'Increases Main Skill DMG. When triggering a mark, increases the Skill DMG taken by the target.',
           params: ['Syou: Pulsar Streak', '430%', '27%', '8', 'Skill DMG Taken'],
           rarity: 1,
@@ -10702,101 +11011,101 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'No Respite',
-          icon: '513204',
-          description: 'Two Base Hit becomes a 3-hit combo, and its Skill Damage is increased by <color=#0abec5>&Param2&</color>. When Two Base Hit is cast within 2s after &Param1&, deals an additional <color=#0abec5>&Param3&</color> of ATK as AoE Lux Skill DMG with each hit.',
-          shortDescription: 'Two Base Hit becomes a 3-hit combo and its DMG is increased. Casting Two Base Hit immediately after &Param1& deals additional DMG.',
-          params: ['Syou: Pulsar Streak', '47%', '82%/95%/107%/144%/156%/167%/191%/200%/210%/230%/247%/263%/280%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        }
+        {
+                  name: 'No Respite',
+                  icon: '513204',
+                  description: 'Two Base Hit becomes a 3-hit combo, and its Skill Damage is increased by <color=#0abec5>&Param2&</color>. When Two Base Hit is cast within 2s after &Param1&, deals an additional <color=#0abec5>&Param3&</color> of ATK as AoE Lux Skill DMG with each hit.',
+                  shortDescription: 'Two Base Hit becomes a 3-hit combo and its DMG is increased. Casting Two Base Hit immediately after &Param1& deals additional DMG.',
+                  params: ['Syou: Pulsar Streak', '47%', '82%/95%/107%/144%/156%/167%/191%/200%/210%/230%/247%/263%/280%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                }
       ],
       mainNormal: [
-{
-          name: 'Ashwind Rhythm',
-          icon: '513205',
-          description: 'After Minova casts the Main Skill, increases her ATK SPD by &Param2& and Auto Attack DMG by <color=#ec6d21>&Param3&</color> for &Param4&s.',
-          shortDescription: 'After Minova casts the Main Skill, increases her ATK SPD and Auto Attack DMG.',
-          params: ['Syou: Pulsar Streak', '20%', '89%/142%/195%/248%/301%/354%/407%/460%/513%', '6', 'Auto Attack DMG'],
-          rarity: 1,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
-          name: 'Radiant Glow',
-          icon: '513208',
-          description: 'When &Param1& (Main Skill) hits a target, deals an additional <color=#ec6d21>&Param2& of ATK</color> as AoE Lux Skill DMG.',
-          shortDescription: 'When the Main Skill hits a target, deals additional DMG.',
-          params: ['Syou: Pulsar Streak', '196%/313%/430%/548%/665%/783%/900%/1017%/1135%'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
-          name: 'More Than Just Pretty',
-          icon: '513211',
-          description: 'When the fifth strike of Minova\'s Auto Attack deals DMG, increases the Lux DMG taken by the target by <color=#ec6d21>&Param1&</color> for &Param2&s.',
-          shortDescription: 'When Minova deals DMG with an Auto Attack, increases the Lux DMG taken by the target.',
-          params: ['10%/16%/22%/28%/34%/40%/46%/52%/58%', '6', 'Lux DMG Taken'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
-          name: 'Unyielding Strength',
-          icon: '513206',
-          description: 'When Minova hits a target with an Auto Attack, increases her next Main Skill\'s Skill DMG by <color=#ec6d21>&Param2&</color>, stacking up to &Param3& times.',
-          shortDescription: 'When Minova hits a target with an Auto Attack, increases her next Main Skill\'s DMG.',
-          params: ['Syou: Pulsar Streak', '8%/13%/18%/22%/27%/32%/37%/42%/46%', '6', 'Skill DMG'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
-          name: 'Light Burn',
-          icon: '513209',
-          description: 'Reduces the Cooldown of &Param1& (Main Skill) by &Param4&s. When casting, increases Skill DMG by <color=#ec6d21>&Param2&</color> for &Param3&s.',
-          shortDescription: 'When casting the Main Skill, increases Skill DMG and reduces its Cooldown.',
-          params: ['Syou: Pulsar Streak', '20%/32%/44%/57%/69%/81%/93%/105%/117%', '5', '4'],
-          rarity: 1,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
-          name: 'Home Court Advantage',
-          icon: '513212',
-          description: 'After casting &Param5&, (Main Skill) increases Minova\'s &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s. This effect can only be triggered once every &Param3&s.',
-          shortDescription: 'After casting the Main Skill, increases Minova\'s &Param4&.',
-          params: ['25%/40%/55%/70%/85%/100%/115%/130%/145%', '6', '8', 'ATK', 'Syou: Pulsar Streak'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
-          name: 'On a Roll',
-          icon: '513207',
-          description: 'While Minova\'s Main Skill is active, each strike increases its Skill DMG by <color=#ec6d21>&Param2&</color>, stacking up to &Param3& times.',
-          shortDescription: 'While Minova\'s Main Skill is active, each strike increases its Skill DMG.',
-          params: ['Syou: Pulsar Streak', '4.8%/7.7%/10.6%/13.5%/16.4%/19.3%/22.2%/25.1%/28%', '6', 'Skill DMG'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
+        {
+                  name: 'Ashwind Rhythm',
+                  icon: '513205',
+                  description: 'After Minova casts the Main Skill, increases her ATK SPD by &Param2& and Auto Attack DMG by <color=#ec6d21>&Param3&</color> for &Param4&s.',
+                  shortDescription: 'After Minova casts the Main Skill, increases her ATK SPD and Auto Attack DMG.',
+                  params: ['Syou: Pulsar Streak', '20%', '89%/142%/195%/248%/301%/354%/407%/460%/513%', '6', 'Auto Attack DMG'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
+                  name: 'Radiant Glow',
+                  icon: '513208',
+                  description: 'When &Param1& (Main Skill) hits a target, deals an additional <color=#ec6d21>&Param2& of ATK</color> as AoE Lux Skill DMG.',
+                  shortDescription: 'When the Main Skill hits a target, deals additional DMG.',
+                  params: ['Syou: Pulsar Streak', '196%/313%/430%/548%/665%/783%/900%/1017%/1135%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
+                  name: 'More Than Just Pretty',
+                  icon: '513211',
+                  description: 'When the fifth strike of Minova\'s Auto Attack deals DMG, increases the Lux DMG taken by the target by <color=#ec6d21>&Param1&</color> for &Param2&s.',
+                  shortDescription: 'When Minova deals DMG with an Auto Attack, increases the Lux DMG taken by the target.',
+                  params: ['10%/16%/22%/28%/34%/40%/46%/52%/58%', '6', 'Lux DMG Taken'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
+                  name: 'Unyielding Strength',
+                  icon: '513206',
+                  description: 'When Minova hits a target with an Auto Attack, increases her next Main Skill\'s Skill DMG by <color=#ec6d21>&Param2&</color>, stacking up to &Param3& times.',
+                  shortDescription: 'When Minova hits a target with an Auto Attack, increases her next Main Skill\'s DMG.',
+                  params: ['Syou: Pulsar Streak', '8%/13%/18%/22%/27%/32%/37%/42%/46%', '6', 'Skill DMG'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'Light Burn',
+                  icon: '513209',
+                  description: 'Reduces the Cooldown of &Param1& (Main Skill) by &Param4&s. When casting, increases Skill DMG by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+                  shortDescription: 'When casting the Main Skill, increases Skill DMG and reduces its Cooldown.',
+                  params: ['Syou: Pulsar Streak', '20%/32%/44%/57%/69%/81%/93%/105%/117%', '5', '4'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'Home Court Advantage',
+                  icon: '513212',
+                  description: 'After casting &Param5&, (Main Skill) increases Minova\'s &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s. This effect can only be triggered once every &Param3&s.',
+                  shortDescription: 'After casting the Main Skill, increases Minova\'s &Param4&.',
+                  params: ['25%/40%/55%/70%/85%/100%/115%/130%/145%', '6', '8', 'ATK', 'Syou: Pulsar Streak'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'On a Roll',
+                  icon: '513207',
+                  description: 'While Minova\'s Main Skill is active, each strike increases its Skill DMG by <color=#ec6d21>&Param2&</color>, stacking up to &Param3& times.',
+                  shortDescription: 'While Minova\'s Main Skill is active, each strike increases its Skill DMG.',
+                  params: ['Syou: Pulsar Streak', '4.8%/7.7%/10.6%/13.5%/16.4%/19.3%/22.2%/25.1%/28%', '6', 'Skill DMG'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
           name: 'Nebulous Reverb',
           icon: '513210',
           description: '&Param1& (Ultimate) can trigger ##Lux Mark#1015# and summons a Thunderbolt, dealing &Param2& of ATK as Lux Mark DMG. After casting the Ultimate, increases Skill DMG by <color=#ec6d21>&Param3&</color> for &Param4&s.',
@@ -10809,27 +11118,27 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Starlit Sky',
-          icon: '513213',
-          description: 'When casting any Support Skill, increases Minova\'s &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s, stacking up to &Param3& times.',
-          shortDescription: 'When casting any Support Skill, increases Minova\'s &Param4&.',
-          params: ['12%/19%/26%/34%/41%/48%/55%/62%/70%', '10', '2', 'ATK'],
-          rarity: 1,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        }
+        {
+                  name: 'Starlit Sky',
+                  icon: '513213',
+                  description: 'When casting any Support Skill, increases Minova\'s &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s, stacking up to &Param3& times.',
+                  shortDescription: 'When casting any Support Skill, increases Minova\'s &Param4&.',
+                  params: ['12%/19%/26%/34%/41%/48%/55%/62%/70%', '10', '2', 'ATK'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                }
       ],
       supportCore: [
-{
+        {
           name: 'Four-Star Wanted Level',
           icon: '513221',
-          description: 'Increases the Skill DMG of &Param1& (Support Skill) by <color=#0abec5>&Param2&</color>.\nAstral Hex\'s stacks will increase to <color=#0abec5>4</color>.',
+          description: 'Increases the Skill DMG of &Param1& (Support Skill) by <color=#0abec5>&Param2&</color>.\u000bAstral Hex\'s stacks will increase to <color=#0abec5>4</color>.',
           shortDescription: 'Increases Skill DMG and the stacks of Astral Hex.',
           params: ['Gi: Supernova Burst', '15%', 'Skill DMG'],
           rarity: 1,
@@ -10837,68 +11146,68 @@ export const allPotentials = {
           corner: null,
           hints: {}
         },
-{
-          name: 'Radiant Burst',
-          icon: '513222',
-          description: 'Increases the Attack Range of Astral Hex by <color=#0abec5>50%</color> and its Skill DMG by <color=#0abec5>&Param2&</color>.',
-          shortDescription: 'Increases the DMG and Attack Range of Astral Hex.',
-          params: ['Gi: Supernova Burst', '44%', 'Skill DMG'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
-          name: 'Oath Satellite',
-          icon: '513223',
-          description: 'When casting &Param1& (Support Skill), the main Trekker gains a shield equal to <color=#0abec5>&Param2&</color> of Minova\'s Max HP, lasting for &Param3&s.',
-          shortDescription: 'When casting the Support Skill, the main Trekker gains a shield.',
-          params: ['Gi: Supernova Burst', '15%', '6'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
-          name: 'Star Core Crumbled',
-          icon: '513224',
-          description: 'When Astral Hex deals DMG, summons a <color=#0abec5>Meteor</color>. When the main Trekker picks it up, gains a stack of Astral Hex, and their ATK is increased by <color=#0abec5>&Param1&</color> for &Param2&s.',
-          shortDescription: 'When Astral Hex deals DMG, summons a Meteor. When the main Trekker picks it up, gains a stack of Astral Hex and their ATK is increased.',
-          params: ['18%', '8'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        }
+        {
+                  name: 'Radiant Burst',
+                  icon: '513222',
+                  description: 'Increases the Attack Range of Astral Hex by <color=#0abec5>50%</color> and its Skill DMG by <color=#0abec5>&Param2&</color>.',
+                  shortDescription: 'Increases the DMG and Attack Range of Astral Hex.',
+                  params: ['Gi: Supernova Burst', '44%', 'Skill DMG'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
+                  name: 'Oath Satellite',
+                  icon: '513223',
+                  description: 'When casting &Param1& (Support Skill), the main Trekker gains a shield equal to <color=#0abec5>&Param2&</color> of Minova\'s Max HP, lasting for &Param3&s.',
+                  shortDescription: 'When casting the Support Skill, the main Trekker gains a shield.',
+                  params: ['Gi: Supernova Burst', '15%', '6'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
+                  name: 'Star Core Crumbled',
+                  icon: '513224',
+                  description: 'When Astral Hex deals DMG, summons a <color=#0abec5>Meteor</color>. When the main Trekker picks it up, gains a stack of Astral Hex, and their ATK is increased by <color=#0abec5>&Param1&</color> for &Param2&s.',
+                  shortDescription: 'When Astral Hex deals DMG, summons a Meteor. When the main Trekker picks it up, gains a stack of Astral Hex and their ATK is increased.',
+                  params: ['18%', '8'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                }
       ],
       supportNormal: [
-{
-          name: 'Optimal Hit Zone',
-          icon: '513225',
-          description: 'Increases Minova\'s Skill DMG dealt to targets inflicted with Astral Hex. Each Astral Hex increases the Skill DMG by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Increases Minova\'s Skill DMG dealt to targets inflicted with Astral Hex.',
-          params: ['6%/10%/14%/17%/21%/25%/28%/32%/36%', 'Skill DMG'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
-          name: 'Perfect Arc',
-          icon: '513228',
-          description: 'When casting &Param1& (Support Skill), deals an additional <color=#ec6d21>&Param2& of ATK x4</color> as Lux Skill DMG and inflicts Astral Hex.',
-          shortDescription: 'When casting the Support Skill, deals additional DMG and inflicts Astral Hex.',
-          params: ['Gi: Supernova Burst', '125%/200%/276%/351%/426%/501%/576%/651%/727%'],
-          rarity: 1,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
+        {
+                  name: 'Optimal Hit Zone',
+                  icon: '513225',
+                  description: 'Increases Minova\'s Skill DMG dealt to targets inflicted with Astral Hex. Each Astral Hex increases the Skill DMG by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Increases Minova\'s Skill DMG dealt to targets inflicted with Astral Hex.',
+                  params: ['6%/10%/14%/17%/21%/25%/28%/32%/36%', 'Skill DMG'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
+                  name: 'Perfect Arc',
+                  icon: '513228',
+                  description: 'When casting &Param1& (Support Skill), deals an additional <color=#ec6d21>&Param2& of ATK x4</color> as Lux Skill DMG and inflicts Astral Hex.',
+                  shortDescription: 'When casting the Support Skill, deals additional DMG and inflicts Astral Hex.',
+                  params: ['Gi: Supernova Burst', '125%/200%/276%/351%/426%/501%/576%/651%/727%'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
           name: 'Ashwind\'s Wrath',
           icon: '513231',
-          description: '&Param1& (Ultimate) can inflict ##Lux Mark: Radiance#2016#. \nAfter casting &Param2& (Support Skill), increases the DMG of the next Ultimate by <color=#ec6d21>&Param3&</color>, up to &Param4& stacks.',
-          shortDescription: 'The Ultimate can inflict ##Lux Mark: Radiance#2016#. \nAfter casting the Support Skill, increases the DMG of the next Ultimate.',
+          description: '&Param1& (Ultimate) can inflict ##Lux Mark: Radiance#2016#. \u000bAfter casting &Param2& (Support Skill), increases the DMG of the next Ultimate by <color=#ec6d21>&Param3&</color>, up to &Param4& stacks.',
+          shortDescription: 'The Ultimate can inflict ##Lux Mark: Radiance#2016#. \u000bAfter casting the Support Skill, increases the DMG of the next Ultimate.',
           params: ['Ketsu: Entropic Convergence', 'Gi: Supernova Burst', '9%/15%/20%/26%/31%/37%/42%/48%/53%', '3', 'Ultimate DMG'],
           rarity: 2,
           stype: 41,
@@ -10907,76 +11216,76 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
+        {
           name: 'Shutout Desire',
           icon: '513226',
           description: 'When the main Trekker deals damage to a target inflicted with Astral Hex, deals an additional <color=#ec6d21>&Param1& of Minova\'s ATK</color> as Lux Skill DMG. This effect can only be triggered once per second.',
           shortDescription: 'When the main Trekker deals DMG to a target inflicted with Astral Hex, deals additional DMG.',
-          params: [''],
+          params: ['55%/74%/92%/111%/129%/148%/166%/184%/203%'],
           rarity: 1,
           stype: 41,
           corner: 2,
           hints: {}
         },
-{
-          name: 'Three Base Hit',
-          icon: '513229',
-          description: 'When &Param1& (Support Skill) hits 3 or more targets, reduces the Skill Cooldown by &Param2&s and increases the squad\'s &Param5& by <color=#ec6d21>&Param3&</color> for &Param4&s.',
-          shortDescription: 'When the Support Skill hits 3 or more targets, reduces the Skill Cooldown and increases the squad\'s &Param5&.',
-          params: ['Gi: Supernova Burst', '3', '21%/34%/47%/59%/72%/85%/97%/110%/123%', '8', 'ATK'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
-          name: 'Home Run State',
-          icon: '513232',
-          description: 'Increases Minova\'s &Param2& by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Increases Minova\'s &Param2&.',
-          params: ['10%/16%/22%/28%/34%/40%/46%/52%/58%', 'ATK'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
-          name: 'Final Score',
-          icon: '513227',
-          description: 'Each target inflicted with Astral Hex increases the Skill DMG of exploding Astral Hex by <color=#ec6d21>&Param1&</color>, up to &Param2& stacks.',
-          shortDescription: 'Each target inflicted with Astral Hex increases the DMG of Astral Hex.',
-          params: ['12%/18%/25%/32%/39%/46%/53%/60%/67%', '4', 'Skill DMG'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
-          name: 'Fervent Applause',
-          icon: '513230',
-          description: 'When Astral Hex deals DMG, increases the &Param4& of the main Trekker within its Attack Range by <color=#ec6d21>&Param1&</color> for &Param2&s, up to &Param3& stacks.',
-          shortDescription: 'When Astral Hex deals DMG, increases the &Param4& of the main Trekker within its Attack Range.',
-          params: ['6%/10%/14%/17%/21%/25%/28%/32%/36%', '8', '8', 'ATK'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
-          name: 'Radiant Synergy',
-          icon: '513233',
-          description: 'For each Lux Trekker on the squad, increases the squad\'s ATK by <color=#ec6d21>&Param1&</color>, up to &Param2& stacks.',
-          shortDescription: 'Each Lux ally increases the squad\'s ATK.',
-          params: ['5%/8%/11%/14%/17%/20%/23%/26%/29%', '3', 'ATK'],
-          rarity: 1,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        }
+        {
+                  name: 'Three Base Hit',
+                  icon: '513229',
+                  description: 'When &Param1& (Support Skill) hits 3 or more targets, reduces the Skill Cooldown by &Param2&s and increases the squad\'s &Param5& by <color=#ec6d21>&Param3&</color> for &Param4&s.',
+                  shortDescription: 'When the Support Skill hits 3 or more targets, reduces the Skill Cooldown and increases the squad\'s &Param5&.',
+                  params: ['Gi: Supernova Burst', '3', '21%/34%/47%/59%/72%/85%/97%/110%/123%', '8', 'ATK'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'Home Run State',
+                  icon: '513232',
+                  description: 'Increases Minova\'s &Param2& by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Increases Minova\'s &Param2&.',
+                  params: ['10%/16%/22%/28%/34%/40%/46%/52%/58%', 'ATK'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'Final Score',
+                  icon: '513227',
+                  description: 'Each target inflicted with Astral Hex increases the Skill DMG of exploding Astral Hex by <color=#ec6d21>&Param1&</color>, up to &Param2& stacks.',
+                  shortDescription: 'Each target inflicted with Astral Hex increases the DMG of Astral Hex.',
+                  params: ['12%/18%/25%/32%/39%/46%/53%/60%/67%', '4', 'Skill DMG'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
+                  name: 'Fervent Applause',
+                  icon: '513230',
+                  description: 'When Astral Hex deals DMG, increases the &Param4& of the main Trekker within its Attack Range by <color=#ec6d21>&Param1&</color> for &Param2&s, up to &Param3& stacks.',
+                  shortDescription: 'When Astral Hex deals DMG, increases the &Param4& of the main Trekker within its Attack Range.',
+                  params: ['6%/10%/14%/17%/21%/25%/28%/32%/36%', '8', '8', 'ATK'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
+                  name: 'Radiant Synergy',
+                  icon: '513233',
+                  description: 'For each Lux Trekker on the squad, increases the squad\'s ATK by <color=#ec6d21>&Param1&</color>, up to &Param2& stacks.',
+                  shortDescription: 'Each Lux ally increases the squad\'s ATK.',
+                  params: ['5%/8%/11%/14%/17%/20%/23%/26%/29%', '3', 'ATK'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                }
       ],
       common: [
 {
@@ -11108,7 +11417,7 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -11118,7 +11427,7 @@ export const allPotentials = {
           description: 'Blooming Draught (Main Skill) deals an additional <color=#0abec5>&Param1& of ATK x16</color> as Ventus Skill DMG in 2s, increasing the target\'s &Param4& by <color=#0abec5>&Param5&</color> for &Param2&s, up to &Param3& stacks. This effect also pulls in weak targets.',
           shortDescription: 'The Main Skill deals additional DMG and increases the target\'s &Param4&. Also, the wind of the pinwheel can pull in weak targets.',
           params: [
-            '5%/5%/6%/8%/9%/10%/11%/12%/12%/13%/14%/15%/16%',
+            '5%/5.7%/6.5%/8.7%/9.4%/10.1%/11.5%/12.1%/12.7%/13.9%/14.9%/15.9%/16.9%',
             '6',
             '10',
             'Ventus DMG Taken',
@@ -11167,12 +11476,12 @@ export const allPotentials = {
         {
           name: 'Precision Control',
           icon: '513311',
-          description: 'Increases Nazuka\'s &Param1& by <color=#ec6d21>&Param2&</color>. \nAromatic Tempest (Ultimate) can trigger ##Ventus Mark: Breeze#1017#.',
-          shortDescription: 'Increases Nazuka\'s &Param1&.\nThe Ultimate can trigger ##Ventus Mark#1017#.',
+          description: 'Increases Nazuka\'s &Param1& by <color=#ec6d21>&Param2&</color>. \u000bAromatic Tempest (Ultimate) can trigger ##Ventus Mark: Breeze#1017#.',
+          shortDescription: 'Increases Nazuka\'s &Param1&.\u000bThe Ultimate can trigger ##Ventus Mark#1017#.',
           params: [
             'Ventus DMG',
             '15%/24%/33%/42%/51%/60%/69%/78%/87%',
-            '20%/26%/32%/38%/44%/51%/57%/63%/69%'
+            '20.5%/26.6%/32.7%/38.8%/44.9%/51%/57.1%/63.2%/69.3%'
           ],
           rarity: 1,
           stype: 41,
@@ -11181,7 +11490,7 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -11203,7 +11512,7 @@ export const allPotentials = {
         {
           name: 'Storm Overturned',
           icon: '513309',
-          description: 'Increases Nazuka\'s &Param3& by <color=#ec6d21>&Param4&</color>.\nWhen there are more than 1 target within the Main Skill\'s Attack Range, increases &Param1& by <color=#ec6d21>&Param2&</color>.',
+          description: 'Increases Nazuka\'s &Param3& by <color=#ec6d21>&Param4&</color>.\u000bWhen there are more than 1 target within the Main Skill\'s Attack Range, increases &Param1& by <color=#ec6d21>&Param2&</color>.',
           shortDescription: 'Increases Nazuka\'s &Param3&. When there are more than 1 target within the Main Skill\'s Attack Range, increases &Param1&.',
           params: [
             'Skill DMG',
@@ -11262,8 +11571,8 @@ export const allPotentials = {
         {
           name: 'Willowy Grace',
           icon: '513313',
-          description: 'Nazuka can dodge one more time.\nAfter dodging, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
-          shortDescription: 'Nazuka can dodge one more time.\nIncreases her &Param1& after dodging.',
+          description: 'Nazuka can dodge one more time.\u000bAfter dodging, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          shortDescription: 'Nazuka can dodge one more time.\u000bIncreases her &Param1& after dodging.',
           params: [
             'ATK',
             '8%/13%/17%/22%/27%/31%/36%/41%/45%',
@@ -11282,7 +11591,7 @@ export const allPotentials = {
           description: 'When casting Bouquet Blast (Support Skill), continuously creates 18 Flower Petals at the main Ventus Trekker\'s location, with each petal dealing <color=#0abec5>&Param1&</color> of Nazuka\'s ATK as Ventus Skill DMG and inflicting ##Ventus Mark: Breeze#2017#.',
           shortDescription: 'When casting the Support Skill, continuously creates a dozen Flower Petals at the main Ventus Trekker\'s location, each dealing DMG and inflicting ##Ventus Mark: Breeze#2017#.',
           params: [
-            '11%/12%/14%/19%/20%/22%/25%/26%/28%/30%/33%/35%/37%'
+            '11%/12.7%/14.4%/19.3%/20.9%/22.4%/25.5%/26.8%/28.2%/30.8%/33%/35.2%/37.4%'
           ],
           rarity: 1,
           stype: 42,
@@ -11291,7 +11600,7 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -11312,8 +11621,8 @@ export const allPotentials = {
         {
           name: 'Flower Formation: Waves',
           icon: '513323',
-          description: 'Increases the duration of Flower Formation by <color=#0abec5>50%</color>.\nWithin 8s after casting the skill, when another friendly Ventus unit deals DMG to a target outside Flower Formation, creates another ##Flower Formation#4004#. This effect can only be triggered once per second.',
-          shortDescription: 'Increases the duration of Flower Formation.\nAfter casting the skill, when another friendly Ventus unit deals DMG to a target outside Flower Formation, creates another ##Flower Formation#4004#.',
+          description: 'Increases the duration of Flower Formation by <color=#0abec5>50%</color>.\u000bWithin 8s after casting the skill, when another friendly Ventus unit deals DMG to a target outside Flower Formation, creates another ##Flower Formation#4004#. This effect can only be triggered once per second.',
+          shortDescription: 'Increases the duration of Flower Formation.\u000bAfter casting the skill, when another friendly Ventus unit deals DMG to a target outside Flower Formation, creates another ##Flower Formation#4004#.',
           params: [
             'Movement SPD',
             '-30%',
@@ -11364,8 +11673,8 @@ export const allPotentials = {
         {
           name: 'Flower Formation: Convergence',
           icon: '513328',
-          description: 'Increases Flower Formation\'s &Param1& by <color=#ec6d21>&Param2&</color>. When there are 2 or more targets caught in Flower Formation, additionally increases its DMG by <color=#ec6d21>&Param4&</color>.',
-          shortDescription: 'Increases Flower Formation\'s &Param1&. When there are 2 or more targets caught in Flower Formation, increases its DMG.',
+          description: 'Increases Flower Formation\'s &Param1& by <color=#ec6d21>&Param2&</color>. When there are more than 2 targets caught in Flower Formation, additionally increases its DMG by <color=#ec6d21>&Param4&</color>.',
+          shortDescription: 'Increases Flower Formation\'s &Param1&. When there are more than 2 targets caught in Flower Formation, increases its DMG.',
           params: [
             'Skill DMG',
             '15%/24%/33%/42%/51%/59%/68%/77%/86%',
@@ -11380,8 +11689,8 @@ export const allPotentials = {
         {
           name: 'Wind Demon Seed',
           icon: '513331',
-          description: 'Increases Nazuka\'s &Param1& by <color=#ec6d21>&Param2&</color>. \nAromatic Tempest (Ultimate) can inflict ##Ventus Mark: Breeze#2017#.',
-          shortDescription: 'Increases Nazuka\'s &Param1&.\nThe Ultimate can inflict ##Ventus Mark: Breeze#2017#.',
+          description: 'Increases Nazuka\'s &Param1& by <color=#ec6d21>&Param2&</color>. \u000bAromatic Tempest (Ultimate) can inflict ##Ventus Mark: Breeze#2017#.',
+          shortDescription: 'Increases Nazuka\'s &Param1&.\u000bThe Ultimate can inflict ##Ventus Mark: Breeze#2017#.',
           params: [
             'ATK',
             '20%/32%/44%/56%/68%/80%/92%/104%/116%'
@@ -11393,7 +11702,7 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -11444,8 +11753,8 @@ export const allPotentials = {
         {
           name: 'Youth: Blooming',
           icon: '513327',
-          description: 'Increases Flower Petal\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nFor each Flower Petal created, increases Nazuka\'s &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s, up to &Param6& stacks.',
-          shortDescription: 'Increases Flower Petal\'s &Param1&.\nFor each Flower Petal created, increases Nazuka\'s &Param3&.',
+          description: 'Increases Flower Petal\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bFor each Flower Petal created, increases Nazuka\'s &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s, up to &Param6& stacks.',
+          shortDescription: 'Increases Flower Petal\'s &Param1&.\u000bFor each Flower Petal created, increases Nazuka\'s &Param3&.',
           params: [
             'Skill DMG',
             '6%/10%/14%/17%/21%/25%/28%/32%/36%',
@@ -11476,7 +11785,7 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -11499,7 +11808,7 @@ export const allPotentials = {
         {
           name: 'Multi-Hurricane',
           icon: '513341',
-          description: 'Increases Nazuka\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nNazuka can summon 4 tornados per Ultimate cast.',
+          description: 'Increases Nazuka\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bNazuka can summon 4 tornados per Ultimate cast.',
           shortDescription: 'Nazuka can summon more tornados during her Ultimate, and her &Param1& is increased.',
           params: [
             'Ultimate DMG',
@@ -11513,7 +11822,7 @@ export const allPotentials = {
         {
           name: 'Aeolus\'s Blessing',
           icon: '513342',
-          description: 'When casting Aromatic Tempest (Ultimate), increases Nazuka\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.\nIncreases the tornadoes\' duration by 66%.',
+          description: 'When casting Aromatic Tempest (Ultimate), increases Nazuka\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.\u000bIncreases the tornadoes\' duration by 66%.',
           shortDescription: 'When casting the Ultimate, increases Nazuka\'s &Param1& and the tornado\'s duration.',
           params: [
             'Ventus DMG',
@@ -11528,7 +11837,7 @@ export const allPotentials = {
         {
           name: 'Maelstrom',
           icon: '513343',
-          description: 'Increases Nazuka\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nWhen the tornado summoned by Aromatic Tempest (Ultimate) deals DMG, increases the target\'s &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s, up to &Param6& stacks.',
+          description: 'Increases Nazuka\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bWhen the tornado summoned by Aromatic Tempest (Ultimate) deals DMG, increases the target\'s &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s, up to &Param6& stacks.',
           shortDescription: 'Increases Nazuka\'s &Param1&. When the Ultimate deals DMG, increases the target\'s &Param3&.',
           params: [
             'Ultimate DMG',
@@ -11619,7 +11928,7 @@ export const allPotentials = {
         {
           name: 'Double Strike',
           icon: '513402',
-          description: 'Fiery Punches deal additional damage. \nStrike 1: <color=#0abec5>&Param1& of ATK</color> as Ignis Auto Attack DMG. \nStrike 2: <color=#0abec5>&Param2& of ATK</color> as Ignis Auto Attack DMG. \nStrike 3: <color=#0abec5>&Param3& of ATK</color> as Ignis Auto Attack DMG.',
+          description: 'Fiery Punches deal additional damage. \u000bStrike 1: <color=#0abec5>&Param1& of ATK</color> as Ignis Auto Attack DMG. \u000bStrike 2: <color=#0abec5>&Param2& of ATK</color> as Ignis Auto Attack DMG. \u000bStrike 3: <color=#0abec5>&Param3& of ATK</color> as Ignis Auto Attack DMG.',
           shortDescription: 'Each strike of Fiery Punches deals additional DMG.',
           params: [
             '72%/83%/93%/126%/136%/146%/166%/174%/183%/200%/215%/229%/243%',
@@ -11634,8 +11943,8 @@ export const allPotentials = {
         {
           name: 'Kitty Punch',
           icon: '513403',
-          description: 'When &Param1& (Main Skill) hits a target, inflicts Paw Print for &Param3&s. \nWhen Fuyuka deals Auto Attack DMG to a target inflicted with Paw Print, deals an additional <color=#0abec5>&Param2& of ATK</color> as Ignis Skill DMG. \nThis effect can trigger ##Ignis Mark#1016#.',
-          shortDescription: 'When the Main Skill hits a target, inflicts Paw Print. \nWhen Fuyuka deals Auto Attack DMG to a target inflicted with Paw Print, deals additional damage.',
+          description: 'When &Param1& (Main Skill) hits a target, inflicts Paw Print for &Param3&s. \u000bWhen Fuyuka deals Auto Attack DMG to a target inflicted with Paw Print, deals an additional <color=#0abec5>&Param2& of ATK</color> as Ignis Skill DMG. \u000bThis effect can trigger ##Ignis Mark#1016#.',
+          shortDescription: 'When the Main Skill hits a target, inflicts Paw Print. \u000bWhen Fuyuka deals Auto Attack DMG to a target inflicted with Paw Print, deals additional damage.',
           params: [
             'Ignis Infusion',
             '46%/53%/60%/81%/87%/93%/106%/112%/117%/128%/138%/147%/156%',
@@ -11648,14 +11957,14 @@ export const allPotentials = {
             1016: {
               id: 1016,
               name: 'Ignis Mark',
-              description: 'The generic name for all Ignis Marks.\nWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Multi-Shot',
           icon: '513404',
-          description: 'After Fuyuka casts &Param1& (Main Skill), her next Fiery Punches are enhanced into Magma Burst, consuming 3 ammo at once to deal <color=#0abec5>&Param2&</color> and <color=#0abec5>&Param3&</color> of ATK as AoE Ignis Auto Attack DMG.\nWhen Fuyuka\'s magazine is empty, increases her ATK SPD by <color=#0abec5>&Param4&</color>.',
+          description: 'After Fuyuka casts &Param1& (Main Skill), her next Fiery Punches are enhanced into Magma Burst, consuming 3 ammo at once to deal <color=#0abec5>&Param2&</color> and <color=#0abec5>&Param3&</color> of ATK as AoE Ignis Auto Attack DMG.\u000bWhen Fuyuka\'s magazine is empty, increases her ATK SPD by <color=#0abec5>&Param4&</color>.',
           shortDescription: 'After Fuyuka casts the Main Skill, her next Fiery Punches are enhanced into Magma Burst.',
           params: [
             'Ignis Infusion',
@@ -11686,7 +11995,7 @@ export const allPotentials = {
             1016: {
               id: 1016,
               name: 'Ignis Mark',
-              description: 'The generic name for all Ignis Marks.\nWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -11740,7 +12049,7 @@ export const allPotentials = {
         {
           name: 'Blast Chase',
           icon: '513409',
-          description: 'Every time Fuyuka deals DMG to a target 4 times, she launches an additional attack on the same target, dealing <color=#ec6d21>&Param1& of ATK</color> as Ignis Skill DMG.\nAfter this effect triggers, it has a 1.5s cooldown before it can stack again.',
+          description: 'Every time Fuyuka deals DMG to a target 4 times, she launches an additional attack on the same target, dealing <color=#ec6d21>&Param1& of ATK</color> as Ignis Skill DMG.\u000bAfter this effect triggers, it has a 1.5s cooldown before it can stack again.',
           shortDescription: 'Fuyuka\'s fourth attack on the same target deals additional DMG.',
           params: [
             '189%/302%/416%/529%/642%/756%/869%/983%/1096%'
@@ -11769,7 +12078,7 @@ export const allPotentials = {
         {
           name: 'All-Out Effort',
           icon: '513407',
-          description: 'When Fuyuka strikes with Fiery Punches, increases Fiery Punches\' &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s, up to &Param3& stacks.\nAll stacks are removed when Fuyuka casts &Param5& (Main Skill).',
+          description: 'When Fuyuka strikes with Fiery Punches, increases Fiery Punches\' &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s, up to &Param3& stacks.\u000bAll stacks are removed when Fuyuka casts &Param5& (Main Skill).',
           shortDescription: 'When Fuyuka strikes with Fiery Punches, increases Fiery Punches\' &Param4&.',
           params: [
             '10%/16%/22%/28%/35%/41%/47%/53%/59%',
@@ -11803,7 +12112,7 @@ export const allPotentials = {
           description: 'Increases Fuyuka\'s &Param3& to targets at less than &Param1& HP by <color=#ec6d21>&Param2&</color>.',
           shortDescription: 'Increases Fuyuka\'s &Param3& to targets with low HP.',
           params: [
-            '700000',
+            '70%',
             '21%/34%/47%/60%/73%/85%/98%/111%/124%',
             'Ignis DMG'
           ],
@@ -11899,7 +12208,7 @@ export const allPotentials = {
           shortDescription: 'When the Support Skill deals DMG, deals additional DMG.',
           params: [
             'Eruption Punch',
-            '8%/13%/19%/24%/29%/34%/39%/45%/50%'
+            '8.7%/13.9%/19.1%/24.3%/29.5%/34.7%/39.9%/45.2%/50.4%'
           ],
           rarity: 1,
           stype: 41,
@@ -11970,7 +12279,7 @@ export const allPotentials = {
         {
           name: 'Momentum Primed',
           icon: '513427',
-          description: 'After Fuyuka casts her &Param1& (Support Skill) or &Param5& (Ultimate) and leaves the battlefield, increases the &Param4& of the next &Param1& (Support Skill) by <color=#ec6d21>&Param2&</color> every second, up to &Param3& stacks.\nResets after casting the Support Skill.',
+          description: 'After Fuyuka casts her &Param1& (Support Skill) or &Param5& (Ultimate) and leaves the battlefield, increases the &Param4& of the next &Param1& (Support Skill) by <color=#ec6d21>&Param2&</color> every second, up to &Param3& stacks.\u000bResets after casting the Support Skill.',
           shortDescription: 'When Fuyuka is not present, for every few seconds, increases the &Param4& of the next Support Skill.',
           params: [
             'Eruption Punch',
@@ -12034,7 +12343,7 @@ export const allPotentials = {
             1016: {
               id: 1016,
               name: 'Ignis Mark',
-              description: 'The generic name for all Ignis Marks.\nWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -12131,10 +12440,10 @@ export const allPotentials = {
         {
           name: 'Defiance Before Deletion',
           icon: '513501',
-          description: 'Reduces the Cooldown of Pumpka Pummel (Main Skill) by 2s.\n##Pumpka Phantom#4007# will explode upon vanishing, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Minion DMG.',
+          description: 'Reduces the Cooldown of Pumpka Pummel (Main Skill) by 2s.\u000b##Pumpka Phantom#4007# will explode upon vanishing, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Minion DMG.',
           shortDescription: 'Reduces Main Skill Cooldown. ##Pumpka Phantom#4007# will explode upon vanishing.',
           params: [
-            '31%/35%/39%/43%/47%/51%/57%/62%/68%/74%/79%/85%/90%'
+            '31.3%/35.4%/39.5%/43.5%/47.6%/51.7%/57.2%/62.8%/68.4%/74%/79.5%/85.1%/90.7%'
           ],
           rarity: 1,
           stype: 42,
@@ -12150,7 +12459,7 @@ export const allPotentials = {
         {
           name: 'Burst Shooting',
           icon: '513502',
-          description: 'Pumpka Pummel (Main Skill) deals an additional <color=#0abec5>&Param1& of ATK</color> as AoE Umbra Skill DMG.\nWhen cast, removes all ##Pumpka Phantoms#4007# from the battlefield and summons them again.',
+          description: 'Pumpka Pummel (Main Skill) deals an additional <color=#0abec5>&Param1& of ATK</color> as AoE Umbra Skill DMG.\u000bWhen cast, removes all ##Pumpka Phantoms#4007# from the battlefield and summons them again.',
           shortDescription: 'The Main Skill deals additional DMG. When casting, removes all ##Pumpka Phantoms#4007# from the battlefield and summons them again.',
           params: [
             '79%/89%/99%/109%/119%/130%/144%/158%/171%/185%/199%/213%/227%'
@@ -12190,10 +12499,10 @@ export const allPotentials = {
         {
           name: 'Thread the Needle',
           icon: '513504',
-          description: 'When Mistique deals DMG, ##Pumpka Phantom#4007# will cast Whirlwind Slash, dealing <color=#0abec5>&Param1& x2</color> of ATK as AoE Umbra Minion DMG.\nThis effect can only be triggered once every 2.5s.',
+          description: 'When Mistique deals DMG, ##Pumpka Phantom#4007# will cast Whirlwind Slash, dealing <color=#0abec5>&Param1& x2</color> of ATK as AoE Umbra Minion DMG.\u000bThis effect can only be triggered once every 2.5s.',
           shortDescription: 'When Mistique deals DMG, ##Pumpka Phantom#4007# will cast Whirlwind Slash.',
           params: [
-            '9%/10%/11%/12%/13%/15%/16%/18%/19%/21%/23%/24%/26%'
+            '9.1%/10.3%/11.5%/12.6%/13.8%/15%/16.6%/18.2%/19.9%/21.5%/23.1%/24.7%/26.3%'
           ],
           rarity: 1,
           stype: 42,
@@ -12254,10 +12563,10 @@ export const allPotentials = {
         {
           name: 'Shadow Brightening',
           icon: '513511',
-          description: 'When Mistique deals DMG with an Auto Attack, restores <color=#ec6d21>&Param1&</color> HP to nearby ##Pumpka Phantoms#4007#. This effect can only be triggered once per sec.\nIncreases her &Param2& by <color=#ec6d21>&Param3&</color>.',
+          description: 'When Mistique deals DMG with an Auto Attack, restores <color=#ec6d21>&Param1&</color> HP to nearby ##Pumpka Phantoms#4007#. This effect can only be triggered once per sec.\u000bIncreases her &Param2& by <color=#ec6d21>&Param3&</color>.',
           shortDescription: 'When Mistique deals DMG with an Auto Attack, restores HP to nearby ##Pumpka Phantoms#4007#. Increases her &Param2&.',
           params: [
-            '10/10/15/15/20/22/24/26/28',
+            '10%/10%/15%/15%/20%/22%/24%/26%/28%',
             'Minion DMG',
             '11%/18%/25%/31%/38%/45%/51%/58%/65%'
           ],
@@ -12316,7 +12625,7 @@ export const allPotentials = {
         {
           name: 'Decisive Moment',
           icon: '513512',
-          description: 'Mistique can dodge one more time.\nWhen dodging, increases the &Param3& of Mistique and the ##Pumpka Phantoms#4007# on the battlefield by <color=#ec6d21>&Param1&</color> for &Param2&s.',
+          description: 'Mistique can dodge one more time.\u000bWhen dodging, increases the &Param3& of Mistique and the ##Pumpka Phantoms#4007# on the battlefield by <color=#ec6d21>&Param1&</color> for &Param2&s.',
           shortDescription: 'Mistique can dodge one more time. When dodging, increases the &Param3& of Mistique and the ##Pumpka Phantoms#4007# on the battlefield.',
           params: [
             '10%/16%/22%/28%/34%/40%/46%/52%/58%',
@@ -12395,7 +12704,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -12404,7 +12713,7 @@ export const allPotentials = {
         {
           name: 'Happy Face',
           icon: '513521',
-          description: 'Increases the duration of the magic circle by <color=#0abec5>3</color>s.\nAlso increases the &Param2& of ##Lanterna Phantoms#4008# by <color=#0abec5>&Param1&</color>.',
+          description: 'Increases the duration of the magic circle by <color=#0abec5>3</color>s.\u000bAlso increases the &Param2& of ##Lanterna Phantoms#4008# by <color=#0abec5>&Param1&</color>.',
           shortDescription: 'Increases the duration of the magic circle. Also increases the &Param2& of ##Lanterna Phantoms#4008#.',
           params: [
             '24%',
@@ -12445,7 +12754,7 @@ export const allPotentials = {
         {
           name: 'Slumber Invitation',
           icon: '513523',
-          description: 'The magic circle\'s radius is increased, and it can pull in weak enemies.\nWhen a ##Lanterna Phantom#4008# in the circle explodes, increases its DMG by <color=#0abec5>&Param1&</color>.',
+          description: 'The magic circle\'s radius is increased, and it can pull in weak enemies.\u000bWhen a ##Lanterna Phantom#4008# in the circle explodes, increases its DMG by <color=#0abec5>&Param1&</color>.',
           shortDescription: 'Increases the radius of the Support Skill\'s magic circle that can pull in targets. When a ##Lanterna Phantom#4008# in the circle explodes, increases its DMG.',
           params: [
             '43%',
@@ -12465,7 +12774,7 @@ export const allPotentials = {
         {
           name: 'Lucky Constitution',
           icon: '513524',
-          description: 'The magic circle will follow targets.\nWhen a ##Lanterna Phantom#4008# in the circle explodes, increases its DMG by <color=#0abec5>&Param1&</color>.',
+          description: 'The magic circle will follow targets.\u000bWhen a ##Lanterna Phantom#4008# in the circle explodes, increases its DMG by <color=#0abec5>&Param1&</color>.',
           shortDescription: 'The Support Skill\'s magic circle will follow targets. When a ##Lanterna Phantom#4008# in the circle explodes, increases its DMG.',
           params: [
             '43%',
@@ -12490,7 +12799,7 @@ export const allPotentials = {
           description: 'Reduces the intervals between each summon of a ##Lanterna Phantom#4008# by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'Reduces the intervals between each summon of a ##Lanterna Phantom#4008#.',
           params: [
-            ''
+            '6%/11%/16%/21%/25%/30%/35%/40%/45%'
           ],
           rarity: 1,
           stype: 41,
@@ -12588,7 +12897,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -12598,7 +12907,7 @@ export const allPotentials = {
           description: 'There is a <color=#ec6d21>&Param1&</color> chance the Support Skill can summon one more ##Lanterna Phantom#4008#.',
           shortDescription: 'There is a chance the Support Skill can summon extra ##Lanterna Phantom#4008#.',
           params: [
-            ''
+            '6%/9%/12%/15%/18%/21%/24%/27%/30%'
           ],
           rarity: 2,
           stype: 41,
@@ -12787,7 +13096,7 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -12869,7 +13178,7 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -12934,7 +13243,7 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -12972,7 +13281,7 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -12981,7 +13290,7 @@ export const allPotentials = {
         {
           name: 'Chain Detonation',
           icon: '513721',
-          description: 'Increases the &Param1& of jump slam explosions from Armed Assault (Support Skill) by <color=#0abec5>&Param2&</color>. Increases the number of explosions of each jump slam by 1. Resets when the Support Skill ends.',
+          description: 'Increases the &Param1& of jump slam explosions from Armed Assault (Support Skill) by <color=#0abec5>&Param2&</color>. Each jump slam triggers 1 more explosion than the last. Resets when the Support Skill ends.',
           shortDescription: 'Increases the Support Skill\'s &Param1& and the number of explosions.',
           params: [
             'Skill Crit Rate',
@@ -13063,8 +13372,8 @@ export const allPotentials = {
           params: [
             'DMG multiplier',
             '9%/15%/20%/26%/31%/37%/43%/48%/54%',
-            '',
-            ''
+            'Skill Crit Rate',
+            '20%'
           ],
           rarity: 1,
           stype: 41,
@@ -13108,7 +13417,7 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -13125,7 +13434,7 @@ export const allPotentials = {
             'Skill Crit DMG',
             '1.3%/2%/2.8%/3.5%/4.3%/5%/5.3%/5.5%/5.8%',
             '3',
-            ''
+            '15'
           ],
           rarity: 2,
           stype: 41,
@@ -13172,7 +13481,7 @@ export const allPotentials = {
             2017: {
               id: 2017,
               name: 'Ventus Mark: Breeze',
-              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -13346,8 +13655,8 @@ export const allPotentials = {
         {
           name: 'Bunny-Ear Volley',
           icon: '514001',
-          description: 'When Sparkla is in ##Bunny Rapid Fire Mode#4034#, activates Bunny Rapid Fire to unleash a hail of fire on the target, dealing <color=#0abec5>&Param1& of ATK x7</color> as Terra Skill DMG. Can trigger ##Terra Mark#1020#.\nBunny Rapid Fire has a Cooldown of 3s.\nWhen in an All-Terra squad, increases Bunny Rapid Fire\'s &Param2& by <color=#0abec5>&Param3&</color>.',
-          shortDescription: 'When Sparkla is in ##Bunny Rapid Fire Mode#4034#, activates Bunny Rapid Fire to deal damage. Can trigger ##Terra Mark#1020#.\nWhen in an All-Terra squad, increases Bunny Rapid Fire\'s &Param2&.',
+          description: 'When Sparkla is in ##Bunny Rapid Fire Mode#4034#, activates Bunny Rapid Fire to unleash a hail of fire on the target, dealing <color=#0abec5>&Param1& of ATK x7</color> as Terra Skill DMG. Can trigger ##Terra Mark#1020#.\u000bBunny Rapid Fire has a Cooldown of 3s.\u000bWhen in an All-Terra squad, increases Bunny Rapid Fire\'s &Param2& by <color=#0abec5>&Param3&</color>.',
+          shortDescription: 'When Sparkla is in ##Bunny Rapid Fire Mode#4034#, activates Bunny Rapid Fire to deal damage. Can trigger ##Terra Mark#1020#.\u000bWhen in an All-Terra squad, increases Bunny Rapid Fire\'s &Param2&.',
           params: [
             '48%/55%/62%/83%/90%/97%/110%/116%/121%/133%/142%/152%/161%',
             'Skill DMG',
@@ -13365,15 +13674,15 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Click-Clack Echoes',
           icon: '514002',
-          description: 'Increases the &Param4& of ##Bunny Rapid Fire Mode#4034# by <color=#0abec5>&Param5&</color>.\nWhen Sparkla deals damage with ##Bunny Rapid Fire Mode#4034# to a target, inflicts 1 stack of Stellar Crystal. At <color=#0abec5>&Param1&</color> stacks, the target becomes Stellar Crystallized for <color=#0abec5>&Param2&</color>s.\nStellar Crystallized target will be <color=#0abec5>stunned</color> and immune to Stellar Crystal.\nWhen Sparkla deals damage with ##Bunny Rapid Fire Mode#4034# to a Stellar Crystallized target, deals an additional <color=#0abec5>&Param3&</color> of ATK as Terra Skill DMG. Can trigger ##Terra Mark#1020#.',
-          shortDescription: 'Increases the &Param4& of ##Bunny Rapid Fire Mode#4034#.\nWhen Sparkla deals damage with ##Bunny Rapid Fire Mode#4034# to a target, inflicts Stellar Crystal. At full stack, the target becomes Stellar Crystallized.\nStellar Crystallized target will be stunned and immune to Stellar Crystal.\nWhen Sparkla deals damage with ##Bunny Rapid Fire Mode#4034# to a Stellar Crystallized target, deals additional damage. Can trigger ##Terra Mark#1020#.',
+          description: 'Increases the &Param4& of ##Bunny Rapid Fire Mode#4034# by <color=#0abec5>&Param5&</color>.\u000bWhen Sparkla deals damage with ##Bunny Rapid Fire Mode#4034# to a target, inflicts 1 stack of Stellar Crystal. At <color=#0abec5>&Param1&</color> stacks, the target becomes Stellar Crystallized for <color=#0abec5>&Param2&</color>s.\u000bStellar Crystallized target will be <color=#0abec5>stunned</color> and immune to Stellar Crystal.\u000bWhen Sparkla deals damage with ##Bunny Rapid Fire Mode#4034# to a Stellar Crystallized target, deals an additional <color=#0abec5>&Param3&</color> of ATK as Terra Skill DMG. Can trigger ##Terra Mark#1020#.',
+          shortDescription: 'Increases the &Param4& of ##Bunny Rapid Fire Mode#4034#.\u000bWhen Sparkla deals damage with ##Bunny Rapid Fire Mode#4034# to a target, inflicts Stellar Crystal. At full stack, the target becomes Stellar Crystallized.\u000bStellar Crystallized target will be stunned and immune to Stellar Crystal.\u000bWhen Sparkla deals damage with ##Bunny Rapid Fire Mode#4034# to a Stellar Crystallized target, deals additional damage. Can trigger ##Terra Mark#1020#.',
           params: [
             '20',
             '5',
@@ -13393,15 +13702,15 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Fluffy Rechamber',
           icon: '514003',
-          description: 'When Sparkla is in ##Bunny Jaws Mode#4033#, activates Bunny Roar. After a brief charge-up, deals <color=#0abec5>&Param1& of ATK</color> as AoE Terra Skill DMG. Can trigger ##Terra Mark#1020#.\nWhen channeling Bunny Roar, Sparkla cannot move or dodge. Sparkla can only cast Bunny Roar once while in ##Bunny Jaws Mode#4033#.\nWhen in an All-Terra squad, Sparkla gains a shield equal to <color=#0abec5>&Param2&</color> of her Base HP while Bunny Roar is active, and increases the &Param3& of Bunny Jaws Mode by <color=#0abec5>&Param4&</color>.',
-          shortDescription: 'When Sparkla is in ##Bunny Jaws Mode#4033#, activates Bunny Roar to deal damage. Can trigger ##Terra Mark#1020#.\nWhen channeling Bunny Roar, Sparkla cannot move or dodge.\nWhen in an All-Terra squad, Sparkla gains a shield while Bunny Roar is active and increases the &Param3& of Bunny Roar.',
+          description: 'When Sparkla is in ##Bunny Jaws Mode#4033#, activates Bunny Roar. After a brief charge-up, deals <color=#0abec5>&Param1& of ATK</color> as AoE Terra Skill DMG. Can trigger ##Terra Mark#1020#.\u000bWhen channeling Bunny Roar, Sparkla cannot move or dodge. Sparkla can only cast Bunny Roar once while in ##Bunny Jaws Mode#4033#.\u000bWhen in an All-Terra squad, Sparkla gains a shield equal to <color=#0abec5>&Param2&</color> of her Base HP while Bunny Roar is active, and increases the &Param3& of Bunny Jaws Mode by <color=#0abec5>&Param4&</color>.',
+          shortDescription: 'When Sparkla is in ##Bunny Jaws Mode#4033#, activates Bunny Roar to deal damage. Can trigger ##Terra Mark#1020#.\u000bWhen channeling Bunny Roar, Sparkla cannot move or dodge.\u000bWhen in an All-Terra squad, Sparkla gains a shield while Bunny Roar is active and increases the &Param3& of Bunny Roar.',
           params: [
             '243%/280%/316%/425%/459%/493%/561%/591%/620%/678%/727%/775%/824%',
             '20%',
@@ -13420,15 +13729,15 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Neo Radiance Burst',
           icon: '514004',
-          description: 'Increases the &Param1& of ##Bunny Jaws Mode#4033# by <color=#0abec5>&Param2&</color>.\nWhen Sparkla is in ##Bunny Jaws Mode#4033#, gains <color=#0abec5>1</color> bottle of Instant Neo Solution every 2s.\nWhen in ##Bunny Jaws Mode#4033#, Sparkla can consume up to <color=#0abec5>2</color> bottles of Instant Neo Solution to fire additional shells, each solution can generate <color=#0abec5>1</color> shell.\nWhen ##Bunny Jaws Mode#4033# ends, nullifies all Instant Neo Solution.',
-          shortDescription: 'Increases the &Param1& of ##Bunny Jaws Mode#4033#.\nWhen Sparkla is in ##Bunny Jaws Mode#4033#, gains Instant Neo Solution over time. When in ##Bunny Jaws Mode#4033#, Sparkla can consume Instant Neo Solution to fire additional shells.\nWhen ##Bunny Jaws Mode#4033# ends, nullifies all Instant Neo Solution.',
+          description: 'Increases the &Param1& of ##Bunny Jaws Mode#4033# by <color=#0abec5>&Param2&</color>.\u000bWhen Sparkla is in ##Bunny Jaws Mode#4033#, gains <color=#0abec5>1</color> bottle of Instant Neo Solution every 2s.\u000bWhen in ##Bunny Jaws Mode#4033#, Sparkla can consume up to <color=#0abec5>2</color> bottles of Instant Neo Solution to fire additional shells, each solution can generate <color=#0abec5>1</color> shell.\u000bWhen ##Bunny Jaws Mode#4033# ends, nullifies all Instant Neo Solution.',
+          shortDescription: 'Increases the &Param1& of ##Bunny Jaws Mode#4033#.\u000bWhen Sparkla is in ##Bunny Jaws Mode#4033#, gains Instant Neo Solution over time. When in ##Bunny Jaws Mode#4033#, Sparkla can consume Instant Neo Solution to fire additional shells.\u000bWhen ##Bunny Jaws Mode#4033# ends, nullifies all Instant Neo Solution.',
           params: [
             'Skill DMG',
             '35%'
@@ -13464,7 +13773,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             4034: {
               id: 4034,
@@ -13476,10 +13785,10 @@ export const allPotentials = {
         {
           name: 'Cyclone Dial',
           icon: '514008',
-          description: 'When Sparkla is in ##Bunny Jaws Mode#4033#, each shot deals <color=#ec6d21>&Param1& of ATK</color> as AoE Terra Skill DMG to enemies in front and knocks them back. Can trigger ##Terra Mark#1020#.\nWhen casting Bunny Roar, each shot deals <color=#ec6d21>&Param2& of ATK</color> as AoE Terra Skill DMG to enemies in front and knocks them back. Can trigger ##Terra Mark#1020#.',
+          description: 'When Sparkla is in ##Bunny Jaws Mode#4033#, each shot deals <color=#ec6d21>&Param1& of ATK</color> as AoE Terra Skill DMG to enemies in front and knocks them back. Can trigger ##Terra Mark#1020#.\u000bWhen casting Bunny Roar, each shot deals <color=#ec6d21>&Param2& of ATK</color> as AoE Terra Skill DMG to enemies in front and knocks them back. Can trigger ##Terra Mark#1020#.',
           shortDescription: 'When Sparkla is in ##Bunny Jaws Mode#4033#, each shot deals damage to enemies in front and knocks them back. Can trigger ##Terra Mark#1020#.',
           params: [
-            '23%/38%/52%/66%/81%/95%/109%/124%/138%',
+            '23.9%/38.2%/52.5%/66.8%/81.1%/95.5%/109.8%/124.1%/138.4%',
             '289%/462%/636%/809%/982%/1156%/1329%/1502%/1676%'
           ],
           rarity: 2,
@@ -13494,15 +13803,15 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Harmonic Barrage',
           icon: '514011',
-          description: 'When Sparkla casts the Main Skill to transform, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.\nWhen the transformation ends, deals <color=#ec6d21>&Param4&</color> of ATK as AoE Terra Skill DMG to up to 6 nearby targets. Can trigger ##Terra Mark#1020#.',
-          shortDescription: 'When Sparkla casts the Main Skill to transform, increases her &Param1&.\nWhen the transformation ends, deals DMG to nearby targets. Can trigger ##Terra Mark#1020#.',
+          description: 'When Sparkla casts the Main Skill to transform, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.\u000bWhen the transformation ends, deals <color=#ec6d21>&Param4&</color> of ATK as AoE Terra Skill DMG to up to 6 nearby targets. Can trigger ##Terra Mark#1020#.',
+          shortDescription: 'When Sparkla casts the Main Skill to transform, increases her &Param1&.\u000bWhen the transformation ends, deals DMG to nearby targets. Can trigger ##Terra Mark#1020#.',
           params: [
             'ATK',
             '13%/21%/29%/37%/45%/53%/61%/69%/77%',
@@ -13516,7 +13825,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -13543,10 +13852,10 @@ export const allPotentials = {
         {
           name: 'Ticking Aftershock',
           icon: '514009',
-          description: 'When Sparkla is in ##Bunny Jaws Mode#4033#, gains Super Armor and increases own &Param2& by <color=#ec6d21>&Param3&</color>.\nAfter the shells fired in ##Bunny Jaws Mode#4033# explode, 5 Booby Traps are randomly deployed within the blast radius, each Booby Trap dealing <color=#ec6d21>&Param1& of ATK</color> as Terra Skill DMG. Can trigger ##Terra Mark#1020#.\nShells fired by Bunny Roar scatter 10 Booby Traps over a much larger area.',
-          shortDescription: 'When Sparkla is in ##Bunny Jaws Mode#4033#, gains Super Armor and increases own &Param2&.\nAfter the shells fired in ##Bunny Jaws Mode#4033# explode, Booby Traps are randomly deployed within the blast radius. The traps can deal damage and trigger ##Terra Mark#1020#.',
+          description: 'When Sparkla is in ##Bunny Jaws Mode#4033#, gains Super Armor and increases own &Param2& by <color=#ec6d21>&Param3&</color>.\u000bAfter the shells fired in ##Bunny Jaws Mode#4033# explode, 5 Booby Traps are randomly deployed within the blast radius, each Booby Trap dealing <color=#ec6d21>&Param1& of ATK</color> as Terra Skill DMG. Can trigger ##Terra Mark#1020#.\u000bShells fired by Bunny Roar scatter 10 Booby Traps over a much larger area.',
+          shortDescription: 'When Sparkla is in ##Bunny Jaws Mode#4033#, gains Super Armor and increases own &Param2&.\u000bAfter the shells fired in ##Bunny Jaws Mode#4033# explode, Booby Traps are randomly deployed within the blast radius. The traps can deal damage and trigger ##Terra Mark#1020#.',
           params: [
-            '21%/33%/46%/59%/72%/84%/97%/110%/122%',
+            '21.2%/33.9%/46.6%/59.3%/72%/84.7%/97.5%/110.2%/122.9%',
             'Skill DMG',
             '19%/30%/41%/52%/63%/74%/85%/96%/107%'
           ],
@@ -13562,15 +13871,15 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Velvet Prowl',
           icon: '514012',
-          description: 'Sparkla can dodge one more time.\nAfter dodging, increases Sparkla\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.\nThis effect can only be triggered once every &Param4&s.',
-          shortDescription: 'Sparkla can dodge one more time.\nAfter dodging, increases Sparkla\'s &Param1&.',
+          description: 'Sparkla can dodge one more time.\u000bAfter dodging, increases Sparkla\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.\u000bThis effect can only be triggered once every &Param4&s.',
+          shortDescription: 'Sparkla can dodge one more time.\u000bAfter dodging, increases Sparkla\'s &Param1&.',
           params: [
             'ATK',
             '10%/17%/23%/29%/35%/41%/48%/54%/60%',
@@ -13601,8 +13910,8 @@ export const allPotentials = {
         {
           name: 'Static Strike',
           icon: '514010',
-          description: 'When Sparkla enters ##Bunny Jaws Mode#4033#, gains a shield equal to <color=#ec6d21>&Param1&</color> of her Base HP for &Param2&s.\nWhen Sparkla remains stationary in ##Bunny Jaws Mode#4033#, increases her &Param4& by <color=#ec6d21>&Param5&</color> every &Param3&s for a total of &Param6&s, up to &Param7& stacks.',
-          shortDescription: 'When Sparkla enters ##Bunny Jaws Mode#4033#, gains a shield.\nWhen Sparkla remains stationary in ##Bunny Jaws Mode#4033#, increases her &Param4&.',
+          description: 'When Sparkla enters ##Bunny Jaws Mode#4033#, gains a shield equal to <color=#ec6d21>&Param1&</color> of her Base HP for &Param2&s.\u000bWhen Sparkla remains stationary in ##Bunny Jaws Mode#4033#, increases her &Param4& by <color=#ec6d21>&Param5&</color> every &Param3&s for a total of &Param6&s, up to &Param7& stacks.',
+          shortDescription: 'When Sparkla enters ##Bunny Jaws Mode#4033#, gains a shield.\u000bWhen Sparkla remains stationary in ##Bunny Jaws Mode#4033#, increases her &Param4&.',
           params: [
             '7%/10%/12%/14%/17%/19%/22%/24%/26%',
             '10/10/10/10/10/10/10/10/10',
@@ -13642,8 +13951,8 @@ export const allPotentials = {
         {
           name: 'Bunny Backfire',
           icon: '514021',
-          description: 'When Sparkla casts &Param1& (Support Skill) in an all-Terra squad, the doll also fires a Bunny Firework, bringing the total to <color=#0abec5>3</color> per volley.\nIncreases the Support Skill\'s &Param2& by <color=#0abec5>&Param3&</color>.',
-          shortDescription: 'Increases the &Param2& of the Support Skill.\nWhen Sparkla casts the Support Skill in an all-Terra squad, increases the number of Bunny Fireworks fired per volley.',
+          description: 'When Sparkla casts &Param1& (Support Skill) in an all-Terra squad, the doll also fires a Bunny Firework, bringing the total to <color=#0abec5>3</color> per volley.\u000bIncreases the Support Skill\'s &Param2& by <color=#0abec5>&Param3&</color>.',
+          shortDescription: 'Increases the &Param2& of the Support Skill.\u000bWhen Sparkla casts the Support Skill in an all-Terra squad, increases the number of Bunny Fireworks fired per volley.',
           params: [
             'Homing Bunny Volley',
             'Skill DMG',
@@ -13657,15 +13966,15 @@ export const allPotentials = {
         {
           name: 'Rolling Support',
           icon: '514022',
-          description: 'When casting &Param1& (Support Skill), Sparkla gains Energy each time a Bunny Firework is fired.\nWhen the Support Skill ends, Sparkla consumes all Energy, with each point increasing her &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s.\nShe then charges toward the target in her chair, dealing <color=#0abec5>&Param5&</color> of ATK as Terra Skill DMG and inflicting Bleeding, which deals DMG to the target once every 0.3s for 3s, dealing <color=#0abec5>&Param6&</color> of ATK as Terra Skill DMG in total.',
-          shortDescription: 'When casting the Bunny Firework, Sparkla gains Energy each time a rocket is fired.\nWhen the Support Skill ends, Sparkla consumes all Energy to increase her &Param2&.\nShe then charges toward the target in her wheelchair, dealing damage.',
+          description: 'When casting &Param1& (Support Skill), Sparkla gains Energy each time a Bunny Firework is fired.\u000bWhen the Support Skill ends, Sparkla consumes all Energy, with each point increasing her &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s.\u000bShe then charges toward the target in her chair, dealing <color=#0abec5>&Param5&</color> of ATK as Terra Skill DMG and inflicting Bleeding, which deals DMG to the target once every 0.3s for 3s, dealing <color=#0abec5>&Param6&</color> of ATK as Terra Skill DMG in total.',
+          shortDescription: 'When casting the Bunny Firework, Sparkla gains Energy each time a rocket is fired.\u000bWhen the Support Skill ends, Sparkla consumes all Energy to increase her &Param2&.\u000bShe then charges toward the target in her wheelchair, dealing damage.',
           params: [
             'Homing Bunny Volley',
             'Skill DMG',
             '1.2%',
             '5',
-            '61%/70%/79%/107%/115%/124%/141%/148%/156%/170%/182%/195%/207%',
-            '73%/84%/95%/128%/138%/149%/169%/178%/187%/204%/219%/234%/248%'
+            '61.2%/70.4%/79.5%/107.1%/115.6%/124.2%/141.3%/148.7%/156%/170.7%/182.9%/195.2%/207.4%',
+            '73.4%/84.4%/95.5%/128.5%/138.8%/149.1%/169.6%/178.4%/187.2%/204.9%/219.5%/234.2%/248.9%'
           ],
           rarity: 1,
           stype: 42,
@@ -13675,12 +13984,12 @@ export const allPotentials = {
         {
           name: 'Covering Fire',
           icon: '514023',
-          description: 'Increases Sparkla\'s &Param4& by <color=#0abec5>&Param5&</color>.\nWhen &Param1& (Support Skill) ends, Sparkla follows the Terra Main Trekker for <color=#0abec5>&Param2&</color>s and provides fire support, dealing <color=#0abec5>&Param3&</color> of ATK as Terra Auto Attack DMG to the target.',
-          shortDescription: 'Increases Sparkla\'s &Param4&.\nWhen the Support Skill ends, Sparkla follows the Terra Main Trekker and provides fire support, dealing DMG to the target.',
+          description: 'Increases Sparkla\'s &Param4& by <color=#0abec5>&Param5&</color>.\u000bWhen &Param1& (Support Skill) ends, Sparkla follows the Terra Main Trekker for <color=#0abec5>&Param2&</color>s and provides fire support, dealing <color=#0abec5>&Param3&</color> of ATK as Terra Auto Attack DMG to the target.',
+          shortDescription: 'Increases Sparkla\'s &Param4&.\u000bWhen the Support Skill ends, Sparkla follows the Terra Main Trekker and provides fire support, dealing DMG to the target.',
           params: [
             'Homing Bunny Volley',
             '8',
-            '94%/108%/122%/165%/178%/191%/217%/229%/240%/263%/282%/300%/319%',
+            '94.3%/108.5%/122.6%/165.1%/178.3%/191.5%/217.9%/229.2%/240.6%/263.2%/282.1%/300.9%/319.8%',
             'Auto Attack DMG',
             '20%'
           ],
@@ -13692,11 +14001,11 @@ export const allPotentials = {
         {
           name: 'Incendiary Volley',
           icon: '514024',
-          description: 'When Sparkla is on the battlefield, deals <color=#0abec5>&Param2&</color> of ATK as AoE Terra Auto Attack DMG to targets every 3.5s.\nFor each Terra Trekker in the squad, increases the &Param3& of this effect by <color=#0abec5>&Param4&</color>.',
-          shortDescription: 'When Sparkla is on the battlefield, deals DMG to targets every few seconds.\nFor each Terra Trekker in the squad, increases this DMG.',
+          description: 'When Sparkla is on the battlefield, deals <color=#0abec5>&Param2&</color> of ATK as AoE Terra Auto Attack DMG to targets every 3.5s.\u000bFor each Terra Trekker in the squad, increases the &Param3& of this effect by <color=#0abec5>&Param4&</color>.',
+          shortDescription: 'When Sparkla is on the battlefield, deals DMG to targets every few seconds.\u000bFor each Terra Trekker in the squad, increases this DMG.',
           params: [
             '',
-            '20%/24%/27%/36%/39%/42%/48%/50%/53%/58%/62%/66%/70%',
+            '20.8%/24%/27.1%/36.5%/39.4%/42.3%/48.1%/50.6%/53.1%/58.1%/62.3%/66.4%/70.6%',
             'Auto Attack DMG',
             '10%'
           ],
@@ -13714,7 +14023,7 @@ export const allPotentials = {
           shortDescription: 'When Sparkla casts the Support Skill, deals DMG to nearby targets.',
           params: [
             'Homing Bunny Volley',
-            '36%/58%/80%/102%/124%/146%/168%/190%/212%'
+            '36.6%/58.5%/80.5%/102.4%/124.3%/146.3%/168.2%/190.2%/212.1%'
           ],
           rarity: 1,
           stype: 41,
@@ -13768,8 +14077,8 @@ export const allPotentials = {
         {
           name: 'Rabbit\'s Watch',
           icon: '514029',
-          description: 'While Sparkla is on the battlefield, increases her &Param1& by <color=#ec6d21>&Param2&</color> per second, up to &Param3& stacks.\nThis effect will be removed when she leaves the battlefield.',
-          shortDescription: 'While Sparkla is on the battlefield, increases her &Param1& over time.\nThis effect will be removed when she leaves the battlefield.',
+          description: 'While Sparkla is on the battlefield, increases her &Param1& by <color=#ec6d21>&Param2&</color> per second, up to &Param3& stacks.\u000bThis effect will be removed when she leaves the battlefield.',
+          shortDescription: 'While Sparkla is on the battlefield, increases her &Param1& over time.\u000bThis effect will be removed when she leaves the battlefield.',
           params: [
             'Auto Attack DMG',
             '0.7%/1.1%/1.5%/1.9%/2.3%/2.8%/3.2%/3.6%/4%',
@@ -13783,10 +14092,10 @@ export const allPotentials = {
         {
           name: 'Prodigy\'s Oath',
           icon: '514032',
-          description: 'Increases Sparkla\'s &Param2& by &Param3&.\nWhen &Param1& (Ultimate) ends, increases Sparkla\'s &Param4& by <color=#ec6d21>&Param5&</color> for &Param6&s.',
-          shortDescription: 'Increases Sparkla\'s &Param2&.\nWhen her Ultimate ends, increases Sparkla\'s &Param4&.',
+          description: 'Increases Sparkla\'s &Param2& by &Param3&.\u000bWhen &Param1& (Ultimate) ends, increases Sparkla\'s &Param4& by <color=#ec6d21>&Param5&</color> for &Param6&s.',
+          shortDescription: 'Increases Sparkla\'s &Param2&.\u000bWhen her Ultimate ends, increases Sparkla\'s &Param4&.',
           params: [
-            '{\'10\': {\'13\': {\'13\': 8531309110059887724, \'12\': 875637868, \'6\': [52, 48, 48]}}, \'13\': 8392569317801421940}',
+            'All-Out Bunny Barrage',
             'Skill DMG',
             '20%',
             'Terra DMG',
@@ -13817,7 +14126,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -13856,10 +14165,10 @@ export const allPotentials = {
         {
           name: 'Solution Support',
           icon: '514041',
-          description: 'When &Param1& (Ultimate) ends, drops 3 bottles of Potent Neo Solution on the ground. The Main Trekker can absorb them on contact, with each bottle increasing their &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.\nWhen a Terra Trekker absorbs 3 bottles of Potent Neo Solution and deals Auto Attack DMG, Sparkla deals an additional <color=#ec6d21>&Param5&</color> of her ATK as Terra Ultimate DMG. This effect can only be triggered once every &Param6&s.',
-          shortDescription: 'When the Ultimate ends, drops bottles of Potent Neo Solution on the ground. When the Main Trekker absorbs them, increases their &Param2&.\nWhen a Terra Trekker absorbs 3 bottles of Potent Neo Solution and deals Auto Attack DMG, Sparkla deals additional DMG.',
+          description: 'When &Param1& (Ultimate) ends, drops 3 bottles of Potent Neo Solution on the ground. The Main Trekker can absorb them on contact, with each bottle increasing their &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.\u000bWhen a Terra Trekker absorbs 3 bottles of Potent Neo Solution and deals Auto Attack DMG, Sparkla deals an additional <color=#ec6d21>&Param5&</color> of her ATK as Terra Ultimate DMG. This effect can only be triggered once every &Param6&s.',
+          shortDescription: 'When the Ultimate ends, drops bottles of Potent Neo Solution on the ground. When the Main Trekker absorbs them, increases their &Param2&.\u000bWhen a Terra Trekker absorbs 3 bottles of Potent Neo Solution and deals Auto Attack DMG, Sparkla deals additional DMG.',
           params: [
-            '{\'10\': {\'13\': {\'13\': 8531309110059887724, \'12\': 875637868, \'6\': [52, 48, 48]}}, \'13\': 8392569317801421940}',
+            'All-Out Bunny Barrage',
             'ATK',
             '7%/11%/16%/20%/24%/29%/33%/37%/42%',
             '10',
@@ -13877,7 +14186,7 @@ export const allPotentials = {
           description: 'Increases the Attack Range of the Bunny Firework Cannon fired by &Param1& (Ultimate). Instantly eliminates normal targets within range, and inflicts Bleeding on elite and boss targets. Deals DMG to the target once per second for &Param2&s, dealing <color=#ec6d21>&Param3& of ATK</color> as Terra Mark Ultimate DMG in total.',
           shortDescription: 'Increases the Attack Range of the Bunny Firework Cannon fired by the Ultimate. Instantly eliminates normal targets within range and deals damage to elite and boss targets over time.',
           params: [
-            '{\'10\': {\'13\': {\'13\': 8531309110059887724, \'12\': 875637868, \'6\': [52, 48, 48]}}, \'13\': 8392569317801421940}',
+            'All-Out Bunny Barrage',
             '10',
             '178%/285%/391%/498%/605%/711%/818%/925%/1031%'
           ],
@@ -13892,7 +14201,7 @@ export const allPotentials = {
           description: 'When &Param1& (Ultimate) triggers ##Terra Mark#1020#, increases the &Param2& of this Ultimate by <color=#ec6d21>&Param3&</color>,  stacking up to &Param4& times.',
           shortDescription: 'When the Ultimate triggers ##Terra Mark#1020#, increases the &Param2& of this Ultimate.',
           params: [
-            '{\'10\': {\'13\': {\'13\': 8531309110059887724, \'12\': 875637868, \'6\': [52, 48, 48]}}, \'13\': 8392569317801421940}',
+            'All-Out Bunny Barrage',
             'Ultimate DMG',
             '3%/5%/7%/9%/11%/13%/15%/17%/19%',
             '7'
@@ -13904,7 +14213,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -13943,23 +14252,23 @@ export const allPotentials = {
     },
     potentials: {
       mainCore: [
-{
-          name: 'Sleepless Flame',
-          icon: '514101',
-          description: 'Increases the duration of Purifying Flames (Main Skill) by <color=#0abec5>3</color>s and Skill DMG by <color=#0abec5>&Param1&</color>.',
-          shortDescription: 'Increases the Main Skill\'s duration and DMG.',
-          params: ['45%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
+        {
+                  name: 'Sleepless Flame',
+                  icon: '514101',
+                  description: 'Increases the duration of Purifying Flames (Main Skill) by <color=#0abec5>3</color>s and Skill DMG by <color=#0abec5>&Param1&</color>.',
+                  shortDescription: 'Increases the Main Skill\'s duration and DMG.',
+                  params: ['45%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
           name: 'Shooting Star',
           icon: '514102',
           description: 'When casting Purifying Flames (Main Skill), generates 1 stack of heat every second. Once full, enhances Chixia\'s Auto Attacks, dealing <color=#0abec5>&Param1& x8</color> and <color=#0abec5>&Param2& x2</color> of ATK as AoE Ignis Auto Attack DMG. Each enhanced Auto Attack consumes 1 stack of heat. When an enhanced Auto Attack deals DMG to targets with Ink, inflicts ##Ignite#2027#.',
           shortDescription: 'When Chixia unleashes flames with the Main Skill, builds up heat. Once full, enhances her Auto Attacks.',
-          params: ['10%/11%/13%/17%/19%/20%/23%/24%/25%/28%/30%/32%/34%', '33%/38%/43%/58%/63%/68%/77%/81%/85%/93%/100%/107%/113%'],
+          params: ['10.2%/11.7%/13.2%/17.8%/19.2%/20.6%/23.5%/24.7%/25.9%/28.3%/30.4%/32.4%/34.4%', '33.5%/38.6%/43.6%/58.7%/63.4%/68.1%/77.5%/81.5%/85.5%/93.5%/100.3%/107%/113.7%'],
           rarity: 1,
           stype: 42,
           corner: null,
@@ -13970,26 +14279,26 @@ export const allPotentials = {
             }
           }
         },
-{
-          name: 'Flame-Stained Ink',
-          icon: '514103',
-          description: 'Ink can stack up to <color=#0abec5>4</color> times on targets. When a target with 4 stacks of Ink triggers ##Burn#2027#, deals <color=#0abec5>&Param1& of ATK</color> as AoE Ignis Skill DMG.',
-          shortDescription: 'Ink can stack on targets. Once fully stacked, triggers ##Burn#2027#, dealing additional DMG.',
-          params: ['125%/144%/163%/219%/237%/254%/289%/304%/319%/349%/374%/399%/424%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {
-            2027: {
-              id: 2027,
-              name: 'Ignite'
-            }
-          }
-        },
-{
+        {
+                  name: 'Flame-Stained Ink',
+                  icon: '514103',
+                  description: 'Ink can stack up to <color=#0abec5>4</color> times on targets. When a target with 4 stacks of Ink triggers ##Burn#2027#, deals <color=#0abec5>&Param1& of ATK</color> as AoE Ignis Skill DMG.',
+                  shortDescription: 'Ink can stack on targets. Once fully stacked, triggers ##Burn#2027#, dealing additional DMG.',
+                  params: ['125%/144%/163%/219%/237%/254%/289%/304%/319%/349%/374%/399%/424%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {
+                    2027: {
+                      id: 2027,
+                      name: 'Ignite'
+                    }
+                  }
+                },
+        {
           name: 'Blazing Rainbow Array',
           icon: '514104',
-          description: 'Increases the Attack Range of Purifying Flames (Main Skill). \nIncreases Skill DMG by <color=#0abec5>&Param1&</color>. This effect gradually diminishes over 3s.',
+          description: 'Increases the Attack Range of Purifying Flames (Main Skill). \u000bIncreases Skill DMG by <color=#0abec5>&Param1&</color>. This effect gradually diminishes over 3s.',
           shortDescription: 'Increases the DMG and Attack Range of the Main Skill.',
           params: ['272%'],
           rarity: 1,
@@ -13999,34 +14308,34 @@ export const allPotentials = {
         }
       ],
       mainNormal: [
-{
-          name: 'Blistering Flame Corrosion',
-          icon: '514105',
-          description: 'Reduces the ATK of targets inflicted with ##Burn#2027# by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Reduces the ATK of targets inflicted with ##Burn#2027#.',
-          params: ['-7%/-9%/-12%/-14%/-16%/-18%/-21%/-23%/-25%'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {
-            2027: {
-              id: 2027,
-              name: 'Ignite'
-            }
-          }
-        },
-{
-          name: 'Scorching Ink',
-          icon: '514108',
-          description: 'For each stack of Ink on the target, increases the Ignis DMG taken by the target by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Ink can increase the Ignis DMG taken by the target.',
-          params: ['4%/7%/9%/12%/14%/17%/19%/22%/24%'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
+        {
+                  name: 'Blistering Flame Corrosion',
+                  icon: '514105',
+                  description: 'Reduces the ATK of targets inflicted with ##Burn#2027# by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Reduces the ATK of targets inflicted with ##Burn#2027#.',
+                  params: ['-7%/-9%/-12%/-14%/-16%/-18%/-21%/-23%/-25%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {
+                    2027: {
+                      id: 2027,
+                      name: 'Ignite'
+                    }
+                  }
+                },
+        {
+                  name: 'Scorching Ink',
+                  icon: '514108',
+                  description: 'For each stack of Ink on the target, increases the Ignis DMG taken by the target by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Ink can increase the Ignis DMG taken by the target.',
+                  params: ['4%/7%/9%/12%/14%/17%/19%/22%/24%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
           name: 'Inkburn Stroke',
           icon: '514111',
           description: 'Dragon\'s Ascension (Ultimate) can trigger ##Ignis Mark#1016# and inflict Incineration, dealing &Param1& of ATK as AoE Ignis Mark DMG. Each time the mark is triggered, increases Chixia\'s ATK by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.',
@@ -14039,30 +14348,30 @@ export const allPotentials = {
             1016: {
               id: 1016,
               name: 'Ignis Mark',
-              description: 'The generic name for all Ignis Marks.\nWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Ashes of the Firepit',
-          icon: '514106',
-          description: 'When a target inflicted with ##Burn#2027# is killed, leaves behind lingering flames, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Ignis Skill DMG per second for a total of 8s.',
-          shortDescription: 'When a target inflicted with ##Burn#2027# is killed, leaves behind lingering flames that deal DOT.',
-          params: ['31%/50%/68%/87%/106%/124%/143%/162%/180%'],
-          rarity: 1,
-          stype: 41,
-          corner: 2,
-          hints: {
-            2027: {
-              id: 2027,
-              name: 'Ignite'
-            }
-          }
-        },
-{
+        {
+                  name: 'Ashes of the Firepit',
+                  icon: '514106',
+                  description: 'When a target inflicted with ##Burn#2027# is killed, leaves behind lingering flames, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Ignis Skill DMG per second for a total of 8s.',
+                  shortDescription: 'When a target inflicted with ##Burn#2027# is killed, leaves behind lingering flames that deal DOT.',
+                  params: ['31%/50%/68%/87%/106%/124%/143%/162%/180%'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 2,
+                  hints: {
+                    2027: {
+                      id: 2027,
+                      name: 'Ignite'
+                    }
+                  }
+                },
+        {
           name: 'Flame-Ink Matrix',
           icon: '514109',
-          description: 'When casting Purifying Flames (Main Skill), deals an additional <color=#ec6d21>&Param1& of ATK</color> as AoE Ignis Skill DMG and inflicts Ink.\nWhen the Main Skill inflicts ##Burn#2027# on targets inflicted with Ink, increases the Ignis DMG they take by <color=#ec6d21>&Param2&</color>.',
+          description: 'When casting Purifying Flames (Main Skill), deals an additional <color=#ec6d21>&Param1& of ATK</color> as AoE Ignis Skill DMG and inflicts Ink.\u000bWhen the Main Skill inflicts ##Burn#2027# on targets inflicted with Ink, increases the Ignis DMG they take by <color=#ec6d21>&Param2&</color>.',
           shortDescription: 'The Main Skill deals additional damage. When the Main Skill inflicts ##Burn#2027# on targets, increases the Ignis DMG they take.',
           params: ['91%/146%/200%/255%/310%/365%/419%/474%/529%', '7%/11%/15%/19%/23%/27%/32%/36%/40%'],
           rarity: 1,
@@ -14075,7 +14384,7 @@ export const allPotentials = {
             }
           }
         },
-{
+        {
           name: 'Finishing Touch',
           icon: '514112',
           description: 'When Chixia triggers ##Ignis Mark#1016#, increases the Ignis DMG taken by the target by <color=#ec6d21>&Param1&</color> for &Param2&s, stacking up to &Param3& times.',
@@ -14088,37 +14397,37 @@ export const allPotentials = {
             1016: {
               id: 1016,
               name: 'Ignis Mark',
-              description: 'The generic name for all Ignis Marks.\nWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Flame Resonance',
-          icon: '514107',
-          description: 'While Purifying Flames (Main Skill) is active, increases the squad\'s ATK by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'While the Main Skill is active, increases the squad\'s ATK.',
-          params: ['23%/37%/51%/65%/79%/93%/107%/121%/135%'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
-          name: 'Infernal Ember',
-          icon: '514110',
-          description: 'Casting Purifying Flames (Main Skill) grants a Shield equal to <color=#ec6d21>&Param1&</color> of Max HP and Super Armor while the Shield lasts.',
-          shortDescription: 'Casting the Main Skill grants a Shield and Super Armor while the Shield lasts.',
-          params: ['7%/10%/12%/14%/17%/19%/22%/24%/26%'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
+        {
+                  name: 'Flame Resonance',
+                  icon: '514107',
+                  description: 'While Purifying Flames (Main Skill) is active, increases the squad\'s ATK by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'While the Main Skill is active, increases the squad\'s ATK.',
+                  params: ['23%/37%/51%/65%/79%/93%/107%/121%/135%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
+                  name: 'Infernal Ember',
+                  icon: '514110',
+                  description: 'Casting Purifying Flames (Main Skill) grants a Shield equal to <color=#ec6d21>&Param1&</color> of Max HP and Super Armor while the Shield lasts.',
+                  shortDescription: 'Casting the Main Skill grants a Shield and Super Armor while the Shield lasts.',
+                  params: ['7%/10%/12%/14%/17%/19%/22%/24%/26%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
           name: 'Ink Brilliance',
           icon: '514113',
-          description: 'Can dodge one more time. \nWhen casting Purifying Flames (Main Skill), increases &Param3& by <color=#ec6d21>&Param1&</color> for 3s.\nWhile the Main Skill is active, each Crit Hit increases the skill\'s duration by 1s, up to a total of 3s.',
-          shortDescription: 'Chixia can dodge one more time.\nWhen casting the Main Skill, increases &Param3&.',
+          description: 'Can dodge one more time. \u000bWhen casting Purifying Flames (Main Skill), increases &Param3& by <color=#ec6d21>&Param1&</color> for 3s.\u000bWhile the Main Skill is active, each Crit Hit increases the skill\'s duration by 1s, up to a total of 3s.',
+          shortDescription: 'Chixia can dodge one more time.\u000bWhen casting the Main Skill, increases &Param3&.',
           params: ['29%/46%/63%/81%/98%/115%/133%/150%/167%', '7', 'ATK'],
           rarity: 1,
           stype: 41,
@@ -14127,10 +14436,10 @@ export const allPotentials = {
         }
       ],
       supportCore: [
-{
+        {
           name: 'Crimson Dragon: Convergence',
           icon: '514121',
-          description: 'Increases ##Crimson Dragon#4018#\'s Minion DMG by <color=#0abec5>&Param1&</color>. \nChixia can summon <color=#0abec5>1</color> additional ##Crimson Dragon#4018#.',
+          description: 'Increases ##Crimson Dragon#4018#\'s Minion DMG by <color=#0abec5>&Param1&</color>. \u000bChixia can summon <color=#0abec5>1</color> additional ##Crimson Dragon#4018#.',
           shortDescription: 'Increases ##Crimson Dragon#4018#\'s Minion DMG. Chixia can summon more Crimson Dragons.',
           params: ['43%'],
           rarity: 1,
@@ -14144,22 +14453,22 @@ export const allPotentials = {
             }
           }
         },
-{
-          name: 'Crimson Dragon: Chant',
-          icon: '514122',
-          description: 'When Chixia has more than <color=#0abec5>1</color> minion, increases all of her minions\' ATK by <color=#0abec5>&Param1&</color> and their ATK SPD by <color=#0abec5>&Param2&</color>.',
-          shortDescription: 'When Chixia has more than 1 minion, increases her ATK and ATK SPD.',
-          params: ['35%', '35%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
+        {
+                  name: 'Crimson Dragon: Chant',
+                  icon: '514122',
+                  description: 'When Chixia has more than <color=#0abec5>1</color> minion, increases all of her minions\' ATK by <color=#0abec5>&Param1&</color> and their ATK SPD by <color=#0abec5>&Param2&</color>.',
+                  shortDescription: 'When Chixia has more than 1 minion, increases her ATK and ATK SPD.',
+                  params: ['35%', '35%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
           name: 'Sigil Unleashed: Tiger of the East',
           icon: '514123',
-          description: '##Crimson Dragon#4018# enhances into ##Tiger of the East#4019#. Increases ##Tiger of the East#4019#\'s Minion DMG by <color=#0abec5>&Param1&</color> every 2s.\n##Tiger of the East#4019# deals <color=#0abec5>&Param2&</color>, <color=#0abec5>&Param3&</color>, and <color=#0abec5>&Param4& x2</color> of ATK as AoE Ignis Minion DMG and inflicts ##Ignis Mark: Sacred Flame#2013#.',
-          shortDescription: '##Crimson Dragon#4018# enhances into ##Tiger of the East#4019#.\n##Tiger of the East#4019#\'s DMG inflicts ##Ignis Mark: Sacred Flame#2013#.',
+          description: '##Crimson Dragon#4018# enhances into ##Tiger of the East#4019#. Increases ##Tiger of the East#4019#\'s Minion DMG by <color=#0abec5>&Param1&</color> every 2s.\u000b##Tiger of the East#4019# deals <color=#0abec5>&Param2&</color>, <color=#0abec5>&Param3&</color>, and <color=#0abec5>&Param4& x2</color> of ATK as AoE Ignis Minion DMG and inflicts ##Ignis Mark: Sacred Flame#2013#.',
+          shortDescription: '##Crimson Dragon#4018# enhances into ##Tiger of the East#4019#.\u000b##Tiger of the East#4019#\'s DMG inflicts ##Ignis Mark: Sacred Flame#2013#.',
           params: ['50%', '114%/132%/149%/200%/216%/232%/264%/278%/292%/319%/342%/365%/388%', '153%/175%/198%/267%/288%/310%/352%/371%/389%/426%/456%/487%/517%', '102%/117%/132%/178%/192%/206%/235%/247%/259%/284%/304%/324%/345%'],
           rarity: 1,
           stype: 42,
@@ -14178,16 +14487,16 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
+        {
           name: 'Tiger of the East: Blazing Scales',
           icon: '514124',
           description: 'The first minion summoned by &Param2& (Support Skill) is inflicted with Blazing Barrier, dealing <color=#0abec5>&Param1& of ATK</color> as AoE Ignis Minion DMG to nearby targets every <color=#0abec5>0.5</color>s.',
           shortDescription: 'The first summon of the Support Skill creates a Blazing Sphere, dealing DMG to nearby targets continuously.',
-          params: ['37%/43%/49%/65%/71%/76%/87%/91%/96%/105%/112%/120%/127%', 'Awakening: Crimson Dragon'],
+          params: ['37.7%/43.3%/49%/65.9%/71.2%/76.5%/87%/91.5%/96.1%/105.1%/112.6%/120.2%/127.7%', 'Awakening: Crimson Dragon'],
           rarity: 1,
           stype: 42,
           corner: null,
@@ -14195,73 +14504,73 @@ export const allPotentials = {
         }
       ],
       supportNormal: [
-{
-          name: 'Ink Sigil: Horn Call',
-          icon: '514125',
-          description: 'Each of Chixia\'s minions increases all friendly units\' ATK by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Chixia\'s minions will increase all friendly units\' ATK.',
-          params: ['7%/11%/15%/19%/23%/27%/31%/35%/39%'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
-          name: 'Ink Sigil: Blood Fed',
-          icon: '514128',
-          description: 'Increases the Minion DMG of Chixia\'s minions by <color=#ec6d21>&Param1&</color> per second, up to &Param2& times.',
-          shortDescription: 'Continuously increases the DMG dealt by Chixia\'s minions.',
-          params: ['6.1%/9.8%/13.5%/17.2%/20.9%/24.6%/28.3%/32%/35.7%', '15'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
-          name: 'Majestic Stride',
-          icon: '514131',
-          description: 'Increases Chixia\'s &Param2& by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Increases Chixia\'s &Param2&.',
-          params: ['16%/26%/36%/45%/55%/65%/74%/84%/94%', 'Minion DMG'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
-          name: 'Ink Sigil: Trail Seeker',
-          icon: '514126',
-          description: 'When a squadmate casts the Main Skill, ##Crimson Dragon#4018# deals an additional <color=#ec6d21>&Param1&x2</color> of ATK as Ignis Minion DMG to the target, while ##Tiger of the East#4019# deals an additional <color=#ec6d21>&Param2& x5</color> of ATK as AoE Ignis Minion DMG to the target.',
-          shortDescription: 'When a squadmate casts a Main Skill, Chixia\'s minions deal additional DMG.',
-          params: ['119%/191%/262%/334%/405%/477%/548%/620%/691%', '71%/114%/156%/199%/241%/284%/327%/369%/412%'],
-          rarity: 1,
-          stype: 41,
-          corner: 2,
-          hints: {
-            4018: {
-              id: 4018,
-              name: 'Crimson Dragon',
-              description: 'Crimson Dragon inherits 100% of Chixia\'s ATK for 8s, during which it is immune to DMG.'
-            },
-            4019: {
-              id: 4019,
-              name: 'Tiger of the East',
-              description: 'Tiger of the East inherits 100% of Chixia\'s ATK for 15s, during which it is immune to DMG.'
-            }
-          }
-        },
-{
-          name: 'Ink Sigil: Ambush',
-          icon: '514129',
-          description: 'When Chixia\'s minions deal DMG, increases all friendly units\' ATK near the target by <color=#ec6d21>&Param1&</color> for &Param2&s.',
-          shortDescription: 'When Chixia\'s minions deal DMG, increases all friendly units\' ATK.',
-          params: ['15%/24%/33%/42%/51%/60%/69%/78%/87%', '4'],
-          rarity: 1,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
+        {
+                  name: 'Ink Sigil: Horn Call',
+                  icon: '514125',
+                  description: 'Each of Chixia\'s minions increases all friendly units\' ATK by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Chixia\'s minions will increase all friendly units\' ATK.',
+                  params: ['7%/11%/15%/19%/23%/27%/31%/35%/39%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
+                  name: 'Ink Sigil: Blood Fed',
+                  icon: '514128',
+                  description: 'Increases the Minion DMG of Chixia\'s minions by <color=#ec6d21>&Param1&</color> per second, up to &Param2& times.',
+                  shortDescription: 'Continuously increases the DMG dealt by Chixia\'s minions.',
+                  params: ['6.1%/9.8%/13.5%/17.2%/20.9%/24.6%/28.3%/32%/35.7%', '15'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
+                  name: 'Majestic Stride',
+                  icon: '514131',
+                  description: 'Increases Chixia\'s &Param2& by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Increases Chixia\'s &Param2&.',
+                  params: ['16%/26%/36%/45%/55%/65%/74%/84%/94%', 'Minion DMG'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
+                  name: 'Ink Sigil: Trail Seeker',
+                  icon: '514126',
+                  description: 'When a squadmate casts the Main Skill, ##Crimson Dragon#4018# deals an additional <color=#ec6d21>&Param1&x2</color> of ATK as Ignis Minion DMG to the target, while ##Tiger of the East#4019# deals an additional <color=#ec6d21>&Param2& x5</color> of ATK as AoE Ignis Minion DMG to the target.',
+                  shortDescription: 'When a squadmate casts a Main Skill, Chixia\'s minions deal additional DMG.',
+                  params: ['119%/191%/262%/334%/405%/477%/548%/620%/691%', '71%/114%/156%/199%/241%/284%/327%/369%/412%'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 2,
+                  hints: {
+                    4018: {
+                      id: 4018,
+                      name: 'Crimson Dragon',
+                      description: 'Crimson Dragon inherits 100% of Chixia\'s ATK for 8s, during which it is immune to DMG.'
+                    },
+                    4019: {
+                      id: 4019,
+                      name: 'Tiger of the East',
+                      description: 'Tiger of the East inherits 100% of Chixia\'s ATK for 15s, during which it is immune to DMG.'
+                    }
+                  }
+                },
+        {
+                  name: 'Ink Sigil: Ambush',
+                  icon: '514129',
+                  description: 'When Chixia\'s minions deal DMG, increases all friendly units\' ATK near the target by <color=#ec6d21>&Param1&</color> for &Param2&s.',
+                  shortDescription: 'When Chixia\'s minions deal DMG, increases all friendly units\' ATK.',
+                  params: ['15%/24%/33%/42%/51%/60%/69%/78%/87%', '4'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
           name: 'Prayer of Raging Flame',
           icon: '514132',
           description: 'Dragon\'s Ascension (Ultimate) can inflict ##Ignis Mark: Sacred Flame#2013#. When dealing DMG to a target, increases all friendly units\' &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s, stacking up to &Param3& times.',
@@ -14274,43 +14583,43 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Ink Sigil: Barrier Construct',
-          icon: '514127',
-          description: 'Chixia\'s minions increase the Crit Rate of nearby friendly units by <color=#ec6d21>&Param1&</color>, up to &Param2& times.',
-          shortDescription: 'Chixia\'s minions increase the Crit Rate of nearby friendly units.',
-          params: ['1.3%/1.7%/2.1%/2.5%/2.9%/3.3%/3.7%/4.1%/4.5%', '6'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
-          name: 'Ink Sigil: Raid',
-          icon: '514130',
-          description: 'Increases the Minion DMG dealt by Chixia\'s minions to close-by targets by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Increases the DMG dealt by Chixia\'s minions to close-by targets.',
-          params: ['34%/54%/74%/95%/115%/135%/156%/176%/196%'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
-          name: 'Sigil Unleashed: Flame Glow',
-          icon: '514133',
-          description: 'Increases all Ignis Trekkers\' Ignis DMG by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Increases Ignis Trekkers\' Ignis DMG.',
-          params: ['15%/24%/33%/42%/51%/60%/69%/78%/87%'],
-          rarity: 1,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        }
+        {
+                  name: 'Ink Sigil: Barrier Construct',
+                  icon: '514127',
+                  description: 'Chixia\'s minions increase the Crit Rate of nearby friendly units by <color=#ec6d21>&Param1&</color>, up to &Param2& times.',
+                  shortDescription: 'Chixia\'s minions increase the Crit Rate of nearby friendly units.',
+                  params: ['1.3%/1.7%/2.1%/2.5%/2.9%/3.3%/3.7%/4.1%/4.5%', '6'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
+                  name: 'Ink Sigil: Raid',
+                  icon: '514130',
+                  description: 'Increases the Minion DMG dealt by Chixia\'s minions to close-by targets by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Increases the DMG dealt by Chixia\'s minions to close-by targets.',
+                  params: ['34%/54%/74%/95%/115%/135%/156%/176%/196%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
+                  name: 'Sigil Unleashed: Flame Glow',
+                  icon: '514133',
+                  description: 'Increases all Ignis Trekkers\' Ignis DMG by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Increases Ignis Trekkers\' Ignis DMG.',
+                  params: ['15%/24%/33%/42%/51%/60%/69%/78%/87%'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                }
       ],
       common: [
 {
@@ -14408,8 +14717,8 @@ export const allPotentials = {
         {
           name: 'Nocturn Rip',
           icon: '514201',
-          description: 'Increases DMG of the second heavy punch of Nocturn Hooks (Main Skill) by <color=#0abec5>&Param1&</color>, as well as its Attack Range.\nWhen casting the Main Skill, increases all friendly units\' &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s.',
-          shortDescription: 'Increases the Main Skill\'s DMG and Attack Range.\nWhen casting the Main Skill, increases all friendly units\' &Param2&.',
+          description: 'Increases DMG of the second heavy punch of Nocturn Hooks (Main Skill) by <color=#0abec5>&Param1&</color>, as well as its Attack Range.\u000bWhen casting the Main Skill, increases all friendly units\' &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s.',
+          shortDescription: 'Increases the Main Skill\'s DMG and Attack Range.\u000bWhen casting the Main Skill, increases all friendly units\' &Param2&.',
           params: [
             '30%',
             'Crit Rate',
@@ -14425,10 +14734,10 @@ export const allPotentials = {
         {
           name: 'Nightscar Trace',
           icon: '514202',
-          description: 'When any other friendly unit lands a Crit Hit, reduces the Cooldown of Nocturn Hooks (Main Skill) by <color=#0abec5>1</color>s, and leaves claw marks at the target\'s location, dealing <color=#0abec5>&Param1&</color> of Cosette\'s ATK as AoE Umbra Skill DMG and inflicting ##Umbra Mark: Gloom#2018#.\nThis effect can only be triggered 5 times per Skill cast.',
+          description: 'When any other friendly unit lands a Crit Hit, reduces the Cooldown of Nocturn Hooks (Main Skill) by <color=#0abec5>1</color>s, and leaves claw marks at the target\'s location, dealing <color=#0abec5>&Param1&</color> of Cosette\'s ATK as AoE Umbra Skill DMG and inflicting ##Umbra Mark: Gloom#2018#.\u000bThis effect can only be triggered 5 times per Skill cast.',
           shortDescription: 'When any other friendly unit lands a Crit Hit, reduces the Main Skill\'s Cooldown, leaves claw marks and inflicts ##Umbra Mark: Gloom#2018#.',
           params: [
-            '9%/10%/11%/14%/14%/15%/17%/18%/19%/21%/22%/23%/24%'
+            '9.3%/10.2%/11.2%/14%/14.9%/15.8%/17.7%/18.6%/19.5%/21.4%/22.3%/23.3%/24.2%'
           ],
           rarity: 1,
           stype: 42,
@@ -14437,7 +14746,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -14460,7 +14769,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -14470,7 +14779,7 @@ export const allPotentials = {
           description: 'When Cosette inflicts ##Umbra Mark: Gloom#2018# on the same target for the 3rd time, leaves claw marks, dealing <color=#0abec5>&Param1& of ATK</color> as AoE Umbra Skill DMG, increasing the target\'s &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s, and inflicting ##Umbra Mark: Gloom#2018#. This effect can only be triggered once per second.',
           shortDescription: 'When Cosette inflicts ##Umbra Mark: Gloom#2018# multiple times on the target, leaves claw marks and increases the target\'s &Param2&.',
           params: [
-            '17%/18%/20%/25%/27%/29%/32%/34%/35%/39%/41%/42%/44%',
+            '17.1%/18.8%/20.5%/25.7%/27.4%/29.1%/32.5%/34.2%/35.9%/39.3%/41.1%/42.8%/44.5%',
             'Umbra DMG Taken',
             '32%',
             '3'
@@ -14482,7 +14791,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         }
@@ -14523,7 +14832,7 @@ export const allPotentials = {
         {
           name: 'Shadowflash Enigma',
           icon: '514211',
-          description: 'Cosette can dodge one more time.\nWhen dodging, increases the &Param1& of a random support Trekker by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          description: 'Cosette can dodge one more time.\u000bWhen dodging, increases the &Param1& of a random support Trekker by <color=#ec6d21>&Param2&</color> for &Param3&s.',
           shortDescription: 'Cosette can dodge one more time. When dodging, increases the &Param1& of a random support Trekker.',
           params: [
             'ATK',
@@ -14567,14 +14876,14 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
         {
           name: 'Shadowflash Companion',
           icon: '514212',
-          description: 'Cosette can dodge through barriers.\nWhen dodging, increases her &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s.',
+          description: 'Cosette can dodge through barriers.\u000bWhen dodging, increases her &Param3& by <color=#ec6d21>&Param1&</color> for &Param2&s.',
           shortDescription: 'Cosette can dodge through barriers. When dodging, increases her &Param3&.',
           params: [
             '11%/15%/18%/22%/25%/29%/33%/36%/40%',
@@ -14633,7 +14942,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -14642,7 +14951,7 @@ export const allPotentials = {
         {
           name: 'Abyssal Mark',
           icon: '514221',
-          description: 'Increases the Attack Range of Abyssal Hunter (Support Skill). \nIncreases the &Param1& of targets caught within the claw marks\' range by <color=#0abec5>&Param2&</color>.',
+          description: 'Increases the Attack Range of Abyssal Hunter (Support Skill). \u000bIncreases the &Param1& of targets caught within the claw marks\' range by <color=#0abec5>&Param2&</color>.',
           shortDescription: 'Increases the Support Skill\'s Attack Range, and increases the &Param1& of targets caught within the claw marks\' range.',
           params: [
             'Umbra DMG Taken',
@@ -14656,7 +14965,7 @@ export const allPotentials = {
         {
           name: 'Eclipse Imprint',
           icon: '514222',
-          description: 'Abyssal Hunter (Support Skill) can pull in targets. \nIncreases the &Param1& of targets caught within the claw marks\' range by <color=#0abec5>&Param2&</color>.',
+          description: 'Abyssal Hunter (Support Skill) can pull in targets. \u000bIncreases the &Param1& of targets caught within the claw marks\' range by <color=#0abec5>&Param2&</color>.',
           shortDescription: 'The Support Skill can pull targets. Increases the &Param1& of targets caught within the claw marks\' range.',
           params: [
             'Umbra DMG Taken',
@@ -14686,10 +14995,10 @@ export const allPotentials = {
         {
           name: 'Phantom Inscription',
           icon: '514224',
-          description: 'Abyssal Hunter (Support Skill) will also launch a finishing heavy strike, dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Skill DMG.\nFor every <color=#0abec5>4</color> claw strikes, increases all friendly units\' &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s, stacking up to &Param5& times.',
+          description: 'Abyssal Hunter (Support Skill) will also launch a finishing heavy strike, dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Skill DMG.\u000bFor every <color=#0abec5>4</color> claw strikes, increases all friendly units\' &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s, stacking up to &Param5& times.',
           shortDescription: 'Adds a finishing heavy strike to the Support Skill. Cosette\'s claw strikes can increase all friendly units\' &Param2&.',
           params: [
-            '21%/23%/25%/31%/33%/35%/39%/42%/44%/48%/50%/52%/54%',
+            '21%/23.1%/25.2%/31.5%/33.6%/35.7%/39.9%/42%/44.1%/48.2%/50.3%/52.4%/54.5%',
             'ATK',
             '3.8%',
             '5',
@@ -14749,7 +15058,7 @@ export const allPotentials = {
         {
           name: 'Dark: Mirage',
           icon: '514226',
-          description: 'Abyssal Hunter (Support Skill) now attacks random nearby targets.\nWhen Cosette inflicts ##Umbra Mark: Gloom#2018# to a target without a Mark, increases all friendly units\' &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          description: 'Abyssal Hunter (Support Skill) now attacks random nearby targets.\u000bWhen Cosette inflicts ##Umbra Mark: Gloom#2018# to a target without a Mark, increases all friendly units\' &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
           shortDescription: 'The Support Skill attacks random nearby targets. When Cosette inflicts ##Umbra Mark: Gloom#2018#, increases all friendly units\' &Param1&.',
           params: [
             'ATK',
@@ -14763,7 +15072,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -14773,7 +15082,7 @@ export const allPotentials = {
           description: 'When Abyssal Hunter (Support Skill) deals DMG, there is a 30% chance to reduce the target\'s Resilience by <color=#ec6d21>&Param1&</color>. This effect can only be triggered once every 0.5s.',
           shortDescription: 'When the Support Skill deals DMG, there is a chance to reduce the target\'s Resilience.',
           params: [
-            ''
+            '0.4%/0.5%/0.6%/0.7%/0.8%/0.9%/1%/1.1%/1.2%'
           ],
           rarity: 2,
           stype: 41,
@@ -14827,7 +15136,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -14927,12 +15236,12 @@ export const allPotentials = {
     },
     potentials: {
       mainCore: [
-{
+        {
           name: 'Last Gasp of Gale',
           icon: '514301',
-          description: 'Within &Param1&s after casting Whirling Onslaught (Main Skill), when the next Auto Attack slash deals DMG, it generates a Whirlwind that deal <color=#0abec5>&Param2&</color> of ATK as AoE Auto Attack DMG every 0.5s for 4s.\nThe Whirlwind can track and attack enemies, triggering ##Ventus Mark#1017#.',
+          description: 'Within &Param1&s after casting Whirling Onslaught (Main Skill), when the next Auto Attack slash deals DMG, it generates a Whirlwind that deal <color=#0abec5>&Param2&</color> of ATK as AoE Auto Attack DMG every 0.5s for 4s.\u000bThe Whirlwind can track and attack enemies, triggering ##Ventus Mark#1017#.',
           shortDescription: 'For a short duration after the Main Skill is cast, combo slashes of Auto Attacks can generate a Whirlwind to deal DMG. The Whirlwind can track and attack enemies.',
-          params: ['4', '35%/40%/45%/61%/66%/71%/81%/85%/89%/97%/105%/112%/119%'],
+          params: ['4', '35%/40.4%/45.6%/61.5%/66.3%/71.2%/81.1%/85.3%/89.6%/97.9%/105%/112%/119%'],
           rarity: 1,
           stype: 42,
           corner: null,
@@ -14940,16 +15249,16 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
+        {
           name: 'Twin Shadows',
           icon: '514302',
-          description: 'When casting Whirling Onslaught (Main Skill), generates 2 Whirlwinds that deal <color=#0abec5>&Param1&</color> of ATK as AoE Auto Attack DMG every 0.5s for 4s. \nThe Whirlwind can increase its Attack Range over time and trigger ##Ventus Mark#1017#.',
+          description: 'When casting Whirling Onslaught (Main Skill), generates 2 Whirlwinds that deal <color=#0abec5>&Param1&</color> of ATK as AoE Auto Attack DMG every 0.5s for 4s. \u000bThe Whirlwind can increase its Attack Range over time and trigger ##Ventus Mark#1017#.',
           shortDescription: 'When casting the Main Skill, generates multiple Whirlwinds to deal DMG. The Whirlwind can increase its Attack Range over time.',
-          params: ['35%/40%/45%/61%/66%/71%/81%/85%/89%/97%/105%/112%/119%'],
+          params: ['35%/40.4%/45.6%/61.5%/66.3%/71.2%/81.1%/85.3%/89.6%/97.9%/105%/112%/119%'],
           rarity: 1,
           stype: 42,
           corner: null,
@@ -14957,25 +15266,25 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Storm-Piercing Surge',
-          icon: '514303',
-          description: 'Whirling Onslaught (Main Skill) fires homing lasers instead of bullets, dealing AoE DMG. Increases the &Param1& dealt by Wraith\'s shots by <color=#0abec5>&Param2&</color>.',
-          shortDescription: 'The Main Skill fires homing lasers instead of bullets, dealing AoE DMG. Increases the &Param1& dealt by Wraith\'s shots.',
-          params: ['Ventus DMG', '20%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
+        {
+                  name: 'Storm-Piercing Surge',
+                  icon: '514303',
+                  description: 'Whirling Onslaught (Main Skill) fires homing lasers instead of bullets, dealing AoE DMG. Increases the &Param1& dealt by Wraith\'s shots by <color=#0abec5>&Param2&</color>.',
+                  shortDescription: 'The Main Skill fires homing lasers instead of bullets, dealing AoE DMG. Increases the &Param1& dealt by Wraith\'s shots.',
+                  params: ['Ventus DMG', '20%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
           name: 'Wind-Splitting Bullet',
           icon: '514304',
-          description: 'When holding to cast Whirling Onslaught (Main Skill), each round fires <color=#0abec5>4</color> more bullets than the previous one.\nIncreases the &Param1& dealt by Wraith\'s bullets by <color=#0abec5>&Param2&</color>. Can trigger ##Ventus Mark#1017#.',
+          description: 'When holding to cast Whirling Onslaught (Main Skill), each round fires <color=#0abec5>4</color> more bullets than the previous one.\u000bIncreases the &Param1& dealt by Wraith\'s bullets by <color=#0abec5>&Param2&</color>. Can trigger ##Ventus Mark#1017#.',
           shortDescription: 'Increases the number of bullets fired when holding to cast the Main Skill continuously. Increases the &Param1& dealt by all Wraith\'s shots.',
           params: ['Ventus DMG', '30%'],
           rarity: 1,
@@ -14985,16 +15294,16 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
       ],
       mainNormal: [
-{
+        {
           name: 'Zero Hour',
           icon: '514305',
-          description: 'Whirling Onslaught (Main Skill)\'s slashes will stir up a storm, blocking hostile projectiles.\nAlso increases Wraith\'s &Param1& to nearby targets by <color=#ec6d21>&Param2&</color>.',
+          description: 'Whirling Onslaught (Main Skill)\'s slashes will stir up a storm, blocking hostile projectiles.\u000bAlso increases Wraith\'s &Param1& to nearby targets by <color=#ec6d21>&Param2&</color>.',
           shortDescription: 'The Main Skill\'s slashes can block enemy projectile attacks. Increases Wraith\'s DMG dealt to nearby targets.',
           params: ['Auto Attack DMG', '18%/28%/39%/50%/60%/71%/81%/92%/103%'],
           rarity: 1,
@@ -15002,21 +15311,21 @@ export const allPotentials = {
           corner: 1,
           hints: {}
         },
-{
-          name: 'Overheat Shot',
-          icon: '514308',
-          description: 'When casting Whirling Onslaught (Main Skill), increases the Main Skill\'s shot &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.',
-          shortDescription: 'When casting Whirling Onslaught (Main Skill), increases the &Param1& of Main Skill\'s shots.',
-          params: ['Skill DMG', '11%/18%/24%/31%/37%/44%/51%/57%/64%', '1', '3'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
+        {
+                  name: 'Overheat Shot',
+                  icon: '514308',
+                  description: 'When casting Whirling Onslaught (Main Skill), increases the Main Skill\'s shot &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.',
+                  shortDescription: 'When casting Whirling Onslaught (Main Skill), increases the &Param1& of Main Skill\'s shots.',
+                  params: ['Skill DMG', '11%/18%/24%/31%/37%/44%/51%/57%/64%', '1', '3'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
           name: 'Unseen Predator',
           icon: '514311',
-          description: 'Wraith can dodge one more time.\nWhen dodging, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          description: 'Wraith can dodge one more time.\u000bWhen dodging, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
           shortDescription: 'Increases the number of Wraith\'s dodges. Increases &Param1& when dodging.',
           params: ['ATK', '14%/23%/32%/40%/49%/57%/66%/75%/83%', '4'],
           rarity: 2,
@@ -15024,10 +15333,10 @@ export const allPotentials = {
           corner: 1,
           hints: {}
         },
-{
+        {
           name: 'Blade\'s Waltz',
           icon: '514306',
-          description: 'Increases the slash &Param1& of Whirling Onslaught (Main Skill) by <color=#ec6d21>&Param2&</color>.\nIncreases Wraith\'s &Param3& by <color=#ec6d21>&Param4&</color>.',
+          description: 'Increases the slash &Param1& of Whirling Onslaught (Main Skill) by <color=#ec6d21>&Param2&</color>.\u000bIncreases Wraith\'s &Param3& by <color=#ec6d21>&Param4&</color>.',
           shortDescription: 'Increases the &Param1& dealt by the Main Skill\'s slashes. Increases Wraith\'s &Param3&.',
           params: ['Skill DMG', '8%/12%/17%/21%/26%/30%/35%/39%/44%', 'Auto Attack DMG', '13%/21%/28%/36%/44%/51%/59%/67%/74%'],
           rarity: 2,
@@ -15035,43 +15344,43 @@ export const allPotentials = {
           corner: 2,
           hints: {}
         },
-{
+        {
           name: 'Scorching Gale',
           icon: '514309',
-          description: 'When Wraith\'s shots deal DMG, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks. This effect can only be triggered &Param5& times per second.\nThe effect ends if the Main Skill is cast.',
+          description: 'When Wraith\'s shots deal DMG, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks. This effect can only be triggered &Param5& times per second.\u000bThe effect ends if the Main Skill is cast.',
           shortDescription: 'When Wraith\'s shots deal DMG, increases &Param1&.',
-          params: ['Skill DMG', '2.3%/3.7%/5.1%/6.5%/7.9%/9.3%/10.7%/12.1%/13.5%', '5', '8', ''],
+          params: ['Skill DMG', '2.3%/3.7%/5.1%/6.5%/7.9%/9.3%/10.7%/12.1%/13.5%', '5', '8', '1'],
           rarity: 2,
           stype: 41,
           corner: 2,
           hints: {}
         },
-{
-          name: 'Dauntless Poise',
-          icon: '514312',
-          description: 'Each Ventus Trekker in the squad increases Wraith\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'Each Ventus Trekker in the squad increase Wraith\'s &Param1&.',
-          params: ['ATK', '9%/14%/19%/24%/29%/35%/40%/45%/50%'],
-          rarity: 1,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
-          name: 'Rapid Draw',
-          icon: '514307',
-          description: 'When Whirling Onslaught (Main Skill)\'s slashes deal DMG, increases Wraith\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
-          shortDescription: 'When the Main Skill\'s slashes deal DMG, increases &Param1&.',
-          params: ['Auto Attack DMG', '14%/22%/31%/39%/47%/55%/64%/72%/80%', '5', '1'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
+        {
+                  name: 'Dauntless Poise',
+                  icon: '514312',
+                  description: 'Each Ventus Trekker in the squad increases Wraith\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
+                  shortDescription: 'Each Ventus Trekker in the squad increase Wraith\'s &Param1&.',
+                  params: ['ATK', '9%/14%/19%/24%/29%/35%/40%/45%/50%'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'Rapid Draw',
+                  icon: '514307',
+                  description: 'When Whirling Onslaught (Main Skill)\'s slashes deal DMG, increases Wraith\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+                  shortDescription: 'When the Main Skill\'s slashes deal DMG, increases &Param1&.',
+                  params: ['Auto Attack DMG', '14%/22%/31%/39%/47%/55%/64%/72%/80%', '5', '1'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
           name: 'Tracewind Blink',
           icon: '514310',
-          description: 'Within &Param1&s after casting Whirling Onslaught (Main Skill), enhances Wraith\'s weapon. Each additional Main Skill stack consumed extends the duration by 3s.\nWhile Wraith\'s weapon is enhanced, her Auto Attack shots fire lasers, dealing <color=#ec6d21>&Param2&</color> of ATK as Ventus Skill DMG. This effect can only be triggered once per second.',
+          description: 'Within &Param1&s after casting Whirling Onslaught (Main Skill), enhances Wraith\'s weapon. Each additional Main Skill stack consumed extends the duration by 3s.\u000bWhile Wraith\'s weapon is enhanced, her Auto Attack shots fire lasers, dealing <color=#ec6d21>&Param2&</color> of ATK as Ventus Skill DMG. This effect can only be triggered once per second.',
           shortDescription: 'For a short duration after Whirling Onslaught (Main Skill) is cast, enhances Wraith\'s weapon, during which her Auto Attack shots fire lasers to deal DMG.',
           params: ['3', '84%/135%/185%/237%/287%/337%/388%/438%/489%'],
           rarity: 1,
@@ -15079,7 +15388,7 @@ export const allPotentials = {
           corner: 3,
           hints: {}
         },
-{
+        {
           name: 'Tempest Stance',
           icon: '514313',
           description: 'When Wraith triggers ##Ventus Mark#1017#, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
@@ -15092,18 +15401,18 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
       ],
       supportCore: [
-{
+        {
           name: 'Underbarrel Launcher',
           icon: '514321',
           description: 'Rolling Bungee (Support Skill)\'s shot creates a tornado that tracks the target, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Ventus Skill DMG every 0.5s for 8s. Can trigger ##Ventus Mark#1017#.',
           shortDescription: 'The Support Skill shoots and generates a Tornado that tracks the target, dealing multiple instances of DMG.',
-          params: ['18%/21%/24%/32%/35%/38%/43%/45%/47%/52%/56%/59%/63%'],
+          params: ['18.7%/21.5%/24.4%/32.8%/35.4%/38%/43.3%/45.5%/47.8%/52.3%/56%/59.8%/63.5%'],
           rarity: 1,
           stype: 42,
           corner: null,
@@ -15111,16 +15420,16 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
+        {
           name: 'Suppressive Wind-Splitting Round',
           icon: '514322',
           description: 'Rolling Bungee (Support Skill)\'s slashes create a rift in the ground, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Ventus Skill DMG every 0.5s for a total of 8s. Can trigger ##Ventus Mark#1017#.',
           shortDescription: 'The Support Skill slashes and cracks the ground, dealing multiple instances of DMG.',
-          params: ['18%/21%/24%/32%/35%/38%/43%/45%/47%/52%/56%/59%/63%'],
+          params: ['18.7%/21.5%/24.4%/32.8%/35.4%/38%/43.3%/45.5%/47.8%/52.3%/56%/59.8%/63.5%'],
           rarity: 1,
           stype: 42,
           corner: null,
@@ -15128,40 +15437,40 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Rotary Saw',
-          icon: '514323',
-          description: 'Rolling Bungee (Support Skill) triggers an additional slash, dealing <color=#0abec5>&Param1&</color> of ATK as Ventus Skill DMG in a large area.',
-          shortDescription: 'The Support Skill slashes and then performs a horizontal sweep, dealing DMG in a large area.',
-          params: ['300%/345%/390%/525%/567%/609%/692%/728%/764%/836%/896%/956%/1016%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
-          name: 'Enhanced Rapid-Fire Round',
-          icon: '514324',
-          description: 'Rolling Bungee (Support Skill) fires <color=#0abec5>2</color> additional lasers.',
-          shortDescription: 'The Support Skill fires additional lasers.',
-          params: [],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        }
+        {
+                  name: 'Rotary Saw',
+                  icon: '514323',
+                  description: 'Rolling Bungee (Support Skill) triggers an additional slash, dealing <color=#0abec5>&Param1&</color> of ATK as Ventus Skill DMG in a large area.',
+                  shortDescription: 'The Support Skill slashes and then performs a horizontal sweep, dealing DMG in a large area.',
+                  params: ['300%/345%/390%/525%/567%/609%/692%/728%/764%/836%/896%/956%/1016%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
+                  name: 'Enhanced Rapid-Fire Round',
+                  icon: '514324',
+                  description: 'Rolling Bungee (Support Skill) fires <color=#0abec5>2</color> additional lasers.',
+                  shortDescription: 'The Support Skill fires additional lasers.',
+                  params: [],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                }
       ],
       supportNormal: [
-{
+        {
           name: 'Ominous Vibe',
           icon: '514325',
           description: 'When Rolling Bungee (Support Skill) deals DMG, there is a 50% chance to fire lasers, dealing <color=#ec6d21>&Param1&</color> of Wraith\'s ATK as Ventus Skill DMG. Can trigger ##Ventus Mark#1017#.',
           shortDescription: 'When the Support Skill deals DMG, there is a chance to fire lasers to deal DMG.',
-          params: ['24%/38%/53%/67%/82%/97%/111%/126%/140%'],
+          params: ['24.3%/38.8%/53.4%/67.9%/82.5%/97%/111.6%/126.1%/140.7%'],
           rarity: 1,
           stype: 41,
           corner: 1,
@@ -15169,22 +15478,22 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Warrior\'s Quality',
-          icon: '514328',
-          description: 'When the slashes of Rolling Bungee (Support Skill) deal DMG, increases the &Param3& of this Support Skill\'s shots by <color=#ec6d21>&Param1&</color>, stacking up to &Param2& times.',
-          shortDescription: 'When the Support Skill\'s slashes deal DMG, increases the &Param3& of this Support Skill\'s shots.',
-          params: ['3.7%/5.9%/8.1%/10.3%/12.5%/14.7%/16.9%/19.1%/21.3%', '9', 'Skill DMG'],
-          rarity: 1,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
+        {
+                  name: 'Warrior\'s Quality',
+                  icon: '514328',
+                  description: 'When the slashes of Rolling Bungee (Support Skill) deal DMG, increases the &Param3& of this Support Skill\'s shots by <color=#ec6d21>&Param1&</color>, stacking up to &Param2& times.',
+                  shortDescription: 'When the Support Skill\'s slashes deal DMG, increases the &Param3& of this Support Skill\'s shots.',
+                  params: ['3.7%/5.9%/8.1%/10.3%/12.5%/14.7%/16.9%/19.1%/21.3%', '9', 'Skill DMG'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
           name: 'Expatriate',
           icon: '514331',
           description: 'Increases Rolling Bungee (Support Skill)\'s &Param2& dealt to targets inflicted with ##Ventus Mark#1017# by <color=#ec6d21>&Param1&</color>.',
@@ -15197,38 +15506,38 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Hunter\'s Instinct',
-          icon: '514326',
-          description: 'When Rolling Bungee (Support Skill) deals DMG, increases Wraith\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
-          shortDescription: 'When the Support Skill deals DMG, increases Wraith\'s &Param1&.',
-          params: ['ATK', '1.2%/1.9%/2.6%/3.3%/4%/4.7%/5.4%/6.1%/6.8%', '4', '10'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
-          name: 'Will of Vengeance',
-          icon: '514329',
-          description: 'Increases the &Param2& of the slashes and shots of Rolling Bungee (Support Skill) by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'Increases the Support Skill\'s DMG.',
-          params: ['11%/17%/23%/29%/36%/42%/48%/55%/61%', 'Skill DMG'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
+        {
+                  name: 'Hunter\'s Instinct',
+                  icon: '514326',
+                  description: 'When Rolling Bungee (Support Skill) deals DMG, increases Wraith\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+                  shortDescription: 'When the Support Skill deals DMG, increases Wraith\'s &Param1&.',
+                  params: ['ATK', '1.2%/1.9%/2.6%/3.3%/4%/4.7%/5.4%/6.1%/6.8%', '4', '10'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'Will of Vengeance',
+                  icon: '514329',
+                  description: 'Increases the &Param2& of the slashes and shots of Rolling Bungee (Support Skill) by <color=#ec6d21>&Param1&</color>.',
+                  shortDescription: 'Increases the Support Skill\'s DMG.',
+                  params: ['11%/17%/23%/29%/36%/42%/48%/55%/61%', 'Skill DMG'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
           name: 'Avenger',
           icon: '514332',
           description: 'When a Ventus Trekker other than Wraith triggers ##Ventus Mark#1017#, there is a 50% chance to create a Whirlwind, dealing <color=#ec6d21>&Param1&</color> of Wraith\'s ATK as AoE Skill DMG every 0.5s for a total of 8s. The Whirlwind can track and attack enemies. This effect can only be triggered once every 3s.',
           shortDescription: 'When a Ventus squadmate triggers ##Ventus Mark#1017#, there is a chance to create a Whirlwind, dealing multiple instances of DMG.',
-          params: ['2%/4%/6%/7%/9%/10%/12%/14%/15%'],
+          params: ['2.7%/4.4%/6%/7.6%/9.2%/10.9%/12.5%/14.1%/15.8%'],
           rarity: 2,
           stype: 41,
           corner: 2,
@@ -15236,43 +15545,43 @@ export const allPotentials = {
             1017: {
               id: 1017,
               name: 'Ventus Mark',
-              description: 'The generic name for all Ventus Marks.\nWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ventus Marks.\u000bWhen triggered by specific Ventus Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Frost-Proof Constitution',
-          icon: '514327',
-          description: 'Casting Rolling Bungee (Support Skill) increases Wraith\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
-          shortDescription: 'When casting the Support Skill, increases Wraith\'s &Param1&.',
-          params: ['Skill DMG', '9%/15%/21%/26%/32%/37%/43%/49%/54%', '10'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
-          name: 'Dawn\'s Embrace',
-          icon: '514330',
-          description: 'Increases the &Param3& of Rolling Bungee (Support Skill)\'s slashes by <color=#ec6d21>&Param1&</color>. If only one target is hit, increases this bonus to <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'The fewer targets the Support Skill\'s slashes hit, the higher the DMG dealt.',
-          params: ['10%/17%/23%/29%/35%/41%/48%/54%/60%', '17%/28%/38%/49%/59%/69%/80%/90%/101%', 'Ventus DMG'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
-          name: 'Flame Hunter',
-          icon: '514333',
-          description: 'Each Ventus Trekker in the squad increases Wraith\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'Each Ventus Trekker in the squad increase Wraith\'s &Param1&.',
-          params: ['ATK', '5%/8%/11%/14%/17%/20%/23%/26%/29%', '3'],
-          rarity: 1,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        }
+        {
+                  name: 'Frost-Proof Constitution',
+                  icon: '514327',
+                  description: 'Casting Rolling Bungee (Support Skill) increases Wraith\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+                  shortDescription: 'When casting the Support Skill, increases Wraith\'s &Param1&.',
+                  params: ['Skill DMG', '9%/15%/21%/26%/32%/37%/43%/49%/54%', '10'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
+                  name: 'Dawn\'s Embrace',
+                  icon: '514330',
+                  description: 'Increases the &Param3& of Rolling Bungee (Support Skill)\'s slashes by <color=#ec6d21>&Param1&</color>. If only one target is hit, increases this bonus to <color=#ec6d21>&Param2&</color>.',
+                  shortDescription: 'The fewer targets the Support Skill\'s slashes hit, the higher the DMG dealt.',
+                  params: ['10%/17%/23%/29%/35%/41%/48%/54%/60%', '17%/28%/38%/49%/59%/69%/80%/90%/101%', 'Ventus DMG'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
+                  name: 'Flame Hunter',
+                  icon: '514333',
+                  description: 'Each Ventus Trekker in the squad increases Wraith\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
+                  shortDescription: 'Each Ventus Trekker in the squad increase Wraith\'s &Param1&.',
+                  params: ['ATK', '5%/8%/11%/14%/17%/20%/23%/26%/29%', '3'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                }
       ],
       common: [
 {
@@ -15373,15 +15682,15 @@ export const allPotentials = {
           description: 'After Chitose casts Torrent Flash (Main Skill), her Auto Attack will summon a Coiling Serpent, dealing <color=#0abec5>&Param1& of ATK</color> as AoE Aqua Auto Attack DMG. Can trigger ##Aqua Mark#1018#. Also, Chitose\'s resistance to interruption is increased for &Param9&s.',
           shortDescription: 'After Chitose casts the Main Skill, her Auto Attack will summon a Coiling Serpent, and her resistance to interruption is increased.',
           params: [
-            '19%/21%/24%/33%/35%/38%/43%/46%/48%/52%/56%/60%/64%',
-            '19%/21%/24%/33%/35%/38%/43%/46%/48%/52%/56%/60%/64%',
+            '19%/21.8%/24.6%/33.2%/35.8%/38.5%/43.8%/46.1%/48.3%/52.9%/56.7%/60.5%/64.3%',
+            '19%/21.8%/24.6%/33.2%/35.8%/38.5%/43.8%/46.1%/48.3%/52.9%/56.7%/60.5%/64.3%',
             '',
             '',
             '',
             '',
             '',
             '',
-            ''
+            '12'
           ],
           rarity: 1,
           stype: 42,
@@ -15390,7 +15699,7 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -15433,7 +15742,7 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -15442,7 +15751,7 @@ export const allPotentials = {
         {
           name: 'Tremble and Fall',
           icon: '514405',
-          description: 'Chitose can dodge one more time.\nHer &Param1& is increased by <color=#ec6d21>&Param2&</color>. After dodging or casting Torrent Flash (Main Skill), she can deliver the last strike of her Auto Attack immediately, and if this Auto Attack deals DMG, she gains 5 stacks of Edge. This effect triggers once per second.\nEdge: While this effect is active, increases the &Param3& of Chitose\'s first 5 Auto Attacks by <color=#ec6d21>&Param4&</color>. Chitose loses 1 stack after completing each one of the first 5 Auto Attacks.',
+          description: 'Chitose can dodge one more time.\u000bHer &Param1& is increased by <color=#ec6d21>&Param2&</color>. After dodging or casting Torrent Flash (Main Skill), she can deliver the last strike of her Auto Attack immediately, and if this Auto Attack deals DMG, she gains 5 stacks of Edge. This effect triggers once per second.\u000bEdge: While this effect is active, increases the &Param3& of Chitose\'s first 5 Auto Attacks by <color=#ec6d21>&Param4&</color>. Chitose loses 1 stack after completing each one of the first 5 Auto Attacks.',
           shortDescription: 'Increases the number of times Chitose can dodge and her &Param1&. After dodging or casting the Main Skill, she can deliver the last strike of her Auto Attack immediately, and if this Auto Attack deals DMG, she gains Edge: Increases the &Param3& dealt by some of Chitose\'s Auto Attacks.',
           params: [
             'Auto Attack DMG',
@@ -15451,7 +15760,8 @@ export const allPotentials = {
             '38%/60%/83%/105%/128%/150%/153%/156%/160%',
             '',
             '',
-            'Aqua DMG'
+            'Aqua DMG',
+            '60%/83%/105%/128%/150%/153%/156%/160%'
           ],
           rarity: 2,
           stype: 41,
@@ -15502,7 +15812,7 @@ export const allPotentials = {
             '3',
             '10',
             'Aqua DMG',
-            ''
+            '8.1%/13%/17.9%/22.8%/27.7%/32.6%/33.5%/34.4%/35.3%'
           ],
           rarity: 2,
           stype: 41,
@@ -15512,8 +15822,8 @@ export const allPotentials = {
         {
           name: 'Returning Tide',
           icon: '514409',
-          description: 'Increases Chitose\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nAfter Torrent Flash: Scale kills a target or deals DMG to an elite or higher-tier target, the next Torrent Flash becomes Torrent Flash: Scale.',
-          shortDescription: 'Increases Chitose\'s &Param1&.\nAfter Torrent Flash: Scale kills a target or deals DMG to an elite or higher-tier target, the next Torrent Flash becomes Torrent Flash: Scale.',
+          description: 'Increases Chitose\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bAfter Torrent Flash: Scale kills a target or deals DMG to an elite or higher-tier target, the next Torrent Flash becomes Torrent Flash: Scale.',
+          shortDescription: 'Increases Chitose\'s &Param1&.\u000bAfter Torrent Flash: Scale kills a target or deals DMG to an elite or higher-tier target, the next Torrent Flash becomes Torrent Flash: Scale.',
           params: [
             'Skill DMG',
             '12%/19%/26%/34%/41%/48%/55%/62%/70%'
@@ -15555,15 +15865,15 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Flowing Circle',
           icon: '514410',
-          description: 'Increases Chitose\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nAlso increases Torrent Flash (Main Skill)\'s initial uses by 1.',
-          shortDescription: 'Increases Chitose\'s &Param1&.\nAlso increases the skill\'s initial uses.',
+          description: 'Increases Chitose\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bAlso increases Torrent Flash (Main Skill)\'s initial uses by 1.',
+          shortDescription: 'Increases Chitose\'s &Param1&.\u000bAlso increases the skill\'s initial uses.',
           params: [
             'Skill DMG',
             '31%/49%/67%/85%/104%/122%/140%/159%/177%'
@@ -15611,7 +15921,7 @@ export const allPotentials = {
           params: [
             'Crit Rate',
             '35%',
-            '2%/2%/2%/3%/4%/4%/4%/5%/5%/5%/6%/6%/7%'
+            '2.1%/2.4%/2.8%/3.7%/4%/4.3%/4.9%/5.2%/5.4%/5.9%/6.3%/6.8%/7.2%'
           ],
           rarity: 1,
           stype: 42,
@@ -15624,7 +15934,7 @@ export const allPotentials = {
           description: 'When casting Water Surge, (Support Skill) generates Mirror Images, dealing <color=#0abec5>&Param1& of ATK</color> as Aqua DMG. Up to 6 Mirror Images can be generated through this effect.',
           shortDescription: 'When casting the Support Skill, generates multiple Mirror Images in a row.',
           params: [
-            '23%/27%/30%/41%/44%/48%/54%/57%/60%/66%/70%/75%/80%'
+            '23.6%/27.2%/30.7%/41.4%/44.7%/48%/54.6%/57.5%/60.3%/66%/70.7%/75.4%/80.2%'
           ],
           rarity: 1,
           stype: 42,
@@ -15637,7 +15947,7 @@ export const allPotentials = {
           description: 'Mirror Images of Water Surge (Support Skill) explode upon hits, dealing <color=#0abec5>&Param1& of ATK</color> as additional AoE Aqua DMG. They can trigger ##Aqua Mark#1018#.',
           shortDescription: 'Mirror Images of the Support Skill explode upon hits, dealing additional AoE Aqua DMG.',
           params: [
-            '17%/19%/22%/30%/32%/34%/39%/41%/43%/48%/51%/54%/58%'
+            '17.2%/19.8%/22.4%/30.1%/32.5%/34.9%/39.7%/41.8%/43.8%/48%/51.4%/54.9%/58.3%'
           ],
           rarity: 1,
           stype: 42,
@@ -15646,7 +15956,7 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -15798,7 +16108,7 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             1027: {
               id: 1027,
@@ -15907,10 +16217,10 @@ export const allPotentials = {
         {
           name: 'Subtle Tremor',
           icon: '514501',
-          description: 'When shooting with Nightbloom (Main Skill), it summons Doomfall <color=#0abec5>3</color> times, each dealing <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Ultimate DMG, and triggering ##Umbra Mark#1019#.\nUpon summoning Doomfall, reduces Ultimate Cooldown by <color=#0abec5>&Param2&</color>s and gains <color=#0abec5>&Param3&</color> Energy. This effect can only be triggered once every 1s.',
+          description: 'When shooting with Nightbloom (Main Skill), it summons Doomfall <color=#0abec5>3</color> times, each dealing <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Ultimate DMG, and triggering ##Umbra Mark#1019#.\u000bUpon summoning Doomfall, reduces Ultimate Cooldown by <color=#0abec5>&Param2&</color>s and gains <color=#0abec5>&Param3&</color> Energy. This effect can only be triggered once every 1s.',
           shortDescription: 'When shooting with Nightbloom (Main Skill), summons Doomfall multiple times. Can trigger ##Umbra Mark#1019#. Upon summoning Doomfall, reduces Ultimate Cooldown and gains Energy.',
           params: [
-            '22%/25%/28%/38%/41%/44%/50%/53%/56%/61%/65%/70%/74%',
+            '22%/25.4%/28.7%/38.6%/41.7%/44.8%/50.9%/53.6%/56.2%/61.5%/65.9%/70.3%/74.7%',
             '1',
             '7'
           ],
@@ -15921,7 +16231,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -15931,10 +16241,10 @@ export const allPotentials = {
           description: 'Moving with Nightbloom (Main Skill) knocks back nearby targets and gains a Shield equal to <color=#0abec5>&Param1&</color> of Base Max HP for <color=#0abec5>&Param2&</color>s. While the Shield lasts, gains <color=#0abec5>&Param3&</color> Energy every 1s and summons Doomfall, each dealing <color=#0abec5>&Param4&</color> of ATK as AoE Umbra Ultimate DMG.',
           shortDescription: 'Moving with Nightbloom (Main Skill) knocks back nearby targets and gains a Shield. While the Shield lasts, continuously gains Energy and summons Doomfall.',
           params: [
-            '',
-            '',
+            '17%',
+            '5',
             '7',
-            '22%/25%/28%/38%/41%/44%/50%/53%/56%/61%/65%/70%/74%'
+            '22%/25.4%/28.7%/38.6%/41.7%/44.8%/50.9%/53.6%/56.2%/61.5%/65.9%/70.3%/74.7%'
           ],
           rarity: 1,
           stype: 42,
@@ -15958,7 +16268,7 @@ export const allPotentials = {
           description: 'The explosion of bullets fired with Nightbloom (Main Skill) generates 8 small bullets, each dealing <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Skill DMG.',
           shortDescription: 'The explosion of bullets fired with Nightbloom (Main Skill) can generate multiple small bullets.',
           params: [
-            '12%/14%/16%/21%/23%/25%/28%/30%/31%/34%/37%/39%/42%'
+            '12.4%/14.3%/16.1%/21.7%/23.5%/25.2%/28.7%/30.2%/31.7%/34.7%/37.1%/39.6%/42.1%'
           ],
           rarity: 1,
           stype: 42,
@@ -15974,7 +16284,7 @@ export const allPotentials = {
           shortDescription: 'Dealing Auto Attack DMG summons Doomfall.',
           params: [
             '5',
-            '14%/22%/31%/40%/48%/57%/65%/74%/82%'
+            '14.3%/22.9%/31.5%/40%/48.6%/57.2%/65.8%/74.4%/82.9%'
           ],
           rarity: 1,
           stype: 41,
@@ -16000,7 +16310,7 @@ export const allPotentials = {
         {
           name: 'Bewitching Phantom',
           icon: '514511',
-          description: 'Otoha can dodge one more time.\nWhen dodging, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          description: 'Otoha can dodge one more time.\u000bWhen dodging, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
           shortDescription: 'Increases Otoha\'s dodges. When dodging, increases her &Param1&.',
           params: [
             'ATK',
@@ -16065,7 +16375,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -16118,7 +16428,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -16127,7 +16437,7 @@ export const allPotentials = {
         {
           name: 'Lonely Twin Shadows',
           icon: '514521',
-          description: 'Increases Soul Rend duration to <color=#0abec5>&Param1&</color>s.\nWhen Otoha deals Ultimate DMG, reduces Ultimate Cooldown by <color=#0abec5>&Param2&</color>s and gain <color=#0abec5>&Param3&</color> Energy. This effect can be triggered once every 1s.\nIncreases Otoha\'s &Param4& by <color=#0abec5>&Param5&</color> and &Param6& by <color=#0abec5>&Param7&</color>.',
+          description: 'Increases Soul Rend duration to <color=#0abec5>&Param1&</color>s.\u000bWhen Otoha deals Ultimate DMG, reduces Ultimate Cooldown by <color=#0abec5>&Param2&</color>s and gain <color=#0abec5>&Param3&</color> Energy. This effect can be triggered once every 1s.\u000bIncreases Otoha\'s &Param4& by <color=#0abec5>&Param5&</color> and &Param6& by <color=#0abec5>&Param7&</color>.',
           shortDescription: 'Increases Soul Rend duration. When Otoha deals Ultimate DMG, reduces Ultimate Cooldown and gains Energy. Increases Otoha\'s &Param4& and &Param6&.',
           params: [
             '11',
@@ -16146,7 +16456,7 @@ export const allPotentials = {
         {
           name: 'Night-Walker',
           icon: '514522',
-          description: 'When the Main Umbra Trekker deals DMG to a target with Soul Rend, Otoha summons Doomfall, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Ultimate DMG and gaining <color=#0abec5>&Param2&</color> Energy. This effect can be triggered once every 1s.\nIncreases Otoha\'s &Param3& by <color=#0abec5>&Param4&</color> and &Param5& by <color=#0abec5>&Param6&</color>.',
+          description: 'When the Main Umbra Trekker deals DMG to a target with Soul Rend, Otoha summons Doomfall, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Ultimate DMG and gaining <color=#0abec5>&Param2&</color> Energy. This effect can be triggered once every 1s.\u000bIncreases Otoha\'s &Param3& by <color=#0abec5>&Param4&</color> and &Param5& by <color=#0abec5>&Param6&</color>.',
           shortDescription: 'When the Main Umbra Trekker deals DMG to a target with Soul Rend, Otoha summons Doomfall, dealing AoE DMG and gaining Energy. Increases Otoha\'s &Param3& and &Param5&.',
           params: [
             '110%/126%/143%/192%/207%/223%/253%/267%/280%/306%/328%/350%/372%',
@@ -16164,12 +16474,12 @@ export const allPotentials = {
         {
           name: 'Ripple of Shadow',
           icon: '514523',
-          description: 'When Weeping Sky advances, summons <color=#0abec5>10</color> additional bombardments to deal <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Skill DMG. Bombardments have a <color=#0abec5>&Param2&</color> chance to deal DMG <color=#0abec5>2</color> times. Each bombardment generated during this skill increases this chance by <color=#0abec5>&Param3&</color>.\nIncreases &Param4& dealt by Weeping Sky by <color=#0abec5>&Param5&</color>. Increases Otoha\'s &Param6& by <color=#0abec5>&Param7&</color>.',
+          description: 'When Weeping Sky advances, summons <color=#0abec5>10</color> additional bombardments to deal <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Skill DMG. Bombardments have a <color=#0abec5>&Param2&</color> chance to deal DMG <color=#0abec5>2</color> times. Each bombardment generated during this skill increases this chance by <color=#0abec5>&Param3&</color>.\u000bIncreases &Param4& dealt by Weeping Sky by <color=#0abec5>&Param5&</color>. Increases Otoha\'s &Param6& by <color=#0abec5>&Param7&</color>.',
           shortDescription: 'When Weeping Sky advances, summons additional bombardments to deal AoE DMG. Bombardments have a chance to deal DMG multiple times. Increases &Param4& dealt by Weeping Sky. Increases Otoha\'s &Param6&.',
           params: [
-            '29%/33%/38%/51%/55%/59%/67%/71%/74%/82%/87%/93%/99%',
-            '10000',
-            '50000',
+            '29.4%/33.8%/38.2%/51.4%/55.5%/59.6%/67.9%/71.4%/74.9%/82%/87.9%/93.7%/99.6%',
+            '1%',
+            '5%',
             'DEF PEN',
             '10000%',
             'Skill DMG',
@@ -16183,7 +16493,7 @@ export const allPotentials = {
         {
           name: 'Evening Rain',
           icon: '514524',
-          description: 'In an all-Umbra squad, summons <color=#0abec5>1</color> additional wave of Weeping Sky, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Skill DMG.\nIncreases &Param2& dealt by Weeping Sky to targets inflicted with ##Umbra Mark#1019# or ##Dark Shackles#2020# by <color=#0abec5>&Param3&</color>. Increases Otoha\'s &Param4& by <color=#0abec5>&Param5&</color>.',
+          description: 'In an all-Umbra squad, summons <color=#0abec5>1</color> additional wave of Weeping Sky, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Umbra Skill DMG.\u000bIncreases &Param2& dealt by Weeping Sky to targets inflicted with ##Umbra Mark#1019# or ##Dark Shackles#2020# by <color=#0abec5>&Param3&</color>. Increases Otoha\'s &Param4& by <color=#0abec5>&Param5&</color>.',
           shortDescription: 'In an all-Umbra squad, summons additional Weeping Sky. Increases &Param2& dealt by Weeping Sky to targets inflicted with ##Umbra Mark#1019# or ##Dark Shackles#2020#. Increases Otoha\'s &Param4&.',
           params: [
             '118%/135%/153%/206%/222%/239%/271%/286%/300%/328%/351%/375%/398%',
@@ -16199,7 +16509,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             2020: {
               id: 2020,
@@ -16212,7 +16522,7 @@ export const allPotentials = {
         {
           name: 'Solitary Lantern',
           icon: '514525',
-          description: 'When Otoha deals Ultimate DMG, there is a &Param1& chance to shoot 3 times, each dealing <color=#ec6d21>&Param2&</color> of ATK as AoE Umbra Ultimate DMG. This effect can only be triggered once every &Param3&s.\nIncreases Otoha\'s &Param4& by <color=#ec6d21>&Param5&</color>.',
+          description: 'When Otoha deals Ultimate DMG, there is a &Param1& chance to shoot 3 times, each dealing <color=#ec6d21>&Param2&</color> of ATK as AoE Umbra Ultimate DMG. This effect can only be triggered once every &Param3&s.\u000bIncreases Otoha\'s &Param4& by <color=#ec6d21>&Param5&</color>.',
           shortDescription: 'When Otoha deals Ultimate DMG, there is a chance to shoot multiple times. Increases Otoha\'s &Param4&.',
           params: [
             '80%',
@@ -16232,7 +16542,7 @@ export const allPotentials = {
           description: 'Reduces the forward movement speed of Weeping Sky by <color=#ec6d21>&Param1&</color> and increases its &Param2& by <color=#ec6d21>&Param3&</color>.',
           shortDescription: 'Reduces the forward movement speed of Weeping Sky and increases its &Param2&.',
           params: [
-            '',
+            '10%/24%/38%/52%/66%/80%/82%/84%/86%',
             'Skill DMG',
             '10%/16%/22%/29%/35%/41%/47%/53%/59%'
           ],
@@ -16250,7 +16560,7 @@ export const allPotentials = {
             'Umbra DMG',
             '5%/7%/10%/13%/15%/18%/21%/23%/26%',
             'DEF PEN',
-            '25/40/55/70/85/100/102/104/106'
+            '0.25%/0.4%/0.55%/0.7%/0.85%/1%/1.02%/1.04%/1.06%'
           ],
           rarity: 1,
           stype: 41,
@@ -16349,7 +16659,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         }
@@ -16468,7 +16778,7 @@ export const allPotentials = {
           description: 'When Caramel is near ##Demonic Boombox#4016#, the last strike of her Auto Attack becomes an AoE Attack, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Umbra DMG. Can trigger ##Umbra Mark: Gloom#2018#.',
           shortDescription: 'When Caramel is near ##Demonic Boombox#4016#, the last strike of her Auto Attack deals AoE DMG.',
           params: [
-            '19%/21%/23%/28%/30%/32%/36%/38%/40%/44%/46%/48%/50%'
+            '19.3%/21.2%/23.1%/28.9%/30.9%/32.8%/36.6%/38.6%/40.5%/44.4%/46.3%/48.2%/50.2%'
           ],
           rarity: 1,
           stype: 42,
@@ -16482,14 +16792,14 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
         {
           name: 'Cheer Sparkle',
           icon: '514702',
-          description: 'Increases Caramel\'s &Param1& by <color=#0abec5>&Param2&</color>. When launching Auto Attacks, consumes 1 stack of ##Popularity#4015# to directly launch <color=#0abec5>the last strike</color>.\nWhen Caramel or ##Demonic Boombox#4016# triggers ##Umbra Mark: Gloom#2018#, Caramel gains 1 stack of ##Popularity#4015#.',
+          description: 'Increases Caramel\'s &Param1& by <color=#0abec5>&Param2&</color>. When launching Auto Attacks, consumes 1 stack of ##Popularity#4015# to directly launch <color=#0abec5>the last strike</color>.\u000bWhen Caramel or ##Demonic Boombox#4016# triggers ##Umbra Mark: Gloom#2018#, Caramel gains 1 stack of ##Popularity#4015#.',
           shortDescription: 'Increases Caramel\'s &Param1&. After triggering a mark, directly launches the last strike of her Auto Attack.',
           params: [
             'Auto Attack DMG',
@@ -16512,17 +16822,17 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
         {
           name: 'Rhythm Pulse',
           icon: '514703',
-          description: '##Demonic Boombox#4016# unleashes additional circular sound waves when pulsating, dealing <color=#0abec5>&Param1&</color> of ATK as Umbra Minion DMG. Can trigger ##Umbra Mark: Gloom#2018#.\nIncreases Caramel\'s &Param2& by <color=#0abec5>&Param3&</color>.',
+          description: '##Demonic Boombox#4016# unleashes additional circular sound waves when pulsating, dealing <color=#0abec5>&Param1&</color> of ATK as Umbra Minion DMG. Can trigger ##Umbra Mark: Gloom#2018#.\u000bIncreases Caramel\'s &Param2& by <color=#0abec5>&Param3&</color>.',
           shortDescription: 'Increases Caramel\'s &Param2&. Increases the additional DMG dealt by ##Demonic Boombox#4016# when pulsating.',
           params: [
-            '11%/12%/13%/17%/18%/19%/21%/22%/23%/26%/27%/28%/29%',
+            '11.4%/12.5%/13.7%/17.1%/18.2%/19.3%/21.6%/22.8%/23.9%/26.2%/27.3%/28.4%/29.6%',
             'Minion DMG',
             '18%'
           ],
@@ -16538,14 +16848,14 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
         {
           name: 'Sonic Boom',
           icon: '514704',
-          description: 'Increases ##Demonic Boombox\'s#4016# Attack Range when pulsating.\nIncreases Caramel\'s &Param1& by <color=#0abec5>&Param2&</color>.',
+          description: 'Increases ##Demonic Boombox\'s#4016# Attack Range when pulsating.\u000bIncreases Caramel\'s &Param1& by <color=#0abec5>&Param2&</color>.',
           shortDescription: 'Increases Caramel\'s &Param1&. Increases ##Demonic Boombox#4016#\'s Attack Range when pulsating.',
           params: [
             'Minion DMG',
@@ -16604,7 +16914,7 @@ export const allPotentials = {
         {
           name: 'Flicker Moves',
           icon: '514711',
-          description: 'Caramel can dodge through barriers.\nWhen dodging through barriers, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          description: 'Caramel can dodge through barriers.\u000bWhen dodging through barriers, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
           shortDescription: 'When Caramel dodges through a barrier, increases her ATK.',
           params: [
             'ATK',
@@ -16657,7 +16967,7 @@ export const allPotentials = {
           description: '##Demonic Boombox#4016#\'s cables constantly deal DMG to the target, dealing <color=#ec6d21>&Param1&</color> of ATK as Umbra Minion DMG every 0.5s.',
           shortDescription: '##Demonic Boombox#4016#\'s cables constantly deal DMG to the target.',
           params: [
-            '6%/9%/11%/13%/15%/18%/20%/22%/24%'
+            '6.8%/9%/11.3%/13.5%/15.8%/18%/20.3%/22.5%/24.8%'
           ],
           rarity: 1,
           stype: 41,
@@ -16734,7 +17044,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         }
@@ -16743,7 +17053,7 @@ export const allPotentials = {
         {
           name: 'Melody Return',
           icon: '514721',
-          description: 'Adds <color=#0abec5>one</color> horizontal sweep strike to Melodic Sweep (Support Skill).\nIncreases the &Param1& of horizontal sweep by <color=#0abec5>&Param2&</color>.',
+          description: 'Adds <color=#0abec5>one</color> horizontal sweep strike to Melodic Sweep (Support Skill).\u000bIncreases the &Param1& of horizontal sweep by <color=#0abec5>&Param2&</color>.',
           shortDescription: 'Increases the number of horizontal sweeps and &Param1& of the Support Skill.',
           params: [
             'Skill DMG',
@@ -16757,10 +17067,10 @@ export const allPotentials = {
         {
           name: 'Heavenly Dropbeat',
           icon: '514722',
-          description: 'When the horizontal sweep deals DMG, reduces its Cooldown by <color=#0abec5>1</color>s and drops a boombox, dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Skill DMG.\nThis effect can only be triggered 4 times every 2s.',
+          description: 'When the horizontal sweep deals DMG, reduces its Cooldown by <color=#0abec5>1</color>s and drops a boombox, dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Skill DMG.\u000bThis effect can only be triggered 4 times every 2s.',
           shortDescription: 'When the Support Skill\'s horizontal sweep deals DMG, reduces its Cooldown and drops a boombox.',
           params: [
-            '5%/5%/6%/8%/8%/9%/10%/10%/11%/12%/12%/13%/13%'
+            '5.3%/5.9%/6.4%/8%/8.5%/9.1%/10.1%/10.7%/11.2%/12.3%/12.8%/13.3%/13.9%'
           ],
           rarity: 1,
           stype: 42,
@@ -16773,7 +17083,7 @@ export const allPotentials = {
           description: 'The Musical Notes can ricochet <color=#0abec5>2</color> times, each dealing <color=#0abec5>&Param1& of ATK</color> as Umbra Skill DMG.',
           shortDescription: 'The Support Skill\'s Musical Notes can ricochet.',
           params: [
-            '7%/8%/9%/11%/12%/13%/14%/15%/16%/17%/18%/19%/19%'
+            '7.6%/8.4%/9.2%/11.4%/12.2%/13%/14.5%/15.3%/16%/17.5%/18.3%/19.1%/19.8%'
           ],
           rarity: 1,
           stype: 42,
@@ -16841,7 +17151,7 @@ export const allPotentials = {
             2018: {
               id: 2018,
               name: 'Umbra Mark: Gloom',
-              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -16862,7 +17172,7 @@ export const allPotentials = {
         {
           name: 'Soulstrike Sound',
           icon: '514729',
-          description: 'The Notes will now attack the same target.\nAfter the Notes deal DMG to the same target, increases their &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          description: 'The Notes will now attack the same target.\u000bAfter the Notes deal DMG to the same target, increases their &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
           shortDescription: 'The Support Skill\'s Notes will now attack the same target. After dealing DMG to the same target, increases the Notes\' &Param1&.',
           params: [
             'Skill DMG',
@@ -17025,23 +17335,23 @@ export const allPotentials = {
     },
     potentials: {
       mainCore: [
-{
-          name: 'Beyond All Control',
-          icon: '514901',
-          description: 'When Gerie is in Lethal status, increases her Movement SPD by <color=#0abec5>&Param3&</color> and her &Param1& by <color=#0abec5>&Param2&</color>. Lethal is no longer limited to the vicinity of Iron Cage.',
-          shortDescription: 'When Gerie is in Lethal status, increases her Movement SPD and &Param1&. Lethal status remains active even when Gerie is not at the vicinity of Iron Cage.',
-          params: ['Auto Attack DMG', '47%', '15%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
+        {
+                  name: 'Beyond All Control',
+                  icon: '514901',
+                  description: 'When Gerie is in Lethal status, increases her Movement SPD by <color=#0abec5>&Param3&</color> and her &Param1& by <color=#0abec5>&Param2&</color>. Lethal is no longer limited to the vicinity of Iron Cage.',
+                  shortDescription: 'When Gerie is in Lethal status, increases her Movement SPD and &Param1&. Lethal status remains active even when Gerie is not at the vicinity of Iron Cage.',
+                  params: ['Auto Attack DMG', '47%', '15%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
           name: 'Avalanche of Stone',
           icon: '514902',
           description: 'When Gerie is in Lethal status, increases the range of her Auto Attacks by <color=#0abec5>25%</color>, and she can trigger ##Terra Mark#1020#. When an Auto Attack deals DMG, it also deals <color=#0abec5>&Param1& of ATK</color> as Terra Auto Attack DMG.',
           shortDescription: 'When Gerie is in Lethal status, increases the range of her Auto Attacks, and she can trigger ##Terra Mark#1020#. When an Auto Attack deals DMG, it also deals Terra Auto Attack DMG.',
-          params: [''],
+          params: ['36%/41%/46%/62%/67%/72%/82%/87%/91%/99%/107%/114%/121%'],
           rarity: 1,
           stype: 42,
           corner: null,
@@ -17049,27 +17359,27 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Agony Cascade',
-          icon: '514903',
-          description: 'The Iron Cage now links <color=#0abec5>4</color> targets and its &Param1& is increased by <color=#0abec5>&Param2&</color>.',
-          shortDescription: 'The Iron Cage can link more targets and its &Param1& is increased.',
-          params: ['Skill DMG', '50%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
+        {
+                  name: 'Agony Cascade',
+                  icon: '514903',
+                  description: 'The Iron Cage now links <color=#0abec5>4</color> targets and its &Param1& is increased by <color=#0abec5>&Param2&</color>.',
+                  shortDescription: 'The Iron Cage can link more targets and its &Param1& is increased.',
+                  params: ['Skill DMG', '50%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
           name: 'Endless Throes',
           icon: '514904',
           description: 'When Gerie deals Auto Attack DMG to targets linked by the Iron Cage, deals an additional <color=#0abec5>&Param1& of ATK</color> as Terra Skill DMG to these targets. This effect can only be triggered once per second. Can trigger ##Terra Mark#1020#.',
           shortDescription: 'When Gerie deals Auto Attack DMG to targets linked by the Iron Cage, these targets receive additional DMG.',
-          params: [''],
+          params: ['82%/94%/106%/143%/155%/166%/189%/199%/209%/228%/245%/261%/278%'],
           rarity: 1,
           stype: 42,
           corner: null,
@@ -17077,50 +17387,50 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
       ],
       mainNormal: [
-{
-          name: 'Delight in Ruin',
-          icon: '514905',
-          description: 'When Gerie deals DMG with an Auto Attack, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
-          shortDescription: 'When Gerie deals DMG with an Auto Attack, increases her &Param1&.',
-          params: ['ATK', '2%/3%/4%/6%/7%/8%/9%/10%/12%', '8', '6'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
+        {
+                  name: 'Delight in Ruin',
+                  icon: '514905',
+                  description: 'When Gerie deals DMG with an Auto Attack, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+                  shortDescription: 'When Gerie deals DMG with an Auto Attack, increases her &Param1&.',
+                  params: ['ATK', '2%/3%/4%/6%/7%/8%/9%/10%/12%', '8', '6'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
           name: 'Slanderous Strike',
           icon: '514908',
           description: 'Reduces the Movement SPD of targets linked by the Iron Cage by &Param2&. Increases Gerie\'s &Param3& to slowed targets by <color=#ec6d21>&Param4&</color>.',
-          shortDescription: 'Reduces the &Param1& of targets linked by the Iron Cage.\nIncreases Gerie\'s &Param3& to slowed targets.',
+          shortDescription: 'Reduces the &Param1& of targets linked by the Iron Cage.\u000bIncreases Gerie\'s &Param3& to slowed targets.',
           params: ['Movement SPD', '-50%', 'Terra DMG', '11%/17%/24%/30%/36%/43%/49%/56%/62%'],
           rarity: 2,
           stype: 41,
           corner: 1,
           hints: {}
         },
-{
+        {
           name: 'Hunt is On',
           icon: '514911',
-          description: 'Gerie can dodge one more time.\nAfter dodging, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
-          shortDescription: 'Gerie can dodge one more time.\nIncreases her &Param1& after dodging.',
+          description: 'Gerie can dodge one more time.\u000bAfter dodging, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          shortDescription: 'Gerie can dodge one more time.\u000bIncreases her &Param1& after dodging.',
           params: ['ATK', '9%/15%/21%/26%/32%/37%/43%/49%/54%', '8'],
           rarity: 2,
           stype: 41,
           corner: 1,
           hints: {}
         },
-{
+        {
           name: 'No Safeword',
           icon: '514906',
-          description: 'Increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nIncreases her Auto Attack DMG to targets with ##Broken Resilience#1006# by <color=#ec6d21>&Param4&</color>.',
-          shortDescription: 'Increases Gerie\'s &Param1&.\nIncreases her Auto Attack DMG to targets with ##Broken Resilience#1006#.',
+          description: 'Increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bIncreases her Auto Attack DMG to targets with ##Broken Resilience#1006# by <color=#ec6d21>&Param4&</color>.',
+          shortDescription: 'Increases Gerie\'s &Param1&.\u000bIncreases her Auto Attack DMG to targets with ##Broken Resilience#1006#.',
           params: ['Auto Attack DMG', '18%/29%/40%/50%/61%/72%/83%/94%/104%', 'Auto Attack DMG', '36%/58%/79%/100%/120%/140%/170%/190%/210%'],
           rarity: 2,
           stype: 41,
@@ -17133,80 +17443,80 @@ export const allPotentials = {
             }
           }
         },
-{
-          name: 'Everyone\'s Invited',
-          icon: '514912',
-          description: 'Increases Iron Cage\'s &Param1& by <color=#ec6d21>&Param2&</color> and its range by 100%.',
-          shortDescription: 'Increases the &Param1& and range of Iron Cage.',
-          params: ['Skill DMG', '21%/34%/47%/60%/73%/85%/98%/111%/124%'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
-          name: 'Shadow Law',
-          icon: '514909',
-          description: 'When a squadmate casts a Support Skill, increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.',
-          shortDescription: 'When a squadmate casts a Support Skill, increases Gerie\'s &Param1&.',
-          params: ['Skill DMG', '9%/14%/19%/24%/30%/35%/40%/45%/50%', '10', '2'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
+        {
+                  name: 'Everyone\'s Invited',
+                  icon: '514912',
+                  description: 'Increases Iron Cage\'s &Param1& by <color=#ec6d21>&Param2&</color> and its range by 100%.',
+                  shortDescription: 'Increases the &Param1& and range of Iron Cage.',
+                  params: ['Skill DMG', '21%/34%/47%/60%/73%/85%/98%/111%/124%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'Shadow Law',
+                  icon: '514909',
+                  description: 'When a squadmate casts a Support Skill, increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.',
+                  shortDescription: 'When a squadmate casts a Support Skill, increases Gerie\'s &Param1&.',
+                  params: ['Skill DMG', '9%/14%/19%/24%/30%/35%/40%/45%/50%', '10', '2'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
           name: 'Lingering Hunger',
           icon: '514907',
-          description: 'Increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color>.\nIf Gerie is in Lethal status when the Iron Cage disappears, the status lasts 4s longer.',
-          shortDescription: 'Increases Gerie\'s &Param1&.\nIf Gerie is in Lethal status when the Iron Cage disappears, the status lasts 4s longer.',
+          description: 'Increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bIf Gerie is in Lethal status when the Iron Cage disappears, the status lasts 4s longer.',
+          shortDescription: 'Increases Gerie\'s &Param1&.\u000bIf Gerie is in Lethal status when the Iron Cage disappears, the status lasts 4s longer.',
           params: ['Auto Attack DMG', '27%/43%/59%/75%/91%/107%/123%/139%/155%'],
           rarity: 1,
           stype: 41,
           corner: 3,
           hints: {}
         },
-{
-          name: 'Piercing Sorrow',
-          icon: '514910',
-          description: 'Increases Iron Cage\'s &Param1& by <color=#ec6d21>&Param2&</color> and its duration by 50%.',
-          shortDescription: 'Increases the &Param1& and duration of Iron Cage.',
-          params: ['Terra DMG', '18%/28%/39%/49%/60%/71%/81%/92%/102%'],
-          rarity: 1,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        },
-{
-          name: 'Shared Sensation',
-          icon: '514913',
-          description: 'For each Terra Trekker on the squad, increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'For each Terra Trekker on the squad, increases Gerie\'s &Param1&.',
-          params: ['ATK', '5%/8%/11%/14%/17%/20%/23%/26%/29%'],
-          rarity: 1,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        }
+        {
+                  name: 'Piercing Sorrow',
+                  icon: '514910',
+                  description: 'Increases Iron Cage\'s &Param1& by <color=#ec6d21>&Param2&</color> and its duration by 50%.',
+                  shortDescription: 'Increases the &Param1& and duration of Iron Cage.',
+                  params: ['Terra DMG', '18%/28%/39%/49%/60%/71%/81%/92%/102%'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
+                  name: 'Shared Sensation',
+                  icon: '514913',
+                  description: 'For each Terra Trekker on the squad, increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
+                  shortDescription: 'For each Terra Trekker on the squad, increases Gerie\'s &Param1&.',
+                  params: ['ATK', '5%/8%/11%/14%/17%/20%/23%/26%/29%'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                }
       ],
       supportCore: [
-{
+        {
           name: 'Deeper into Sin',
           icon: '514921',
           description: 'Increases the &Param1& of Immediate Execution (Support Skill)\'s chained spades by <color=#0abec5>&Param2&</color>. When casting Immediate Execution, conjures up 2 additional chained spades, dealing <color=#0abec5>&Param3&</color> of ATK as Terra Skill DMG.',
           shortDescription: 'Increases the &Param1& of the Support Skill\'s chained spades. The Support Skill now conjures up more chained spades to deal DMG.',
-          params: ['Skill DMG', '11%', ''],
+          params: ['Skill DMG', '11%', '47%/54%/61%/82%/89%/96%/109%/114%/120%/131%/141%/150%/160%'],
           rarity: 1,
           stype: 42,
           corner: null,
           hints: {}
         },
-{
+        {
           name: 'Curtain Call',
           icon: '514922',
           description: 'Increases the &Param1& of Immediate Execution (Support Skill)\'s chained spades by <color=#0abec5>&Param2&</color>. When the chained spades are withdrawn, each spade deals <color=#0abec5>&Param3&</color> of ATK as Terra Skill DMG. Can trigger ##Terra Mark#1020#.',
           shortDescription: 'Increases the &Param1& of the Support Skill\'s chained spades. When the chained spades are withdrawn, each spade deals DMG.',
-          params: ['Skill DMG', '11%', ''],
+          params: ['Skill DMG', '11%', '15.7%/18%/20.4%/27.4%/29.6%/31.8%/36.2%/38.1%/40%/43.8%/46.9%/50%/53.2%'],
           rarity: 1,
           stype: 42,
           corner: null,
@@ -17214,57 +17524,57 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
+        {
           name: 'Sin-Bound Echo',
           icon: '514923',
           description: 'When casting Immediate Execution (Support Skill), Gerie remains on the battlefield for 6s and creates seismic waves at her and the chained spades\' location once per second, each seismic wave dealing <color=#0abec5>&Param1& of ATK</color> as Terra Skill DMG.',
           shortDescription: 'When casting the Support Skill, Gerie remains on the battlefield for a period of time and creates seismic waves at her and the chained spades\' location every second to deal DMG.',
-          params: [''],
+          params: ['11%/12.6%/14.3%/19.2%/20.8%/22.3%/25.4%/26.7%/28%/30.7%/32.9%/35.1%/37.3%'],
           rarity: 1,
           stype: 42,
           corner: null,
           hints: {}
         },
-{
-          name: 'Earthshaker',
-          icon: '514924',
-          description: 'Increases the &Param1& of Immediate Execution (Support Skill)\'s seismic waves by <color=#0abec5>&Param2&</color> and their Attack Range by <color=#0abec5>40%</color>.',
-          shortDescription: 'Increases the &Param1& and Attack Range of the Support Skill\'s seismic waves.',
-          params: ['Skill DMG', '32%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        }
+        {
+                  name: 'Earthshaker',
+                  icon: '514924',
+                  description: 'Increases the &Param1& of Immediate Execution (Support Skill)\'s seismic waves by <color=#0abec5>&Param2&</color> and their Attack Range by <color=#0abec5>40%</color>.',
+                  shortDescription: 'Increases the &Param1& and Attack Range of the Support Skill\'s seismic waves.',
+                  params: ['Skill DMG', '32%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                }
       ],
       supportNormal: [
-{
-          name: 'Hexacalamity: Grief\'s Toll',
-          icon: '514925',
-          description: 'When casting Immediate Execution (Support Skill), increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
-          shortDescription: 'When casting the Support Skill, increases Gerie\'s &Param1&.',
-          params: ['Skill DMG', '17%/27%/38%/48%/58%/69%/79%/89%/100%', '3'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
-          name: 'Hexacalamity: Erosion',
-          icon: '514928',
-          description: 'When casting Immediate Execution (Support Skill), increases Skill DMG by <color=#ec6d21>&Param2&</color> every second. Resets after the Skill ends.',
-          shortDescription: 'When casting the Support Skill, increases Skill DMG every second. Resets after the Skill ends.',
-          params: ['', '3%/5%/6%/8%/10%/11%/13%/15%/16%'],
-          rarity: 2,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
+        {
+                  name: 'Hexacalamity: Grief\'s Toll',
+                  icon: '514925',
+                  description: 'When casting Immediate Execution (Support Skill), increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+                  shortDescription: 'When casting the Support Skill, increases Gerie\'s &Param1&.',
+                  params: ['Skill DMG', '17%/27%/38%/48%/58%/69%/79%/89%/100%', '3'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
+                  name: 'Hexacalamity: Erosion',
+                  icon: '514928',
+                  description: 'When casting Immediate Execution (Support Skill), increases Skill DMG by <color=#ec6d21>&Param2&</color> every second. Resets after the Skill ends.',
+                  shortDescription: 'When casting the Support Skill, increases Skill DMG every second. Resets after the Skill ends.',
+                  params: ['', '3%/5%/6%/8%/10%/11%/13%/15%/16%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
           name: 'Twilight\'s Verdict',
           icon: '514931',
           description: 'When Gerie triggers a ##Terra Mark#1020#, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.',
@@ -17277,90 +17587,90 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Hexacalamity: Tyrant\'s March',
-          icon: '514926',
-          description: 'Increases the &Param1& of Immediate Execution (Support Skill)\'s chained spades to targets at less than 70% HP by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'Increases the &Param1& of the Support Skill\'s chained spades to targets at less than 70% HP.',
-          params: ['Skill DMG', '16%/26%/35%/45%/55%/64%/74%/83%/93%'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
+        {
+                  name: 'Hexacalamity: Tyrant\'s March',
+                  icon: '514926',
+                  description: 'Increases the &Param1& of Immediate Execution (Support Skill)\'s chained spades to targets at less than 70% HP by <color=#ec6d21>&Param2&</color>.',
+                  shortDescription: 'Increases the &Param1& of the Support Skill\'s chained spades to targets at less than 70% HP.',
+                  params: ['Skill DMG', '16%/26%/35%/45%/55%/64%/74%/83%/93%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
           name: 'Hexacalamity: Death',
           icon: '514929',
           description: 'For the seismic waves generated by Immediate Execution (Support Skill), increases their &Param1& by <color=#ec6d21>&Param2&</color> and &Param3& by <color=#ec6d21>&Param4&</color>.',
           shortDescription: 'Increases the &Param1& and Resilience Break Efficiency of the Support Skill\'s seismic waves.',
-          params: ['Skill DMG', '8%/13%/17%/22%/27%/31%/36%/41%/46%', '', '0.43%/0.43%/0.43%/0.43%/0.43%/0.43%/0.43%/0.43%/0.43%'],
+          params: ['Skill DMG', '8%/13%/17%/22%/27%/31%/36%/41%/46%', 'Resilience Break Efficiency', '21%/29%/36%/43%/50%/57%/64%/71%/78%'],
           rarity: 2,
           stype: 41,
           corner: 2,
           hints: {}
         },
-{
-          name: 'Twilight\'s Hunt',
-          icon: '514932',
-          description: 'When a squadmate casts a Skill or Ultimate, increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
-          shortDescription: 'When a squadmate casts a skill or Ultimate, increases Gerie\'s &Param1&.',
-          params: ['ATK', '10%/16%/22%/28%/34%/40%/46%/52%/58%', '8', '2'],
-          rarity: 2,
-          stype: 41,
-          corner: 2,
-          hints: {}
-        },
-{
+        {
+                  name: 'Twilight\'s Hunt',
+                  icon: '514932',
+                  description: 'When a squadmate casts a Skill or Ultimate, increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+                  shortDescription: 'When a squadmate casts a skill or Ultimate, increases Gerie\'s &Param1&.',
+                  params: ['ATK', '10%/16%/22%/28%/34%/40%/46%/52%/58%', '8', '2'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
           name: 'Hexacalamity: Hallowed Chains',
           icon: '514927',
           description: 'When the chain shovel of Immediate Execution (Support Skill) hits a target, it deals <color=#ec6d21>&Param1& of ATK</color> as Terra Skill DMG.',
           shortDescription: 'When the Support Skill\'s chained spade hits a target, deals additional DMG.',
-          params: [''],
+          params: ['33%/53%/72%/92%/112%/132%/152%/171%/191%'],
           rarity: 1,
           stype: 41,
           corner: 3,
           hints: {}
         },
-{
+        {
           name: 'Hexacalamity: Famine',
           icon: '514930',
           description: 'When the seismic waves generated by Immediate Execution (Support Skill) end, they deal an additional <color=#ec6d21>&Param1& of ATK</color> as AoE Terra Skill DMG.',
           shortDescription: 'When the Support Skill\'s seismic waves stop, deals DMG again.',
-          params: [''],
+          params: ['7.6%/12.2%/16.8%/21.3%/25.9%/30.5%/35%/39.6%/44.2%'],
           rarity: 1,
           stype: 41,
           corner: 3,
           hints: {}
         },
-{
-          name: 'Anima Resonance',
-          icon: '514933',
-          description: 'For each Terra Trekker on the squad, increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'For each Terra Trekker on the squad, increases Gerie\'s &Param1&.',
-          params: ['ATK', '5%/8%/11%/14%/17%/20%/23%/26%/29%'],
-          rarity: 1,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        }
+        {
+                  name: 'Anima Resonance',
+                  icon: '514933',
+                  description: 'For each Terra Trekker on the squad, increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
+                  shortDescription: 'For each Terra Trekker on the squad, increases Gerie\'s &Param1&.',
+                  params: ['ATK', '5%/8%/11%/14%/17%/20%/23%/26%/29%'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                }
       ],
       common: [
-{
+        {
           name: 'Emberwing\'s Proclamation',
           icon: '514941',
-          description: 'Increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color>. \nDivine Retribution of Evil now conjures up 2 additional gigantic chained spades, dealing <color=#ec6d21>&Param3& of ATK</color> as Terra Ultimate DMG.',
-          shortDescription: 'Increases Gerie\'s &Param1&. \nThe Ultimate now conjures up gigantic chained spades to deal DMG.',
-          params: ['Ultimate DMG', '5%/9%/12%/15%/18%/21%/25%/28%/31%', ''],
+          description: 'Increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color>. \u000bDivine Retribution of Evil now conjures up 2 additional gigantic chained spades, dealing <color=#ec6d21>&Param3& of ATK</color> as Terra Ultimate DMG.',
+          shortDescription: 'Increases Gerie\'s &Param1&. \u000bThe Ultimate now conjures up gigantic chained spades to deal DMG.',
+          params: ['Ultimate DMG', '5%/9%/12%/15%/18%/21%/25%/28%/31%', '116%/186%/256%/326%/395%/465%/535%/605%/675%'],
           rarity: 2,
           stype: 41,
           corner: null,
           hints: {}
         },
-{
+        {
           name: 'Quadrifrons\' Lore',
           icon: '514942',
           description: 'Increases Gerie\'s &Param1& by <color=#ec6d21>&Param2&</color>. When a friendly unit triggers ##Terra Mark#1020# on a target, additionally increases Gerie\'s &Param5& by <color=#ec6d21>&Param3&</color> to the same target for &Param4&s.',
@@ -17373,27 +17683,27 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Samsara\'s Judgment',
-          icon: '514943',
-          description: 'When casting Divine Retribution of Evil (Ultimate), increases Gerie\'s DMG to nearby targets by <color=#ec6d21>&Param2&</color> for &Param3&s. Also inflicts ##Fear#4501# on normal targets for 2s.',
-          shortDescription: 'When Gerie casts the Ultimate, increases her nearby targets\' DMG taken. Normal targets will be inflicted with ##Fear#4501# for 2s.',
-          params: ['Terra DMG', '29%/47%/65%/82%/100%/117%/135%/153%/170%', '15'],
-          rarity: 2,
-          stype: 41,
-          corner: null,
-          hints: {
-            4501: {
-              id: 4501,
-              name: 'Fear',
-              description: 'The target has escaped and can no longer be attacked.'
-            }
-          }
-        }
+        {
+                  name: 'Samsara\'s Judgment',
+                  icon: '514943',
+                  description: 'When casting Divine Retribution of Evil (Ultimate), increases Gerie\'s DMG to nearby targets by <color=#ec6d21>&Param2&</color> for &Param3&s. Also inflicts ##Fear#4501# on normal targets for 2s.',
+                  shortDescription: 'When Gerie casts the Ultimate, increases her nearby targets\' DMG taken. Normal targets will be inflicted with ##Fear#4501# for 2s.',
+                  params: ['Terra DMG', '29%/47%/65%/82%/100%/117%/135%/153%/170%', '15'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: null,
+                  hints: {
+                    4501: {
+                      id: 4501,
+                      name: 'Fear',
+                      description: 'The target has escaped and can no longer be attacked.'
+                    }
+                  }
+                }
       ]
     }
   },
@@ -17460,7 +17770,7 @@ export const allPotentials = {
           shortDescription: 'After casting the Main Skill, creates a Thunder Domain that deals DMG over time.',
           params: [
             'Thunderflare Strike',
-            '15%/17%/18%/23%/25%/26%/29%/31%/32%/35%/37%/39%/40%'
+            '15.6%/17.2%/18.7%/23.4%/25%/26.5%/29.6%/31.2%/32.8%/35.9%/37.4%/39%/40.6%'
           ],
           rarity: 1,
           stype: 42,
@@ -17474,7 +17784,7 @@ export const allPotentials = {
           shortDescription: 'The laser inflicts Shock on targets. When attacking Shocked targets, deals additional DMG.',
           params: [
             'Thunderflare Strike',
-            '9%/10%/11%/14%/15%/15%/17%/18%/19%/21%/22%/23%/24%',
+            '9.4%/10.3%/11.2%/14.1%/15%/15.9%/17.8%/18.7%/19.7%/21.6%/22.5%/23.4%/24.4%',
             '106%/117%/127%/159%/170%/180%/202%/212%/223%/244%/255%/265%/276%'
           ],
           rarity: 1,
@@ -17501,7 +17811,7 @@ export const allPotentials = {
         {
           name: 'Lightning Lance Dance',
           icon: '515004',
-          description: 'Each of &Param1& (Main Skill)\'s horizontal sweep increases the next laser beam\'s Skill DMG by <color=#0abec5>&Param2&</color>. After 3 increments, the next laser beam will last for 3s, dealing <color=#0abec5>&Param3& x12</color> of ATK as AoE Lux Skill DMG.\nWhile the laser is active, Laru gains Super Armor, increasing her DEF by &Param4&.',
+          description: 'Each of &Param1& (Main Skill)\'s horizontal sweep increases the next laser beam\'s Skill DMG by <color=#0abec5>&Param2&</color>. After 3 increments, the next laser beam will last for 3s, dealing <color=#0abec5>&Param3& x12</color> of ATK as AoE Lux Skill DMG.\u000bWhile the laser is active, Laru gains Super Armor, increasing her DEF by &Param4&.',
           shortDescription: 'Each of the Main Skill\'s horizontal sweep increases the next laser beam\'s DMG.',
           params: [
             'Thunderflare Strike',
@@ -17549,7 +17859,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -17575,7 +17885,7 @@ export const allPotentials = {
           shortDescription: 'After launching a horizontal sweep with the Main Skill, pulls in targets and deals DMG over time.',
           params: [
             'Thunderflare Strike',
-            '21%/28%/35%/42%/49%/56%/63%/70%/77%'
+            '21.1%/28.1%/35.1%/42.1%/49.1%/56.2%/63.2%/70.2%/77.2%'
           ],
           rarity: 1,
           stype: 41,
@@ -17598,7 +17908,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -17609,7 +17919,7 @@ export const allPotentials = {
           shortDescription: 'When the Main Skill triggers ##Lux Mark: Radiance#2016#, increases the Ultimate DMG.',
           params: [
             'Thunderflare Strike',
-            '{\'10\': {\'13\': {\'13\': 8531309110059887724, \'12\': 892415084, \'6\': [52, 48, 48]}}, \'13\': 8392569317801421940}',
+            'Thunderfall Thrust',
             '0.5%/0.8%/1.1%/1.4%/1.7%/2%/2.3%/2.6%/2.9%',
             '50',
             '20'
@@ -17621,7 +17931,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -17681,7 +17991,7 @@ export const allPotentials = {
           shortDescription: 'Thunder Domain will deal DMG over time.',
           params: [
             'Divine Thunderquake',
-            '19%/21%/22%/28%/30%/32%/36%/38%/40%/44%/45%/47%/49%'
+            '19.1%/21%/22.9%/28.7%/30.6%/32.5%/36.3%/38.2%/40.1%/44%/45.9%/47.8%/49.7%'
           ],
           rarity: 1,
           stype: 42,
@@ -17705,12 +18015,12 @@ export const allPotentials = {
         {
           name: 'Radiant Flame: Convergence',
           icon: '515023',
-          description: 'The center of the Thunder Domain deals an additional <color=#0abec5>&Param2& of ATK</color> as Lux Skill DMG to the target. \nWhile the Thunder Domain erupts, dealing an additional <color=#0abec5>&Param3& of ATK</color> as Lux Skill DMG every 0.3s.',
+          description: 'The center of the Thunder Domain deals an additional <color=#0abec5>&Param2& of ATK</color> as Lux Skill DMG to the target. \u000bWhile the Thunder Domain erupts, dealing an additional <color=#0abec5>&Param3& of ATK</color> as Lux Skill DMG every 0.3s.',
           shortDescription: 'The center of the Thunder Domain deals additional DMG.',
           params: [
             'Divine Thunderquake',
             '42%/46%/51%/63%/68%/72%/80%/85%/89%/97%/101%/106%/110%',
-            '26%/28%/31%/39%/41%/44%/49%/52%/54%/60%/62%/65%/67%'
+            '26.1%/28.7%/31.3%/39.1%/41.7%/44.3%/49.5%/52.2%/54.8%/60%/62.6%/65.2%/67.8%'
           ],
           rarity: 1,
           stype: 42,
@@ -17740,7 +18050,7 @@ export const allPotentials = {
           shortDescription: 'When the Support Skill ends, deals constant DMG to the targets near the main Trekker.',
           params: [
             'Divine Thunderquake',
-            '4%/6%/8%/9%/11%/12%/14%/16%/17%'
+            '4.8%/6.5%/8.1%/9.7%/11.3%/12.9%/14.5%/16.1%/17.7%'
           ],
           rarity: 1,
           stype: 41,
@@ -17755,7 +18065,7 @@ export const allPotentials = {
           params: [
             'Divine Thunderquake',
             '47%/63%/79%/95%/111%/126%/142%/158%/174%',
-            '7%/10%/13%/15%/18%/20%/23%/26%/28%'
+            '7.8%/10.4%/13%/15.7%/18.3%/20.9%/23.5%/26.1%/28.7%'
           ],
           rarity: 1,
           stype: 41,
@@ -17781,7 +18091,7 @@ export const allPotentials = {
             2016: {
               id: 2016,
               name: 'Lux Mark: Radiance',
-              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -17832,8 +18142,8 @@ export const allPotentials = {
         {
           name: 'Radiant Ascent',
           icon: '515027',
-          description: 'Thunder Domain can knock targets into the air. Also increases its Skill DMG to airborne targets by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'Thunder Domain can knock targets into the air. Also increases its DMG to airborne targets.',
+          description: 'Thunder Domain can knock targets into the air. Also increases its Skill DMG to targets lost control by <color=#ec6d21>&Param2&</color>.',
+          shortDescription: 'Thunder Domain can knock targets into the air. Also increases its DMG to targets lost control.',
           params: [
             'Divine Thunderquake',
             '13%/21%/29%/36%/44%/52%/60%/68%/75%'
@@ -17880,8 +18190,8 @@ export const allPotentials = {
           description: 'When casting &Param1&, throws a lance into the ground, dealing <color=#ec6d21>&Param2& of ATK</color> as AoE Lux Ultimate DMG every 0.5s for a total of 10s.',
           shortDescription: 'The lance from the Ultimate deals DMG over time.',
           params: [
-            '{\'10\': {\'13\': {\'13\': 8531309110059887724, \'12\': 892415084, \'6\': [52, 48, 48]}}, \'13\': 8392569317801421940}',
-            '24%/32%/41%/49%/57%/65%/73%/81%/90%'
+            'Thunderfall Thrust',
+            '24.6%/32.8%/41%/49.2%/57.3%/65.5%/73.7%/81.9%/90.1%'
           ],
           rarity: 2,
           stype: 41,
@@ -17894,7 +18204,7 @@ export const allPotentials = {
           description: 'When &Param1& hits an elite or higher-tier target, increases the Ultimate DMG dealt by the Ultimate by <color=#ec6d21>&Param2&</color>. Also grants Laru &Param3& Energy.',
           shortDescription: 'When the Ultimate hits an elite or higher-tier target, increases its DMG. Also grants Laru Energy.',
           params: [
-            '{\'10\': {\'13\': {\'13\': 8531309110059887724, \'12\': 892415084, \'6\': [52, 48, 48]}}, \'13\': 8392569317801421940}',
+            'Thunderfall Thrust',
             '25%/39%/54%/69%/83%/98%/113%/127%/142%',
             '5',
             '2'
@@ -17910,7 +18220,7 @@ export const allPotentials = {
           description: 'Each time &Param1& (Ultimate) hits a different target, increases ATK by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.',
           shortDescription: 'Each time the Ultimate hits a different target, increases ATK.',
           params: [
-            '{\'10\': {\'13\': {\'13\': 8531309110059887724, \'12\': 892415084, \'6\': [52, 48, 48]}}, \'13\': 8392569317801421940}',
+            'Thunderfall Thrust',
             '4%/6%/9%/11%/13%/15%/18%/20%/22%',
             '15',
             '5'
@@ -17982,10 +18292,19 @@ export const allPotentials = {
         {
           name: 'Phantom Step Radiance',
           icon: '515501',
-          description: 'When Snow Rabbit deals Auto Attack DMG, it inflicts Electro Music, stacking up to <color=#0abec5>20</color> times.\nUpon reaching the max stack limit, Electro Music\'s stacks are removed, dealing <color=#0abec5>&Param1&</color> of ATK as Lux Skill DMG.',
+          description: 'When Snow Rabbit deals Auto Attack DMG, it inflicts Electro Music, stacking up to <color=#0abec5>20</color> times.\u000bUpon reaching the max stack limit, Electro Music\'s stacks are removed, dealing <color=#0abec5>&Param1&</color> of ATK as Lux Skill DMG.',
           shortDescription: 'When dealing Auto Attack DMG, Snow Rabbit inflicts Electro Music that deals additional DMG upon reaching the max stack limit.',
           params: [
-            '195%/224%/254%/341%/369%/396%/451%/474%/498%/544%/583%/622%/662%'
+            '195%/224%/254%/341%/369%/396%/451%/474%/498%/544%/583%/622%/662%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Whirling Waves'
           ],
           rarity: 1,
           stype: 42,
@@ -17995,7 +18314,7 @@ export const allPotentials = {
         {
           name: 'Rimecrystal Edge',
           icon: '515502',
-          description: '&Param10& (Main Skill) summons a Snow Rabbit, dealing <color=#0abec5>&Param1&</color> of ATK as Lux Skill DMG upon entering combat.\nEvery time Snow Rabbit deals Skill DMG, it inflicts Electro Music, stacking up to <color=#0abec5>20</color> times.\nUpon reaching the max stack limit, Electro Music\'s stacks are removed, dealing <color=#0abec5>&Param2&</color> of ATK as Lux Skill DMG.',
+          description: '&Param10& (Main Skill) summons a Snow Rabbit, dealing <color=#0abec5>&Param1&</color> of ATK as Lux Skill DMG upon entering combat.\u000bEvery time Snow Rabbit deals Skill DMG, it inflicts Electro Music, stacking up to <color=#0abec5>20</color> times.\u000bUpon reaching the max stack limit, Electro Music\'s stacks are removed, dealing <color=#0abec5>&Param2&</color> of ATK as Lux Skill DMG.',
           shortDescription: 'The Main Skill summons a Snow Rabbit that inflicts Electro Music when dealing Skill DMG, dealing additional DMG upon reaching the max stack limit.',
           params: [
             '313%/360%/407%/548%/592%/635%/723%/761%/798%/873%/936%/999%/1061%',
@@ -18007,7 +18326,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Whirling Waves'
           ],
           rarity: 1,
           stype: 42,
@@ -18017,14 +18336,19 @@ export const allPotentials = {
         {
           name: 'Moonlight Overflow',
           icon: '515503',
-          description: 'During Auto Attacks, Night Rabbit locks up to <color=#0abec5>4</color> targets and fires a tracking bullet at each, each dealing <color=#0abec5>&Param1&</color> of ATK as AoE Lux DMG.\nWhen the tracking bullets deal DMG, Night Rabbit Gains 1 stack of Moongaze. Each stack of Moongaze increases Night Rabbit\'s &Param5& by <color=#0abec5>&Param2&</color> for <color=#0abec5>&Param3&</color>s, stacking up to <color=#0abec5>&Param4&</color> times.',
+          description: 'During Auto Attacks, Night Rabbit locks up to <color=#0abec5>4</color> targets and fires a tracking bullet at each, each dealing <color=#0abec5>&Param1&</color> of ATK as AoE Lux DMG.\u000bWhen the tracking bullets deal DMG, Night Rabbit Gains 1 stack of Moongaze. Each stack of Moongaze increases Night Rabbit\'s &Param5& by <color=#0abec5>&Param2&</color> for <color=#0abec5>&Param3&</color>s, stacking up to <color=#0abec5>&Param4&</color> times.',
           shortDescription: 'Night Rabbit fires tracking bullets at nearby targets during Auto Attacks. When the tracking bullets deal DMG, Night Rabbit gains Moongaze, increasing its DMG.',
           params: [
             '63%/72%/81%/110%/118%/127%/145%/152%/160%/175%/187%/200%/212%',
             '5%',
             '10',
             '10',
-            'Lux DMG'
+            'Lux DMG',
+            '',
+            '',
+            '',
+            '',
+            'Whirling Waves'
           ],
           rarity: 1,
           stype: 42,
@@ -18034,14 +18358,19 @@ export const allPotentials = {
         {
           name: 'Astral Pirouette',
           icon: '515504',
-          description: 'Night Rabbit summoned by the Main Skill locks up to <color=#0abec5>2</color> targets and fires a tracking bullet at each, each dealing <color=#0abec5>&Param1&</color> of ATK as AoE Lux DMG.\nWhen the tracking bullets deal DMG, Night Rabbit Gains 1 stack of Moongaze. Each stack of Moongaze increases Night Rabbit\'s &Param5& by <color=#0abec5>&Param2&</color> for <color=#0abec5>&Param3&</color>s, stacking up to <color=#0abec5>&Param4&</color> times.',
+          description: 'Night Rabbit summoned by the Main Skill locks up to <color=#0abec5>2</color> targets and fires a tracking bullet at each, each dealing <color=#0abec5>&Param1&</color> of ATK as AoE Lux DMG.\u000bWhen the tracking bullets deal DMG, Night Rabbit Gains 1 stack of Moongaze. Each stack of Moongaze increases Night Rabbit\'s &Param5& by <color=#0abec5>&Param2&</color> for <color=#0abec5>&Param3&</color>s, stacking up to <color=#0abec5>&Param4&</color> times.',
           shortDescription: 'Night Rabbit summoned by the Main Skill fires tracking bullets at nearby targets when attacking. When the tracking bullets deal DMG, Night Rabbit gains Moongaze, increasing its DMG.',
           params: [
             '64%/73%/83%/111%/120%/129%/147%/155%/162%/177%/190%/203%/216%',
             '5%',
             '10',
             '10',
-            'Lux DMG'
+            'Lux DMG',
+            '',
+            '',
+            '',
+            '',
+            'Whirling Waves'
           ],
           rarity: 1,
           stype: 42,
@@ -18056,7 +18385,16 @@ export const allPotentials = {
           description: 'Increases Snow Rabbit\'s Auto Attack DMG by <color=#ec6d21>&Param1&</color>. Bullets from Auto Attacks can pierce through targets.',
           shortDescription: 'Increases Snow Rabbit\'s Auto Attack DMG. Bullets from Auto Attacks can pierce through targets.',
           params: [
-            '151%/241%/332%/422%/513%/603%/694%/784%/875%'
+            '151%/241%/332%/422%/513%/603%/694%/784%/875%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Whirling Waves'
           ],
           rarity: 2,
           stype: 41,
@@ -18070,7 +18408,15 @@ export const allPotentials = {
           shortDescription: 'Based on the number of targets hit by Night Rabbit\'s Auto Attack, increases the DMG of its next Auto Attack.',
           params: [
             '29%/47%/64%/82%/99%/117%/134%/152%/169%',
-            '5'
+            '5',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Whirling Waves'
           ],
           rarity: 2,
           stype: 41,
@@ -18080,8 +18426,8 @@ export const allPotentials = {
         {
           name: 'Leporine Gale',
           icon: '515511',
-          description: 'While &Param10& (Main Skill) is active, increases Shia\'s Movement SPD by &Param1&.\nWhen there are no nearby targets, increases Shia\'s &Param3& by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'While &Param10& (Main Skill) is active, increases Shia\'s Movement SPD.\nWhen there are no nearby targets, increases Shia\'s &Param3&.',
+          description: 'While &Param10& (Main Skill) is active, increases Shia\'s Movement SPD by &Param1&.\u000bWhen there are no nearby targets, increases Shia\'s &Param3& by <color=#ec6d21>&Param2&</color>.',
+          shortDescription: 'While &Param10& (Main Skill) is active, increases Shia\'s Movement SPD.\u000bWhen there are no nearby targets, increases Shia\'s &Param3&.',
           params: [
             '30%',
             '24%/38%/53%/67%/82%/96%/110%/125%/139%',
@@ -18092,7 +18438,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Whirling Waves'
           ],
           rarity: 1,
           stype: 41,
@@ -18102,8 +18448,8 @@ export const allPotentials = {
         {
           name: 'Subzero Dominion',
           icon: '515506',
-          description: '&Param10& (Main Skill) summons 1 additional Snow Rabbit.\nWhile the Main Skill is active, increases all Snow Rabbits\' &Param2& by <color=#ec6d21>&Param1&</color>.',
-          shortDescription: 'The Main Skill summons more Snow Rabbits.\nWhile the Main Skill is active, increases all Snow Rabbits\' &Param2&.',
+          description: '&Param10& (Main Skill) summons 1 additional Snow Rabbit.\u000bWhile the Main Skill is active, increases all Snow Rabbits\' &Param2& by <color=#ec6d21>&Param1&</color>.',
+          shortDescription: 'The Main Skill summons more Snow Rabbits.\u000bWhile the Main Skill is active, increases all Snow Rabbits\' &Param2&.',
           params: [
             '43%/68%/94%/119%/145%/171%/196%/222%/247%',
             'Lux DMG',
@@ -18114,7 +18460,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Whirling Waves'
           ],
           rarity: 1,
           stype: 41,
@@ -18124,10 +18470,19 @@ export const allPotentials = {
         {
           name: 'Lunar Detonation',
           icon: '515509',
-          description: 'Night Rabbit\'s missile splits after hitting a target, dealing DMG to up to 3 nearby targets, dealing <color=#ec6d21>&Param1& of ATK</color> as Lux Skill DMG to each.\nThis effect can only be triggered once per target per second.',
+          description: 'Night Rabbit\'s missile splits after hitting a target, dealing DMG to up to 3 nearby targets, dealing <color=#ec6d21>&Param1& of ATK</color> as Lux Skill DMG to each.\u000bThis effect can only be triggered once per target per second.',
           shortDescription: 'Night Rabbit\'s missile splits after hitting a target, dealing DMG to nearby targets.',
           params: [
-            '16%/25%/34%/44%/53%/63%/72%/81%/91%'
+            '16%/25%/34%/44%/53%/63%/72%/81%/91%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Whirling Waves'
           ],
           rarity: 1,
           stype: 41,
@@ -18137,13 +18492,19 @@ export const allPotentials = {
         {
           name: 'Hare\'s Pursuit',
           icon: '515512',
-          description: 'Shia can dodge one more time.\nWhen Shia triggers ##Lux Mark#1015#, increases her &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s, stacking up to &Param3& times.',
-          shortDescription: 'Shia can dodge one more time.\nWhen Shia triggers ##Lux Mark#1015#, increases her &Param4&.',
+          description: 'Shia can dodge one more time.\u000bWhen Shia triggers ##Lux Mark#1015#, increases her &Param4& by <color=#ec6d21>&Param1&</color> for &Param2&s, stacking up to &Param3& times.',
+          shortDescription: 'Shia can dodge one more time.\u000bWhen Shia triggers ##Lux Mark#1015#, increases her &Param4&.',
           params: [
             '5%/8%/10%/13%/16%/19%/22%/24%/27%',
             '8',
             '2',
-            'ATK'
+            'ATK',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Whirling Waves'
           ],
           rarity: 2,
           stype: 41,
@@ -18152,7 +18513,7 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -18165,7 +18526,13 @@ export const allPotentials = {
             '6%/9%/12%/15%/19%/22%/25%/29%/32%',
             '5',
             '6',
-            'ATK'
+            'ATK',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Whirling Waves'
           ],
           rarity: 2,
           stype: 41,
@@ -18174,7 +18541,7 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -18193,7 +18560,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Whirling Waves'
           ],
           rarity: 2,
           stype: 41,
@@ -18207,7 +18574,15 @@ export const allPotentials = {
           shortDescription: 'Increases Shia\'s &Param2& to a target with less than 50% HP.',
           params: [
             '24%/38%/53%/67%/82%/96%/110%/125%/139%',
-            'Lux DMG'
+            'Lux DMG',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Whirling Waves'
           ],
           rarity: 2,
           stype: 41,
@@ -18222,7 +18597,7 @@ export const allPotentials = {
           description: 'When &Param10& (Support Skill) ends, summons <color=#0abec5>2</color> Snow Rabbits that follow the main Trekker and fire bullets to attack targets, dealing <color=#0abec5>&Param1& of ATK</color> as Lux Skill DMG for <color=#0abec5>8</color>s.',
           shortDescription: 'After casting the Support Skill, summons Snow Rabbits that follow the main Trekker and attack targets.',
           params: [
-            '4%/5%/6%/8%/9%/9%/11%/11%/12%/13%/14%/15%/16%',
+            '4.9%/5.6%/6.4%/8.6%/9.2%/9.9%/11.3%/11.9%/12.5%/13.6%/14.6%/15.6%/16.6%',
             '',
             '',
             '',
@@ -18231,7 +18606,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Surfing Rondo'
           ],
           rarity: 1,
           stype: 42,
@@ -18244,7 +18619,7 @@ export const allPotentials = {
           description: 'When &Param10& (Support Skill) ends, summons <color=#0abec5>2</color> Night Rabbits that fire missiles to attack targets, dealing <color=#0abec5>&Param1& of ATK</color> as Lux Skill DMG for <color=#0abec5>4</color>s.',
           shortDescription: 'After casting the Support Skill, summons Night Rabbits that attack targets.',
           params: [
-            '10%/11%/13%/17%/18%/20%/23%/24%/25%/27%/29%/31%/33%',
+            '10%/11.5%/13%/17.5%/18.9%/20.3%/23.1%/24.3%/25.5%/27.9%/29.9%/31.9%/33.9%',
             '',
             '',
             '',
@@ -18253,7 +18628,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Surfing Rondo'
           ],
           rarity: 1,
           stype: 42,
@@ -18266,7 +18641,16 @@ export const allPotentials = {
           description: 'Increases the number of times Shia can surf by <color=#0abec5>100%</color> and the Skill DMG dealt by each ride by <color=#0abec5>&Param1&</color>.',
           shortDescription: 'Increases the number of times Shia can surf and the DMG dealt by each ride.',
           params: [
-            '41%'
+            '41%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Surfing Rondo'
           ],
           rarity: 1,
           stype: 42,
@@ -18279,7 +18663,16 @@ export const allPotentials = {
           description: 'Shia leaves behind a charged area as she surfs, dealing <color=#0abec5>&Param1&</color> AoE Lux Skill DMG every <color=#0abec5>0.3</color>s, lasting for <color=#0abec5>1</color>s.',
           shortDescription: 'Shia leaves behind a charged area as she surfs, dealing DMG over time.',
           params: [
-            '4%/4%/5%/7%/7%/8%/9%/9%/10%/11%/12%/13%/13%'
+            '4.1%/4.7%/5.3%/7.1%/7.7%/8.3%/9.4%/9.9%/10.4%/11.4%/12.2%/13%/13.8%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Surfing Rondo'
           ],
           rarity: 1,
           stype: 42,
@@ -18294,7 +18687,16 @@ export const allPotentials = {
           description: 'For each drone on the battlefield, increases the drones\' Lux DMG by <color=#ec6d21>&Param1&</color>.',
           shortDescription: 'Increases the drones\' DMG based on the number of drones on the battlefield.',
           params: [
-            '8%/13%/18%/22%/27%/32%/37%/42%/46%'
+            '8%/13%/18%/22%/27%/32%/37%/42%/46%',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Surfing Rondo'
           ],
           rarity: 1,
           stype: 41,
@@ -18304,12 +18706,19 @@ export const allPotentials = {
         {
           name: 'Flow Reversal',
           icon: '515528',
-          description: 'When Shia deals DMG with surfing, stuns the target for &Param1&s.\nIncreases &Param3& of her rides by <color=#ec6d21>&Param2&</color>.',
-          shortDescription: 'When Shia deals DMG with surfing, stuns the target.\nIncreases &Param3& of her rides.',
+          description: 'When Shia deals DMG with surfing, stuns the target for &Param1&s.\u000bIncreases &Param3& of her rides by <color=#ec6d21>&Param2&</color>.',
+          shortDescription: 'When Shia deals DMG with surfing, stuns the target.\u000bIncreases &Param3& of her rides.',
           params: [
             '3',
             '56%/89%/122%/156%/189%/223%/256%/289%/323%',
-            'Skill DMG'
+            'Skill DMG',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Surfing Rondo'
           ],
           rarity: 1,
           stype: 41,
@@ -18325,7 +18734,13 @@ export const allPotentials = {
             '1.7%/2.7%/3.7%/4.7%/5.7%/6.7%/7.7%/8.7%/9.7%',
             '15',
             '6',
-            'ATK'
+            'ATK',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Surfing Rondo'
           ],
           rarity: 2,
           stype: 41,
@@ -18335,7 +18750,7 @@ export const allPotentials = {
         {
           name: 'Snowfall\'s Heartbeat',
           icon: '515526',
-          description: 'Every time Snow Rabbit deals DMG, increases Shia\'s &Param2& by <color=#ec6d21>&Param1&</color>, stacking up to &Param3& times.\nWhen casting &Param10& (Support Skill), resets this effect.',
+          description: 'Every time Snow Rabbit deals DMG, increases Shia\'s &Param2& by <color=#ec6d21>&Param1&</color>, stacking up to &Param3& times.\u000bWhen casting &Param10& (Support Skill), resets this effect.',
           shortDescription: 'When Snow Rabbit deals DMG, increases &Param2&.',
           params: [
             '1.4%/2.2%/3%/3.8%/4.6%/5.4%/6.2%/7%/7.8%',
@@ -18347,7 +18762,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Surfing Rondo'
           ],
           rarity: 2,
           stype: 41,
@@ -18362,7 +18777,14 @@ export const allPotentials = {
           params: [
             '24%/38%/52%/67%/81%/95%/110%/124%/138%',
             '30',
-            '5'
+            '5',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Surfing Rondo'
           ],
           rarity: 2,
           stype: 41,
@@ -18378,7 +18800,13 @@ export const allPotentials = {
             '1.7%/2.7%/3.7%/4.7%/5.7%/6.7%/7.7%/8.7%/9.7%',
             '15',
             '6',
-            'ATK'
+            'ATK',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Surfing Rondo'
           ],
           rarity: 2,
           stype: 41,
@@ -18387,7 +18815,7 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -18399,7 +18827,14 @@ export const allPotentials = {
           params: [
             '34%/54%/74%/94%/114%/135%/155%/175%/195%',
             'Skill DMG',
-            '5'
+            '5',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Surfing Rondo'
           ],
           rarity: 2,
           stype: 41,
@@ -18408,7 +18843,7 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -18427,7 +18862,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Surfing Rondo'
           ],
           rarity: 2,
           stype: 41,
@@ -18441,7 +18876,15 @@ export const allPotentials = {
           shortDescription: 'Increases Lux Trekkers\' &Param2&.',
           params: [
             '30%/48%/66%/84%/102%/120%/138%/156%/174%',
-            'Crit DMG'
+            'Crit DMG',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            '',
+            'Surfing Rondo'
           ],
           rarity: 1,
           stype: 41,
@@ -18465,7 +18908,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Divine Deluge'
           ],
           rarity: 2,
           stype: 41,
@@ -18487,7 +18930,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Divine Deluge'
           ],
           rarity: 2,
           stype: 41,
@@ -18509,7 +18952,7 @@ export const allPotentials = {
             '',
             '',
             '',
-            ''
+            'Divine Deluge'
           ],
           rarity: 2,
           stype: 41,
@@ -18597,8 +19040,8 @@ export const allPotentials = {
           description: 'The penguin plushie dances while moving, dealing <color=#0abec5>&Param1& of ATK x11</color> as AoE Terra Skill DMG and inflicting ##Terra Mark: Earth Vein#2029#. Also restores <color=#0abec5>&Param2&</color> HP to the main Trekker 5 times.',
           shortDescription: 'The penguin plushie deals multiple instances of DMG and restores the main Trekker\'s HP.',
           params: [
-            '1%/1%/2%/2%/3%/3%/3%/4%/4%/4%/4%/5%/5%',
-            '1.6'
+            '1.7%/1.9%/2.2%/2.9%/3.1%/3.4%/3.8%/4%/4.2%/4.6%/4.9%/5.3%/5.6%',
+            '1.6%'
           ],
           rarity: 1,
           stype: 42,
@@ -18607,14 +19050,14 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
         {
           name: 'Roll the Dice',
           icon: '515603',
-          description: 'Nazuna\'s Auto Attacks have a <color=#0abec5>30%</color> chance to consume 2 ammo and fire <color=#0abec5>3</color> crossbow bolts.\nThe chance is increased to <color=#0abec5>50%</color> while Plushie Dance (Main Skill) is on cooldown.',
+          description: 'Nazuna\'s Auto Attacks have a <color=#0abec5>30%</color> chance to consume 2 ammo and fire <color=#0abec5>3</color> crossbow bolts.\u000bThe chance is increased to <color=#0abec5>50%</color> while Plushie Dance (Main Skill) is on cooldown.',
           shortDescription: 'Nazuna\'s Auto Attacks have a chance to fire additional crossbow bolts. The chance is higher while the Main Skill is on cooldown.',
           params: [],
           rarity: 1,
@@ -18628,7 +19071,7 @@ export const allPotentials = {
           description: 'When Nazuna reloads during an Auto Attack, she delivers a spinning shot, firing 6 tracking crossbow bolts, each dealing <color=#0abec5>&Param1& of ATK</color> as Terra Auto Attack DMG and inflicting ##Terra Mark: Earth Vein#2029#. When reloading, increases the squad\'s &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s.',
           shortDescription: 'When Nazuna reloads during an Auto Attack, she delivers a spinning shot, firing multiple tracking crossbow bolts. Also increases the squad\'s &Param2&.',
           params: [
-            '7%/8%/9%/12%/13%/14%/16%/17%/18%/19%/21%/22%/24%',
+            '7.1%/8.1%/9.2%/12.4%/13.4%/14.4%/16.4%/17.2%/18.1%/19.8%/21.2%/22.6%/24%',
             'ATK',
             '10%',
             '4'
@@ -18640,7 +19083,7 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         }
@@ -18666,7 +19109,7 @@ export const allPotentials = {
           description: 'When Nazuna performs an Auto Attack, there is a 20% chance to throw a golden egg, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Terra Auto Attack DMG and inflicting ##Terra Mark: Earth Vein#2029#.',
           shortDescription: 'When Nazuna performs an Auto Attack, there is a chance to throw a golden egg, dealing AoE DMG.',
           params: [
-            '21%/34%/47%/60%/73%/86%/99%/112%/125%/0%/0%/0%/0%'
+            '21.5%/34%/47%/60%/73%/86%/99%/112%/125%'
           ],
           rarity: 1,
           stype: 41,
@@ -18675,14 +19118,14 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
         {
           name: 'Swiftstep',
           icon: '515611',
-          description: 'Nazuna can dodge one more time.\nWhen dodging, increases the squad\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          description: 'Nazuna can dodge one more time.\u000bWhen dodging, increases the squad\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
           shortDescription: 'Nazuna can dodge one more time. When dodging, increases the squad\'s &Param1&.',
           params: [
             'ATK',
@@ -18788,7 +19231,7 @@ export const allPotentials = {
         {
           name: 'Bold Assertion',
           icon: '515621',
-          description: 'Enhances Kiss of Penguin, increasing the squad\'s &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s. \nThe penguin statue now launches 10 attacks.',
+          description: 'Enhances Kiss of Penguin, increasing the squad\'s &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s. \u000bThe penguin statue now launches 10 attacks.',
           shortDescription: 'Enhances Kiss of Penguin. The penguin statue now launches more attacks.',
           params: [
             'ATK',
@@ -18830,7 +19273,7 @@ export const allPotentials = {
         {
           name: 'Sweetheart Bloom',
           icon: '515624',
-          description: 'Enhances the effects of Kiss of Love: Increases the squad\'s &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s.\nAfter a Heart Arrow explodes, nearby targets are pulled in and a <color=#0abec5>secondary explosion</color> is triggering.',
+          description: 'Enhances the effects of Kiss of Love: Increases the squad\'s &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s.\u000bAfter a Heart Arrow explodes, nearby targets are pulled in and a <color=#0abec5>secondary explosion</color> is triggering.',
           shortDescription: 'Enhances Kiss of Heart. The heart arrow now triggers a second explosion.',
           params: [
             'Terra DMG',
@@ -18850,7 +19293,7 @@ export const allPotentials = {
           description: 'When unleashing a barrage, if more penguins than hearts are drawn in this baffle, this barrage deals an additional <color=#ec6d21>&Param1&</color> of ATK as AoE Terra Skill DMG.',
           shortDescription: 'When unleashing a barrage, if more penguins than hearts are drawn in this baffle, Nazuna deals additional AoE DMG.',
           params: [
-            '2%/4%/6%/8%/10%/11%/13%/15%/17%/0%/0%/0%/0%'
+            '2.98%/4.8%/6.6%/8.4%/10.1%/11.9%/13.7%/15.5%/17.3%'
           ],
           rarity: 2,
           stype: 41,
@@ -18860,7 +19303,7 @@ export const allPotentials = {
         {
           name: 'Love\'s True Strike',
           icon: '515628',
-          description: 'When unleashing a barrage, if more hearts than penguins are drawn in this baffle, the crossbow bolts will pierce through targets.\nWhen the barrage deals DMG, increases the target\'s &Param1& by <color=#fb8037>&Param2&</color> for &Param3&s.',
+          description: 'When unleashing a barrage, if more hearts than penguins are drawn in this baffle, the crossbow bolts will pierce through targets.\u000bWhen the barrage deals DMG, increases the target\'s &Param1& by <color=#fb8037>&Param2&</color> for &Param3&s.',
           shortDescription: 'When unleashing a barrage, if more hearts than penguins are drawn in this baffle, the crossbow bolts will pierce through targets. When dealing DMG, increases the target\'s &Param1&.',
           params: [
             'Terra DMG Taken',
@@ -18938,7 +19381,7 @@ export const allPotentials = {
           description: 'Upon vanishing, the penguin statue explodes, dealing <color=#ec6d21>&Param1&</color> of ATK as AoE Terra Skill DMG and inflicting ##Terra Mark: Earth Vein#2029#.',
           shortDescription: 'Upon vanishing, the penguin statue explodes.',
           params: [
-            '30%/49%/67%/85%/103%/122%/140%/158%/176%/0%/0%/0%/0%'
+            '30%/49%/67%/85%/103%/122%/140%/158%/176%'
           ],
           rarity: 2,
           stype: 41,
@@ -18947,7 +19390,7 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -19104,7 +19547,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             2028: {
               id: 2028,
@@ -19130,7 +19573,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -19186,7 +19629,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -19198,7 +19641,7 @@ export const allPotentials = {
           description: 'After Karin deals Ultimate DMG 5 times, Boss Shark follows up with a tail strike, dealing <color=#ec6d21>&Param1&</color> of ATK as AoE Umbra Ultimate DMG  and triggering ##Umbra Mark#1019#. This effect can only be triggered once every &Param2&s. Increases Karin\'s &Param3& by <color=#ec6d21>&Param4&</color>.',
           shortDescription: 'After Karin deals Ultimate DMG several times, Boss Shark follows up with a tail strike that deals AoE DMG.',
           params: [
-            '163%/261%/359%/457%/555%/652%/750%/848%/946%/0%/0%/0%/0%',
+            '163%/261%/359%/457%/555%/652%/750%/848%/946%',
             '2',
             'Ultimate Crit Rate',
             '3.7%/6%/8.2%/10.5%/12.7%/15%/16%/17%/18%'
@@ -19210,7 +19653,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -19220,7 +19663,7 @@ export const allPotentials = {
           description: 'When an enemy target loses ##Hunter\'s Mark#4046#, deals <color=#ec6d21>&Param1&</color> of Karin\'s ATK as AoE Umbra Auto ATK DMG and triggering ##Umbra Mark#1019#. Increases Karin\'s &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.',
           shortDescription: 'When an enemy target loses ##Hunter\'s Mark#4046#, deals AoE DMG.',
           params: [
-            '268%/429%/590%/751%/911%/1072%/1233%/1394%/1555%/0%/0%/0%/0%',
+            '268%/429%/590%/751%/911%/1072%/1233%/1394%/1555%',
             'Auto Attack DMG',
             '11.2%/18%/24.7%/31.5%/38.2%/45%/49%/52%/55%',
             '8'
@@ -19236,7 +19679,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -19258,7 +19701,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -19352,7 +19795,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             4046: {
               id: 4046,
@@ -19404,7 +19847,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -19436,7 +19879,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -19448,7 +19891,7 @@ export const allPotentials = {
           description: 'Boss Shark summoned by Raging Sea (Support Skill) triggers bubble explosions along its charge path, with each explosion dealing <color=#ec6d21>&Param1&</color> of ATK as AoE Umbra Ultimate DMG and triggering ##Umbra Mark#1019#. Increases the &Param2& dealt by Boss Shark by <color=#ec6d21>&Param3&</color>.',
           shortDescription: 'Boss Shark summoned by Raging Sea (Support Skill) triggers bubble explosions along its charge path, dealing AoE DMG.\nIncreases the &Param2& dealt by Boss Shark.',
           params: [
-            '21%/34%/46%/59%/72%/84%/97%/110%/122%/0%/0%/0%/0%',
+            '21%/34%/46%/59%/72%/84%/97%/110%/122%',
             'Ultimate DMG',
             '10%/16%/22%/28%/34%/40%/46%/52%/58%'
           ],
@@ -19459,7 +19902,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -19606,8 +20049,8 @@ export const allPotentials = {
           description: 'While Shark Assault (Ultimate) is active, shoots <color=#ec6d21>&Param1&</color> bubbles every once in a while, each bubble dealing <color=#ec6d21>&Param2&</color> of ATK as AoE Umbra Ultimate DMG and triggering ##Umbra Mark#1019#. Increases Karin\'s &Param3& by <color=#ec6d21>&Param4&</color>.',
           shortDescription: 'While Shark Assault (Ultimate) is active, continuously shoots bubbles to deal AoE DMG. Increases Karin\'s &Param3&.',
           params: [
-            '',
-            '27%/43%/59%/75%/91%/107%/123%/139%/155%/0%/0%/0%/0%',
+            '1/1/2/2/3/3/3/3/3',
+            '27%/43%/59%/75%/91%/107%/123%/139%/155%',
             'Ultimate DMG',
             '14.5%/23.2%/31.9%/40.6%/49.3%/58%/65%/70%/75%'
           ],
@@ -19618,7 +20061,7 @@ export const allPotentials = {
             1019: {
               id: 1019,
               name: 'Umbra Mark',
-              description: 'The generic name for all Umbra Marks.\nWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -19701,8 +20144,8 @@ export const allPotentials = {
         {
           name: 'Solemn Look',
           icon: '515801',
-          description: 'Empowers the toys following Snowish Laru.\n##Colonel Walnut#4020#\'s Synergy Skill deals <color=#0abec5>&Param1&</color> of ATK as AoE Ignis Minion DMG.\n##General Curly#4021#\'s Synergy Skill deals <color=#0abec5>&Param2& of ATK x6</color> as AoE Ignis Minion DMG.\n##Clockwork Queen#4022#\'s shots deal an additional <color=#0abec5>&Param4&</color> of ATK as AoE Ignis Minion DMG.',
-          shortDescription: 'Enhances the Synergy Skills of ##Colonel Walnut#4020# and ##General Curly#4021#.\nEnhances ##Clockwork Queen#4022#\'s shots.',
+          description: 'Empowers the toys following Snowish Laru.\u000b##Colonel Walnut#4020#\'s Synergy Skill deals <color=#0abec5>&Param1&</color> of ATK as AoE Ignis Minion DMG.\u000b##General Curly#4021#\'s Synergy Skill deals <color=#0abec5>&Param2& of ATK x6</color> as AoE Ignis Minion DMG.\u000b##Clockwork Queen#4022#\'s shots deal an additional <color=#0abec5>&Param4&</color> of ATK as AoE Ignis Minion DMG.',
+          shortDescription: 'Enhances the Synergy Skills of ##Colonel Walnut#4020# and ##General Curly#4021#.\u000bEnhances ##Clockwork Queen#4022#\'s shots.',
           params: [
             '246%/283%/320%/430%/465%/499%/568%/598%/627%/686%/736%/785%/834%',
             '100%/115%/130%/175%/189%/203%/231%/243%/255%/278%/298%/318%/338%',
@@ -19733,7 +20176,7 @@ export const allPotentials = {
         {
           name: 'Here Comes the Queen',
           icon: '515802',
-          description: 'Casting &Param1& or &Param2& (Main Skill) summons ##Clockwork Queen#4022# and grants ##Colonel Walnut#4020# or ##General Curly#4021# <color=#0abec5>2</color> stacks of Morale.\n##Clockwork Queen#4022# attacks the target, dealing <color=#0abec5>&Param4&</color> of ATK as Ignis Minion DMG.\nEach of ##Clockwork Queen#4022#\'s attacks can trigger the Synergy Skills of ##Colonel Walnut#4020# and ##General Curly#4021#.\n##Clockwork Queen#4022# can be summoned once every &Param5&s.',
+          description: 'Casting &Param1& or &Param2& (Main Skill) summons ##Clockwork Queen#4022# and grants ##Colonel Walnut#4020# or ##General Curly#4021# <color=#0abec5>2</color> stacks of Morale.\u000b##Clockwork Queen#4022# attacks the target, dealing <color=#0abec5>&Param4&</color> of ATK as Ignis Minion DMG.\u000bEach of ##Clockwork Queen#4022#\'s attacks can trigger the Synergy Skills of ##Colonel Walnut#4020# and ##General Curly#4021#.\u000b##Clockwork Queen#4022# can be summoned once every &Param5&s.',
           shortDescription: 'Casting &Param1& or &Param2& (Main Skill) summons ##Clockwork Queen#4022# and boosts Morale for ##Colonel Walnut#4020# and ##General Curly#4021#.',
           params: [
             'Whip Assault',
@@ -19780,8 +20223,8 @@ export const allPotentials = {
         {
           name: 'Crossing Welts',
           icon: '515804',
-          description: 'When Colonel Walnut and General Curly deal DMG, they inflict a Gift Box mark, lasting <color=#0abec5>&Param2&</color>s.\n&Param3& and &Param4& (Main Skill) deals <color=#0abec5>&Param1&</color> of ATK as AoE Ignis Skill DMG against marked targets.',
-          shortDescription: 'When Colonel Walnut and General Curly deal DMG, they inflict the Gift Box mark.\nSnowish Laru\'s skills deal additional AoE DMG against marked targets.',
+          description: 'When Colonel Walnut and General Curly deal DMG, they inflict a Gift Box mark, lasting <color=#0abec5>&Param2&</color>s.\u000b&Param3& and &Param4& (Main Skill) deals <color=#0abec5>&Param1&</color> of ATK as AoE Ignis Skill DMG against marked targets.',
+          shortDescription: 'When Colonel Walnut and General Curly deal DMG, they inflict the Gift Box mark.\u000bSnowish Laru\'s skills deal additional AoE DMG against marked targets.',
           params: [
             '197%/227%/257%/345%/373%/401%/456%/479%/503%/551%/590%/629%/669%',
             '10',
@@ -19801,7 +20244,7 @@ export const allPotentials = {
           description: 'When ##Colonel Walnut#4020# and ##General Curly#4021# deal DMG to targets with ##Ignis Mark#1016#, they have a &Param1& chance to gain 1 stack of Morale and increase their &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.',
           shortDescription: 'When ##Colonel Walnut#4020# and ##General Curly#4021# deal DMG to targets with ##Ignis Mark#1016#, they have a chance to gain Morale and increase their &Param2&.',
           params: [
-            '300000',
+            '30%',
             'Minion DMG',
             '14%/23%/31%/40%/48%/57%/65%/74%/82%',
             '8',
@@ -19824,7 +20267,7 @@ export const allPotentials = {
             1016: {
               id: 1016,
               name: 'Ignis Mark',
-              description: 'The generic name for all Ignis Marks.\nWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -19849,10 +20292,10 @@ export const allPotentials = {
         {
           name: 'Cannon Ensemble',
           icon: '515811',
-          description: 'Every &Param3&s, Snowish Laru summons a Sled Turret to attack the target when she deals DMG. The Sled Turret deals <color=#ec6d21>&Param2&</color> of ATK as Ignis Minion DMG and explodes to deal <color=#ec6d21>&Param4&</color> of ATK as AoE Ignis Minion DMG.\nWhen the Sled Turret lands a Crit Hit, increases the &Param5& of Snowish Laru and all toys on the battlefield by <color=#ec6d21>&Param6&</color> for &Param7&s.',
-          shortDescription: 'When Snowish Laru deals DMG, she summons a Sled Turret to attack the target.\nWhen the Sled Turret lands a Crit Hit, increases the &Param5& of Snowish Laru and all toys on the battlefield.',
+          description: 'Every &Param3&s, Snowish Laru summons a Sled Turret to attack the target when she deals DMG. The Sled Turret deals <color=#ec6d21>&Param2&</color> of ATK as Ignis Minion DMG and explodes to deal <color=#ec6d21>&Param4&</color> of ATK as AoE Ignis Minion DMG.\u000bWhen the Sled Turret lands a Crit Hit, increases the &Param5& of Snowish Laru and all toys on the battlefield by <color=#ec6d21>&Param6&</color> for &Param7&s.',
+          shortDescription: 'When Snowish Laru deals DMG, she summons a Sled Turret to attack the target.\u000bWhen the Sled Turret lands a Crit Hit, increases the &Param5& of Snowish Laru and all toys on the battlefield.',
           params: [
-            '1e+06',
+            '100%',
             '129%/206%/283%/361%/438%/515%/592%/670%/747%',
             '8',
             '91%/146%/201%/255%/310%/365%/420%/474%/529%',
@@ -19887,8 +20330,8 @@ export const allPotentials = {
         {
           name: 'Wild Whip Waltz',
           icon: '515809',
-          description: 'Increases the Attack Range of &Param1& (Main Skill) by 20%.\nIncreases the &Param3& of &Param1& and &Param2& by <color=#ec6d21>&Param4&</color>.',
-          shortDescription: 'Increases the Attack Range of &Param1& (Main Skill).\nIncreases the &Param3& of &Param1& and &Param2&.',
+          description: 'Increases the Attack Range of &Param1& (Main Skill) by 20%.\u000bIncreases the &Param3& of &Param1& and &Param2& by <color=#ec6d21>&Param4&</color>.',
+          shortDescription: 'Increases the Attack Range of &Param1& (Main Skill).\u000bIncreases the &Param3& of &Param1& and &Param2&.',
           params: [
             'Whip Assault',
             'Candy Barrage',
@@ -19903,8 +20346,8 @@ export const allPotentials = {
         {
           name: 'Jazz of Rage',
           icon: '515812',
-          description: 'While transformed into Dame Laru, Snowish Laru\'s shots and &Param1& can trigger ##Ignis Mark#1016# and inflict Conflagration, dealing &Param2& of ATK as Ignis Mark DMG.\nIncreases Snowish Laru\'s &Param3& by <color=#ec6d21>&Param4&</color>.',
-          shortDescription: 'While transformed into Dame Laru, Snowish Laru\'s shots and &Param1& can trigger ##Ignis Mark#1016# and inflict Conflagration.\nIncreases Snowish Laru\'s &Param3&.',
+          description: 'While transformed into Dame Laru, Snowish Laru\'s shots and &Param1& can trigger ##Ignis Mark#1016# and inflict Conflagration, dealing &Param2& of ATK as Ignis Mark DMG.\u000bIncreases Snowish Laru\'s &Param3& by <color=#ec6d21>&Param4&</color>.',
+          shortDescription: 'While transformed into Dame Laru, Snowish Laru\'s shots and &Param1& can trigger ##Ignis Mark#1016# and inflict Conflagration.\u000bIncreases Snowish Laru\'s &Param3&.',
           params: [
             'Candy Barrage',
             '40%/52%/64%/76%/88%/100%/112%/124%/136%',
@@ -19918,7 +20361,7 @@ export const allPotentials = {
             1016: {
               id: 1016,
               name: 'Ignis Mark',
-              description: 'The generic name for all Ignis Marks.\nWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -19956,8 +20399,8 @@ export const allPotentials = {
         {
           name: 'Elegant Moves',
           icon: '515813',
-          description: 'Snowish Laru can dodge one more time. Also, increases her &Param2& by <color=#ec6d21>&Param3&</color>.\nPeriodically, Snowish Laru becomes immune to direct DMG taken once. This effect can only be triggered once every <color=#ec6d21>&Param1&</color>s.',
-          shortDescription: 'Snowish Laru can dodge one more time. Also, increases her &Param2&.\nPeriodically, Snowish Laru becomes immune to direct DMG taken once.',
+          description: 'Snowish Laru can dodge one more time. Also, increases her &Param2& by <color=#ec6d21>&Param3&</color>.\u000bPeriodically, Snowish Laru becomes immune to direct DMG taken once. This effect can only be triggered once every <color=#ec6d21>&Param1&</color>s.',
+          shortDescription: 'Snowish Laru can dodge one more time. Also, increases her &Param2&.\u000bPeriodically, Snowish Laru becomes immune to direct DMG taken once.',
           params: [
             '30',
             'DEF',
@@ -19986,8 +20429,8 @@ export const allPotentials = {
         {
           name: 'Special Ammo',
           icon: '515822',
-          description: 'Increases the Attack Range of Gift Box Shells by <color=#0abec5>50%</color> and Skill DMG by <color=#0abec5>&Param5&</color>.\nIf the squad is Ignis-Trekker only, when Gift Box Shells deal DMG to the target, increases the target\'s Skill DMG Taken by <color=#0abec5>&Param2&</color> for <color=#0abec5>&Param3&</color>s, up to <color=#0abec5>&Param4&</color> stacks.',
-          shortDescription: 'Increases the Skill DMG and Attack Range of Gift Box Shells.\nIf the squad is Ignis-Trekker only, when Gift Box Shells deal DMG to the target, increases the Skill DMG Taken of the target.',
+          description: 'Increases the Attack Range of Gift Box Shells by <color=#0abec5>50%</color> and Skill DMG by <color=#0abec5>&Param5&</color>.\u000bIf the squad is Ignis-Trekker only, when Gift Box Shells deal DMG to the target, increases the target\'s Skill DMG Taken by <color=#0abec5>&Param2&</color> for <color=#0abec5>&Param3&</color>s, up to <color=#0abec5>&Param4&</color> stacks.',
+          shortDescription: 'Increases the Skill DMG and Attack Range of Gift Box Shells.\u000bIf the squad is Ignis-Trekker only, when Gift Box Shells deal DMG to the target, increases the Skill DMG Taken of the target.',
           params: [
             'Skill DMG Taken',
             '1.3%',
@@ -20003,8 +20446,8 @@ export const allPotentials = {
         {
           name: 'Promotion Time',
           icon: '515823',
-          description: 'When 4 ##Colonel Walnuts#4023# are on the battlefield, combines them into 1 ##General Curly#4024#.\n##General Curly#4024# swings dual blades, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Minion DMG.\nIf the squad is Ignis-Trekker only, increases ##General Curly#4024#\'s &Param3& by <color=#0abec5>&Param4&</color> every second, stacking up to <color=#0abec5>&Param5&</color> times.',
-          shortDescription: 'Combines ##Colonel Walnuts#4023# into ##General Curly#4024#.\nIf the squad is Ignis-Trekker only, increases ##General Curly#4024#\'s &Param3& over time.',
+          description: 'When 4 ##Colonel Walnuts#4023# are on the battlefield, combines them into 1 ##General Curly#4024#.\u000b##General Curly#4024# swings dual blades, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Minion DMG.\u000bIf the squad is Ignis-Trekker only, increases ##General Curly#4024#\'s &Param3& by <color=#0abec5>&Param4&</color> every second, stacking up to <color=#0abec5>&Param5&</color> times.',
+          shortDescription: 'Combines ##Colonel Walnuts#4023# into ##General Curly#4024#.\u000bIf the squad is Ignis-Trekker only, increases ##General Curly#4024#\'s &Param3& over time.',
           params: [
             '53%/61%/69%/92%/100%/107%/122%/128%/135%/147%/153%/158%/163%',
             '11.5',
@@ -20032,10 +20475,10 @@ export const allPotentials = {
         {
           name: 'Investiture Ceremony',
           icon: '515824',
-          description: '##Colonel Walnut#4023# and ##General Curly#4024# learn skills, which they automatically cast after a <color=#0abec5>4</color>s cooldown.\n##Colonel Walnut#4023# smashes the ground, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Ignis Minion DMG.\n##General Curly#4024# swings dual blades, dealing <color=#0abec5>&Param2& x6</color> of ATK as AoE Ignis Minion DMG and increasing its &Param5& by <color=#0abec5>&Param3&</color> for <color=#0abec5>&Param4&</color>s.',
-          shortDescription: '##Colonel Walnut#4023# and ##General Curly#4024# learn skills, which they automatically cast to attack targets.\nGeneral Curly\'s skill also increases its &Param5&.',
+          description: '##Colonel Walnut#4023# and ##General Curly#4024# learn skills, which they automatically cast after a <color=#0abec5>4</color>s cooldown.\u000b##Colonel Walnut#4023# smashes the ground, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Ignis Minion DMG.\u000b##General Curly#4024# swings dual blades, dealing <color=#0abec5>&Param2& x6</color> of ATK as AoE Ignis Minion DMG and increasing its &Param5& by <color=#0abec5>&Param3&</color> for <color=#0abec5>&Param4&</color>s.',
+          shortDescription: '##Colonel Walnut#4023# and ##General Curly#4024# learn skills, which they automatically cast to attack targets.\u000bGeneral Curly\'s skill also increases its &Param5&.',
           params: [
-            '19%/22%/25%/34%/37%/39%/45%/47%/50%/54%/56%/58%/60%',
+            '19.6%/22.6%/25.5%/34.3%/37.1%/39.8%/45.3%/47.7%/50.1%/54.8%/56.7%/58.7%/60.7%',
             '43%/49%/55%/75%/81%/87%/98%/104%/109%/119%/123%/127%/132%',
             '50%',
             '6',
@@ -20077,11 +20520,11 @@ export const allPotentials = {
         {
           name: 'Heart\'s Benediction',
           icon: '515828',
-          description: '##Colonel Walnut#4023# deals <color=#ec6d21>&Param1&</color> of ATK as AoE Ignis Minion DMG to nearby targets every second.\n##General Curly#4024# deals <color=#ec6d21>&Param2&</color> of ATK as AoE Ignis Minion DMG every 0.5s.',
+          description: '##Colonel Walnut#4023# deals <color=#ec6d21>&Param1&</color> of ATK as AoE Ignis Minion DMG to nearby targets every second.\u000b##General Curly#4024# deals <color=#ec6d21>&Param2&</color> of ATK as AoE Ignis Minion DMG every 0.5s.',
           shortDescription: '##Colonel Walnut#4023# and ##General Curly#4024# deal Minion DMG to nearby targets over time.',
           params: [
-            '2%/3%/4%/5%/7%/8%/9%/10%/12%',
-            '10%/17%/23%/29%/36%/42%/48%/55%/61%'
+            '2.1%/3.3%/4.5%/5.8%/7%/8.3%/9.5%/10.7%/12%',
+            '10.6%/17%/23.4%/29.7%/36.1%/42.5%/48.8%/55.2%/61.6%'
           ],
           rarity: 2,
           stype: 41,
@@ -20175,7 +20618,7 @@ export const allPotentials = {
             2013: {
               id: 2013,
               name: 'Ignis Mark: Sacred Flame',
-              description: 'Some Ignis characters apply a special status to the target for 10 sec.\nWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -20195,14 +20638,14 @@ export const allPotentials = {
             1016: {
               id: 1016,
               name: 'Ignis Mark',
-              description: 'The generic name for all Ignis Marks.\nWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Heart\'s Trumpet',
           icon: '515830',
-          description: 'Increases the &Param1& of ##Colonel Walnut#4023# and ##General Curly#4024# by &Param2&.\nEach time they deal DMG, increases their &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s, stacking up to &Param6& times.\nEach time they land a Crit Hit, increases the &Param7& of Ignis Trekkers in the squad by <color=#ec6d21>&Param8&</color> for &Param9&s, stacking up to &Param10& times.',
+          description: 'Increases the &Param1& of ##Colonel Walnut#4023# and ##General Curly#4024# by &Param2&.\u000bEach time they deal DMG, increases their &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s, stacking up to &Param6& times.\u000bEach time they land a Crit Hit, increases the &Param7& of Ignis Trekkers in the squad by <color=#ec6d21>&Param8&</color> for &Param9&s, stacking up to &Param10& times.',
           shortDescription: 'Increases the &Param1& of ##Colonel Walnut#4023# and ##General Curly#4024#. Each time they deal DMG, increases their &Param3&; each time they land a Crit Hit, increases the &Param7& of Ignis Trekkers in the squad.',
           params: [
             'ATK SPD',
@@ -20212,9 +20655,9 @@ export const allPotentials = {
             '10',
             '10',
             'ATK',
-            '',
-            '',
-            ''
+            '1%/1.6%/2.2%/2.8%/3.4%/4%/4.3%/4.6%/4.9%',
+            '10',
+            '10'
           ],
           rarity: 2,
           stype: 41,
@@ -20235,7 +20678,7 @@ export const allPotentials = {
         {
           name: 'Fairy Tale Rule',
           icon: '515833',
-          description: 'When the squad contains only Ignis characters, Gift Box Shell increases the target\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s upon dealing DMG to the target.',
+          description: 'When the squad contains only Ignis Trekkers, Gift Box Shell increases the target\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s upon dealing DMG to the target.',
           shortDescription: 'When the squad contains only Ignis Trekkers, Gift Box Shell increases the target\'s &Param1& upon dealing DMG to the target.',
           params: [
             'Ignis DMG Taken',
@@ -20268,7 +20711,7 @@ export const allPotentials = {
         {
           name: 'Untouched King',
           icon: '515842',
-          description: 'While transformed into Dame Laru, increases her &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s each time &Param1& deals DMG, up to &Param5& stacks.\nThis effect is removed if &Param1& is cast.',
+          description: 'While transformed into Dame Laru, increases her &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s each time &Param1& deals DMG, up to &Param5& stacks.\u000bThis effect is removed if &Param1& is cast.',
           shortDescription: 'While transformed into Dame Laru, increases her &Param2& each time &Param1& deals DMG.',
           params: [
             'Candy Barrage',
@@ -20285,7 +20728,7 @@ export const allPotentials = {
         {
           name: 'Toy Army',
           icon: '515843',
-          description: 'While transformed into Dame Laru, increases the &Param1& of Ignis Trekkers in the squad by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.\nThis effect is removed when the transformation expires.',
+          description: 'While transformed into Dame Laru, increases the &Param1& of Ignis Trekkers in the squad by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.\u000bThis effect is removed when the transformation expires.',
           shortDescription: 'While transformed into Dame Laru, increases the &Param1& of Ignis Trekkers in the squad over time.',
           params: [
             'ATK',
@@ -20376,7 +20819,7 @@ export const allPotentials = {
           params: [
             'Skill DMG',
             '6%',
-            ''
+            '14.8%/17%/19.2%/25.8%/27.9%/30%/34.1%/35.9%/37.6%/41.2%/44.1%/47.1%/50%'
           ],
           rarity: 1,
           stype: 42,
@@ -20385,7 +20828,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -20395,7 +20838,7 @@ export const allPotentials = {
           description: 'Increases Ammo Capacity by <color=#0abec5>100%</color>. When in Crystallized State, increases Fire Rate by <color=#0abec5>30%</color> and fires crystalline bullets, dealing an additional <color=#0abec5>&Param1&</color> of Springseek Coronis\'s ATK as Terra Auto Attack DMG on hit. Can trigger ##Terra Mark#1020#.',
           shortDescription: 'Increases Ammo Capacity. When in Crystallized State, increases Fire Rate and fires crystalline bullets that deal additional DMG on hit. Can trigger ##Terra Mark#1020#.',
           params: [
-            ''
+            '7.8%/9%/10.1%/13.6%/14.7%/15.8%/18%/18.9%/19.9%/21.7%/23.3%/24.9%/26.4%'
           ],
           rarity: 1,
           stype: 42,
@@ -20404,7 +20847,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -20414,7 +20857,7 @@ export const allPotentials = {
           description: 'When in Crystallized State, a Rose Pulse is generated every 1.5s: Hitting a target creates Crystalline Ground at the target\'s location, and deals <color=#0abec5>&Param1&</color> of Springseek Coronis\'s ATK as Terra Auto Attack DMG after 2.5s. Can trigger ##Terra Mark#1020#. When Crystallized Ground receives Springseek Coronis\'s Auto Attack DMG, it detonates early and deals <color=#0abec5>&Param3&</color> increased DMG.',
           shortDescription: 'When in Crystallized State, continuously generates Rose Pulses: Hitting a target creates Crystalline Ground at the target\'s location to deal delayed DMG. Can trigger ##Terra Mark#1020#. When Crystallized Ground receives Springseek Coronis\'s Auto Attack DMG, it detonates early and deals increased DMG.',
           params: [
-            '',
+            '32%/37%/41%/56%/60%/65%/74%/77%/81%/89%/95%/102%/108%',
             'Auto Attack DMG',
             '35%'
           ],
@@ -20425,7 +20868,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -20480,7 +20923,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -20538,7 +20981,7 @@ export const allPotentials = {
           params: [
             'Skill DMG',
             '9.3%/15%/21%/26%/32%/37%/43%/49%/54%',
-            ''
+            '2/2/2.5/2.5/3/3/3.5/3.5/4'
           ],
           rarity: 1,
           stype: 41,
@@ -20561,7 +21004,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -20586,10 +21029,10 @@ export const allPotentials = {
         {
           name: 'Essence Extraction',
           icon: '515921',
-          description: 'Within 3.5s after casting Instant Blossom (Support Skill), increases Rose Vials\' &Param2& by <color=#0abec5>&Param3&</color>.\nWhen a Rose Vial expires, it deals an additional <color=#0abec5>&Param1&</color> of Springseek Coronis\'s ATK as AoE Terra Skill DMG.',
-          shortDescription: 'For a short duration after casting Instant Blossom (Support Skill), increases Rose Vials\' &Param2&.\nWhen a Rose Vial expires, it deals additional DMG.',
+          description: 'Within 3.5s after casting Instant Blossom (Support Skill), increases Rose Vials\' &Param2& by <color=#0abec5>&Param3&</color>.\u000bWhen a Rose Vial expires, it deals an additional <color=#0abec5>&Param1&</color> of Springseek Coronis\'s ATK as AoE Terra Skill DMG.',
+          shortDescription: 'For a short duration after casting Instant Blossom (Support Skill), increases Rose Vials\' &Param2&.\u000bWhen a Rose Vial expires, it deals additional DMG.',
           params: [
-            '',
+            '256%/295%/333%/449%/485%/521%/592%/623%/654%/715%/767%/818%/869%',
             'Skill DMG',
             '230%'
           ],
@@ -20601,8 +21044,8 @@ export const allPotentials = {
         {
           name: 'Vernal Breath',
           icon: '515922',
-          description: 'For each Terra Trekker on the squad, increases the &Param1& of Rose Vial by <color=#0abec5>&Param2&</color>.\nRose Vial will undergo a Rapid Bloom, instantly triggering all remaining DMG from its duration.',
-          shortDescription: 'For each Terra Trekker on the squad, increases the &Param1& of Rose Vial.\nRose Vial will undergo a Rapid Bloom, instantly triggering all remaining DMG from its duration.',
+          description: 'For each Terra Trekker on the squad, increases the &Param1& of Rose Vial by <color=#0abec5>&Param2&</color>.\u000bRose Vial will undergo a Rapid Bloom, instantly triggering all remaining DMG from its duration.',
+          shortDescription: 'For each Terra Trekker on the squad, increases the &Param1& of Rose Vial.\u000bRose Vial will undergo a Rapid Bloom, instantly triggering all remaining DMG from its duration.',
           params: [
             'Skill DMG',
             '67%'
@@ -20615,8 +21058,8 @@ export const allPotentials = {
         {
           name: 'Return to Earth',
           icon: '515923',
-          description: 'For each Terra Trekker on the squad, increases the &Param1& of Wither Vial by <color=#0abec5>&Param2&</color>.\nInstant Blossom (Support Skill) now throws 3 Wither Vials and 4 Rose Vials. The Wither Vial converts adjacent Rose Vials into Wither Vials as well.',
-          shortDescription: 'For each Terra Trekker on the squad, increases the &Param1& of Wither Vial.\nChanges the number of Rose Vials and Wither Vials thrown by the Support Skill. The Wither Vial converts adjacent Rose Vials into Wither Vials as well.',
+          description: 'For each Terra Trekker on the squad, increases the &Param1& of Wither Vial by <color=#0abec5>&Param2&</color>.\u000bInstant Blossom (Support Skill) now throws 3 Wither Vials and 4 Rose Vials. The Wither Vial converts adjacent Rose Vials into Wither Vials as well.',
+          shortDescription: 'For each Terra Trekker on the squad, increases the &Param1& of Wither Vial.\u000bChanges the number of Rose Vials and Wither Vials thrown by the Support Skill. The Wither Vial converts adjacent Rose Vials into Wither Vials as well.',
           params: [
             'Skill DMG',
             '16%'
@@ -20698,7 +21141,7 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -20732,7 +21175,7 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -20742,7 +21185,7 @@ export const allPotentials = {
           description: 'For 10s after Rose Vial inflicts ##Terra Mark: Earth Vein#2029# on the target, triggering ##Terra Mark#1020# on the target deals an additional <color=#ec6d21>&Param1&</color> of Springseek Coronis\'s ATK as Terra Skill DMG.',
           shortDescription: 'For a short duration after Rose Vial inflicts ##Terra Mark: Earth Vein#2029# on the target, triggering ##Terra Mark#1020# on the target deals additional DMG.',
           params: [
-            ''
+            '109%/174%/239%/304%/369%/434%/499%/565%/630%'
           ],
           rarity: 1,
           stype: 41,
@@ -20751,12 +21194,12 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             },
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -20768,7 +21211,7 @@ export const allPotentials = {
           params: [
             'Skill DMG',
             '8%/12%/17%/21%/26%/30%/35%/39%/44%',
-            ''
+            '18.5%/29.7%/40.8%/51.9%/63%/74.1%/85.3%/96.4%/107.5%'
           ],
           rarity: 1,
           stype: 41,
@@ -20799,7 +21242,7 @@ export const allPotentials = {
           params: [
             'Ultimate DMG',
             '29%/46%/63%/81%/98%/115%/133%/150%/167%',
-            ''
+            '162%/259%/356%/453%/550%/647%/744%/841%/938%'
           ],
           rarity: 2,
           stype: 41,
@@ -20922,7 +21365,7 @@ export const allPotentials = {
           params: [
             'Skill DMG',
             '6%',
-            ''
+            '14.8%/17%/19.2%/25.8%/27.9%/30%/34.1%/35.9%/37.6%/41.2%/44.1%/47.1%/50%'
           ],
           rarity: 1,
           stype: 42,
@@ -20931,7 +21374,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -20941,7 +21384,7 @@ export const allPotentials = {
           description: 'Increases Ammo Capacity by <color=#0abec5>100%</color>. When in Crystallized State, increases Fire Rate by <color=#0abec5>30%</color> and fires crystalline bullets, dealing an additional <color=#0abec5>&Param1&</color> of Springseek Coronis\'s ATK as Terra Auto Attack DMG on hit. Can trigger ##Terra Mark#1020#.',
           shortDescription: 'Increases Ammo Capacity. When in Crystallized State, increases Fire Rate and fires crystalline bullets that deal additional DMG on hit. Can trigger ##Terra Mark#1020#.',
           params: [
-            ''
+            '7.8%/9%/10.1%/13.6%/14.7%/15.8%/18%/18.9%/19.9%/21.7%/23.3%/24.9%/26.4%'
           ],
           rarity: 1,
           stype: 42,
@@ -20950,7 +21393,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -20960,7 +21403,7 @@ export const allPotentials = {
           description: 'When in Crystallized State, a Rose Pulse is generated every 1.5s: Hitting a target creates Crystalline Ground at the target\'s location, and deals <color=#0abec5>&Param1&</color> of Springseek Coronis\'s ATK as Terra Auto Attack DMG after 2.5s. Can trigger ##Terra Mark#1020#. When Crystallized Ground receives Springseek Coronis\'s Auto Attack DMG, it detonates early and deals <color=#0abec5>&Param3&</color> increased DMG.',
           shortDescription: 'When in Crystallized State, continuously generates Rose Pulses: Hitting a target creates Crystalline Ground at the target\'s location to deal delayed DMG. Can trigger ##Terra Mark#1020#. When Crystallized Ground receives Springseek Coronis\'s Auto Attack DMG, it detonates early and deals increased DMG.',
           params: [
-            '',
+            '32%/37%/41%/56%/60%/65%/74%/77%/81%/89%/95%/102%/108%',
             'Auto Attack DMG',
             '35%'
           ],
@@ -20971,7 +21414,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -21026,7 +21469,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -21084,7 +21527,7 @@ export const allPotentials = {
           params: [
             'Skill DMG',
             '9.3%/15%/21%/26%/32%/37%/43%/49%/54%',
-            ''
+            '2/2/2.5/2.5/3/3/3.5/3.5/4'
           ],
           rarity: 1,
           stype: 41,
@@ -21107,7 +21550,7 @@ export const allPotentials = {
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -21132,10 +21575,10 @@ export const allPotentials = {
         {
           name: 'Essence Extraction',
           icon: '515921',
-          description: 'Within 3.5s after casting Instant Blossom (Support Skill), increases Rose Vials\' &Param2& by <color=#0abec5>&Param3&</color>.\nWhen a Rose Vial expires, it deals an additional <color=#0abec5>&Param1&</color> of Springseek Coronis\'s ATK as AoE Terra Skill DMG.',
-          shortDescription: 'For a short duration after casting Instant Blossom (Support Skill), increases Rose Vials\' &Param2&.\nWhen a Rose Vial expires, it deals additional DMG.',
+          description: 'Within 3.5s after casting Instant Blossom (Support Skill), increases Rose Vials\' &Param2& by <color=#0abec5>&Param3&</color>.\u000bWhen a Rose Vial expires, it deals an additional <color=#0abec5>&Param1&</color> of Springseek Coronis\'s ATK as AoE Terra Skill DMG.',
+          shortDescription: 'For a short duration after casting Instant Blossom (Support Skill), increases Rose Vials\' &Param2&.\u000bWhen a Rose Vial expires, it deals additional DMG.',
           params: [
-            '',
+            '256%/295%/333%/449%/485%/521%/592%/623%/654%/715%/767%/818%/869%',
             'Skill DMG',
             '230%'
           ],
@@ -21147,8 +21590,8 @@ export const allPotentials = {
         {
           name: 'Vernal Breath',
           icon: '515922',
-          description: 'For each Terra Trekker on the squad, increases the &Param1& of Rose Vial by <color=#0abec5>&Param2&</color>.\nRose Vial will undergo a Rapid Bloom, instantly triggering all remaining DMG from its duration.',
-          shortDescription: 'For each Terra Trekker on the squad, increases the &Param1& of Rose Vial.\nRose Vial will undergo a Rapid Bloom, instantly triggering all remaining DMG from its duration.',
+          description: 'For each Terra Trekker on the squad, increases the &Param1& of Rose Vial by <color=#0abec5>&Param2&</color>.\u000bRose Vial will undergo a Rapid Bloom, instantly triggering all remaining DMG from its duration.',
+          shortDescription: 'For each Terra Trekker on the squad, increases the &Param1& of Rose Vial.\u000bRose Vial will undergo a Rapid Bloom, instantly triggering all remaining DMG from its duration.',
           params: [
             'Skill DMG',
             '67%'
@@ -21161,8 +21604,8 @@ export const allPotentials = {
         {
           name: 'Return to Earth',
           icon: '515923',
-          description: 'For each Terra Trekker on the squad, increases the &Param1& of Wither Vial by <color=#0abec5>&Param2&</color>.\nInstant Blossom (Support Skill) now throws 3 Wither Vials and 4 Rose Vials. The Wither Vial converts adjacent Rose Vials into Wither Vials as well.',
-          shortDescription: 'For each Terra Trekker on the squad, increases the &Param1& of Wither Vial.\nChanges the number of Rose Vials and Wither Vials thrown by the Support Skill. The Wither Vial converts adjacent Rose Vials into Wither Vials as well.',
+          description: 'For each Terra Trekker on the squad, increases the &Param1& of Wither Vial by <color=#0abec5>&Param2&</color>.\u000bInstant Blossom (Support Skill) now throws 3 Wither Vials and 4 Rose Vials. The Wither Vial converts adjacent Rose Vials into Wither Vials as well.',
+          shortDescription: 'For each Terra Trekker on the squad, increases the &Param1& of Wither Vial.\u000bChanges the number of Rose Vials and Wither Vials thrown by the Support Skill. The Wither Vial converts adjacent Rose Vials into Wither Vials as well.',
           params: [
             'Skill DMG',
             '16%'
@@ -21244,7 +21687,7 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -21278,7 +21721,7 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             }
           }
         },
@@ -21288,7 +21731,7 @@ export const allPotentials = {
           description: 'For 10s after Rose Vial inflicts ##Terra Mark: Earth Vein#2029# on the target, triggering ##Terra Mark#1020# on the target deals an additional <color=#ec6d21>&Param1&</color> of Springseek Coronis\'s ATK as Terra Skill DMG.',
           shortDescription: 'For a short duration after Rose Vial inflicts ##Terra Mark: Earth Vein#2029# on the target, triggering ##Terra Mark#1020# on the target deals additional DMG.',
           params: [
-            ''
+            '109%/174%/239%/304%/369%/434%/499%/565%/630%'
           ],
           rarity: 1,
           stype: 41,
@@ -21297,12 +21740,12 @@ export const allPotentials = {
             2029: {
               id: 2029,
               name: 'Terra Mark: Earth Vein',
-              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\nCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
             },
             1020: {
               id: 1020,
               name: 'Terra Mark',
-              description: 'The generic name for all Terra Marks.\nWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -21314,7 +21757,7 @@ export const allPotentials = {
           params: [
             'Skill DMG',
             '8%/12%/17%/21%/26%/30%/35%/39%/44%',
-            ''
+            '18.5%/29.7%/40.8%/51.9%/63%/74.1%/85.3%/96.4%/107.5%'
           ],
           rarity: 1,
           stype: 41,
@@ -21345,7 +21788,7 @@ export const allPotentials = {
           params: [
             'Ultimate DMG',
             '29%/46%/63%/81%/98%/115%/133%/150%/167%',
-            ''
+            '162%/259%/356%/453%/550%/647%/744%/841%/938%'
           ],
           rarity: 2,
           stype: 41,
@@ -21474,7 +21917,7 @@ export const allPotentials = {
           description: 'In Bubble Machine mode, Bubble Frog deals <color=#0abec5>&Param1&</color> of ATK as AoE Aqua Skill DMG every second to nearby targets, while increasing their &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s, stacking up to &Param5& times. Can inflict ##Aqua Mark: Torrent#2008#.',
           shortDescription: 'In Bubble Machine mode, Bubble Frog deals Aqua Skill DMG to nearby targets over time while increasing their &Param2& and inflicting ##Aqua Mark: Torrent#2008#.',
           params: [
-            '52%/60%/68%/91%/98%/106%/120%/127%/133%/146%/157%/167%/177%',
+            '52.3%/60.2%/68.1%/91.6%/98.9%/106.3%/120.9%/127.2%/133.5%/146%/157%/167%/177%',
             'Aqua DMG Taken',
             '4%',
             '8',
@@ -21487,7 +21930,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -21508,10 +21951,10 @@ export const allPotentials = {
         {
           name: 'Rainbow Rebound',
           icon: '516004',
-          description: 'In Megaphone mode, each bounce of Bubble Frog unleashes ##Echoing Soundwave#4047# that echo <color=#0abec5>3</color> times, dealing <color=#0abec5>&Param1&</color> of ATK as Aqua Skill DMG and increasing the target\'s DMG Taken of all Elements by <color=#0abec5>&Param3&</color> for &Param4&s, stacking up to &Param5& times.\nThis DMG can inflict ##Aqua Mark: Torrent#2008#. For every <color=#0abec5>10</color> current Decibels, increases the Attack Range of ##Echoing Soundwave#4047# by <color=#0abec5>5%</color>.',
-          shortDescription: 'In Megaphone mode, Bubble Frog unleashes ##Echoing Soundwave#4047# when bouncing, which can echo multiple times, dealing Aqua Skill DMG and increasing the target\'s DMG Taken of all Elements. This DMG can inflict ##Aqua Mark: Torrent#2008#.\nThe Attack Range of ##Echoing Soundwave#4047# increases based on the current Decibels.',
+          description: 'In Megaphone mode, each bounce of Bubble Frog unleashes ##Echoing Soundwave#4047# that echo <color=#0abec5>3</color> times, dealing <color=#0abec5>&Param1&</color> of ATK as Aqua Skill DMG and increasing the target\'s DMG Taken of all Elements by <color=#0abec5>&Param3&</color> for &Param4&s, stacking up to &Param5& times.\u000bThis DMG can inflict ##Aqua Mark: Torrent#2008#. For every <color=#0abec5>10</color> current Decibels, increases the Attack Range of ##Echoing Soundwave#4047# by <color=#0abec5>5%</color>.',
+          shortDescription: 'In Megaphone mode, Bubble Frog unleashes ##Echoing Soundwave#4047# when bouncing, which can echo multiple times, dealing Aqua Skill DMG and increasing the target\'s DMG Taken of all Elements. This DMG can inflict ##Aqua Mark: Torrent#2008#.\u000bThe Attack Range of ##Echoing Soundwave#4047# increases based on the current Decibels.',
           params: [
-            '14%/16%/18%/25%/27%/29%/33%/35%/37%/40%/43%/46%/49%',
+            '14.5%/16.7%/18.9%/25.4%/27.4%/29.5%/33.5%/35.3%/37%/40%/43%/46%/49%',
             'Aqua DMG Taken',
             '1.8%',
             '5',
@@ -21529,7 +21972,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -21543,8 +21986,8 @@ export const allPotentials = {
           params: [
             'Aqua DMG Taken',
             '2%/3.2%/4.4%/5.6%/6.8%/8%/9.2%/10.4%/11.6%',
-            '',
-            ''
+            '5',
+            '5'
           ],
           rarity: 2,
           stype: 41,
@@ -21564,8 +22007,8 @@ export const allPotentials = {
           params: [
             'ATK',
             '2.3%/3.7%/5.1%/6.5%/7.9%/9.3%/10.7%/12.1%/13.5%',
-            '',
-            ''
+            '5',
+            '8'
           ],
           rarity: 2,
           stype: 41,
@@ -21581,12 +22024,12 @@ export const allPotentials = {
         {
           name: 'Singing Shores',
           icon: '516011',
-          description: 'Increases Dodge count by 1.\nAfter Willow dodges, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          description: 'Increases Dodge count by 1.\u000bAfter Willow dodges, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
           shortDescription: 'Can dodge one more time. After Willow dodges, increases own &Param1&.',
           params: [
             'ATK',
             '15%/24%/33%/42%/51%/60%/69%/78%/87%',
-            ''
+            '8'
           ],
           rarity: 2,
           stype: 41,
@@ -21601,8 +22044,8 @@ export const allPotentials = {
           params: [
             'Skill DMG',
             '1.6%/2.6%/3.6%/4.6%/5.6%/6.6%/7.6%/8.6%/9.6%',
-            '',
-            ''
+            '6',
+            '6'
           ],
           rarity: 2,
           stype: 41,
@@ -21611,12 +22054,12 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             },
             4041: {
               id: 4041,
@@ -21632,8 +22075,8 @@ export const allPotentials = {
           params: [
             'Skill DMG',
             '1.2%/2%/2.7%/3.5%/4.2%/5%/5.7%/6.5%/7.2%',
-            '',
-            '',
+            '2.5',
+            '8',
             'Skill DMG',
             '1.7%/2.8%/3.8%/4.9%/5.9%/7%/8%/9.1%/10.1%'
           ],
@@ -21659,10 +22102,10 @@ export const allPotentials = {
         {
           name: 'Clustered Foam',
           icon: '516007',
-          description: 'In Bubble Machine mode, bubbles deal an additional <color=#ec6d21>&Param1&</color> of ATK as AoE Aqua Skill DMG. Can inflict ##Aqua Mark: Torrent#2008#.\nIncreases &Param2& dealt by all Aqua Trekkers against targets with the ##Bubble Mark#4041# by <color=#ec6d21>&Param3&</color>.',
-          shortDescription: 'In Bubble Machine mode, bubbles deal additional AoE Aqua Skill DMG. Can inflict ##Aqua Mark: Torrent#2008#.\nIncreases the &Param2& dealt by all Aqua Trekkers against targets with ##Bubble Mark#4041#.',
+          description: 'In Bubble Machine mode, bubbles deal an additional <color=#ec6d21>&Param1&</color> of ATK as AoE Aqua Skill DMG. Can inflict ##Aqua Mark: Torrent#2008#.\u000bIncreases &Param2& dealt by all Aqua Trekkers against targets with the ##Bubble Mark#4041# by <color=#ec6d21>&Param3&</color>.',
+          shortDescription: 'In Bubble Machine mode, bubbles deal additional AoE Aqua Skill DMG. Can inflict ##Aqua Mark: Torrent#2008#.\u000bIncreases the &Param2& dealt by all Aqua Trekkers against targets with ##Bubble Mark#4041#.',
           params: [
-            '17%/27%/37%/47%/58%/68%/78%/89%/99%/0%/0%/0%/0%',
+            '17.1%/27.4%/37.7%/47.9%/58.2%/68.5%/78.7%/89%/99.3%',
             'Aqua DMG',
             '4.6%/7.3%/10.1%/12.9%/15.6%/18.4%/21.2%/24%/26.7%'
           ],
@@ -21673,7 +22116,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             },
             4041: {
               id: 4041,
@@ -21684,13 +22127,15 @@ export const allPotentials = {
         {
           name: 'Wavering Glow',
           icon: '516010',
-          description: 'Every 2 bounces, Bubble Frog deals <color=#ec6d21>&Param1&</color> of ATK as Aqua Skill DMG in a large area. Can inflict ##Aqua Mark: Torrent#2008#, while increasing targets\' &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.',
-          shortDescription: 'After bouncing a certain number of times, Bubble Frog deals Aqua Skill DMG in a large area. Can inflict ##Aqua Mark: Torrent#2008#, while increasing targets\' &Param2&.',
+          description: 'Every 2 bounces, Bubble Frog deals <color=#ec6d21>&Param1&</color> of ATK as Aqua Skill DMG in a large area. Can inflict ##Aqua Mark: Torrent#2008#, while increasing the target\'s DMG Taken of all Elements by <color=#ec6d21>&Param3&</color> for &Param4&s.',
+          shortDescription: 'After bouncing a certain number of times, Bubble Frog deals Aqua Skill DMG in a large area. Can inflict ##Aqua Mark: Torrent#2008#, while increasing the target\'s DMG Taken of all Elements.',
           params: [
-            '21%/35%/48%/61%/74%/87%/100%/113%/126%/0%/0%/0%/0%',
+            '21.9%/35%/48.1%/61.2%/74.3%/87.5%/100.6%/113.7%/126.8%',
             'Aqua DMG Taken',
             '2.1%/3.5%/4.8%/6.1%/7.4%/8.7%/10%/11.4%/12.7%',
-            ''
+            '5',
+            '',
+            '4'
           ],
           rarity: 1,
           stype: 41,
@@ -21699,7 +22144,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -21750,7 +22195,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -21777,14 +22222,14 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Rhythm Surge',
           icon: '516023',
-          description: 'Initial Decibel upon entering the field equals <color=#0abec5>70</color>.\nAt <color=#0abec5>100</color> Decibels, increases the squad\'s &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s, while consuming Decibels over time to rapidly fire bubbles until Decibels drop to <color=#0abec5>50</color>.',
+          description: 'Initial Decibel upon entering the field equals <color=#0abec5>70</color>.\u000bAt <color=#0abec5>100</color> Decibels, increases the squad\'s &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s, while consuming Decibels over time to rapidly fire bubbles until Decibels drop to <color=#0abec5>50</color>.',
           shortDescription: 'Increases initial Decibels upon entering the field. At full Decibels, increases the squad\'s &Param1&, while continuously consuming Decibels to rapidly fire bubbles.',
           params: [
             'Crit Rate',
@@ -21799,8 +22244,8 @@ export const allPotentials = {
         {
           name: 'Thunderous Surf',
           icon: '516024',
-          description: 'Increases Decibels gained per shot from <color=#0abec5>2</color> to <color=#0abec5>4</color>.\nWhile ##Safety Alert#4043# is active, bubbles turn into piercing sonic waves, increasing DMG multiplier by <color=#0abec5>&Param1&</color>, and increasing the target\'s &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s, stacking up to &Param5& times.',
-          shortDescription: 'Increases Decibels gained from shots.\nWhile ##Safety Alert#4043# is active, bubbles turn into sonic waves, increasing DMG multiplier and the target\'s &Param2&.',
+          description: 'Increases Decibels gained per shot from <color=#0abec5>2</color> to <color=#0abec5>4</color>.\u000bWhile ##Safety Alert#4043# is active, bubbles turn into piercing sonic waves, increasing DMG Multiplier by <color=#0abec5>&Param1&</color>, and increasing the target\'s &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s, stacking up to &Param5& times.',
+          shortDescription: 'Increases Decibels gained from shots.\u000bWhile ##Safety Alert#4043# is active, bubbles turn into sonic waves, increasing DMG Multiplier and the target\'s &Param2&.',
           params: [
             '50%',
             'Aqua DMG Taken',
@@ -21871,7 +22316,7 @@ export const allPotentials = {
         {
           name: 'Hovering Gale',
           icon: '516026',
-          description: 'When a target with ##Smiling Sanction#4040# has ##Aqua Mark#1018# triggered, this target is immediately inflicted with ##Aqua Mark: Torrent#2008# again and receives an additional <color=#ec6d21>&Param1&</color> of ATK as Aqua Mark DMG. For each stack of ##Smiling Sanction#4040# this target has, increases the &Param2& received this time by <color=#ec6d21>&Param3&</color>. This effect can only be triggered once every 1s.',
+          description: 'When a target with ##Smiling Sanction#4040# has ##Aqua Mark#1018# triggered, this target is immediately inflicted with ##Aqua Mark: Torrent#2008# again and receives an additional <color=#ec6d21>&Param1&</color> of ATK as Aqua Mark DMG. For each stack of ##Smiling Sanction#4040# this target has, increases the &Param2& received this time by <color=#ec6d21>&Param3&</color>. This effect can only be triggered once every &Param4&s.',
           shortDescription: 'When a target with ##Smiling Sanction#4040# has ##Aqua Mark#1018# triggered, this target is immediately inflicted with ##Aqua Mark: Torrent#2008# again and receives additional Aqua Mark DMG. The &Param2& received this time is increased based on the stacks of ##Smiling Sanction#4040#.',
           params: [
             '118%/189%/261%/332%/403%/474%/545%/616%/687%',
@@ -21890,12 +22335,12 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -21907,8 +22352,8 @@ export const allPotentials = {
           params: [
             'Crit DMG',
             '0.6%/1%/1.3%/1.7%/2%/2.4%/2.8%/3.1%/3.5%',
-            '',
-            ''
+            '16',
+            '9'
           ],
           rarity: 2,
           stype: 41,
@@ -21936,7 +22381,8 @@ export const allPotentials = {
           shortDescription: 'While ##Gentle Warning#4042# is active, additionally increases the squad\'s &Param1&, and the Main Trekker generates extra Decibels when dealing DMG.',
           params: [
             'Aqua DMG',
-            '12%/19%/26%/33%/40%/47%/54%/61%/68%'
+            '12%/19%/26%/33%/40%/47%/54%/61%/68%',
+            '2.5'
           ],
           rarity: 2,
           stype: 41,
@@ -21961,7 +22407,7 @@ export const allPotentials = {
             '',
             'ATK',
             '19%/30%/41%/52%/63%/74%/85%/96%/107%',
-            ''
+            '9'
           ],
           rarity: 1,
           stype: 41,
@@ -21975,7 +22421,7 @@ export const allPotentials = {
           shortDescription: 'Each Aqua Trekker in the squad increases the squad\'s &Param1&.',
           params: [
             'DEF PEN',
-            '9/14/19/24/29/34/35/36/37'
+            '0.09%/0.14%/0.19%/0.24%/0.29%/0.34%/0.35%/0.36%/0.37%'
           ],
           rarity: 1,
           stype: 41,
@@ -21987,7 +22433,7 @@ export const allPotentials = {
         {
           name: 'Tidal Warning',
           icon: '516041',
-          description: 'Increases the &Param1& dealt by Beach Warning (Ultimate) by <color=#ec6d21>&Param2&</color>.\nAfter casting the Ultimate, Willow gains 3 additional Decibels every 1.5s, up to a total of 30 Decibels.',
+          description: 'Increases the &Param1& dealt by Beach Warning (Ultimate) by <color=#ec6d21>&Param2&</color>.\u000bAfter casting the Ultimate, Willow gains 3 additional Decibels every 1.5s, up to a total of 30 Decibels.',
           shortDescription: 'Increases &Param1&. After casting the Ultimate, generates additional Decibels for a period of time.',
           params: [
             'Ultimate DMG',
@@ -22006,7 +22452,7 @@ export const allPotentials = {
           params: [
             'ATK',
             '10%/17%/23%/29%/35%/42%/48%/54%/60%',
-            ''
+            '25'
           ],
           rarity: 2,
           stype: 41,
@@ -22021,8 +22467,8 @@ export const allPotentials = {
           params: [
             'Aqua DMG Taken',
             '2.7%/4.3%/5.9%/7.6%/9.2%/10.8%/11.6%/12.4%/13.2%',
-            '',
-            ''
+            '20',
+            '5'
           ],
           rarity: 2,
           stype: 41,
@@ -22113,7 +22559,7 @@ export const allPotentials = {
           description: 'In Bubble Machine mode, Bubble Frog deals <color=#0abec5>&Param1&</color> of ATK as AoE Aqua Skill DMG every second to nearby targets, while increasing their &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s, stacking up to &Param5& times. Can inflict ##Aqua Mark: Torrent#2008#.',
           shortDescription: 'In Bubble Machine mode, Bubble Frog deals Aqua Skill DMG to nearby targets over time while increasing their &Param2& and inflicting ##Aqua Mark: Torrent#2008#.',
           params: [
-            '52%/60%/68%/91%/98%/106%/120%/127%/133%/146%/157%/167%/177%',
+            '52.3%/60.2%/68.1%/91.6%/98.9%/106.3%/120.9%/127.2%/133.5%/146%/157%/167%/177%',
             'Aqua DMG Taken',
             '4%',
             '8',
@@ -22126,7 +22572,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -22147,10 +22593,10 @@ export const allPotentials = {
         {
           name: 'Rainbow Rebound',
           icon: '516004',
-          description: 'In Megaphone mode, each bounce of Bubble Frog unleashes ##Echoing Soundwave#4047# that echo <color=#0abec5>3</color> times, dealing <color=#0abec5>&Param1&</color> of ATK as Aqua Skill DMG and increasing the target\'s DMG Taken of all Elements by <color=#0abec5>&Param3&</color> for &Param4&s, stacking up to &Param5& times.\nThis DMG can inflict ##Aqua Mark: Torrent#2008#. For every <color=#0abec5>10</color> current Decibels, increases the Attack Range of ##Echoing Soundwave#4047# by <color=#0abec5>5%</color>.',
-          shortDescription: 'In Megaphone mode, Bubble Frog unleashes ##Echoing Soundwave#4047# when bouncing, which can echo multiple times, dealing Aqua Skill DMG and increasing the target\'s DMG Taken of all Elements. This DMG can inflict ##Aqua Mark: Torrent#2008#.\nThe Attack Range of ##Echoing Soundwave#4047# increases based on the current Decibels.',
+          description: 'In Megaphone mode, each bounce of Bubble Frog unleashes ##Echoing Soundwave#4047# that echo <color=#0abec5>3</color> times, dealing <color=#0abec5>&Param1&</color> of ATK as Aqua Skill DMG and increasing the target\'s DMG Taken of all Elements by <color=#0abec5>&Param3&</color> for &Param4&s, stacking up to &Param5& times.\u000bThis DMG can inflict ##Aqua Mark: Torrent#2008#. For every <color=#0abec5>10</color> current Decibels, increases the Attack Range of ##Echoing Soundwave#4047# by <color=#0abec5>5%</color>.',
+          shortDescription: 'In Megaphone mode, Bubble Frog unleashes ##Echoing Soundwave#4047# when bouncing, which can echo multiple times, dealing Aqua Skill DMG and increasing the target\'s DMG Taken of all Elements. This DMG can inflict ##Aqua Mark: Torrent#2008#.\u000bThe Attack Range of ##Echoing Soundwave#4047# increases based on the current Decibels.',
           params: [
-            '14%/16%/18%/25%/27%/29%/33%/35%/37%/40%/43%/46%/49%',
+            '14.5%/16.7%/18.9%/25.4%/27.4%/29.5%/33.5%/35.3%/37%/40%/43%/46%/49%',
             'Aqua DMG Taken',
             '1.8%',
             '5',
@@ -22168,7 +22614,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
@@ -22182,8 +22628,8 @@ export const allPotentials = {
           params: [
             'Aqua DMG Taken',
             '2%/3.2%/4.4%/5.6%/6.8%/8%/9.2%/10.4%/11.6%',
-            '',
-            ''
+            '5',
+            '5'
           ],
           rarity: 2,
           stype: 41,
@@ -22203,8 +22649,8 @@ export const allPotentials = {
           params: [
             'ATK',
             '2.3%/3.7%/5.1%/6.5%/7.9%/9.3%/10.7%/12.1%/13.5%',
-            '',
-            ''
+            '5',
+            '8'
           ],
           rarity: 2,
           stype: 41,
@@ -22220,12 +22666,12 @@ export const allPotentials = {
         {
           name: 'Singing Shores',
           icon: '516011',
-          description: 'Increases Dodge count by 1.\nAfter Willow dodges, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          description: 'Increases Dodge count by 1.\u000bAfter Willow dodges, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
           shortDescription: 'Can dodge one more time. After Willow dodges, increases own &Param1&.',
           params: [
             'ATK',
             '15%/24%/33%/42%/51%/60%/69%/78%/87%',
-            ''
+            '8'
           ],
           rarity: 2,
           stype: 41,
@@ -22240,8 +22686,8 @@ export const allPotentials = {
           params: [
             'Skill DMG',
             '1.6%/2.6%/3.6%/4.6%/5.6%/6.6%/7.6%/8.6%/9.6%',
-            '',
-            ''
+            '6',
+            '6'
           ],
           rarity: 2,
           stype: 41,
@@ -22250,12 +22696,12 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             },
             4041: {
               id: 4041,
@@ -22271,8 +22717,8 @@ export const allPotentials = {
           params: [
             'Skill DMG',
             '1.2%/2%/2.7%/3.5%/4.2%/5%/5.7%/6.5%/7.2%',
-            '',
-            '',
+            '2.5',
+            '8',
             'Skill DMG',
             '1.7%/2.8%/3.8%/4.9%/5.9%/7%/8%/9.1%/10.1%'
           ],
@@ -22298,10 +22744,10 @@ export const allPotentials = {
         {
           name: 'Clustered Foam',
           icon: '516007',
-          description: 'In Bubble Machine mode, bubbles deal an additional <color=#ec6d21>&Param1&</color> of ATK as AoE Aqua Skill DMG. Can inflict ##Aqua Mark: Torrent#2008#.\nIncreases &Param2& dealt by all Aqua Trekkers against targets with the ##Bubble Mark#4041# by <color=#ec6d21>&Param3&</color>.',
-          shortDescription: 'In Bubble Machine mode, bubbles deal additional AoE Aqua Skill DMG. Can inflict ##Aqua Mark: Torrent#2008#.\nIncreases the &Param2& dealt by all Aqua Trekkers against targets with ##Bubble Mark#4041#.',
+          description: 'In Bubble Machine mode, bubbles deal an additional <color=#ec6d21>&Param1&</color> of ATK as AoE Aqua Skill DMG. Can inflict ##Aqua Mark: Torrent#2008#.\u000bIncreases &Param2& dealt by all Aqua Trekkers against targets with the ##Bubble Mark#4041# by <color=#ec6d21>&Param3&</color>.',
+          shortDescription: 'In Bubble Machine mode, bubbles deal additional AoE Aqua Skill DMG. Can inflict ##Aqua Mark: Torrent#2008#.\u000bIncreases the &Param2& dealt by all Aqua Trekkers against targets with ##Bubble Mark#4041#.',
           params: [
-            '17%/27%/37%/47%/58%/68%/78%/89%/99%/0%/0%/0%/0%',
+            '17.1%/27.4%/37.7%/47.9%/58.2%/68.5%/78.7%/89%/99.3%',
             'Aqua DMG',
             '4.6%/7.3%/10.1%/12.9%/15.6%/18.4%/21.2%/24%/26.7%'
           ],
@@ -22312,7 +22758,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             },
             4041: {
               id: 4041,
@@ -22323,13 +22769,15 @@ export const allPotentials = {
         {
           name: 'Wavering Glow',
           icon: '516010',
-          description: 'Every 2 bounces, Bubble Frog deals <color=#ec6d21>&Param1&</color> of ATK as Aqua Skill DMG in a large area. Can inflict ##Aqua Mark: Torrent#2008#, while increasing targets\' &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.',
-          shortDescription: 'After bouncing a certain number of times, Bubble Frog deals Aqua Skill DMG in a large area. Can inflict ##Aqua Mark: Torrent#2008#, while increasing targets\' &Param2&.',
+          description: 'Every 2 bounces, Bubble Frog deals <color=#ec6d21>&Param1&</color> of ATK as Aqua Skill DMG in a large area. Can inflict ##Aqua Mark: Torrent#2008#, while increasing the target\'s DMG Taken of all Elements by <color=#ec6d21>&Param3&</color> for &Param4&s.',
+          shortDescription: 'After bouncing a certain number of times, Bubble Frog deals Aqua Skill DMG in a large area. Can inflict ##Aqua Mark: Torrent#2008#, while increasing the target\'s DMG Taken of all Elements.',
           params: [
-            '21%/35%/48%/61%/74%/87%/100%/113%/126%/0%/0%/0%/0%',
+            '21.9%/35%/48.1%/61.2%/74.3%/87.5%/100.6%/113.7%/126.8%',
             'Aqua DMG Taken',
             '2.1%/3.5%/4.8%/6.1%/7.4%/8.7%/10%/11.4%/12.7%',
-            ''
+            '5',
+            '',
+            '4'
           ],
           rarity: 1,
           stype: 41,
@@ -22338,7 +22786,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -22389,7 +22837,7 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -22416,14 +22864,14 @@ export const allPotentials = {
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
         {
           name: 'Rhythm Surge',
           icon: '516023',
-          description: 'Initial Decibel upon entering the field equals <color=#0abec5>70</color>.\nAt <color=#0abec5>100</color> Decibels, increases the squad\'s &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s, while consuming Decibels over time to rapidly fire bubbles until Decibels drop to <color=#0abec5>50</color>.',
+          description: 'Initial Decibel upon entering the field equals <color=#0abec5>70</color>.\u000bAt <color=#0abec5>100</color> Decibels, increases the squad\'s &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s, while consuming Decibels over time to rapidly fire bubbles until Decibels drop to <color=#0abec5>50</color>.',
           shortDescription: 'Increases initial Decibels upon entering the field. At full Decibels, increases the squad\'s &Param1&, while continuously consuming Decibels to rapidly fire bubbles.',
           params: [
             'Crit Rate',
@@ -22438,8 +22886,8 @@ export const allPotentials = {
         {
           name: 'Thunderous Surf',
           icon: '516024',
-          description: 'Increases Decibels gained per shot from <color=#0abec5>2</color> to <color=#0abec5>4</color>.\nWhile ##Safety Alert#4043# is active, bubbles turn into piercing sonic waves, increasing DMG multiplier by <color=#0abec5>&Param1&</color>, and increasing the target\'s &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s, stacking up to &Param5& times.',
-          shortDescription: 'Increases Decibels gained from shots.\nWhile ##Safety Alert#4043# is active, bubbles turn into sonic waves, increasing DMG multiplier and the target\'s &Param2&.',
+          description: 'Increases Decibels gained per shot from <color=#0abec5>2</color> to <color=#0abec5>4</color>.\u000bWhile ##Safety Alert#4043# is active, bubbles turn into piercing sonic waves, increasing DMG Multiplier by <color=#0abec5>&Param1&</color>, and increasing the target\'s &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s, stacking up to &Param5& times.',
+          shortDescription: 'Increases Decibels gained from shots.\u000bWhile ##Safety Alert#4043# is active, bubbles turn into sonic waves, increasing DMG Multiplier and the target\'s &Param2&.',
           params: [
             '50%',
             'Aqua DMG Taken',
@@ -22510,7 +22958,7 @@ export const allPotentials = {
         {
           name: 'Hovering Gale',
           icon: '516026',
-          description: 'When a target with ##Smiling Sanction#4040# has ##Aqua Mark#1018# triggered, this target is immediately inflicted with ##Aqua Mark: Torrent#2008# again and receives an additional <color=#ec6d21>&Param1&</color> of ATK as Aqua Mark DMG. For each stack of ##Smiling Sanction#4040# this target has, increases the &Param2& received this time by <color=#ec6d21>&Param3&</color>. This effect can only be triggered once every 1s.',
+          description: 'When a target with ##Smiling Sanction#4040# has ##Aqua Mark#1018# triggered, this target is immediately inflicted with ##Aqua Mark: Torrent#2008# again and receives an additional <color=#ec6d21>&Param1&</color> of ATK as Aqua Mark DMG. For each stack of ##Smiling Sanction#4040# this target has, increases the &Param2& received this time by <color=#ec6d21>&Param3&</color>. This effect can only be triggered once every &Param4&s.',
           shortDescription: 'When a target with ##Smiling Sanction#4040# has ##Aqua Mark#1018# triggered, this target is immediately inflicted with ##Aqua Mark: Torrent#2008# again and receives additional Aqua Mark DMG. The &Param2& received this time is increased based on the stacks of ##Smiling Sanction#4040#.',
           params: [
             '118%/189%/261%/332%/403%/474%/545%/616%/687%',
@@ -22529,12 +22977,12 @@ export const allPotentials = {
             1018: {
               id: 1018,
               name: 'Aqua Mark',
-              description: 'The generic name for all Aqua Marks.\nWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Aqua Marks.\u000bWhen triggered by specific Aqua Trekkers\' attacks, the status is removed, and a special effect is activated.'
             },
             2008: {
               id: 2008,
               name: 'Aqua Mark: Torrent',
-              description: 'A special status applied by some Aqua characters to the target for 10 sec.\nWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
+              description: 'A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
@@ -22546,8 +22994,8 @@ export const allPotentials = {
           params: [
             'Crit DMG',
             '0.6%/1%/1.3%/1.7%/2%/2.4%/2.8%/3.1%/3.5%',
-            '',
-            ''
+            '16',
+            '9'
           ],
           rarity: 2,
           stype: 41,
@@ -22575,7 +23023,8 @@ export const allPotentials = {
           shortDescription: 'While ##Gentle Warning#4042# is active, additionally increases the squad\'s &Param1&, and the Main Trekker generates extra Decibels when dealing DMG.',
           params: [
             'Aqua DMG',
-            '12%/19%/26%/33%/40%/47%/54%/61%/68%'
+            '12%/19%/26%/33%/40%/47%/54%/61%/68%',
+            '2.5'
           ],
           rarity: 2,
           stype: 41,
@@ -22600,7 +23049,7 @@ export const allPotentials = {
             '',
             'ATK',
             '19%/30%/41%/52%/63%/74%/85%/96%/107%',
-            ''
+            '9'
           ],
           rarity: 1,
           stype: 41,
@@ -22614,7 +23063,7 @@ export const allPotentials = {
           shortDescription: 'Each Aqua Trekker in the squad increases the squad\'s &Param1&.',
           params: [
             'DEF PEN',
-            '9/14/19/24/29/34/35/36/37'
+            '0.09%/0.14%/0.19%/0.24%/0.29%/0.34%/0.35%/0.36%/0.37%'
           ],
           rarity: 1,
           stype: 41,
@@ -22626,7 +23075,7 @@ export const allPotentials = {
         {
           name: 'Tidal Warning',
           icon: '516041',
-          description: 'Increases the &Param1& dealt by Beach Warning (Ultimate) by <color=#ec6d21>&Param2&</color>.\nAfter casting the Ultimate, Willow gains 3 additional Decibels every 1.5s, up to a total of 30 Decibels.',
+          description: 'Increases the &Param1& dealt by Beach Warning (Ultimate) by <color=#ec6d21>&Param2&</color>.\u000bAfter casting the Ultimate, Willow gains 3 additional Decibels every 1.5s, up to a total of 30 Decibels.',
           shortDescription: 'Increases &Param1&. After casting the Ultimate, generates additional Decibels for a period of time.',
           params: [
             'Ultimate DMG',
@@ -22645,7 +23094,7 @@ export const allPotentials = {
           params: [
             'ATK',
             '10%/17%/23%/29%/35%/42%/48%/54%/60%',
-            ''
+            '25'
           ],
           rarity: 2,
           stype: 41,
@@ -22660,8 +23109,8 @@ export const allPotentials = {
           params: [
             'Aqua DMG Taken',
             '2.7%/4.3%/5.9%/7.6%/9.2%/10.8%/11.6%/12.4%/13.2%',
-            '',
-            ''
+            '20',
+            '5'
           ],
           rarity: 2,
           stype: 41,
@@ -22734,8 +23183,8 @@ export const allPotentials = {
           shortDescription: 'In an all-Aqua squad, increases the maximum number of Sweep Marks. They no longer disappear over time, and each Sweep Mark additionally increases Allie\'s &Param2&. When the number of lit ##Sweep Mark#4052# reaches the maximum, Ultimate Phase 2 can be cast via the Main Skill.',
           params: [
             '5',
-            '',
-            ''
+            'Crit Rate',
+            '3%'
           ],
           rarity: 1,
           stype: 42,
@@ -22755,8 +23204,8 @@ export const allPotentials = {
           shortDescription: 'When casting Auto Attacks or Main Skill, generates a blade shadow that deals AoE Aqua DMG and gains Sweep Mark.',
           params: [
             '114%/131%/148%/199%/215%/231%/263%/277%/291%/318%/341%/363%/386%',
-            '',
-            '',
+            'Aqua DMG',
+            '0%',
             '4'
           ],
           rarity: 1,
@@ -22781,8 +23230,8 @@ export const allPotentials = {
           description: 'While Sweeping Stance of Deep Sweep: Dust Off (Ultimate Phase 1) is active, additionally increases Allie\'s &Param1& by <color=#0abec5>&Param2&</color>. Meanwhile, when Allie triggers ##Aqua Mark#1018# to generate ##Tidal Wave#4053#, if the target\'s Tide stacks reach <color=#0abec5>3</color> and <color=#0abec5>6</color>, additionally generates a Wave. Wave is enhanced to ##Abyssal Wave#4054#: deals <color=#0abec5>&Param3&</color> of ATK as AoE Mark DMG.',
           shortDescription: 'While Sweeping Stance of Ultimate Phase 1 is active, additionally increases Allie\'s &Param1&.While Sweeping Stance is active, when the target\'s Tide reaches a certain number of stacks, additionally generates a Wave. Wave is enhanced to ##Abyssal Wave#4054#.',
           params: [
-            '',
-            '',
+            'Mark DMG',
+            '10%',
             '138%/179%/221%/262%/303%/344%/385%/427%/468%'
           ],
           rarity: 1,
@@ -22881,7 +23330,7 @@ export const allPotentials = {
             '10%/16%/22%/28%/34%/40%/41%/42%/44%',
             '9',
             '3',
-            ''
+            '2/2/2/1/1/1/1/1/1'
           ],
           rarity: 2,
           stype: 41,
@@ -22917,12 +23366,12 @@ export const allPotentials = {
           params: [
             '',
             '8/10/12/14/16/20/20/20/20',
-            '',
+            '3/3/2/2/1/1/1/1/1',
             '15',
             'Skill Crit Rate',
             '5%/8%/11%/14%/17%/20%/20%/20%/20%',
             'Skill Crit DMG',
-            ''
+            '10%/16%/22%/28%/34%/40%/46%/52%/58%'
           ],
           rarity: 1,
           stype: 41,
@@ -22978,7 +23427,7 @@ export const allPotentials = {
           description: 'Cycling Slashes fires Frost Blades, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Aqua Skill DMG multiple times.',
           shortDescription: 'Cycling Slashes fires Frost Blades, dealing AoE Aqua Skill DMG multiple times.',
           params: [
-            '27%/32%/36%/48%/52%/56%/64%/67%/71%/77%/83%/89%/94%'
+            '27.9%/32.1%/36.2%/48.8%/52.7%/56.6%/64.4%/67.8%/71.1%/77.8%/83.4%/89%/94.5%'
           ],
           rarity: 1,
           stype: 42,
@@ -23188,7 +23637,7 @@ export const allPotentials = {
           params: [
             'DMG multiplier',
             '50%/80%/110%/140%/170%/200%/230%/260%/290%',
-            '',
+            '20%/20%/35%/35%/50%/50%/50%/50%/50%',
             'DMG multiplier',
             '50%/80%/110%/140%/170%/200%/230%/260%/290%'
           ],
@@ -23247,21 +23696,21 @@ export const allPotentials = {
     },
     potentials: {
       mainCore: [
-{
-          name: 'Lucent Blitz',
-          icon: '516201',
-          description: 'Storm Flash: Radiance (Main Skill) unleashes <color=#0abec5>4</color> more longsword attacks and fires <color=#0abec5>9</color> Glows, each Glow dealing <color=#0abec5>&Param1&</color> of Max HP as Lux Skill DMG.',
-          shortDescription: 'Storm Flash: Radiance (Main Skill) unleashes more longsword attacks and fires multiple Glows at the target.',
-          params: ['21%/25%/28%/37%/40%/43%/49%/52%/55%/60%/64%/68%/72%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
+        {
+                  name: 'Lucent Blitz',
+                  icon: '516201',
+                  description: 'Storm Flash: Radiance (Main Skill) unleashes <color=#0abec5>4</color> more longsword attacks and fires <color=#0abec5>9</color> Glows, each Glow dealing <color=#0abec5>&Param1&</color> of Max HP as Lux Skill DMG.',
+                  shortDescription: 'Storm Flash: Radiance (Main Skill) unleashes more longsword attacks and fires multiple Glows at the target.',
+                  params: ['21%/25%/28%/37%/40%/43%/49%/52%/55%/60%/64%/68%/72%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
           name: 'Dawnflare',
           icon: '516202',
-          description: 'Firing a total of <color=#0abec5>&Param1&</color> Glows grants Radiance Flurry (Special Main Skill): swings the longsword to unleash a massive blade light that deals <color=#0abec5>&Param2& x6</color> of Max HP as Lux Skill DMG and can trigger ##Lux Mark#1015#.\nLongsword sprint attacks during Auto Attacks now fire <color=#0abec5>3</color> Glows, each dealing <color=#0abec5>&Param3&</color> of Max HP as Lux Skill DMG.',
+          description: 'Firing a total of <color=#0abec5>&Param1&</color> Glows grants Radiance Flurry (Special Main Skill): swings the longsword to unleash a massive blade light that deals <color=#0abec5>&Param2& x6</color> of Max HP as Lux Skill DMG and can trigger ##Lux Mark#1015#.\u000bLongsword sprint attacks during Auto Attacks now fire <color=#0abec5>3</color> Glows, each dealing <color=#0abec5>&Param3&</color> of Max HP as Lux Skill DMG.',
           shortDescription: 'Firing a certain number of Glows grants Firstlight Noya Radiance Flurry (Special Main Skill), which deals AoE DMG. Longsword sprint attacks during Auto Attacks now fire multiple Glows.',
           params: ['17', '134%/155%/175%/235%/254%/273%/310%/327%/343%/376%/403%/427%/452%', '21%/25%/28%/37%/40%/43%/49%/52%/55%/60%/64%/68%/72%'],
           rarity: 1,
@@ -23271,27 +23720,27 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
-          name: 'Stardust Descent',
-          icon: '516203',
-          description: 'Storm Flash: Radiance (Main Skill) attacks additionally generate <color=#0abec5>2</color> Starfalls. Auto Attack sprints become greatsword attacks that deal <color=#0abec5>&Param1&</color> of Max HP as Lux Auto Attack DMG and generate 1 Starfall. Firstlight Noya triggering a Mark generates <color=#0abec5>1</color> Starfall, and this effect triggers only once every 1s. The above Starfalls deal <color=#0abec5>&Param2&</color> of Max HP as AoE Lux Auto Attack DMG.',
-          shortDescription: 'Storm Flash: Radiance (Main Skill) attacks generate multiple Starfalls. Auto Attack sprints become greatsword attacks that generate Starfalls. Firstlight Noya triggering a Mark also generates Starfalls. All Starfalls deal AoE DMG.',
-          params: ['89%/103%/116%/156%/169%/181%/206%/217%/228%/250%/268%/284%/300%', '23%/26%/30%/40%/43%/46%/52%/55%/58%/64%/68%/72%/76%'],
-          rarity: 1,
-          stype: 42,
-          corner: null,
-          hints: {}
-        },
-{
+        {
+                  name: 'Stardust Descent',
+                  icon: '516203',
+                  description: 'Storm Flash: Radiance (Main Skill) attacks additionally generate <color=#0abec5>2</color> Starfalls. Auto Attack sprints become greatsword attacks that deal <color=#0abec5>&Param1&</color> of Max HP as Lux Auto Attack DMG and generate 1 Starfall. Firstlight Noya triggering a Mark generates <color=#0abec5>1</color> Starfall, and this effect triggers only once every 1s. The above Starfalls deal <color=#0abec5>&Param2&</color> of Max HP as AoE Lux Auto Attack DMG.',
+                  shortDescription: 'Storm Flash: Radiance (Main Skill) attacks generate multiple Starfalls. Auto Attack sprints become greatsword attacks that generate Starfalls. Firstlight Noya triggering a Mark also generates Starfalls. All Starfalls deal AoE DMG.',
+                  params: ['89%/103%/116%/156%/169%/181%/206%/217%/228%/250%/268%/284%/300%', '23%/26%/30%/40%/43%/46%/52%/55%/58%/64%/68%/72%/76%'],
+                  rarity: 1,
+                  stype: 42,
+                  corner: null,
+                  hints: {}
+                },
+        {
           name: 'Sinbreaker',
           icon: '516204',
-          description: 'Firstlight Noya absorbs lingering Starfalls nearby. For every <color=#0abec5>&Param1&</color> Starfalls absorbed, her next Auto Attack becomes Judgment Starfall (Special Auto Attack): channels energy into a massive downward greatsword strike, dealing <color=#0abec5>&Param2& x2</color> of Max HP as AoE Lux Auto Attack DMG, which can trigger ##Lux Mark#1015#.\nIncreases the greatsword\'s Attack Range and &Param3& during Auto Attacks by <color=#0abec5>&Param4&</color>. They can also trigger ##Lux Mark#1015#.',
+          description: 'Firstlight Noya absorbs lingering Starfalls nearby. For every <color=#0abec5>&Param1&</color> Starfalls absorbed, her next Auto Attack becomes Judgment Starfall (Special Auto Attack): channels energy into a massive downward greatsword strike, dealing <color=#0abec5>&Param2& x2</color> of Max HP as AoE Lux Auto Attack DMG, which can trigger ##Lux Mark#1015#.\u000bIncreases the greatsword\'s Attack Range and &Param3& during Auto Attacks by <color=#0abec5>&Param4&</color>. They can also trigger ##Lux Mark#1015#.',
           shortDescription: 'Firstlight Noya absorbs lingering Starfalls nearby. After absorbing enough, her next Auto Attack becomes Judgment Starfall, dealing AoE DMG. Increases the greatsword\'s Attack Range and &Param3& during Auto Attacks, allowing them to trigger ##Lux Mark#1015#.',
-          params: ['11', '222%/256%/289%/389%/420%/451%/514%/540%/567%/623%/667%/707%/747%', '', ''],
+          params: ['11', '222%/256%/289%/389%/420%/451%/514%/540%/567%/623%/667%/707%/747%', 'Auto Attack DMG', '20%'],
           rarity: 1,
           stype: 42,
           corner: null,
@@ -23299,38 +23748,38 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         }
       ],
       mainNormal: [
-{
+        {
           name: 'Prism Warp',
           icon: '516205',
-          description: 'Glows fired by Firstlight Noya return to hit targets, dealing <color=#fb8037>&Param1&</color> of Max HP as Lux Skill DMG.\nIncreases the &Param2& dealt by Firstlight Noya\'s longsword attacks and Glows by <color=#fb8037>&Param3&</color>.',
+          description: 'Glows fired by Firstlight Noya return to hit targets, dealing <color=#fb8037>&Param1&</color> of Max HP as Lux Skill DMG.\u000bIncreases the &Param2& dealt by Firstlight Noya\'s longsword attacks and Glows by <color=#fb8037>&Param3&</color>.',
           shortDescription: 'Glows fired by Firstlight Noya return to deal DMG. Increases the &Param2& dealt by Firstlight Noya\'s longsword attacks and Glows.',
-          params: ['16%/25%/35%/44%/53%/63%/69%/74%/79%/0%/0%/0%/0%', 'Skill Crit Rate', '3.7%/6%/8.2%/10.5%/12.7%/15%/15%/15%/15%'],
+          params: ['16%/25%/35%/44%/53%/63%/69%/74%/79%', 'Skill Crit Rate', '3.7%/6%/8.2%/10.5%/12.7%/15%/15%/15%/15%'],
           rarity: 1,
           stype: 41,
           corner: 1,
           hints: {}
         },
-{
+        {
           name: 'Eclipse Phantom',
           icon: '516208',
-          description: 'Casting Judgment Starfall (Special Auto Attack) generates a field that deals <color=#fb8037>&Param1& x6</color> of Max HP as Lux Auto Attack DMG.\nIncreases the &Param2& dealt by Firstlight Noya\'s greatsword attacks and Starfalls by <color=#fb8037>&Param3&</color>.',
+          description: 'Casting Judgment Starfall (Special Auto Attack) generates a field that deals <color=#fb8037>&Param1& x6</color> of Max HP as Lux Auto Attack DMG.\u000bIncreases the &Param2& dealt by Firstlight Noya\'s greatsword attacks and Starfalls by <color=#fb8037>&Param3&</color>.',
           shortDescription: 'Casting Judgment Starfall (Special Auto Attack) generates a field that deals DMG multiple times. Increases the &Param2& dealt by Firstlight Noya\'s greatsword attacks and Starfalls.',
-          params: ['41%/66%/91%/115%/140%/165%/181%/194%/206%/0%/0%/0%/0%', 'Auto Attack Crit Rate', '3.7%/6%/8.2%/10.5%/12.7%/15%/15%/15%/15%'],
+          params: ['41%/66%/91%/115%/140%/165%/181%/194%/206%', 'Auto Attack Crit Rate', '3.7%/6%/8.2%/10.5%/12.7%/15%/15%/15%/15%'],
           rarity: 1,
           stype: 41,
           corner: 1,
           hints: {}
         },
-{
+        {
           name: 'Searing Sun',
           icon: '516211',
-          description: 'Increases Firstlight Noya\'s &Param1& dealt to targets with ##Glimmer#4029# by <color=#fb8037>&Param2&</color>.\nIncreases her &Param3& by <color=#fb8037>&Param4&</color>.',
+          description: 'Increases Firstlight Noya\'s &Param1& dealt to targets with ##Glimmer#4029# by <color=#fb8037>&Param2&</color>.\u000bIncreases her &Param3& by <color=#fb8037>&Param4&</color>.',
           shortDescription: 'Increases Firstlight Noya\'s &Param1& dealt to targets with ##Glimmer#4029#. Increases her &Param3&.',
           params: ['Lux DMG', '6%/9.6%/13.2%/16.8%/20.4%/24%/26.4%/28.2%/30%', 'Max HP', '150/240/330/420/510/600/660/705/750'],
           rarity: 2,
@@ -23343,10 +23792,10 @@ export const allPotentials = {
             }
           }
         },
-{
+        {
           name: 'Resolve: Blitz',
           icon: '516206',
-          description: 'Casting Radiance Flurry (Main Skill) switches Firstlight Noya\'s Ultimate to the longsword form.\nHer longsword attacks and Glows deal <color=#fb8037>&Param2&</color> more &Param1& to targets with ##Glimmer#4029#.',
+          description: 'Casting Radiance Flurry (Main Skill) switches Firstlight Noya\'s Ultimate to the longsword form.\u000bHer longsword attacks and Glows deal <color=#fb8037>&Param2&</color> more &Param1& to targets with ##Glimmer#4029#.',
           shortDescription: 'Casting the Special Main Skill switches Firstlight Noya\'s Ultimate to the longsword form. Her longsword attacks and Glows deal increased &Param1& to targets with ##Glimmer#4029#.',
           params: ['DMG multiplier', '4.5%/7.2%/9.9%/12.6%/15.3%/18%/20%/22%/24%'],
           rarity: 2,
@@ -23359,38 +23808,38 @@ export const allPotentials = {
             }
           }
         },
-{
+        {
           name: 'Gavel of Absolution',
           icon: '516209',
-          description: 'When Starfalls dissipate, strike the target with a lightning bolt, dealing <color=#fb8037>&Param1&</color> of Max HP as Lux Auto Attack DMG.\nCasting the Main Skill increases Firstlight Noya\'s &Param2& by <color=#fb8037>&Param3&</color> for &Param4&.',
+          description: 'When Starfalls dissipate, strike the target with a lightning bolt, dealing <color=#fb8037>&Param1&</color> of Max HP as Lux Auto Attack DMG.\u000bCasting the Main Skill increases Firstlight Noya\'s &Param2& by <color=#fb8037>&Param3&</color> for &Param4&.',
           shortDescription: 'When Starfalls dissipate, strike the target with lightning. Casting the Main Skill increases Firstlight Noya\'s &Param2&.',
-          params: ['14%/22%/31%/39%/47%/56%/61%/65%/70%/0%/0%/0%/0%', 'Auto Attack Crit Rate', '3.7%/6%/8.2%/10.5%/12.7%/15%/15%/15%/15%', '12'],
+          params: ['14%/22%/31%/39%/47%/56%/61%/65%/70%', 'Auto Attack Crit Rate', '3.7%/6%/8.2%/10.5%/12.7%/15%/15%/15%/15%', '12'],
           rarity: 2,
           stype: 41,
           corner: 2,
           hints: {}
         },
-{
-          name: 'Astral Brilliance',
-          icon: '516212',
-          description: 'Each Lux Trekker in the squad increases Firstlight Noya\'s ##Lux PEN#2068# by <color=#fb8037>&Param2&</color>.',
-          shortDescription: 'Lux Trekkers in the squad increase Firstlight Noya\'s ##Lux PEN#2068#.',
-          params: ['Lux PEN', '10/15/20/25/30/35/40/45/50'],
-          rarity: 1,
-          stype: 41,
-          corner: 2,
-          hints: {
-            2068: {
-              id: 2068,
-              name: 'Lux PEN',
-              description: 'DMG dealt penetrates part of the target\'s Elemental RES, up to 250.'
-            }
-          }
-        },
-{
+        {
+                  name: 'Astral Brilliance',
+                  icon: '516212',
+                  description: 'Each Lux Trekker in the squad increases Firstlight Noya\'s ##Lux PEN#2068# by <color=#fb8037>&Param2&</color>.',
+                  shortDescription: 'Lux Trekkers in the squad increase Firstlight Noya\'s ##Lux PEN#2068#.',
+                  params: ['Lux PEN', '10/15/20/25/30/35/40/45/50'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 2,
+                  hints: {
+                    2068: {
+                      id: 2068,
+                      name: 'Lux PEN',
+                      description: 'DMG dealt penetrates part of the target\'s Elemental RES, up to 250.'
+                    }
+                  }
+                },
+        {
           name: 'Lucent Tide',
           icon: '516207',
-          description: 'Glows can trigger ##Lux Mark#1015# and have a &Param1&% chance to gain increased Attack Range.\nCasting the Main Skill increases Firstlight Noya\'s &Param2& by <color=#fb8037>&Param3&</color> and Lux Versatile Trekkers\' &Param4& by <color=#fb8037>&Param5&</color> for &Param6&s, stacking up to &Param7& times.',
+          description: 'Glows can trigger ##Lux Mark#1015# and have a &Param1&% chance to gain increased Attack Range.\u000bCasting the Main Skill increases Firstlight Noya\'s &Param2& by <color=#fb8037>&Param3&</color> and Lux Versatile Trekkers\' &Param4& by <color=#fb8037>&Param5&</color> for &Param6&s, stacking up to &Param7& times.',
           shortDescription: 'Glows can trigger ##Lux Mark#1015# and have a chance to gain increased Attack Range. Casting the Main Skill increases Firstlight Noya\'s &Param2& and Lux Versatile Trekkers\' &Param4&.',
           params: ['50', 'Skill Crit Rate', '1.8%/3%/4.1%/5.2%/6.3%/7.5%/7.5%/7.5%/7.5%', 'Skill Crit DMG', '7.5%/12%/16.5%/21%/25.5%/30%/33%/35.2%/37.5%', '12', '2'],
           rarity: 2,
@@ -23400,14 +23849,14 @@ export const allPotentials = {
             1015: {
               id: 1015,
               name: 'Lux Mark',
-              description: 'The generic name for all Lux Marks.\nWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
+              description: 'The generic name for all Lux Marks.\u000bWhen triggered by specific Lux Trekkers\' attacks, the status is removed, and a special effect is activated.'
             }
           }
         },
-{
+        {
           name: 'Resolve: Sunder',
           icon: '516210',
-          description: 'Casting Judgment Starfall (Special Auto Attack) switches Firstlight Noya\'s Ultimate to the greatsword form.\nIncreases the &Param1& dealt by her greatsword attacks and Starfalls by <color=#fb8037>&Param2&</color>.',
+          description: 'Casting Judgment Starfall (Special Auto Attack) switches Firstlight Noya\'s Ultimate to the greatsword form.\u000bIncreases the &Param1& dealt by her greatsword attacks and Starfalls by <color=#fb8037>&Param2&</color>.',
           shortDescription: 'Casting Judgment Starfall (Special Auto Attack) switches Firstlight Noya\'s Ultimate to the greatsword form. Increases the &Param1& dealt by her greatsword attacks and Starfalls.',
           params: ['DEF PEN', '1500%/2400%/3300%/4200%/5100%/6000%/6600%/7200%/7800%'],
           rarity: 2,
@@ -23415,17 +23864,17 @@ export const allPotentials = {
           corner: 3,
           hints: {}
         },
-{
-          name: 'Veteran\'s Grit',
-          icon: '516213',
-          description: 'Increases Firstlight Noya\'s &Param1& by <color=#fb8037>&Param2&</color>.',
-          shortDescription: 'Increases Firstlight Noya\'s &Param1&.',
-          params: ['Max HP', '2250/3600/4950/6300/7650/9000/9900/10575/11250'],
-          rarity: 2,
-          stype: 41,
-          corner: 3,
-          hints: {}
-        }
+        {
+                  name: 'Veteran\'s Grit',
+                  icon: '516213',
+                  description: 'Increases Firstlight Noya\'s &Param1& by <color=#fb8037>&Param2&</color>.',
+                  shortDescription: 'Increases Firstlight Noya\'s &Param1&.',
+                  params: ['Max HP', '2250/3600/4950/6300/7650/9000/9900/10575/11250'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                }
       ],
       supportCore: [
 {
@@ -23474,10 +23923,10 @@ export const allPotentials = {
         }
       ],
       supportNormal: [
-{
+        {
           name: 'Radiant Sever',
           icon: '516225',
-          description: 'Increases the Attack Range of Starfalls generated by Thunderstrike: Break (Support Skill).\nEach generated Starfall increases Firstlight Noya\'s &Param1& by <color=#fb8037>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          description: 'Increases the Attack Range of Starfalls generated by Thunderstrike: Break (Support Skill).\u000bEach generated Starfall increases Firstlight Noya\'s &Param1& by <color=#fb8037>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
           shortDescription: 'Increases the Attack Range of Starfalls generated by Thunderstrike: Break (Support Skill). Generating a Starfall increases Firstlight Noya\'s &Param1&.',
           params: ['Auto Attack DMG', '5%/8%/11%/14%/17%/20%/23%/26%/29%', '12', '3'],
           rarity: 1,
@@ -23485,10 +23934,10 @@ export const allPotentials = {
           corner: 1,
           hints: {}
         },
-{
+        {
           name: 'Sunfire Cleave',
           icon: '516228',
-          description: 'Glows have a &Param1&% chance to gain increased Attack Range when fired.\nIncreases the &Param2& dealt by Firstlight Noya\'s longsword attacks and Glows by <color=#fb8037>&Param3&</color>.',
+          description: 'Glows have a &Param1&% chance to gain increased Attack Range when fired.\u000bIncreases the &Param2& dealt by Firstlight Noya\'s longsword attacks and Glows by <color=#fb8037>&Param3&</color>.',
           shortDescription: 'Glows have a chance to gain increased Attack Range when fired. Increases the &Param2& dealt by Firstlight Noya\'s longsword attacks and Glows.',
           params: ['50', 'Skill DMG', '15%/24%/33%/42%/51%/60%/69%/78%/87%'],
           rarity: 1,
@@ -23496,21 +23945,21 @@ export const allPotentials = {
           corner: 1,
           hints: {}
         },
-{
-          name: 'No More Goodbyes',
-          icon: '516231',
-          description: 'Each Lux Trekker in the squad increases all Lux Trekkers\' &Param1& by <color=#fb8037>&Param2&</color>.',
-          shortDescription: 'Lux Trekkers in the squad increase all Lux Trekkers\' &Param1&.',
-          params: ['Lux DMG', '3%/5%/7%/9%/11%/13%/15%/17%/19%'],
-          rarity: 1,
-          stype: 41,
-          corner: 1,
-          hints: {}
-        },
-{
+        {
+                  name: 'No More Goodbyes',
+                  icon: '516231',
+                  description: 'Each Lux Trekker in the squad increases all Lux Trekkers\' &Param1& by <color=#fb8037>&Param2&</color>.',
+                  shortDescription: 'Lux Trekkers in the squad increase all Lux Trekkers\' &Param1&.',
+                  params: ['Lux DMG', '3%/5%/7%/9%/11%/13%/15%/17%/19%'],
+                  rarity: 1,
+                  stype: 41,
+                  corner: 1,
+                  hints: {}
+                },
+        {
           name: 'Aegis: Sunder',
           icon: '516226',
-          description: 'After the greatsword attack in Thunderstrike: Break (Support Skill), switches Firstlight Noya\'s Ultimate to the greatsword form.\nWhen her longsword attacks deal DMG, increases her &Param1& by <color=#fb8037>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          description: 'After the greatsword attack in Thunderstrike: Break (Support Skill), switches Firstlight Noya\'s Ultimate to the greatsword form.\u000bWhen her longsword attacks deal DMG, increases her &Param1& by <color=#fb8037>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
           shortDescription: 'After the greatsword attack in Thunderstrike: Break (Support Skill), switches Firstlight Noya\'s Ultimate to the greatsword form. When her longsword attacks deal DMG, increases her &Param1&.',
           params: ['Lux DMG', '3%/4.8%/6.6%/8.4%/10.2%/12%/13.8%/15.6%/17.4%', '8', '5'],
           rarity: 2,
@@ -23518,10 +23967,10 @@ export const allPotentials = {
           corner: 2,
           hints: {}
         },
-{
+        {
           name: 'Aegis: Blitz',
           icon: '516229',
-          description: 'After the longsword attack in Thunderstrike: Break (Support Skill), switches Firstlight Noya\'s Ultimate to the longsword form.\nWhen her greatsword deals DMG, increases her &Param1& by <color=#fb8037>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          description: 'After the longsword attack in Thunderstrike: Break (Support Skill), switches Firstlight Noya\'s Ultimate to the longsword form.\u000bWhen her greatsword deals DMG, increases her &Param1& by <color=#fb8037>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
           shortDescription: 'After the longsword attack in Thunderstrike: Break (Support Skill), Firstlight Noya\'s Ultimate switches to the longsword form. When her greatsword attacks deal DMG, increases her &Param1&.',
           params: ['Lux DMG', '5%/8%/11%/14%/17%/20%/23%/26%/29%', '20', '3'],
           rarity: 2,
@@ -23529,80 +23978,1291 @@ export const allPotentials = {
           corner: 2,
           hints: {}
         },
-{
-          name: 'No More Sorrow',
-          icon: '516232',
-          description: 'When the Lux Main Trekker casts the Main Skill, increases Firstlight Noya\'s &Param1& by <color=#fb8037>&Param2&</color> for &Param3&s.',
-          shortDescription: 'When the Lux Main Trekker casts the Main Skill, increases Firstlight Noya\'s &Param1&.',
-          params: ['Lux DMG', '10%/16%/22%/28%/34%/40%/46%/52%/58%', '15'],
+        {
+                  name: 'No More Sorrow',
+                  icon: '516232',
+                  description: 'When the Lux Main Trekker casts the Main Skill, increases Firstlight Noya\'s &Param1& by <color=#fb8037>&Param2&</color> for &Param3&s.',
+                  shortDescription: 'When the Lux Main Trekker casts the Main Skill, increases Firstlight Noya\'s &Param1&.',
+                  params: ['Lux DMG', '10%/16%/22%/28%/34%/40%/46%/52%/58%', '15'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 2,
+                  hints: {}
+                },
+        {
+                  name: 'Fiendbreaker',
+                  icon: '516227',
+                  description: 'Increases the &Param1& dealt by Firstlight Noya\'s greatsword attacks and Starfalls by <color=#fb8037>&Param2&</color>.',
+                  shortDescription: 'Increases the &Param1& dealt by Firstlight Noya\'s greatsword attacks and Starfalls.',
+                  params: ['DMG multiplier', '5%/8%/11%/14%/17%/20%/23%/26%/29%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
+                  name: 'Breath of Light',
+                  icon: '516230',
+                  description: 'Increases the &Param1& dealt by Firstlight Noya\'s longsword attacks and Glows by <color=#fb8037>&Param2&</color>.',
+                  shortDescription: 'Increases the &Param1& dealt by Firstlight Noya\'s longsword attacks and Glows.',
+                  params: ['DMG multiplier', '5%/8%/11%/14%/17%/20%/23%/26%/29%'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                },
+        {
+                  name: 'No More Chains',
+                  icon: '516233',
+                  description: 'When any Lux Trekker in the squad casts a Main Skill or Support Skill, increases Firstlight Noya\'s &Param1& by <color=#fb8037>&Param2&</color> for &Param3&, stacking up to &Param4& times.',
+                  shortDescription: 'When any Lux Trekker in the squad casts a Main Skill or Support Skill, increases Firstlight Noya\'s &Param1&.',
+                  params: ['Lux DMG', '3%/5%/7%/9%/11%/13%/15%/17%/19%', '10', '3'],
+                  rarity: 2,
+                  stype: 41,
+                  corner: 3,
+                  hints: {}
+                }
+      ],
+      common: [
+        {
+          name: 'Argent Mirage: Legion\'s End',
+          icon: '516241',
+          description: 'When casting the longsword form Empyrean Starender (Ultimate), fires 7 Glows that each deal <color=#fb8037>&Param1&</color>of Max HP as Lux Skill DMG.\u000bIncreases Firstlight Noya\'s &Param2& by <color=#fb8037>&Param3&</color>.',
+          shortDescription: 'When casting the longsword form Empyrean Starender (Ultimate), fires multiple Glows at the target and increases Firstlight Noya\'s &Param2&.',
+          params: ['30%/48%/66%/84%/102%/120%/132%/141%/150%', 'Skill DMG', '15%/24%/33%/42%/51%/60%/66%/70.5%/75%'],
+          rarity: 2,
+          stype: 41,
+          corner: null,
+          hints: {}
+        },
+        {
+          name: 'Empyrean Starfall: Devil\'s End',
+          icon: '516242',
+          description: 'The greatsword form Empyrean Starender (Ultimate) leaves behind a field that deals <color=#fb8037>&Param1& x6</color> of Max HP as Lux Auto Attack DMG.\u000bIncreases Firstlight Noya\'s &Param2& by <color=#fb8037>&Param3&</color>.',
+          shortDescription: 'The greatsword form Empyrean Starender (Ultimate) leaves behind a field to attack the target. Increases Firstlight Noya\'s &Param2&.',
+          params: ['41%/66%/91%/115%/140%/165%/181%/194%/206%', 'Auto Attack DMG', '15%/24%/33%/42%/51%/60%/66%/70.5%/75%'],
+          rarity: 2,
+          stype: 41,
+          corner: null,
+          hints: {}
+        },
+        {
+          name: 'Guiding Star',
+          icon: '516243',
+          description: 'While in the Starender state, Firstlight Noya gains <color=#fb8037>&Param2&</color> additional &Param1& and restores <color=#fb8037>&Param4&</color> Energy every &Param3&s.',
+          shortDescription: 'While in the Starender state, Noya gains additional &Param1& and regularly restores Energy.',
+          params: ['Crit DMG', '15%/24%/33%/42%/51%/60%/66%/70.5%/75%', '1', '0.5/0.9/1.3/1.7/2.1/2.5/2.5/2.5/2.5'],
+          rarity: 2,
+          stype: 41,
+          corner: null,
+          hints: {}
+        }
+      ]
+    }
+  },
+  leafia: {
+    id: 161,
+    name: 'Leafia',
+    element: 'Terra',
+    buildOrder: {
+      main: {
+        build1: {
+          title: 'Leafia: Main Build 1',
+          description: 'A build that generates Resource Markers faster and consumes them to enhance Auto Attacks.',
+          potentials: [
+            'Crystal Overclock',
+            'Focused Penetration',
+            'Terra DMG Amp',
+            'Terra Mark Resonance',
+            'Marker Overload'
+          ]
+        },
+        build2: {
+          title: 'Leafia: Main Build 2',
+          description: 'A build that assists Leafia by establishing multiple Observation Points.',
+          potentials: [
+            'Field Echo',
+            'Field Assault',
+            'Obsidian Field',
+            'Survey Field Amp',
+            'Observer Array'
+          ]
+        }
+      },
+      support: {
+        build1: {
+          title: 'Leafia: Support Build 1',
+          description: 'A build that keeps Observation Points active longer and makes the most of Tactical Mapping.',
+          potentials: [
+            'Tactical Co-Draw',
+            'Observer Iteration',
+            'Terra DMG Etching',
+            'Tier 2 Etching',
+            'Ascending Draw Zone'
+          ]
+        },
+        build2: {
+          title: 'Leafia: Support Build 2',
+          description: 'A build that enhances Vanguard Strike and stacks Calibration Marks to deal DMG.',
+          potentials: [
+            'Vanguard Calibration',
+            'Calibration Detonation',
+            'Calibration Expansion',
+            'Mark Etching',
+            'Mark Suppression'
+          ]
+        }
+      }
+    },
+    potentials: {
+      mainCore: [
+        {
+          name: 'Crystal Overclock',
+          icon: '516101',
+          description: 'After casting Crystal Vein Survey (Main Skill), Observation Points are no longer generated. When Leafia\'s Auto Attack deals DMG, it always generates 1 Resource Marker. Leafia\'s Auto Attack can also consume 3 ##Resource Markers#4056# to fire an Amplification Crystal, dealing <color=#0abec5>&Param3&</color> of ATK as Terra Auto Attack DMG, increasing that Auto Attack\'s &Param2& by <color=#0abec5>&Param1&</color>, and triggering ##Terra Mark#1020#.',
+          shortDescription: 'No longer generates Observation Points. Auto Attacks can consume ##Resource Markers#4056# to increase that attack\'s &Param2&.',
+          params: [
+            '50%',
+            'DMG multiplier',
+            '119%/137%/155%/208%/225%/242%/275%/289%/304%/332%/356%/380%/404%'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {
+            4056: {
+              id: 4056,
+              name: 'Resource Markers',
+              description: 'While surveying, Leafia can discover Resource Markers. Up to 20 can be held. Used to generate Observation Points.'
+            },
+            1020: {
+              id: 1020,
+              name: 'Terra Mark',
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+            }
+          }
+        },
+        {
+          name: 'Focused Penetration',
+          icon: '516102',
+          description: 'Leafia\'s Auto Attacks generate 1 extra Resource Marker when dealing DMG. Auto Attack\'s &Param2& is increased by <color=#0abec5>&Param1&</color> and pierces targets. Any new ##Resource Markers#4056# are absorbed automatically.',
+          shortDescription: 'Auto Attacks generate extra ##Resource Markers#4056# when dealing DMG. Auto Attack\'s &Param2& is increased and pierces targets. Any new ##Resource Markers#4056# are absorbed automatically.',
+          params: [
+            '70%',
+            'DMG multiplier'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {
+            4056: {
+              id: 4056,
+              name: 'Resource Markers',
+              description: 'While surveying, Leafia can discover Resource Markers. Up to 20 can be held. Used to generate Observation Points.'
+            }
+          }
+        },
+        {
+          name: 'Field Echo',
+          icon: '516103',
+          description: 'Auto Attacks no longer generate ##Resource Markers#4056# when dealing DMG. Reduces Main Skill Cooldown by <color=#0abec5>10s</color> and extends Observation Point duration by <color=#0abec5>20s</color>. Casting a skill directly generates 1 Observation Point without consuming ##Resource Markers#4056# (triggers once every 20s). Every <color=#0abec5>3</color> attacks, each Observation Point releases a wave that deals <color=#0abec5>&Param1&</color> of ATK as AoE Terra Auto Attack DMG.',
+          shortDescription: 'Auto Attacks no longer generate ##Resource Markers#4056# when dealing DMG. Reduces Main Skill Cooldown and extends Observation Point duration. Each Observation Point deals additional DMG every 3 attacks.',
+          params: [
+            '103%/118%/134%/180%/195%/209%/238%/250%/263%/287%/308%/328%/349%'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {
+            4056: {
+              id: 4056,
+              name: 'Resource Markers',
+              description: 'While surveying, Leafia can discover Resource Markers. Up to 20 can be held. Used to generate Observation Points.'
+            }
+          }
+        },
+        {
+          name: 'Field Assault',
+          icon: '516104',
+          description: 'Observation Points fire bullets at targets every second, dealing <color=#0abec5>&Param1&</color> of ATK as Terra Auto Attack DMG and generating 1 Resource Marker every 3s. Each Resource Marker Leafia picks up increases Observation Point\'s &Param5& by <color=#0abec5>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          shortDescription: 'Observation Points fire bullets at targets every second, generating 1 Resource Marker every 3s. Every Resource Marker Leafia picks up increases Observation Point\'s &Param5&.',
+          params: [
+            '32%/37%/42%/57%/61%/66%/75%/79%/83%/91%/97%/104%/110%',
+            '5%',
+            '5',
+            '10',
+            'DMG multiplier'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {}
+        }
+      ],
+      mainNormal: [
+        {
+          name: 'Terra DMG Amp',
+          icon: '516105',
+          description: 'When Amplification Crystals deal DMG, increases the targets\' &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          shortDescription: 'When Amplification Crystals deal DMG, increases the targets\' &Param1&.',
+          params: [
+            'Terra DMG Taken',
+            '0.8%/1.3%/1.8%/2.2%/2.7%/3.2%/3.7%/4.2%/4.6%',
+            '5',
+            '10'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 1,
+          hints: {}
+        },
+        {
+          name: 'Obsidian Field',
+          icon: '516108',
+          description: 'Increases the &Param1& of targets within the Observation Point range by <color=#ec6d21>&Param2&</color>, stacking up to &Param3& times.',
+          shortDescription: 'Increases the &Param1& of targets within the Observation Point range.',
+          params: [
+            'Terra DMG Taken',
+            '2.7%/4.3%/5.9%/7.6%/9.2%/10.8%/12.4%/14%/15.7%',
+            '3'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 1,
+          hints: {}
+        },
+        {
+          name: 'Mobility Amp',
+          icon: '516111',
+          description: 'Leafia can dodge one more time.\u000bWhen dodging, increases her &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          shortDescription: 'Leafia can dodge one more time. Increases her &Param1& when dodging.',
+          params: [
+            'ATK',
+            '9%/12%/16%/19%/22%/25%/28%/31%/34%',
+            '8'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 1,
+          hints: {}
+        },
+        {
+          name: 'Terra Mark Resonance',
+          icon: '516106',
+          description: 'When Amplification Crystals trigger a ##Terra Mark#1020#, increases Leafia\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          shortDescription: 'When Amplification Crystals trigger a ##Terra Mark#1020#, increases Leafia\'s &Param1&.',
+          params: [
+            'ATK',
+            '1.5%/2.4%/3.3%/4.2%/5.1%/6%/6.9%/7.8%/8.7%',
+            '10',
+            '10'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 2,
+          hints: {
+            1020: {
+              id: 1020,
+              name: 'Terra Mark',
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+            }
+          }
+        },
+        {
+          name: 'Survey Field Amp',
+          icon: '516109',
+          description: 'When Observation Points deal DMG, increases their &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          shortDescription: 'When Observation Points deal DMG, increases their &Param1&.',
+          params: [
+            'ATK',
+            '5%/8%/11%/14%/17%/20%/23%/26%/29%',
+            '10',
+            '3'
+          ],
           rarity: 2,
           stype: 41,
           corner: 2,
           hints: {}
         },
-{
-          name: 'Fiendbreaker',
-          icon: '516227',
-          description: 'Increases the &Param1& dealt by Firstlight Noya\'s greatsword attacks and Starfalls by <color=#fb8037>&Param2&</color>.',
-          shortDescription: 'Increases the &Param1& dealt by Firstlight Noya\'s greatsword attacks and Starfalls.',
-          params: ['DMG multiplier', '5%/8%/11%/14%/17%/20%/23%/26%/29%'],
+        {
+          name: 'Terra Mark Awakening',
+          icon: '516112',
+          description: 'Terrain Mapping (Ultimate) can trigger ##Terra Marks#1020#. After casting the Ultimate, increases Leafia\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          shortDescription: 'Terrain Mapping (Ultimate) can trigger ##Terra Marks#1020#. After casting the Ultimate, increases Leafia\'s &Param1&.',
+          params: [
+            'ATK',
+            '12%/19.2%/26.4%/33.6%/40.8%/48%/55.2%/62.4%/69.6%',
+            '25'
+          ],
           rarity: 2,
+          stype: 41,
+          corner: 2,
+          hints: {
+            1020: {
+              id: 1020,
+              name: 'Terra Mark',
+              description: 'The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers\' attacks, the status is removed, and a special effect is activated.'
+            }
+          }
+        },
+        {
+          name: 'Marker Overload',
+          icon: '516107',
+          description: 'Increases Leafia\'s &Param3& by <color=#ec6d21>&Param4&</color>. Firing Amplification Crystals has an 80% chance to launch an extra Vector Crystal without using ##Resource Markers#4056#, dealing <color=#ec6d21>&Param2&</color> of ATK as Terra Auto Attack DMG. Firing Amplification Crystals costs 1 less Resource Marker.',
+          shortDescription: 'Increases Leafia\'s &Param3&. Firing Amplification Crystals has a chance to launch an extra Vector Crystal without using ##Resource Markers#4056#. Firing Amplification Crystals costs less Resource Marker.',
+          params: [
+            '80/80/80/80/80/80/80/80/80',
+            '10.9%/17.4%/23.9%/30.4%/36.9%/43.4%/49.9%/56.4%/62.9%',
+            'Auto Attack DMG',
+            '20%/32%/44%/56%/68%/80%/92%/104%/116%'
+          ],
+          rarity: 1,
+          stype: 41,
+          corner: 3,
+          hints: {
+            4056: {
+              id: 4056,
+              name: 'Resource Markers',
+              description: 'While surveying, Leafia can discover Resource Markers. Up to 20 can be held. Used to generate Observation Points.'
+            }
+          }
+        },
+        {
+          name: 'Observer Array',
+          icon: '516110',
+          description: 'Can generate up to <color=#ec6d21>&Param1& Observation Points. Each active Observation Point on the field increases its &Param2& dealt by <color=#ec6d21>&Param3&</color>.',
+          shortDescription: 'Increases max Observation Points. Each active Observation Point on the field increases its &Param2& dealt.',
+          params: [
+            '1/1/1/2/2/3/3/3/3',
+            'Auto Attack DMG',
+            '7%/11%/15%/19%/23%/27%/31%/35%/39%'
+          ],
+          rarity: 1,
           stype: 41,
           corner: 3,
           hints: {}
         },
-{
-          name: 'Breath of Light',
-          icon: '516230',
-          description: 'Increases the &Param1& dealt by Firstlight Noya\'s longsword attacks and Glows by <color=#fb8037>&Param2&</color>.',
-          shortDescription: 'Increases the &Param1& dealt by Firstlight Noya\'s longsword attacks and Glows.',
-          params: ['DMG multiplier', '5%/8%/11%/14%/17%/20%/23%/26%/29%'],
+        {
+          name: 'Earth Vein Synergy',
+          icon: '516113',
+          description: 'For each Terra Trekker on the squad, increases Leafia\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
+          shortDescription: 'For each Terra Trekker on the squad, increases Leafia\'s &Param1&.',
+          params: [
+            'Auto Attack DMG',
+            '5%/8%/11%/14%/17%/20%/23%/26%/29%'
+          ],
+          rarity: 1,
+          stype: 41,
+          corner: 3,
+          hints: {}
+        }
+      ],
+      supportCore: [
+        {
+          name: 'Tactical Co-Draw',
+          icon: '516121',
+          description: 'Extends Observation Point duration by 10s, letting you have up to 2 active points at once. Reduces Tactical Mapping\'s attack interval, dealing DMG to the same target at most once every 1s. In an all-Terra squad, Tactical Mapping DMG increases the target\'s &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s, up to &Param4& stacks.',
+          shortDescription: 'Extends Observation Point duration. Up to 2 Observation Points can be present at the same time. Reduces Tactical Mapping\'s attack interval. When Tactical Mapping deals DMG, increases the target\'s &Param1&.',
+          params: [
+            'Terra DMG Taken',
+            '6.7%',
+            '3',
+            '3'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {}
+        },
+        {
+          name: 'Observer Iteration',
+          icon: '516122',
+          description: 'Each time Leafia casts Area Plotting (Support Skill), Observation Points tier up once, increasing Tactical Mapping\'s &Param1& by <color=#0abec5>&Param2&</color>. This effect is permanent and stacks up to 4 times.',
+          shortDescription: 'Each time Leafia casts Area Plotting (Support Skill), Observation Points tier up once, increasing Tactical Mapping\'s &Param1&.',
+          params: [
+            'DMG multiplier',
+            '14%'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {}
+        },
+        {
+          name: 'Vanguard Calibration',
+          icon: '516123',
+          description: 'Observation Points launch 1 Vanguard Strike outward every second. When Vanguard Strike deals DMG, increases the &Param1& of both itself and ##Calibration Mark#4055# by <color=#0abec5>&Param2&</color> for &Param3&s, stacking up to &Param4& times. Observation Points expire after 10s and inflict 1 stack of ##Calibration Mark#4055# on targets within range.',
+          shortDescription: 'Increases the frequency of Vanguard Strike. When Vanguard Strike deals DMG, increases the &Param1& of both itself and ##Calibration Mark#4055#. When an Observation Point expires, inflicts 1 stack of ##Calibration Mark#4055# on targets within range.',
+          params: [
+            'DMG multiplier',
+            '13.9%',
+            '4',
+            '3'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {
+            4055: {
+              id: 4055,
+              name: 'Calibration Mark'
+            }
+          }
+        },
+        {
+          name: 'Calibration Detonation',
+          icon: '516124',
+          description: 'No longer generates Tactical Mapping. Increases the &Param2& of Vanguard Strike and ##Calibration Mark#4055# by <color=#0abec5>&Param3&</color>. Vanguard Strike is enhanced to deal <color=#0abec5>&Param1&</color> of ATK as Terra Auto Attack DMG. When Vanguard Strike deals DMG, inflicts 1 stack of ##Calibration Mark#4055# on the target.  At 3 stacks, ##Calibration Mark#4055#, detonates immediately.',
+          shortDescription: 'No longer generates Tactical Mapping. Increases the &Param2& of Vanguard Strike and ##Calibration Mark#4055#. When Vanguard Strike deals DMG, inflicts 1 stack of ##Calibration Mark#4055# on the target. At 3 stacks, ##Calibration Mark#4055#, detonates immediately.',
+          params: [
+            '282%/324%/366%/493%/532%/572%/651%/685%/718%/786%/842%/899%/955%',
+            'Crit Rate',
+            '20%'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {
+            4055: {
+              id: 4055,
+              name: 'Calibration Mark'
+            }
+          }
+        }
+      ],
+      supportNormal: [
+        {
+          name: 'Terra DMG Etching',
+          icon: '516125',
+          description: 'In an all-Terra squad, generating Observation Points increases the &Param1& of targets within Tactical Mapping by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          shortDescription: 'In an all-Terra squad, generating Observation Points increases the &Param1& of targets within Tactical Mapping.',
+          params: [
+            'Mark DMG Taken',
+            '66%/106%/146%/185%/225%/265%/305%/344%/384%',
+            '15'
+          ],
           rarity: 2,
+          stype: 41,
+          corner: 1,
+          hints: {}
+        },
+        {
+          name: 'Calibration Expansion',
+          icon: '516128',
+          description: 'Increases the &Param3& of Vanguard Strike and ##Calibration Mark#4055# by <color=#ec6d21>&Param4&</color>, and their &Param1& by <color=#ec6d21>&Param2&</color>. When a target with ##Calibration Mark#4055# takes DMG from the Main Vanguard Trekker, inflicts 1 additional stack of ##Calibration Mark#4055#. This effect can trigger once per second per target.',
+          shortDescription: 'Increases the &Param3& and &Param1& of Vanguard Strike and ##Calibration Mark#4055#. DMG dealt by the Main Vanguard Trekker inflicts 1 additional stack of ##Calibration Mark#4055# on the target.',
+          params: [
+            'Auto Attack DMG',
+            '13%/21%/29%/36%/44%/52%/60%/68%/75%',
+            'Crit Rate',
+            '6%/10%/14%/18%/21%/25%/26%/27%/28%'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 1,
+          hints: {
+            4055: {
+              id: 4055,
+              name: 'Calibration Mark'
+            }
+          }
+        },
+        {
+          name: 'Earth Vein Activation',
+          icon: '516131',
+          description: 'When Leafia inflicts ##Terra Mark: Earth Vein#2029#, increases &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          shortDescription: 'When Leafia inflicts ##Terra Mark: Earth Vein#2029#, increases &Param1&.',
+          params: [
+            'ATK',
+            '4%/6%/9%/11%/14%/16%/18%/21%/23%',
+            '3',
+            '3'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 1,
+          hints: {
+            2029: {
+              id: 2029,
+              name: 'Terra Mark: Earth Vein',
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+            }
+          }
+        },
+        {
+          name: 'Tier 2 Etching',
+          icon: '516126',
+          description: 'Once Observation Points tier up 2 times, increases Tactical Mapping\'s &Param1& by <color=#ec6d21>&Param2&</color>.',
+          shortDescription: 'Once Observation Points tier up 2 times, increases Tactical Mapping\'s &Param1&.',
+          params: [
+            'Auto Attack DMG',
+            '15%/24%/33%/42%/51%/60%/69%/78%/87%'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 2,
+          hints: {}
+        },
+        {
+          name: 'Mark Etching',
+          icon: '516129',
+          description: 'In an all-Terra squad, ##Calibration Mark#4055# DMG increases the target\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.\u000bIf there is only 1 Terra Trekker on the squad, ##Calibration Mark#4055# DMG increases the squad\'s &Param5& by <color=#ec6d21>&Param6&</color> and the target\'s &Param7& by <color=#ec6d21>&Param8&</color> for 3s, stacking up to 6 times.',
+          shortDescription: 'In an all-Terra squad, ##Calibration Mark#4055# DMG increases the target\'s &Param1&.\u000bIf there is only 1 Terra Trekker on the squad, ##Calibration Mark#4055# DMG increases the squad\'s &Param5& and the target\'s &Param7&.',
+          params: [
+            'Terra DMG Taken',
+            '4.3%/6.9%/9.5%/12%/14.6%/17.2%/19.8%/22.4%/24.9%',
+            '3',
+            '3',
+            'Auto Attack DMG',
+            '2.2%/3.5%/4.8%/6.2%/7.5%/8.8%/10.1%/11.4%/12.8%',
+            'Terra DMG Taken',
+            '4.3%/6.9%/9.5%/12%/14.6%/17.2%/19.8%/22.4%/24.9%'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 2,
+          hints: {
+            4055: {
+              id: 4055,
+              name: 'Calibration Mark'
+            }
+          }
+        },
+        {
+          name: 'Earthen Deposition',
+          icon: '516132',
+          description: 'Terrain Mapping (Ultimate) can inflict ##Terra Mark: Earth Vein#2029#. When Terrain Mapping deals DMG, increases Leafia\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          shortDescription: 'Terrain Mapping (Ultimate) can inflict ##Terra Mark: Earth Vein#2029#. When Terrain Mapping deals DMG, increases Leafia\'s &Param1&.',
+          params: [
+            'Terra DMG',
+            '12%/19%/26%/34%/41%/48%/55%/62%/70%',
+            '25'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 2,
+          hints: {
+            2029: {
+              id: 2029,
+              name: 'Terra Mark: Earth Vein',
+              description: 'A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.'
+            }
+          }
+        },
+        {
+          name: 'Ascending Draw Zone',
+          icon: '516127',
+          description: 'Each time Leafia casts Area Plotting (Support Skill), Observation Points tier up 2 times at once. Tactical Mapping DMG increases its &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.',
+          shortDescription: 'Each time Leafia casts her Support skill, Observation Points tier up 2 times. Increases Tactical Mapping\'s &Param1&.',
+          params: [
+            'Terra DMG',
+            '3%/4.8%/6.6%/8.4%/10.2%/12%/13.8%/15.6%/17.4%',
+            '3',
+            '5'
+          ],
+          rarity: 1,
           stype: 41,
           corner: 3,
           hints: {}
         },
-{
-          name: 'No More Chains',
-          icon: '516233',
-          description: 'When any Lux Trekker in the squad casts a Main Skill or Support Skill, increases Firstlight Noya\'s &Param1& by <color=#fb8037>&Param2&</color> for &Param3&, stacking up to &Param4& times.',
-          shortDescription: 'When any Lux Trekker in the squad casts a Main Skill or Support Skill, increases Firstlight Noya\'s &Param1&.',
-          params: ['Lux DMG', '3%/5%/7%/9%/11%/13%/15%/17%/19%', '10', '3'],
-          rarity: 2,
+        {
+          name: 'Mark Suppression',
+          icon: '516130',
+          description: 'Increases the &Param1& of Vanguard Strike and ##Calibration Mark#4055# by <color=#ec6d21>&Param2&</color>, and their &Param3& by <color=#ec6d21>&Param4&</color>. When enhanced Vanguard Strike deals DMG, inflicts 2 stacks of ##Calibration Mark#4055# on the target.',
+          shortDescription: 'Increases the &Param1& and &Param3& of Vanguard Strike and ##Calibration Mark#4055#. When Vanguard Strike deals DMG, inflicts 2 stacks of ##Calibration Mark#4055#.',
+          params: [
+            'Terra DMG',
+            '15%/24%/33%/42%/51%/60%/69%/78%/87%',
+            'Auto Attack Crit DMG',
+            '7.5%/12%/16.5%/21%/25.5%/30%/31.5%/33%/34.5%'
+          ],
+          rarity: 1,
+          stype: 41,
+          corner: 3,
+          hints: {
+            4055: {
+              id: 4055,
+              name: 'Calibration Mark'
+            }
+          }
+        },
+        {
+          name: 'Leyline Amp',
+          icon: '516133',
+          description: 'In an all-Terra squad, increases the squad\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bIf there is only 1 Terra Trekker on the squad, increases the squad\'s &Param3& by <color=#ec6d21>&Param4&</color> and increases Leafia\'s &Param5& by an additional <color=#ec6d21>&Param6&</color>.',
+          shortDescription: 'In an all-Terra squad, increases the squad\'s &Param1&. If there is only 1 Terra Trekker on the squad, increases the squad\'s &Param3& and gives Leafia an extra &Param5& boost.',
+          params: [
+            'ATK',
+            '15%/24%/33%/42%/51%/60%/69%/78%/87%',
+            'ATK',
+            '10%/16%/22%/28%/34%/40%/46%/52%/58%',
+            'Auto Attack DMG',
+            '14%/22%/30%/39%/47%/55%/58%/60%/63%'
+          ],
+          rarity: 1,
           stype: 41,
           corner: 3,
           hints: {}
         }
       ],
       common: [
-{
-          name: 'Argent Mirage: Legion\'s End',
-          icon: '516241',
-          description: 'When casting the longsword form Empyrean Starender (Ultimate), fires 7 Glows that each deal <color=#fb8037>&Param1&</color>of Max HP as Lux Skill DMG.\nIncreases Firstlight Noya\'s &Param2& by <color=#fb8037>&Param3&</color>.',
-          shortDescription: 'When casting the longsword form Empyrean Starender (Ultimate), fires multiple Glows at the target and increases Firstlight Noya\'s &Param2&.',
-          params: ['30%/48%/66%/84%/102%/120%/132%/141%/150%/0%/0%/0%/0%', 'Skill DMG', '15%/24%/33%/42%/51%/60%/66%/70.5%/75%'],
+        {
+          name: 'Draw Zone Ascension',
+          icon: '516141',
+          description: 'When Terrain Mapping (Ultimate) deals DMG, increases Leafia\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          shortDescription: 'When Terrain Mapping (Ultimate) deals DMG, increases Leafia\'s &Param1&.',
+          params: [
+            'ATK',
+            '4%/6.4%/8.8%/11.2%/13.6%/16%/18.4%/20.8%/23.2%',
+            '20',
+            '3'
+          ],
           rarity: 2,
           stype: 41,
           corner: null,
           hints: {}
         },
-{
-          name: 'Empyrean Starfall: Devil\'s End',
-          icon: '516242',
-          description: 'The greatsword form Empyrean Starender (Ultimate) leaves behind a field that deals <color=#fb8037>&Param1& x6</color> of Max HP as Lux Auto Attack DMG.\nIncreases Firstlight Noya\'s &Param2& by <color=#fb8037>&Param3&</color>.',
-          shortDescription: 'The greatsword form Empyrean Starender (Ultimate) leaves behind a field to attack the target. Increases Firstlight Noya\'s &Param2&.',
-          params: ['41%/66%/91%/115%/140%/165%/181%/194%/206%/0%/0%/0%/0%', 'Auto Attack DMG', '15%/24%/33%/42%/51%/60%/66%/70.5%/75%'],
+        {
+          name: 'Draw Zone Bombardment',
+          icon: '516142',
+          description: 'Increases the &Param1& of Terrain Mapping (Ultimate) by <color=#ec6d21>&Param2&</color> and reduces its attack interval.',
+          shortDescription: 'Increases the &Param1& of Terrain Mapping (Ultimate) and reduces its attack interval.',
+          params: [
+            'Ultimate DMG',
+            '10%/16%/22%/28%/34%/40%/46%/52%/58%'
+          ],
           rarity: 2,
           stype: 41,
           corner: null,
           hints: {}
         },
-{
-          name: 'Guiding Star',
-          icon: '516243',
-          description: 'While in the Starender state, Noya gains <color=#fb8037>&Param2&</color> additional &Param1& and restores <color=#fb8037>&Param4&</color> Energy every &Param3&s.',
-          shortDescription: 'While in the Starender state, Noya gains additional &Param1& and regularly restores Energy.',
-          params: ['Crit DMG', '15%/24%/33%/42%/51%/60%/66%/70.5%/75%', '', ''],
+        {
+          name: 'Draw Zone Support',
+          icon: '516143',
+          description: 'When the Terrain Mapping (Ultimate) is on cooldown or its energy is not full, all Terra Vanguard and Versatile Trekkers in the team gain <color=#ec6d21>&Param5&</color> increased &Param4&. When the Main Trekker is within the impact range of Terrain Mapping (Ultimate), increases all Terra Vanguard and Versatile Trekkers on the squad\'s &Param2& by <color=#ec6d21>&Param3&</color>.',
+          shortDescription: 'When the Ultimate is on cooldown or its energy is not full, all Terra Vanguard and Versatile Trekkers in the team gain increased &Param4&. When the Main Trekker is within the impact range of Terrain Mapping (Ultimate), increases all Terra Vanguard and Versatile Trekkers on the squad\'s &Param2&.',
+          params: [
+            '20',
+            'Auto Attack DMG',
+            '2.5%/4%/5.5%/7%/8.5%/10%/11.5%/13%/14.5%',
+            'Auto Attack DMG',
+            '13%/20%/28%/35%/43%/50%/58%/65%/73%'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: null,
+          hints: {}
+        }
+      ]
+    }
+  },
+  kaede: {
+    id: 121,
+    name: 'Kaede',
+    element: 'Ignis',
+    buildOrder: {
+      main: {
+        build1: {
+          title: 'Kaede Main Build 1',
+          description: 'A build that enhances the shield, increasing its attack frequency to fire more Whirling Hexblades.',
+          potentials: [
+            'Crimson Cyclone',
+            'Crimson Cascade',
+            'Hexblade Tempering',
+            'Hexblade Resonance',
+            'Emberheat Pursuit'
+          ]
+        },
+        build2: {
+          title: 'Kaede Main Build 2',
+          description: 'A build that enhances Blazing Cleave and raises its attack frequency.',
+          potentials: [
+            'Crimson Flurry',
+            'Blazing Echo',
+            'Blazing Variant',
+            'Blazing Momentum',
+            'Forests Aflame'
+          ]
+        }
+      },
+      support: {
+        build1: {
+          title: 'Kaede Support Build 1',
+          description: 'A build that enhances the shield to fire more Whirling Hexblades, using them to strengthen Kaede herself.',
+          potentials: [
+            'Wheelspin Unending',
+            'Whirling Surge',
+            'Hexblade Overflow',
+            'Amplified Spin',
+            'Whirl Resonance'
+          ]
+        },
+        build2: {
+          title: 'Kaede Support Build 2',
+          description: 'A build that extends time on the field and chains extra Crimson Lunges off the Main Trekker\'s Mark triggers.',
+          potentials: [
+            'Ember Combo',
+            'Scarlet Weave',
+            'Crimson Riposte',
+            'Radiant Burst',
+            'Frontline Rally'
+          ]
+        }
+      }
+    },
+    potentials: {
+      mainCore: [
+        {
+          name: 'Crimson Cyclone',
+          icon: '512101',
+          description: 'When the shield bash of Crimson Slam (Main Skill) deals DMG, it produces 1 splitting bullet that deals <color=#0abec5>&Param1&</color> of ATK as Ignis Skill DMG.\u000bThe bullet quickly splits into 2 Whirling Hexblades that attack the current target, dealing <color=#0abec5>&Param2&</color> of ATK as Ignis Skill DMG.',
+          shortDescription: 'The shield bash of Crimson Slam (Main Skill) fires 1 bullet. Once it splits, it generates Whirling Hexblades that attack enemies.',
+          params: [
+            '88%/101%/114%/153%/166%/178%/202%/213%/224%/245%/263%/279%/295%',
+            '43%/49%/56%/75%/81%/87%/99%/104%/109%/120%/129%/136%/144%'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {}
+        },
+        {
+          name: 'Crimson Cascade',
+          icon: '512102',
+          description: 'The shield bash of Crimson Slam (Main Skill) deals an additional instance of <color=#0abec5>&Param1&</color> of ATK as Ignis Skill DMG.\u000bThe shield bash of Crimson Slam: Blazing (Enhanced Main Skill) deals an additional instance of <color=#0abec5>&Param2&</color> of ATK as Ignis Skill DMG.',
+          shortDescription: 'The shield bash of Crimson Slam (Main Skill) deals an additional instance of DMG.',
+          params: [
+            '104%/120%/136%/183%/197%/212%/241%/254%/266%/293%/313%/332%/351%',
+            '209%/240%/272%/366%/395%/424%/483%/508%/533%/585%/627%/664%/702%'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {}
+        },
+        {
+          name: 'Crimson Flurry',
+          icon: '512103',
+          description: 'Increases Blazing Cleave\'s attack range, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Ignis Auto Attack DMG.\u000bWhen Blazing Cleave deals DMG, applies Blaze Brand for &Param4&s, up to &Param5& stacks. When Blazing Cleave deals DMG to an enemy with Blaze Brand, increases Blazing Cleave\'s &Param2& by <color=#0abec5>&Param3&</color> for each stack of Blaze Brand.',
+          shortDescription: 'Increases Blazing Cleave\'s attack range and DMG dealt. When Blazing Cleave deals DMG, increases the &Param2& of subsequent Blazing Cleaves.',
+          params: [
+            '225%/259%/293%/394%/425%/457%/520%/547%/574%/630%/675%/716%/756%',
+            'DMG multiplier',
+            '9%',
+            '8',
+            '4'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {}
+        },
+        {
+          name: 'Blazing Echo',
+          icon: '512104',
+          description: 'When Kaede casts Blazing Cleave, she strikes 1 additional time.\u000bWhen gaining ##Searing Flame#4059#, increases Kaede\'s &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s.',
+          shortDescription: 'Blazing Cleave strikes 1 additional time. When gaining ##Searing Flame#4059#, increases Kaede\'s &Param1&.',
+          params: [
+            'Auto Attack DMG',
+            '20%',
+            '10'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {
+            4059: {
+              id: 4059,
+              name: 'Searing Flame'
+            }
+          }
+        }
+      ],
+      mainNormal: [
+        {
+          name: 'Hexblade Tempering',
+          icon: '512105',
+          description: 'When Whirling Hexblade deals DMG, it deals an additional instance of <color=#ec6d21>&Param1&</color> of ATK as Ignis Skill DMG.',
+          shortDescription: 'When Whirling Hexblade deals DMG, it deals an additional instance of DMG.',
+          params: [
+            '45%/72%/99%/126%/153%/180%/198%/212%/225%'
+          ],
+          rarity: 1,
+          stype: 41,
+          corner: 1,
+          hints: {}
+        },
+        {
+          name: 'Blazing Variant',
+          icon: '512108',
+          description: 'Increases Kaede\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bWhile ##Searing Flame#4059# is active, replaces the 3rd hit of Kaede\'s Auto Attack with Blazing Cleave, which is unleashed immediately after the 1st hit.\u000bBlazing Cleave can trigger ##Ignis Mark#1016# and generate Flamebloom: deals <color=#fb8037>&Param3&</color> of ATK as AoE Ignis Mark DMG and applies ##Ember Stamen#4062#.',
+          shortDescription: 'Increases Kaede\'s &Param1&.While ##Searing Flame#4059# is active, enhances Kaede\'s Auto Attacks. Blazing Cleave can trigger ##Ignis Mark#1016#.',
+          params: [
+            'Auto Attack DMG',
+            '15%/24%/33%/42%/51%/60%/66%/70.5%/75%',
+            '28%/36%/45%/53%/61%/70%/78%/86%/95%',
+            'ATK',
+            '-2%',
+            '3'
+          ],
+          rarity: 1,
+          stype: 41,
+          corner: 1,
+          hints: {
+            4059: {
+              id: 4059,
+              name: 'Searing Flame'
+            },
+            1016: {
+              id: 1016,
+              name: 'Ignis Mark',
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+            },
+            4062: {
+              id: 4062,
+              name: 'Ember Stamen'
+            }
+          }
+        },
+        {
+          name: 'Sisterly Wish',
+          icon: '512111',
+          description: 'When the squad consists entirely of Ignis Trekkers or Petal Bloom members, increases the squad\'s &Param1& by <color=#ec6d21>&Param2&</color> and further increases Versatile Trekkers\' &Param3& by <color=#ec6d21>&Param4&</color>.',
+          shortDescription: 'When the squad consists entirely of Ignis Trekkers or Petal Bloom members, increases the squad\'s &Param1& and further increases Versatile Trekkers\' &Param3&.',
+          params: [
+            'ATK',
+            '10%/16%/22%/28%/34%/40%/44%/47%/50%',
+            'ATK',
+            '10%/16%/22%/28%/34%/40%/44%/47%/50%'
+          ],
+          rarity: 1,
+          stype: 41,
+          corner: 1,
+          hints: {}
+        },
+        {
+          name: 'Hexblade Resonance',
+          icon: '512106',
+          description: 'When Whirling Hexblade deals DMG, increases Ignis Trekkers\' &Param1& in the squad by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          shortDescription: 'When Whirling Hexblade deals DMG, increases Ignis Trekkers\' &Param1& in the squad.',
+          params: [
+            'Skill DMG',
+            '12%/19.2%/26.4%/33.6%/40.8%/48%/52.8%/56.4%/60%',
+            '8',
+            '1'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 2,
+          hints: {}
+        },
+        {
+          name: 'Blazing Momentum',
+          icon: '512109',
+          description: 'When Blazing Cleave deals DMG to enemies with ##Ignis Mark#1016#, increases Kaede\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          shortDescription: 'When Blazing Cleave deals DMG to enemies with ##Ignis Mark#1016#, increases Kaede\'s &Param1&.',
+          params: [
+            'Auto Attack DMG',
+            '15%/24%/33%/42%/51%/60%/66%/70.5%/75%',
+            '8',
+            '1'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 2,
+          hints: {
+            1016: {
+              id: 1016,
+              name: 'Ignis Mark',
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+            }
+          }
+        },
+        {
+          name: 'Sisterly Composure',
+          icon: '512112',
+          description: 'When dodging, increases Kaede\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          shortDescription: 'When dodging, increases Kaede\'s &Param1&.',
+          params: [
+            'ATK',
+            '12%/19.2%/26.4%/33.6%/40.8%/48%/52.8%/56.4%/60%',
+            '8'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 2,
+          hints: {}
+        },
+        {
+          name: 'Emberheat Pursuit',
+          icon: '512107',
+          description: 'While ##Searing Flame#4059# is active, when a Support Trekker deals Skill DMG to an enemy, Kaede deals <color=#ec6d21>&Param1&</color> of ATK as Ignis Skill DMG to that enemy, up to once every 1s.\u000bThis DMG is considered DMG dealt by Whirling Hexblade.',
+          shortDescription: 'While ##Searing Flame#4059# is active, triggers additional DMG when a Support Trekker deals Skill DMG.',
+          params: [
+            '45%/72%/99%/126%/153%/180%/198%/212%/226%'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 3,
+          hints: {
+            4059: {
+              id: 4059,
+              name: 'Searing Flame'
+            }
+          }
+        },
+        {
+          name: 'Forests Aflame',
+          icon: '512110',
+          description: 'Increases Kaede\'s &Param1& dealt to elite or higher-tier targets by <color=#ec6d21>&Param2&</color>.\u000bIncreases Blazing Cleave\'s &Param3& by <color=#ec6d21>&Param4&</color>.',
+          shortDescription: 'Increases Kaede\'s &Param1& dealt to elite or higher-tier targets, and increases Blazing Cleave\'s &Param3&.',
+          params: [
+            'Auto Attack DMG',
+            '5%/8%/11%/14%/17%/20%/22%/23.5%/25%',
+            'DMG multiplier',
+            '7.5%/12%/16.5%/21%/25.5%/30%/34%/37.5%/40%'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 3,
+          hints: {}
+        },
+        {
+          name: 'Sisterly Guard',
+          icon: '512113',
+          description: 'When Kaede triggers ##Ignis Mark#1016#, she gains a shield equal to <color=#fb8037>&Param1&</color> of Max Base HP for &Param2&s. This effect can be triggered once every 12s.',
+          shortDescription: 'When Kaede triggers ##Ignis Mark#1016#, she gains a shield.',
+          params: [
+            '3.7%/6%/8.2%/10.5%/12.7%/15%/16%/17%/18%',
+            '6/6/6/6/6/6/6/6/6'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 3,
+          hints: {
+            1016: {
+              id: 1016,
+              name: 'Ignis Mark',
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+            }
+          }
+        }
+      ],
+      supportCore: [
+        {
+          name: 'Wheelspin Unending',
+          icon: '512121',
+          description: 'Enhances Spark Wheel, dealing <color=#0abec5>&Param1& x4</color> of ATK as Ignis Skill DMG.\u000bWhile ##Sanctuary#4060# is active, grants Kaede 1 stack of ##Whirlblade#4061# when Spark Wheel or Whirling Hexblade lands a crit hit.\u000bCan gain up to 1 stack of ##Whirlblade#4061# every 0.75s.',
+          shortDescription: 'Increases DMG dealt by Spark Wheel. While ##Sanctuary#4060# is active, grants ##Whirlblade#4061# when Spark Wheel or Whirling Hexblade lands a crit hit.',
+          params: [
+            '105%/121%/137%/184%/199%/214%/243%/256%/268%/295%/316%/335%/353%'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {
+            4060: {
+              id: 4060,
+              name: 'Sanctuary'
+            },
+            4061: {
+              id: 4061,
+              name: 'Whirlblade'
+            }
+          }
+        },
+        {
+          name: 'Whirling Surge',
+          icon: '512122',
+          description: 'After casting Ember Sanctuary (Support Skill), periodically gains ##Whirlblade#4061#, up to 6 stacks.\u000bWhile ##Sanctuary#4060# is active, each time Kaede gains ##Whirlblade#4061#, she fires a Whirling Hexblade from the Main Trekker at their target, dealing <color=#0abec5>&Param1&</color> of ATK as Ignis Skill DMG and applying ##Ignis Mark: Sacred Flame#2013#.',
+          shortDescription: 'After casting Ember Sanctuary (Support Skill), periodically gains ##Whirlblade#4061#.\nWhile ##Sanctuary#4060# is active, upon gaining ##Whirlblade#4061#, fires Whirling Hexblade at the Main Trekker\'s target and applies ##Ignis Mark: Sacred Flame#2013#.',
+          params: [
+            '162%/187%/211%/284%/307%/330%/375%/395%/414%/455%/487%/516%/546%'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {
+            4061: {
+              id: 4061,
+              name: 'Whirlblade'
+            },
+            4060: {
+              id: 4060,
+              name: 'Sanctuary'
+            },
+            2013: {
+              id: 2013,
+              name: 'Ignis Mark: Sacred Flame',
+              description: 'Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters\' attacks, the status is removed, and a special effect is activated.'
+            }
+          }
+        },
+        {
+          name: 'Ember Combo',
+          icon: '512123',
+          description: 'For a period of time after casting Ember Sanctuary (Support Skill), Kaede assists the Main Trekker\'s attacks.\u000bWhile assisting, Kaede alternates the 1st hit of her Auto Attack and Crimson Lunge against enemies.\u000bEach time Crimson Lunge is cast, increases Kaede\'s &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s, up to &Param5& stacks.',
+          shortDescription: 'For a period of time after casting Ember Sanctuary (Support Skill), Kaede alternates Auto Attacks with Crimson Lunge to assist the Main Trekker\'s attacks.\u000bCasting Crimson Lunge increases Kaede\'s &Param2&.',
+          params: [
+            '',
+            'Auto Attack DMG',
+            '10%',
+            '6',
+            '3'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {}
+        },
+        {
+          name: 'Scarlet Weave',
+          icon: '512124',
+          description: 'When casting Crimson Lunge, Kaede unleashes an additional Crimson Lunge, dealing <color=#0abec5>&Param1&</color> of ATK as Ignis Auto Attack DMG.\u000bIncreases Crimson Lunge\'s &Param2& by <color=#0abec5>&Param3&</color>.',
+          shortDescription: 'When casting Crimson Lunge, Kaede deals an additional instance of DMG.\u000bIncreases Crimson Lunge\'s &Param2&.',
+          params: [
+            '429%/493%/557%/750%/810%/870%/990%/1041%/1093%/1200%/1286%/1363%/1440%',
+            'Auto Attack Crit Rate',
+            '20%'
+          ],
+          rarity: 1,
+          stype: 42,
+          corner: null,
+          hints: {}
+        }
+      ],
+      supportNormal: [
+        {
+          name: 'Hexblade Overflow',
+          icon: '512125',
+          description: 'Increases max ##Whirlblade#4061# stacks to <color=#ec6d21>&Param1&</color>.\u000bAfter ##Whirlblade#4061# reaches 10 stacks, each time Whirling Hexblade is fired, 1 additional blade is fired.\u000bWhen Whirling Hexblade deals DMG, increases enemies\' &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s, up to &Param5& stacks.',
+          shortDescription: 'Increases max ##Whirlblade#4061# stacks. When ##Whirlblade#4061# reaches 10 stacks, fires an additional Whirling Hexblade.\u000bWhirling Hexblade increases enemies\' &Param2&.',
+          params: [
+            '10/10/12/12/14/16/16/16/16',
+            'Ignis DMG Taken',
+            '0.5%/0.8%/1.1%/1.4%/1.7%/2%/2.2%/2.3%/2.5%',
+            '3',
+            '12'
+          ],
+          rarity: 1,
+          stype: 41,
+          corner: 1,
+          hints: {
+            4061: {
+              id: 4061,
+              name: 'Whirlblade'
+            }
+          }
+        },
+        {
+          name: 'Crimson Riposte',
+          icon: '512128',
+          description: 'Within 15s after the Main Trekker triggers ##Ignis Mark#1016#, Kaede\'s next Crimson Lunge is cast twice in a row.\u000bIncreases the &Param1& of Kaede\'s Crimson Lunge by <color=#ec6d21>&Param2&</color>. When Crimson Lunge deals DMG, increases enemies\' &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s, up to &Param6& stacks.',
+          shortDescription: 'After the Main Trekker triggers ##Ignis Mark#1016#, enhances Kaede\'s Crimson Lunge.\u000bIncreases Crimson Lunge\'s &Param1& and increases enemies\' &Param3&.',
+          params: [
+            'Crit DMG',
+            '7.5%/12%/16.5%/21%/25.5%/30%/30%/30%/30%',
+            'Ignis DMG Taken',
+            '1.5%/2.4%/3.3%/4.2%/5.1%/6%/6.6%/7%/7.5%',
+            '4',
+            '4'
+          ],
+          rarity: 1,
+          stype: 41,
+          corner: 1,
+          hints: {
+            1016: {
+              id: 1016,
+              name: 'Ignis Mark',
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+            }
+          }
+        },
+        {
+          name: 'Sisterly Encouragement',
+          icon: '512131',
+          description: 'When the squad consists only of Ignis Trekkers or Petal Bloom members, increases the squad\'s &Param1& by <color=#ec6d21>&Param2&</color> and further increases Versatile and Support Trekkers\' &Param3& by <color=#ec6d21>&Param4&</color>.',
+          shortDescription: 'When the squad consists only of Ignis Trekkers or Petal Bloom members, increases the squad\'s &Param1& and further increases Versatile and Support Trekkers\' &Param3&.',
+          params: [
+            'Crit DMG',
+            '15%/24%/33%/42%/51%/60%/66%/70.5%/75%',
+            'Crit Rate',
+            '7.5%/12%/16.5%/21%/25.5%/30%/30%/30%/30%'
+          ],
+          rarity: 1,
+          stype: 41,
+          corner: 1,
+          hints: {}
+        },
+        {
+          name: 'Amplified Spin',
+          icon: '512126',
+          description: 'After gaining ##Whirlblade#4061#, increases Spark Wheel and Whirling Hexblade\'s &Param1& by <color=#ec6d21>&Param2&</color>.\u000bWhen ##Whirlblade#4061# reaches 10 stacks, Whirling Hexblade increases enemies\' &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s, up to &Param6& stacks.',
+          shortDescription: 'Gaining ##Whirlblade#4061# increases Spark Wheel and Whirling Hexblade\'s &Param1&.\u000bWhen ##Whirlblade#4061# reaches 10 stacks, Whirling Hexblade increases enemies\' &Param3&.',
+          params: [
+            'Skill Crit Rate',
+            '5%/8%/11%/14%/17%/20%/20%/20%/20%',
+            'Ignis DMG Taken',
+            '0.7%/1.2%/1.6%/2.1%/2.5%/3%/3.4%/3.7%/4%',
+            '3',
+            '12'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 2,
+          hints: {
+            4061: {
+              id: 4061,
+              name: 'Whirlblade'
+            }
+          }
+        },
+        {
+          name: 'Radiant Burst',
+          icon: '512129',
+          description: 'If there is an Ignis Vanguard Trekker or another Petal Bloom member in the squad, casting Crimson Lunge increases the squad\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.',
+          shortDescription: 'If there is an Ignis Vanguard Trekker or another Petal Bloom member in the squad, casting Crimson Lunge increases the squad\'s &Param1&.',
+          params: [
+            'ATK',
+            '5%/8%/11%/14%/17%/20%/22%/23.5%/25%',
+            '3',
+            '4'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 2,
+          hints: {}
+        },
+        {
+          name: 'Sisterly Sanctuary',
+          icon: '512132',
+          description: 'When the Main Trekker takes DMG, immediately grants them a shield equal to <color=#ec6d21>&Param1&</color> of Kaede\'s Max Base HP for &Param2&s. This effect can be triggered once every 12s.',
+          shortDescription: 'When the Main Trekker takes DMG, grants them a Shield.',
+          params: [
+            '3.7%/6%/8.2%/10.5%/12.7%/15%/16%/17%/18%',
+            '6/6/6/6/6/6/6/6/6'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 2,
+          hints: {}
+        },
+        {
+          name: 'Whirl Resonance',
+          icon: '512127',
+          description: 'When ##Whirlblade#4061# reaches 10 stacks, increases Kaede\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.\u000bWhen Kaede is off the field, after the Main Trekker triggers ##Ignis Mark#1016# and generates ##Conflagration#4025#, increases the squad\'s &Param4& by <color=#ec6d21>&Param5&</color> for &Param6&s.',
+          shortDescription: 'When ##Whirlblade#4061# reaches 10 stacks, increases Kaede\'s &Param1&.\u000bWhen Kaede is off the field, after the Main Trekker triggers ##Ignis Mark#1016# and generates ##Conflagration#4025#, increases the squad\'s &Param4&.',
+          params: [
+            'ATK',
+            '15%/24%/33%/42%/51%/60%/66%/70.5%/75%',
+            '8',
+            'Skill Crit Rate',
+            '7.5%/12%/16.5%/21%/25.5%/30%/30%/30%/30%',
+            '4',
+            '1'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 3,
+          hints: {
+            4061: {
+              id: 4061,
+              name: 'Whirlblade'
+            },
+            1016: {
+              id: 1016,
+              name: 'Ignis Mark',
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+            },
+            4025: {
+              id: 4025,
+              name: 'Conflagration',
+              description: 'When certain Ignis Trekkers trigger a Mark, they deal DMG in a large area.'
+            }
+          }
+        },
+        {
+          name: 'Frontline Rally',
+          icon: '512130',
+          description: 'When Kaede is on the battlefield, after the Main Trekker\'s Auto Attack DMG lands a crit hit, increases Kaede\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.\u000bFor the next &Param3&s, Kaede\'s Auto Attack DMG increases enemies\' &Param5& by <color=#ec6d21>&Param6&</color> for &Param7&s, up to &Param8& stacks.',
+          shortDescription: 'When Kaede is on the battlefield, after the Main Trekker\'s Auto Attack lands a crit hit, increases Kaede\'s &Param1&.\u000bFor a period of time afterward, Kaede\'s Auto Attack DMG increases enemies\' &Param5&.',
+          params: [
+            'Auto Attack DMG',
+            '3.1%/5%/6.8%/8.7%/10.6%/12.5%/13.7%/14.6%/15.6%',
+            '8',
+            '4',
+            'Ignis DMG Taken',
+            '0.7%/1.2%/1.6%/2.1%/2.5%/3%/3.4%/3.8%/4%',
+            '2',
+            '12'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 3,
+          hints: {}
+        },
+        {
+          name: 'Maplewoods Aflame',
+          icon: '512133',
+          description: 'After any Ignis Trekker in the squad triggers ##Ignis Mark#1016#, increases Kaede\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.',
+          shortDescription: 'After any Ignis Trekker in the squad triggers ##Ignis Mark#1016#, increases Kaede\'s &Param1&.',
+          params: [
+            'ATK',
+            '2.5%/4%/5.5%/7%/8.5%/10%/11%/11.7%/12.5%',
+            '10',
+            '6'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: 3,
+          hints: {
+            1016: {
+              id: 1016,
+              name: 'Ignis Mark',
+              description: 'The generic name for all Ignis Marks.\u000bWhen triggered by specific Ignis Trekkers\' attacks, the status is removed, and a special effect is activated.'
+            }
+          }
+        }
+      ],
+      common: [
+        {
+          name: 'Wheelspin: Unleashed',
+          icon: '512141',
+          description: 'Casting Wheelspin Wildfire (Ultimate) increases Kaede\'s &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          shortDescription: 'Casting Wheelspin Wildfire (Ultimate) increases Kaede\'s &Param1&.',
+          params: [
+            'Ultimate DMG',
+            '15%/24%/33%/42%/51%/60%/66%/70.5%/75%',
+            '10'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: null,
+          hints: {}
+        },
+        {
+          name: 'Wheelspin: Stillness',
+          icon: '512142',
+          description: 'When Wheelspin Wildfire (Ultimate) deals DMG, reduces enemies\' &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.',
+          shortDescription: 'When Wheelspin Wildfire (Ultimate) deals DMG, reduces enemies\' &Param1&.',
+          params: [
+            'ATK',
+            '-6%/-9.6%/-13.2%/-16.8%/-20.4%/-24%/-26.4%/-28.2%/-30%',
+            '5'
+          ],
+          rarity: 2,
+          stype: 41,
+          corner: null,
+          hints: {}
+        },
+        {
+          name: 'Wheelspin: Blade Renewal',
+          icon: '512143',
+          description: 'While Wheelspin Wildfire (Ultimate) is active, fires 4 Wheelblades at random enemies every 2s, dealing <color=#ec6d21>&Param1&</color> of ATK as Ignis Ultimate DMG.',
+          shortDescription: 'While Wheelspin Wildfire (Ultimate) is active, periodically fires Wheelblades at random enemies.',
+          params: [
+            '30%/48%/66%/84%/102%/120%/132%/141%/150%'
+          ],
           rarity: 2,
           stype: 41,
           corner: null,

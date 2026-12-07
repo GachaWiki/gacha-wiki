@@ -59,7 +59,7 @@ export const disc = {
     {
       "name": "Evening Breeze",
       "icon": "DiscSkill_1",
-      "description": "When any Trekker triggers ##Ventus Mark#1017#, increases Ventus squadmates' ATK by <color=#ec6d21>{1}</color> for {2}s.",
+      "description": "When any Trekker triggers ##Ventus Mark#1017#, increases the ATK of Ventus Trekkers in the squad and their Minions by <color=#ec6d21>{1}</color> for {2}s.",
       "params": [
         [
           "4%",
@@ -1424,18 +1424,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 654
-      }
-    ],
-    [
-      {
-        "id": "hp",
-        "label": "HP",
-        "value": 5620
-      },
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 657
       }
     ]
   ],

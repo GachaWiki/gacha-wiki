@@ -42,6 +42,12 @@ import { Karin } from './characters/characters/karin.js';
 import { SuntideWillow } from './characters/characters/suntide-willow.js';
 import { Allie } from './characters/characters/allie.js';
 import { FirstlightNoya } from './characters/characters/firstlight-noya.js';
+import { Leafia } from './characters/characters/leafia.js';
+import { Kaede } from './characters/characters/kaede.js';
+
+// Element mark icon shown before a talent's mark reference. Served from R2 like every other
+// Stella Sora image (the files SSMarkerImage uses); the old local copies under /public are gone.
+const MARKER_ICON_PATH = 'https://k2b1c5ab57ed98e51.gachawiki.info/stella-sora/markers';
 
 // All characters data
 const allCharacters = [
@@ -86,6 +92,8 @@ const allCharacters = [
   SuntideWillow,
   Allie,
   FirstlightNoya,
+  Leafia,
+  Kaede,
 ];
 
 // Helper function to parse description with params and convert to HTML
@@ -114,7 +122,7 @@ function parseDescription(description, params) {
     /##(Ignis|Aqua|Terra|Ventus|Lux|Umbra)\s*Mark[^#]*#(\d+)#/gi,
     (match, element) => {
       const elementLower = element.toLowerCase();
-      return `<span class="talent-skill-ref" data-element="${elementLower}"><img src="/images/games/stella-sora/markers/${elementLower}_mark.png" alt="${element} Mark" class="inline-marker-icon" width="18" height="18" />${match.replace(/##([^#]+)#\d+#/, '$1')}</span>`;
+      return `<span class="talent-skill-ref" data-element="${elementLower}"><img src="${MARKER_ICON_PATH}/${elementLower}_mark.png" alt="${element} Mark" class="inline-marker-icon" width="18" height="18" />${match.replace(/##([^#]+)#\d+#/, '$1')}</span>`;
     }
   );
 

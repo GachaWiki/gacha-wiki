@@ -1,5 +1,5 @@
 // Firefly Character Data - Stella Sora
-// Generated from live game tables (Sep 8 2026 patch, v1.15.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Firefly = {
   "id": 115,
@@ -31,13 +31,13 @@ export const Firefly = {
       "name": "The Hideaway",
       "icon": "DatingSPCG_115301",
       "clue": "Visit the Academy to unlock",
-      "secondChoice": "Suddenly, she vanishes. You search everywhere and eventually spot her hair sticking up from behind a stack of books, beckoning you closer."
+      "secondChoice": "Gonna look around inside the library."
     },
     {
       "name": "Vantage Point",
       "icon": "DatingSPCG_115302",
       "clue": "Visit the Market to unlock",
-      "secondChoice": "You and Firefly watch the magic show in the crowd, but she's too short and her view is blocked.\nShe jumps anxiously, her stray hair sticking straight up. If only that counted toward her height, maybe she'd be tall enough... Alas, she can't see through her hair."
+      "secondChoice": "There's a show over there."
     }
   ],
   "giftPreferences": {
@@ -76,8 +76,8 @@ export const Firefly = {
     "description": "Firefly enters ##Artillery Form#4030# for 14s,\u000bduring which, transforms all 4 ##Avalanches#4032# into Avalanche: Floating Cannons, which take turns firing at the target, dealing <color=#fb8037>&Param1&</color> of ATK as Lux Skill DMG.\u000bAvalanche: Floating Cannons can trigger ##Lux Mark#1015# and generate ##Lucent#4028#: deals &Param2& of ATK as AoE Lux Mark DMG and inflicts 1 stack of ##Glimmer#4029#.",
     "shortDescription": "Firefly enters ##Artillery Form#4030#, transforming ##Avalanches#4032# into Avalanche: Floating Cannons to attack the target for a period of time.\u000bAvalanche: Floating Cannons can trigger ##Lux Mark#1015# and generate ##Glimmer#4028#.",
     "params": [
-      "12%/14%/16%/22%/24%/26%/29%/31%/32%/35%/38%/41%/43%",
-      "17%/22%/27%/32%/37%/42%/47%/52%/57%"
+      "12.8%/14.8%/16.7%/22.5%/24.3%/26.1%/29.7%/31.2%/32.8%/35.8%/38.4%/41%/43.6%",
+      "17%/22%/27.1%/32.2%/37.2%/42.3%/47.4%/52.5%/57.5%"
     ],
     "hints": {
       "4030": {
@@ -171,56 +171,56 @@ export const Firefly = {
           ]
         },
         {
-          "name": "HP Enhancement",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "Improved Potential: Main",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "ATK Enhancement",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "Improved Potential: Main",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "DEF Enhancement",
+          "name": "Skill DMG Boost",
           "description": "Increases Skill DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
           ]
         },
         {
-          "name": "Improved Skill: Auto Attack",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "HP Enhancement",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "Improved Potential: Generic",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
@@ -234,7 +234,7 @@ export const Firefly = {
           ]
         },
         {
-          "name": "Improved Skill: Support",
+          "name": "Skill DMG Boost",
           "description": "Increases Skill DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
@@ -254,56 +254,56 @@ export const Firefly = {
           ]
         },
         {
-          "name": "HP Enhancement",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "Improved Potential: Main",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "ATK Enhancement",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "Improved Potential: Main",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "DEF Enhancement",
+          "name": "Skill DMG Boost",
           "description": "Increases Skill DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
           ]
         },
         {
-          "name": "Improved Skill: Main",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "HP Enhancement",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "Improved Potential: Generic",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
@@ -317,7 +317,7 @@ export const Firefly = {
           ]
         },
         {
-          "name": "Improved Skill: Support",
+          "name": "Skill DMG Boost",
           "description": "Increases Skill DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
@@ -338,14 +338,14 @@ export const Firefly = {
           ]
         },
         {
-          "name": "DEF Enhancement",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "Improved Potential: Main",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
@@ -353,41 +353,6 @@ export const Firefly = {
         },
         {
           "name": "HP Enhancement",
-          "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
-          "params": [
-            "575"
-          ]
-        },
-        {
-          "name": "Improved Potential: Main",
-          "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
-          "params": [
-            "1.5%"
-          ]
-        },
-        {
-          "name": "DEF Enhancement",
-          "description": "Increases Skill DMG by <color=#0abec5>&Param1&</color>",
-          "params": [
-            "2.1%"
-          ]
-        },
-        {
-          "name": "Improved Potential: Generic",
-          "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
-          "params": [
-            "50"
-          ]
-        },
-        {
-          "name": "HP Enhancement",
-          "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
-          "params": [
-            "10"
-          ]
-        },
-        {
-          "name": "Improved Skill: Auto Attack",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
@@ -401,7 +366,42 @@ export const Firefly = {
           ]
         },
         {
-          "name": "Improved Potential: Generic",
+          "name": "Skill DMG Boost",
+          "description": "Increases Skill DMG by <color=#0abec5>&Param1&</color>",
+          "params": [
+            "2.1%"
+          ]
+        },
+        {
+          "name": "ATK Enhancement",
+          "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
+          "params": [
+            "50"
+          ]
+        },
+        {
+          "name": "DEF Enhancement",
+          "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
+          "params": [
+            "10"
+          ]
+        },
+        {
+          "name": "HP Enhancement",
+          "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
+          "params": [
+            "575"
+          ]
+        },
+        {
+          "name": "ATK Enhancement",
+          "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
+          "params": [
+            "1.5%"
+          ]
+        },
+        {
+          "name": "Skill DMG Boost",
           "description": "Increases Skill DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
@@ -421,56 +421,56 @@ export const Firefly = {
           ]
         },
         {
-          "name": "HP Enhancement",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "Improved Potential: Main",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "ATK Enhancement",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "Improved Potential: Main",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "DEF Enhancement",
+          "name": "Skill DMG Boost",
           "description": "Increases Skill DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
           ]
         },
         {
-          "name": "Improved Skill: Main",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "HP Enhancement",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "Improved Potential: Generic",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
@@ -484,7 +484,7 @@ export const Firefly = {
           ]
         },
         {
-          "name": "Improved Skill: Support",
+          "name": "Skill DMG Boost",
           "description": "Increases Skill DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
@@ -499,18 +499,18 @@ export const Firefly = {
           "name": "Armaments and Angel Heart",
           "description": "Increases Firefly's Lux DMG to elite or higher-tier targets by <color=#0abec5>&Param1&</color>.",
           "params": [
-            "0.21%"
+            "24%"
           ]
         },
         {
-          "name": "Improved Potential: Main",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "Improved Potential: Main",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
@@ -524,49 +524,49 @@ export const Firefly = {
           ]
         },
         {
-          "name": "Improved Potential: Main",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "Improved Potential: Main",
+          "name": "Skill DMG Boost",
           "description": "Increases Skill DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
           ]
         },
         {
-          "name": "Improved Skill: Auto Attack",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "ATK Enhancement",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "Improved Potential: Generic",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "HP Enhancement",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "Improved Skill: Main",
+          "name": "Skill DMG Boost",
           "description": "Increases Skill DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"

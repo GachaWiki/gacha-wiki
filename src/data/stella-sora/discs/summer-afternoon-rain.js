@@ -61,7 +61,7 @@ export const disc = {
     {
       "name": "Frosted Blossom",
       "icon": "DiscSkill_12",
-      "description": "When the main Aqua Trekker gains a shield, increases the squad's Aqua DMG by <color=#ec6d21>{1}</color> for {2}s.",
+      "description": "When the Aqua Main Trekker gains a shield, increases all friendly units' Aqua DMG by <color=#ec6d21>{1}</color> for {2}s.",
       "params": [
         [
           "5%",
@@ -331,7 +331,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1598,19 +1598,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 883
-      },
-      {
-        "id": "ultimateDamage",
-        "label": "Ultimate Damage",
-        "value": 40,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 887
       },
       {
         "id": "ultimateDamage",

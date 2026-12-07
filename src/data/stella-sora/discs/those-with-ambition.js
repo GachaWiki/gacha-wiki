@@ -67,7 +67,7 @@ export const disc = {
     {
       "name": "Dark Reckoning",
       "icon": "DiscSkill_10",
-      "description": "When the main Umbra Trekker gains a shield, increases the squad's Umbra DMG by <color=#ec6d21>{1}</color> for {2}s.",
+      "description": "When the Umbra Main Trekker gains a shield, increases all friendly units' Umbra DMG by <color=#ec6d21>{1}</color> for {2}s.",
       "params": [
         [
           "5%",
@@ -337,7 +337,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1604,19 +1604,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 883
-      },
-      {
-        "id": "umbraDamage",
-        "label": "Umbra Damage",
-        "value": 12,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 887
       },
       {
         "id": "umbraDamage",

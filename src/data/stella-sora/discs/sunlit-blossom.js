@@ -325,7 +325,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1592,19 +1592,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 932
-      },
-      {
-        "id": "skillDamage",
-        "label": "Skill Damage",
-        "value": 24,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 936
       },
       {
         "id": "skillDamage",

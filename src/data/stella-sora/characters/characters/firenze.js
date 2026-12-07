@@ -1,5 +1,5 @@
 // Firenze Character Data - Stella Sora
-// Generated from live game tables (Oct 19 2026 patch, v2.0.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Firenze = {
   "id": 110,
@@ -31,19 +31,19 @@ export const Firenze = {
       "name": "School Days",
       "icon": "DatingSPCG_110301",
       "clue": "Visit the Academy to unlock",
-      "secondChoice": "\"No, come on!\" you reply. \"It's just because I can totally tell that you were an excellent student, and I want to know the other parts of your life.\"\n\"So you're curious about my favorite food and stuff? Heh, you're pretty nosy.\""
+      "secondChoice": "Getting hungry. Gonna go to the cafeteria."
     },
     {
       "name": "The Bait",
       "icon": "DatingSPCG_110302",
       "clue": "Visit the Port to unlock",
-      "secondChoice": "Like Firenze said, she's not fishing to catch some fish, so she stays calm and relaxed even when no fish takes the bait for quite some time...\nUntil her competitive side takes over.\n\"How dare you ignore me, fish?\" She also hates to fail."
+      "secondChoice": "How about doing some night fishing?"
     },
     {
       "name": "A \"Romantic\" Stroll",
       "icon": "DatingSPCG_110303",
       "clue": "Visit the Market to unlock",
-      "secondChoice": "It turns out she regularly leaves the office to inspect commercial hubs across the city, including this one.\n\"This is the only place you see genuine market trends and real civic life,\" she explains.\n\"So this is just work to you, not a casual stroll...\" You sigh. That sounds exactly like the Firenze you know."
+      "secondChoice": "Haven't been to that area yet."
     }
   ],
   "giftPreferences": {
@@ -71,8 +71,8 @@ export const Firenze = {
     "shortDescription": "Swings the cane to strike multiple times and summons ##Shadow Clones#4002# to attack.",
     "params": [
       "32%/36%/41%/55%/60%/64%/73%/77%/80%/88%/94%/101%/107%",
-      "16%/19%/21%/29%/31%/33%/38%/40%/42%/46%/49%/53%/56%",
-      "7%/8%/9%/12%/13%/14%/16%/17%/17%/19%/20%/22%/23%",
+      "16.6%/19.1%/21.6%/29.1%/31.4%/33.8%/38.4%/40.4%/42.4%/46.4%/49.7%/53.1%/56.4%",
+      "7%/8.1%/9.1%/12.3%/13.2%/14.2%/16.2%/17%/17.9%/19.5%/20.9%/22.3%/23.7%",
       "37%/42%/48%/64%/69%/75%/85%/89%/94%/103%/110%/117%/125%",
       "39%/44%/50%/67%/73%/78%/89%/94%/98%/107%/115%/123%/131%",
       "54%/62%/70%/94%/102%/109%/124%/131%/137%/150%/161%/171%/182%"
@@ -91,9 +91,10 @@ export const Firenze = {
     "shortDescription": "Unleashes combo slashes with the cane sword, dealing multiple instances of DMG. Casting the Main Skill can summon ##Shadow Clones#4002# and trigger combo slashes. The Main Skill and ##Shadow Clones#4002# can trigger ##Umbra Mark#1019#.",
     "params": [
       "109%/125%/142%/191%/206%/221%/252%/265%/278%/304%/326%/348%/370%",
-      "40%/46%/52%/70%/76%/82%/93%/98%/103%/113%/121%/129%/137%",
+      "40.5%/46.6%/52.7%/70.9%/76.6%/82.3%/93.7%/98.5%/103.4%/113.1%/121.2%/129.3%/137.4%",
       "37%/48%/59%/70%/81%/92%/103%/114%/125%",
-      "4%/5%/6%/7%/9%/10%/11%/12%/14%"
+      "4.1%/5.3%/6.6%/7.8%/9%/10.3%/11.5%/12.7%/14%",
+      "5"
     ],
     "hints": {
       "4002": {
@@ -121,7 +122,8 @@ export const Firenze = {
       "108%/124%/141%/189%/204%/220%/250%/263%/276%/302%/323%/345%/367%",
       "32%/37%/41%/56%/60%/65%/73%/77%/81%/89%/95%/101%/108%",
       "37%/48%/59%/70%/81%/92%/103%/114%/125%",
-      "4%/5%/6%/7%/9%/10%/11%/12%/14%"
+      "4.1%/5.3%/6.6%/7.8%/9%/10.3%/11.5%/12.7%/14%",
+      "5"
     ],
     "hints": {
       "4002": {
@@ -149,7 +151,8 @@ export const Firenze = {
       "176%/203%/229%/309%/333%/358%/408%/429%/450%/492%/528%/563%/598%",
       "396%/455%/515%/693%/748%/804%/914%/962%/1009%/1104%/1184%/1263%/1342%",
       "37%/48%/59%/70%/81%/92%/103%/114%/125%",
-      "4%/5%/6%/7%/9%/10%/11%/12%/14%"
+      "4.1%/5.3%/6.6%/7.8%/9%/10.3%/11.5%/12.7%/14%",
+      "5"
     ],
     "hints": {
       "1019": {

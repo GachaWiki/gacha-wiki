@@ -1,6 +1,7 @@
+// Stella Sora disc data: generated from the live v2.2 game tables (Dec 3 2026 patch).
 export const disc = {
   "id": 214001,
-    "name": "Meowing Cat",
+  "name": "Meowing Cat God",
   "icon": "/stella/assets/outfit_4001_b.png",
   "background": "/stella/assets/4001.png",
   "variants": {
@@ -20,9 +21,9 @@ export const disc = {
     "DMG RES"
   ],
   "mainSkill": {
-  "name": "Meowing Cat",
+    "name": "Meowing Cat God",
     "icon": "DiscSkill_214001",
-    "description": "Increases the squad's Ignis DMG by <color=#ec6d21>{1}</color>.\u000bWhen the main Ignis Trekker casts a skill, increases the ATK of Ignis Trekkers in the squad by {2} for {3}s. The main Ignis Trekker gains Blazing Armor: reduces DMG taken by {4} for {5}s.",
+    "description": "Increases the squad's Ignis DMG by <color=#ec6d21>{1}</color>.\u000bWhen the main Ignis Trekker casts a skill, increases the ATK of Ignis Trekkers in the squad and their Minions by {2} for {3}s. The main Ignis Trekker gains Blazing Armor: Reduces DMG taken by {4} for {5}s.",
     "params": [
       [
         "10%",
@@ -148,7 +149,7 @@ export const disc = {
     {
       "name": "Destructive Aura",
       "icon": "DiscSkill_1",
-      "description": "When the target is killed, if the main Trekker is inflicted with Blazing Armor, increases Ignis squadmates' ATK by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "description": "When the target is killed, if the Main Trekker has Blazing Armor, increases the ATK of Ignis Trekkers in the squad and their Minions by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
       "params": [
         [
           "1%",
@@ -343,7 +344,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1610,19 +1611,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 932
-      },
-      {
-        "id": "ignisDamage",
-        "label": "Ignis Damage",
-        "value": 15,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 936
       },
       {
         "id": "ignisDamage",

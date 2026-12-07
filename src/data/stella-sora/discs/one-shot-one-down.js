@@ -341,7 +341,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1608,19 +1608,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 883
-      },
-      {
-        "id": "ignisDamage",
-        "label": "Ignis Damage",
-        "value": 12,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 887
       },
       {
         "id": "ignisDamage",

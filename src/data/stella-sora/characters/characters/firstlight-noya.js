@@ -1,5 +1,5 @@
 // Firstlight Noya Character Data - Stella Sora
-// Generated from live game tables (Oct 19 2026 patch, v2.0.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const FirstlightNoya = {
   "id": 162,
@@ -31,13 +31,13 @@ export const FirstlightNoya = {
       "name": "A Bitter Defeat",
       "icon": "DatingSPCG_162301",
       "clue": "Visit the streets of Filanis to unlock",
-      "secondChoice": "The player eagerly challenges her to a match, and the crowd starts cheering her on. She looks at you, and you nod. You have never seen Alina play chess before—you did not even know she knew how.\nWith your approval, a confident smile spreads across Alina's face, as if to say: Guess I have no choice. Watch this!"
+      "secondChoice": "There's a board game stall ahead."
     },
     {
       "name": "Warmth",
       "icon": "DatingSPCG_162302",
-      "clue": "Visit Insura to unlock",
-      "secondChoice": "It is late at night. You and Alina place the blankets by the fire, hoping they will dry.\nTo avoid catching a cold from sleeping on the floor, you sit by the fire with her, chatting about random things to stay awake.\n\"The desert has a very different kind of scenery. When evening comes, it feels like the whole world is painted gold...\"\n\"And the people living in that city have their own rules...\""
+      "clue": "Visit Insula to unlock",
+      "secondChoice": "It's pouring. Stay the night."
     }
   ],
   "giftPreferences": {
@@ -70,7 +70,7 @@ export const FirstlightNoya = {
       "21%/25%/28%/37%/40%/43%/49%/52%/55%/60%/64%/68%/72%",
       "30%/35%/39%/53%/57%/62%/70%/74%/77%/85%/91%/96%/102%",
       "DMG multiplier",
-      "4.2%/4.9%/5.5%/7.5%/8.1%/8.7%/9.9%/10.4%/10.9%"
+      "4.2%/4.9%/5.5%/7.5%/8.1%/8.7%/9.9%/10.4%/10.9%/12%/12.5%/13%/13.5%"
     ],
     "hints": {
       "4029": {
@@ -88,7 +88,7 @@ export const FirstlightNoya = {
       "36%/42%/47%/64%/69%/74%/84%/89%/93%/102%/109%/116%/123%",
       "64%/74%/84%/113%/122%/131%/149%/156%/164%/180%/193%/205%/216%",
       "23%/26%/30%/40%/43%/46%/52%/55%/58%/64%/68%/72%/76%",
-      "21%/27%/33%/39%/45%/51%/58%/64%/70%/0%/0%/0%/0%"
+      "21%/27%/33%/39%/45%/51%/58%/64%/70%"
     ],
     "hints": {
       "1015": {
@@ -117,7 +117,7 @@ export const FirstlightNoya = {
       "52%/60%/67%/91%/98%/105%/120%/126%/132%/145%/155%/165%/176%",
       "54%/62%/70%/94%/102%/109%/124%/131%/137%/150%/161%/171%/182%",
       "92%/106%/120%/161%/174%/187%/213%/224%/235%/257%/276%/294%/312%",
-      "21%/27%/33%/39%/45%/51%/58%/64%/70%/0%/0%/0%/0%"
+      "21%/27%/33%/39%/45%/51%/58%/64%/70%"
     ],
     "hints": {
       "1015": {
@@ -148,9 +148,9 @@ export const FirstlightNoya = {
       "54%/63%/71%/95%/103%/111%/126%/132%/139%/153%/163%/173%/183%",
       "109%/125%/142%/191%/206%/221%/252%/265%/278%/305%/327%/346%/366%",
       "Crit Rate",
-      "7.1%/8.2%/9.2%/12.5%/13.5%/14.5%/16.5%/17.3%/18.2%",
-      "",
-      "21%/27%/33%/39%/45%/51%/58%/64%/70%/0%/0%/0%/0%"
+      "7.1%/8.2%/9.2%/12.5%/13.5%/14.5%/16.5%/17.3%/18.2%/20%/21.4%/22.7%/24%",
+      "30",
+      "21%/27%/33%/39%/45%/51%/58%/64%/70%"
     ],
     "hints": {
       "1015": {

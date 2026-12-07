@@ -1,5 +1,5 @@
 // Wraith Character Data - Stella Sora
-// Generated from live game tables (Oct 19 2026 patch, v2.0.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Wraith = {
   "id": 143,
@@ -31,19 +31,19 @@ export const Wraith = {
       "name": "A Rare Find",
       "icon": "DatingSPCG_143301",
       "clue": "Visit the Market to unlock",
-      "secondChoice": "After winding through a maze of alleys, you finally reach the shop.\n\nIt's a trove of oddities. Just as you're about to dive into the clutter, a rare, sharp gasp comes from behind you.\n\n\"No way... It's real!\"\n\nWraith is holding up a seemingly ordinary pair of nippers, but the blades catch the light with a blinding, razor-sharp glint."
+      "secondChoice": "Haven't been to that area yet."
     },
     {
       "name": "\"Hot\" Springs?",
       "icon": "DatingSPCG_143302",
       "clue": "Visit the Cave to unlock",
-      "secondChoice": "You thought you hit a dead end at a stone wall, but Wraith flips a hidden switch, and the rock grinds open.\n\nBefore you can react, a natural bathhouse is revealed.\n\n\"I put a lot of work into fixing this place up.\"\n\n\"But seeing that look on your face? Totally worth it.\"\n\n\"Hop in. Don't worry, the water's pristine.\"\n\nShe disappears behind a screen to wash up. Not wanting to be rude, you decide to give this outdoor bath a try. However..."
+      "secondChoice": "Keep exploring deeper."
     },
     {
       "name": "Watermelon Ice Pop",
       "icon": "DatingSPCG_143303",
       "clue": "Visit the Dessert Shop to unlock",
-      "secondChoice": "\"Thanks for waiting. Here is your seasonal special.\"\nWhen the waiter sets the dessert down in front of her, Wraith just stares at it.\n\"Watermelon...? Dessert shops serve fruit?\"\n\"No, it's an ice pop.\"\n\"So they slice the watermelon and freeze it?\"\n\"It's just shaped like a watermelon...\""
+      "secondChoice": "Haven't had enough. Let's order some more."
     }
   ],
   "giftPreferences": {
@@ -70,14 +70,14 @@ export const Wraith = {
     "description": "Wields the bayonet to attack targets of different distances in different ways.\u000bSlashes nearby targets with combo strikes:\u000bStrike 1: <color=#ec6d21>&Param1&</color> of ATK as Ventus Auto ATK DMG.\u000bStrike 2: <color=#ec6d21>&Param2&</color> of ATK as Ventus Auto ATK DMG.\u000bStrike 3: <color=#ec6d21>&Param3& x3</color> of ATK as Ventus Auto ATK DMG.\u000bStrike 4: <color=#ec6d21>&Param4& x4</color> of ATK as Ventus Auto ATK DMG.\u000bStrike 5: <color=#ec6d21>&Param5& x3</color> of ATK as Ventus Auto ATK DMG.\u000bStrike 6: <color=#ec6d21>&Param6&</color> of ATK as Ventus Auto ATK DMG.\u000bShoots distant targets:\u000bStrike 1: <color=#ec6d21>&Param7& x2</color> of ATK as Ventus Auto ATK DMG.\u000bStrike 2: <color=#ec6d21>&Param7& x3</color> of ATK as Ventus Auto ATK DMG.\u000bStrike 3: Fires lasers, dealing <color=#ec6d21>&Param8&</color> of ATK as Ventus Auto ATK DMG.",
     "shortDescription": "Wields the bayonet to attack targets of different distances in different ways.",
     "params": [
-      "26%/30%/33%/45%/49%/52%/60%/63%/66%/72%/77%/83%/88%",
+      "26.1%/30%/33.9%/45.6%/49.2%/52.9%/60.2%/63.3%/66.4%/72.7%/77.9%/83.1%/88.3%",
       "30%/35%/40%/53%/57%/62%/70%/74%/77%/85%/91%/97%/103%",
-      "22%/26%/29%/39%/42%/45%/52%/54%/57%/63%/67%/72%/76%",
-      "21%/25%/28%/38%/41%/44%/50%/52%/55%/60%/64%/69%/73%",
-      "22%/26%/29%/39%/42%/45%/52%/54%/57%/63%/67%/72%/76%",
+      "22.6%/26%/29.4%/39.5%/42.7%/45.8%/52.2%/54.9%/57.6%/63%/67.5%/72%/76.5%",
+      "21.7%/25%/28.2%/38%/41%/44.1%/50.2%/52.8%/55.4%/60.6%/64.9%/69.2%/73.6%",
+      "22.6%/26%/29.4%/39.5%/42.7%/45.8%/52.2%/54.9%/57.6%/63%/67.5%/72%/76.5%",
       "99%/113%/128%/173%/186%/200%/228%/240%/252%/275%/295%/315%/334%",
       "54%/62%/70%/94%/102%/109%/124%/131%/137%/150%/161%/172%/183%",
-      "22%/25%/28%/38%/41%/44%/51%/53%/56%/61%/66%/70%/75%"
+      "22.1%/25.5%/28.8%/38.7%/41.8%/44.9%/51.1%/53.8%/56.5%/61.8%/66.2%/70.6%/75.1%"
     ],
     "hints": {}
   },
@@ -89,7 +89,7 @@ export const Wraith = {
     "params": [
       "49%/57%/64%/86%/93%/100%/114%/120%/126%/137%/147%/157%/167%",
       "76%/88%/99%/133%/144%/155%/175%/184%/194%/211%/227%/242%/258%",
-      "8%/11%/13%/16%/18%/21%/23%/26%/28%"
+      "8.5%/11%/13.5%/16.1%/18.6%/21.1%/23.7%/26.2%/28.7%"
     ],
     "hints": {
       "1017": {
@@ -108,7 +108,7 @@ export const Wraith = {
     "params": [
       "130%/149%/169%/227%/246%/264%/300%/316%/331%/363%/388%/414%/440%",
       "152%/174%/197%/265%/287%/308%/350%/368%/387%/423%/453%/484%/514%",
-      "8%/11%/13%/16%/18%/21%/23%/26%/28%"
+      "8.5%/11%/13.5%/16.1%/18.6%/21.1%/23.7%/26.2%/28.7%"
     ],
     "hints": {
       "1017": {
@@ -127,7 +127,7 @@ export const Wraith = {
     "params": [
       "31%/35%/40%/54%/58%/62%/71%/75%/78%/86%/92%/98%/104%",
       "633%/728%/823%/1107%/1196%/1284%/1462%/1538%/1613%/1765%/1892%/2018%/2145%",
-      "8%/11%/13%/16%/18%/21%/23%/26%/28%"
+      "8.5%/11%/13.5%/16.1%/18.6%/21.1%/23.7%/26.2%/28.7%"
     ],
     "hints": {
       "1017": {

@@ -1,5 +1,5 @@
 // Chaton Character Data - Stella Sora
-// Generated from live game tables (Sep 8 2026 patch, v1.15.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Chaton = {
   "id": 114,
@@ -31,13 +31,13 @@ export const Chaton = {
       "name": "Gimme Sugar",
       "icon": "DatingSPCG_114301",
       "clue": "Visit the Dessert Shop to unlock",
-      "secondChoice": "You try to keep up, not wanting to let her wolf them down alone, but your throat protests."
+      "secondChoice": "Haven't had enough. Let's order some more."
     },
     {
       "name": "Not Her Day",
       "icon": "DatingSPCG_114302",
       "clue": "Visit the Market to unlock",
-      "secondChoice": "First shot—miss. \"This trigger's too light.\"\nSecond shot—miss. \"This gun's off balance.\"\nThird shot—miss. \"The sights must be off.\""
+      "secondChoice": "There's an event you can join in the game area."
     }
   ],
   "giftPreferences": {
@@ -64,8 +64,8 @@ export const Chaton = {
     "description": "Fires rapidly at the target. Each shot deals <color=#fb8037>&Param1&</color> of ATK as Ignis Auto Attack DMG.\u000bMagazine contains 30 ammo.\u000bWhen Chaton is in the ##Evil Eye Unleashed#4035# state, upgrades &Param3& (Auto Attack) to Dark Burst, each shot dealing <color=#fb8037>&Param2&</color> of ATK as Ignis Ultimate DMG and consuming no ammo.",
     "shortDescription": "Fires rapidly at the target, dealing DMG.",
     "params": [
-      "20%/23%/26%/36%/39%/42%/47%/50%/52%/57%/61%/66%/70%",
-      "8%/9%/11%/15%/16%/17%/19%/20%/21%/24%/25%/27%/29%",
+      "20.7%/23.8%/26.9%/36.2%/39.1%/42%/47.8%/50.3%/52.7%/57.7%/61.8%/66%/70.1%",
+      "8.6%/9.9%/11.2%/15%/16.2%/17.4%/19.9%/20.9%/21.9%/24%/25.7%/27.4%/29.1%",
       "Full-Auto Trigger"
     ],
     "hints": {
@@ -86,7 +86,7 @@ export const Chaton = {
       "64%/74%/83%/112%/121%/130%/148%/156%/163%/179%/191%/204%/217%",
       "62%/72%/81%/109%/118%/127%/144%/152%/159%/174%/187%/199%/212%",
       "Sniper Operation",
-      "28%/37%/45%/54%/63%/71%/80%/88%/97%",
+      "28.7%/37.2%/45.8%/54.4%/63%/71.5%/80.1%/88.7%/97.2%",
       "14"
     ],
     "hints": {
@@ -112,9 +112,9 @@ export const Chaton = {
     "description": "Rolls toward the target and fires Penetrating Bullets, penetrating the target and dealing <color=#fb8037>&Param1&</color> of ATK as Ignis Skill DMG. This action is performed 3 times in succession.\u000b&Param2& (Support Skill) can trigger ##Ignis Mark#1016# and generate Conflagration: deals &Param3& of ATK as Ignis Mark DMG.",
     "shortDescription": "Rolls toward the target while firing, dealing DMG.\u000bThe Support Skill can trigger ##Ignis Mark#1016# and generate Conflagration.",
     "params": [
-      "205%/236%/266%/359%/387%/416%/474%/498%/523%/572%/613%/654%/695%",
+      "205.2%/236%/266.7%/359.1%/387.8%/416.6%/474%/498.6%/523.2%/572.5%/613.5%/654.5%/695.6%",
       "Blitz Assault",
-      "28%/37%/45%/54%/63%/71%/80%/88%/97%"
+      "28.7%/37.2%/45.8%/54.4%/63%/71.5%/80.1%/88.7%/97.2%"
     ],
     "hints": {
       "1016": {
@@ -135,11 +135,11 @@ export const Chaton = {
       "180%/207%/234%/316%/341%/366%/417%/438%/460%/503%/539%/575%/611%",
       "15",
       "Dark Evil Eye",
-      "28%/37%/45%/54%/63%/71%/80%/88%/97%",
+      "28.7%/37.2%/45.8%/54.4%/63%/71.5%/80.1%/88.7%/97.2%",
       "15",
       "Ultimate DMG",
       "20%",
-      "Movespeed",
+      "Movement SPD",
       "30%"
     ],
     "hints": {
@@ -415,7 +415,7 @@ export const Chaton = {
           "name": "Target Indicator",
           "description": "While ##Evil Eye Unleashed#4035# is active, increases Chaton's Ultimate DMG by <color=#0abec5>&Param1&</color>",
           "params": [
-            "0.58%"
+            "30%"
           ]
         },
         {
@@ -497,7 +497,7 @@ export const Chaton = {
           "name": "Shooting Metronome",
           "description": "Increases Chaton's Ignis DMG dealt to elite or higher-tier targets by <color=#0abec5>&Param1&</color>",
           "params": [
-            "0.18%"
+            "24%"
           ]
         },
         {

@@ -1,3 +1,6 @@
+// Ridge Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Ridge = {
   "id": 116,
   "name": "Ridge",
@@ -49,6 +52,12 @@ export const Ridge = {
       "icon": "DatingSPCG_116302",
       "clue": "Visit the Dessert Shop to unlock",
       "secondChoice": "Haven't had enough. Let's order some more."
+    },
+    {
+      "name": "A Taste of Competition",
+      "icon": "DatingSPCG_116303",
+      "clue": "Visit Hot Spring Resort to unlock",
+      "secondChoice": "Wander around for a bit."
     }
   ],
   "giftPreferences": {
@@ -65,11 +74,11 @@ export const Ridge = {
   "normalAttack": {
     "name": "Sprout Bomb",
     "icon": "Icon/Skill/11601_Normal",
-    "description": "Fires energy rounds, each dealing <color=#fb8037>&Param1& of ATK</color> as Terra DMG. Magazine capacity: 24.\u000bWhen close, swings the shovel cannon to attack, dealing <color=#fb8037>&Param3& of ATK</color> as AoE Terra DMG.",
+    "description": "Fires energy rounds, each dealing <color=#fb8037>&Param1&</color> of ATK as Terra Auto Attack DMG. Magazine capacity: 24.\u000bWhen close to the target, swings the shovel cannon to attack, dealing <color=#fb8037>&Param3&</color> of ATK as AoE Terra Auto Attack DMG.",
     "shortDescription": "Fires consecutive energy rounds to deal DMG.",
     "params": [
       "5.2%/5.7%/6.2%/7.7%/8.3%/8.8%/9.8%/10.3%/10.9%/11.9%/12.4%/12.9%/13.4%",
-      "Character.Main,Ammo,116,10K",
+      "",
       "8.9%/9.8%/10.7%/13.3%/14.2%/15.1%/16.9%/17.8%/18.6%/20.4%/21.3%/22.2%/23.1%"
     ],
     "hints": {}
@@ -77,7 +86,7 @@ export const Ridge = {
   "skill": {
     "name": "Bean Cyclone",
     "icon": "Icon/Skill/11601_Skill_Main",
-    "description": "Swings the shovel cannon, dealing <color=#fb8037>&Param1& of ATK</color> as Terra DMG. Fires seeds, dealing <color=#fb8037>&Param2& of ATK</color> as AoE Terra DMG and reducing the target's Movement SPD by &Param3& for &Param4&s.\u000bAfter casting a skill, reloads the magazine and enhances Auto Attacks: Increases Fire Rate without consuming ammo for &Param5&s.\u000bBean Cyclone (Main Skill) can trigger ##Terra Mark: Earth Vein#2029#, dealing &Param6& of ATK as AoE Terra Mark DMG.",
+    "description": "Swings the shovel cannon, dealing <color=#fb8037>&Param1&</color> of ATK as Terra Skill DMG. Fires seeds, dealing <color=#fb8037>&Param2&</color> of ATK as AoE Terra Skill DMG and reducing the target's Movement SPD by &Param3& for &Param4&s.\u000bAfter casting a skill, reloads the magazine and enhances Auto Attacks: Increases Fire Rate without consuming ammo for &Param5&s.\u000bBean Cyclone (Main Skill) can trigger ##Terra Mark: Earth Vein#2029#, dealing &Param6& of ATK as AoE Terra Mark DMG.",
     "shortDescription": "Swings the shovel cannon to fire seeds, dealing DMG.\u000bAfter casting a Skill, reloads the magazine and enhances Auto Attacks.\u000bThe Main Skill can trigger ##Terra Mark: Earth Vein#1020#.",
     "params": [
       "28.3%/31.1%/34%/42.5%/45.3%/48.1%/53.8%/56.6%/59.4%/65.1%/67.9%/70.8%/73.6%",
@@ -88,12 +97,6 @@ export const Ridge = {
       "20.5%/24.5%/28.6%/32.7%/36.8%/40.9%/45%/49.1%/53.2%"
     ],
     "hints": {
-      "1020": {
-        "id": 1020,
-        "name": "Terra Mark",
-        "description": "The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers' attacks, the status is removed, and a special effect is activated.",
-        "params": []
-      },
       "2029": {
         "id": 2029,
         "name": "Terra Mark: Earth Vein",
@@ -106,7 +109,7 @@ export const Ridge = {
   "supportSkill": {
     "name": "Floral Storm",
     "icon": "Icon/Skill/11601_Skill_Support",
-    "description": "Showers seeds over time, dealing <color=#fb8037>&Param1& of ATK x6</color> as AoE Terra DMG and inflicting ##Terra Mark: Earth Vein#2029# and Seed Orb.\u000bSeed Orb: lasts &Param2&s; when friendly units trigger ##Terra Mark#1020# on targets with Seed Orbs, deals <color=#fb8037>&Param3&</color> of Ridge's ATK as AoE Terra DMG.",
+    "description": "Showers seeds over time, dealing <color=#fb8037>&Param1& x6</color> of ATK as AoE Terra Skill DMG and inflicting ##Terra Mark: Earth Vein#2029# and Seed Orb.\u000bSeed Orb: lasts &Param2&s; when friendly units trigger ##Terra Mark#1020# on targets with Seed Orbs, deals <color=#fb8037>&Param3&</color> of Ridge's ATK as AoE Terra Skill DMG.",
     "shortDescription": "Showers seeds over time, dealing continuous DMG. Inflicts ##Terra Mark: Earth Vein#2029# and Seed Orb.\u000bSeed Orb: when friendly units trigger ##Terra Mark#1020# on targets with Seed Orbs, they can deal DMG.",
     "params": [
       "44%/48%/52%/66%/70%/74%/83%/87%/92%/101%/105%/109%/114%",
@@ -114,16 +117,16 @@ export const Ridge = {
       "50%/55%/60%/75%/80%/85%/95%/100%/105%/115%/120%/125%/130%"
     ],
     "hints": {
-      "1020": {
-        "id": 1020,
-        "name": "Terra Mark",
-        "description": "The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers' attacks, the status is removed, and a special effect is activated.",
-        "params": []
-      },
       "2029": {
         "id": 2029,
         "name": "Terra Mark: Earth Vein",
         "description": "A special status applied to the target by some Terra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Terra Trekkers. When triggered, removes the status and activates special effects.",
+        "params": []
+      },
+      "1020": {
+        "id": 1020,
+        "name": "Terra Mark",
+        "description": "The generic name for all Terra Marks.\u000bWhen triggered by specific Terra Trekkers' attacks, the status is removed, and a special effect is activated.",
         "params": []
       }
     },
@@ -132,7 +135,7 @@ export const Ridge = {
   "ultimate": {
     "name": "Harvest Rhapsody",
     "icon": "Icon/Skill/11601_Ultra",
-    "description": "Attacks Shrubshrews Warriors consecutively, dealing <color=#fb8037>&Param1& of ATK x5</color> and <color=#fb8037>&Param2& of ATK</color> as AoE Terra DMG.",
+    "description": "Attacks Shrubshrews Warriors consecutively, dealing <color=#fb8037>&Param1& x5</color> and <color=#fb8037>&Param2&</color> of ATK as AoE Terra Ultimate DMG.",
     "shortDescription": "Attacks Shrubshrews Warriors consecutively to deal DMG.",
     "params": [
       "85%/94%/102%/128%/136%/145%/162%/170%/179%/196%/204%/213%/221%",

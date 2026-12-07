@@ -61,7 +61,7 @@ export const disc = {
     {
       "name": "Decisive Strike",
       "icon": "DiscSkill_1",
-      "description": "When a Lux main Trekker hits a target, increases all Lux squadmates' ATK by <color=#ec6d21>{1}</color> for {3}s.\u000bWhen any Lux Trekker hits a stunned target, increases this effect by an additional <color=#ec6d21>{2}</color> for {4}s.",
+      "description": "When a Lux Main Trekker hits a target with a skill, increases the ATK of Lux Trekkers in the squad and their Minions by <color=#ec6d21>{1}</color> for {3}s.\u000bWhen any Lux Trekker hits a stunned target or a target under Resilience Break, increases this effect by an additional <color=#ec6d21>{2}</color> for {4}s.",
       "params": [
         [
           "2.5%",
@@ -341,7 +341,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1608,19 +1608,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 932
-      },
-      {
-        "id": "luxDamage",
-        "label": "Lux Damage",
-        "value": 15,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 936
       },
       {
         "id": "luxDamage",

@@ -1,5 +1,5 @@
 // Nanoha Character Data - Stella Sora
-// Generated from live game tables (Oct 19 2026 patch, v2.0.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Nanoha = {
   "id": 119,
@@ -31,19 +31,19 @@ export const Nanoha = {
       "name": "Customized Sweetness",
       "icon": "DatingSPCG_119301",
       "clue": "Visit the Dessert Shop to unlock",
-      "secondChoice": "\"One of these little cakes is made just for you, with all your favorite flavors mixed in. Would you care to guess which one?\"\n\nExcited by the fun challenge, you dive in and start tasting them one by one."
+      "secondChoice": "Haven't had enough. Let's order some more."
     },
     {
       "name": "The Best Maid",
       "icon": "DatingSPCG_119302",
       "clue": "Visit the Market to unlock",
-      "secondChoice": "You go first and dispatch five darts. Unfortunately, none of them hit the spot exactly, leaving you a little frustrated.\n\n\"Please, allow Nanoha to win this for you,\" Amidst the noisy crowd, Nanoha whispers softly into your ear."
+      "secondChoice": "There's an event you can join in the game area."
     },
     {
       "name": "Maid Attendant",
       "icon": "DatingSPCG_119303",
       "clue": "Visit the Academy to unlock",
-      "secondChoice": "Because of Nanoha's maid outfit, the two of you became the center of attention the moment you walked in.\n\nAnd since she stayed quietly at your side the whole time, people around the class started whispering to each other, wondering if you might come from some prominent family."
+      "secondChoice": "Getting hungry. Gonna go to the cafeteria."
     }
   ],
   "giftPreferences": {
@@ -70,9 +70,9 @@ export const Nanoha = {
     "description": "Throws multiple darts.\u000bStrike 1: <color=#ec6d21>&Param1& x2</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 2: <color=#ec6d21>&Param2& x2</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 3: <color=#ec6d21>&Param3& x3</color> of ATK as Ventus Auto Attack DMG.",
     "shortDescription": "Throws a number of darts.",
     "params": [
-      "15%/17%/19%/26%/28%/30%/35%/37%/38%/42%/45%/48%/51%",
-      "15%/17%/19%/26%/28%/30%/35%/37%/38%/42%/45%/48%/51%",
-      "22%/25%/28%/39%/42%/45%/51%/54%/56%/62%/66%/71%/75%"
+      "15.2%/17.5%/19.8%/26.6%/28.8%/30.9%/35.2%/37%/38.8%/42.5%/45.6%/48.6%/51.7%",
+      "15.2%/17.5%/19.8%/26.6%/28.8%/30.9%/35.2%/37%/38.8%/42.5%/45.6%/48.6%/51.7%",
+      "22.3%/25.6%/28.9%/39.1%/42.1%/45.3%/51.5%/54.2%/56.9%/62.2%/66.6%/71.2%/75.6%"
     ],
     "hints": {}
   },
@@ -82,7 +82,7 @@ export const Nanoha = {
     "description": "Throws two sunflower shurikens, each flying back and forth 8 times and dealing <color=#ec6d21>&Param1&</color> of ATK as Ventus Skill DMG.\u000bFlowers Dance (Main Skill) can trigger ##Ventus Mark#1017# and create a Blossom, dealing &Param2& of ATK as AoE Ventus Mark DMG.",
     "shortDescription": "Throws sunflower shurikens that strike the target and return. The Main Skill can trigger ##Ventus Mark#1017# and create a Blossom.",
     "params": [
-      "6%/7%/8%/12%/13%/14%/15%/16%/17%/19%/20%/21%/23%",
+      "6.9%/7.9%/8.9%/12%/13%/14%/15.8%/16.6%/17.5%/19%/20.4%/21.9%/23.1%",
       "31%/40%/49%/58%/67%/77%/86%/95%/104%"
     ],
     "hints": {
@@ -100,7 +100,7 @@ export const Nanoha = {
     "description": "Conjures an exploding sunflower that fires 12 shurikens, each dealing <color=#ec6d21>&Param1&</color> of ATK as Ventus Skill DMG.\u000bFlowers Bloom (Support Skill) can trigger ##Ventus Mark#1017# and create a Blossom, dealing &Param2& of ATK as AoE Ventus Mark DMG.",
     "shortDescription": "Conjures an exploding sunflower that fires multiple shurikens. The Support Skill can trigger ##Ventus Mark#1017# and create a Blossom.",
     "params": [
-      "25%/29%/33%/45%/49%/52%/59%/63%/66%/72%/77%/82%/87%",
+      "25.9%/29.8%/33.7%/45.3%/49%/52.6%/59.9%/63%/66.1%/72.3%/77.5%/82.7%/87.8%",
       "31%/40%/49%/58%/67%/77%/86%/95%/104%"
     ],
     "hints": {
@@ -118,9 +118,9 @@ export const Nanoha = {
     "description": "Generates 2 stationary clones that attack enemies with shurikens, dealing of ATK<color=#ec6d21>&Param1& x2, <color=#ec6d21>&Param2& x2</color>, and <color=#ec6d21></color>&Param3& x3</color> as Ventus Ultimate DMG.\u000bEach clone lasts for 25s. Up to 2 clones can be present simultaneously.\u000bWhen a clone deals DMG, it can trigger ##Ventus Mark#1017# and create a Blossom, dealing &Param4& of ATK as AoE Ventus Mark DMG.",
     "shortDescription": "Generates clones that attack enemies. The clones can trigger ##Ventus Mark#1017# and create a Blossom.",
     "params": [
-      "19%/22%/25%/33%/36%/39%/44%/47%/49%/54%/58%/61%/65%",
-      "19%/22%/25%/33%/36%/39%/44%/47%/49%/54%/58%/61%/65%",
-      "28%/32%/37%/49%/53%/57%/65%/69%/72%/79%/85%/90%/96%",
+      "19.4%/22.3%/25.2%/33.9%/36.7%/39.4%/44.8%/47.1%/49.5%/54.1%/58%/61.9%/65.7%",
+      "19.4%/22.3%/25.2%/33.9%/36.7%/39.4%/44.8%/47.1%/49.5%/54.1%/58%/61.9%/65.7%",
+      "28.4%/32.7%/37%/49.8%/53.8%/57.7%/65.7%/69.1%/72.5%/79.4%/85%/90.7%/96.4%",
       "31%/40%/49%/58%/67%/77%/86%/95%/104%"
     ],
     "hints": {

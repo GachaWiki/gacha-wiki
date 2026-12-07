@@ -1,5 +1,5 @@
 // Minova Character Data - Stella Sora
-// Generated from live game tables (Oct 19 2026 patch, v2.0.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Minova = {
   "id": 132,
@@ -31,19 +31,19 @@ export const Minova = {
       "name": "Bioluminescence",
       "icon": "DatingSPCG_132301",
       "clue": "Visit the Cave to unlock",
-      "secondChoice": "Minova gazes at the scene in awe.\n\n\"Look, if you collect the sap from the plants like this...\"\n\nYou cut a leaf, and a fluorescent sap drips into the container."
+      "secondChoice": "Keep exploring deeper."
     },
     {
       "name": "Borrowing Books",
       "icon": "DatingSPCG_132303",
       "clue": "Visit the Academy to unlock",
-      "secondChoice": "\"Look!\" She pulls out \"An Introduction to Artifact Appraisal.\" \"Read this and you won't get scammed by shady merchants.\"\n\nShe hands it to you with an awkward smile. \"Hope it helps on your journey.\""
+      "secondChoice": "Gonna look around inside the library."
     },
     {
       "name": "Deceptive Packaging",
       "icon": "DatingSPCG_132304",
       "clue": "Visit Hot Spring Resort to unlock",
-      "secondChoice": "Unlike the other shops, this one offered all kinds of bowls, plates, and other food items, many of them rare pieces specially made for the resort or released as collaboration items. Minova, however, was clearly not interested in those. She wanted something more modern feel.\n\nThen the two of you spotted a strangely shaped lollipop, which immediately caught Minova's eye."
+      "secondChoice": "Wander around for a bit."
     }
   ],
   "giftPreferences": {
@@ -70,12 +70,12 @@ export const Minova = {
     "description": "Swings the baseball bat and kickflips the skateboard to attack the target.\u000bStrike 1: <color=#fb8037>&Param1&</color> of ATK as Lux Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param2&</color> of ATK as Lux Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param3&</color> of ATK as Lux Auto Attack DMG.\u000bStrike 4: <color=#fb8037>&Param4&</color> and <color=#fb8037>&Param6& x6</color> of ATK as Lux Auto Attack DMG.\u000bStrike 5: <color=#fb8037>&Param5&</color> of ATK as Lux Auto Attack DMG.",
     "shortDescription": "Swings the baseball bat and kickflips the skateboard to attack the target.",
     "params": [
-      "15%/17%/20%/27%/29%/31%/35%/37%/39%/43%/46%/49%/52%",
-      "15%/17%/20%/27%/29%/31%/35%/37%/39%/43%/46%/49%/52%",
+      "15.5%/17.8%/20.1%/27%/29.2%/31.4%/35.7%/37.5%/39.4%/43.1%/46.2%/49.3%/52.4%",
+      "15.5%/17.8%/20.1%/27%/29.2%/31.4%/35.7%/37.5%/39.4%/43.1%/46.2%/49.3%/52.4%",
       "26%/30%/34%/45%/49%/53%/60%/63%/66%/72%/77%/82%/88%",
-      "16%/19%/22%/29%/32%/34%/39%/41%/43%/47%/50%/54%/57%",
+      "16.9%/19.5%/22%/29.6%/32%/34.4%/39.1%/41.1%/43.2%/47.2%/50.6%/54%/57.4%",
       "40%/46%/52%/71%/76%/82%/93%/98%/103%/112%/121%/129%/137%",
-      "7%/8%/10%/13%/14%/15%/17%/18%/19%/21%/23%/24%/26%"
+      "7.7%/8.9%/10%/13.5%/14.6%/15.7%/17.8%/18.8%/19.7%/21.5%/23.1%/24.6%/26.2%"
     ],
     "hints": {}
   },
@@ -86,7 +86,7 @@ export const Minova = {
     "shortDescription": "Swings the baseball bat to attack the target, then activates Two Base Hit: Charges at the target for a rapid series of strikes.\u000bThe Main Skill can trigger ##Lux Mark#1015# and summon a Thunderbolt.",
     "params": [
       "58%/66%/75%/101%/109%/117%/133%/140%/147%/161%/172%/184%/195%",
-      "13%/15%/17%/24%/26%/27%/31%/33%/35%/38%/41%/43%/46%",
+      "13.7%/15.8%/17.9%/24%/26%/27.9%/31.7%/33.4%/35%/38.3%/41.1%/43.8%/46.6%",
       "62%/72%/81%/109%/118%/126%/144%/151%/159%/174%/186%/199%/211%",
       "89%/115%/142%/168%/195%/221%/248%/275%/301%"
     ],

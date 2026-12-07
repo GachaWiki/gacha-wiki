@@ -19,7 +19,7 @@ export const disc = {
     name: 'Snowy Night Surprise',
     icon: 'DiscSkill_214048',
     description:
-      'Increases Ignis DMG of the squad by <color=#ec6d21>{1}</color>.\u000bWhen any Ignis Trekker deals Skill DMG, inflicts ##Ode#6002#, lasting {2}s.\u000bOde can be converted into Hymn.\u000bHymn: Increase Ignis DMG taken by <color=#ec6d21>{3}</color> for {4}s, up to {5} stacks.',
+      'Increases Ignis DMG of the squad by <color=#ec6d21>{1}</color>.\u000bWhen any Ignis Trekker deals Skill DMG, inflicts ##Ode#6002#, lasting {2}s.\u000bOde can be converted into Hymn.\u000bHymn: Increase Ignis DMG Taken by <color=#ec6d21>{3}</color> for {4}s, stacking up to {5} times.',
     params: [
       ['20%', '12.25', '1%', '18', '15'],
       ['24%', '12.25', '1.2%', '18', '15'],
@@ -32,10 +32,10 @@ export const disc = {
   },
   secondarySkills: [
     {
-      name: 'Kingdom of Fires',
+      name: 'Kingdom of Fries',
       icon: 'DiscSkill_8',
       description:
-        'Hymn grants extra effects: Increases the Ignis Skill DMG Taken by <color=#ec6d21>{1}</color>.\u000bWhen ##Ode#6002# is converted in to Hymn, increases the Skill DMG of Ignis Trekkers in the squad by <color=#ec6d21>{2}</color> for {3}s, up to {4} stacks.',
+        'Hymn grants extra effects: Increases the Ignis Skill DMG Taken by <color=#ec6d21>{1}</color>.\u000bWhen ##Ode#6002# is converted to Hymn, increases the Skill DMG of Ignis Trekkers in the squad by <color=#ec6d21>{2}</color> for {3}s, stacking up to {4} times.',
       params: [
         ['0.5%', '1%', '15', '4'],
         ['0.6%', '2%', '15', '4'],
@@ -234,135 +234,135 @@ export const disc = {
     ],
     [
       { id: 'atk', label: 'ATK', value: 134 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 3, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 138 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 3, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 143 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 3, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 147 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 3, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 152 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 3, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 156 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 3, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 161 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 3, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 165 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 3, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 170 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 3, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 174 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 3, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 179 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 3, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 215 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 219 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 224 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 228 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 233 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 237 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 242 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 246 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 251 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 255 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 260 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 5, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 312 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 8, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 316 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 8, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 321 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 8, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 325 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 8, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 330 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 8, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 334 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 8, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 339 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 8, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 343 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 8, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 348 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 8, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 352 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 8, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 357 },
-      { id: 'ignisDamage', label: 'Ignis Damage', value: 7, unit: '%' },
+      { id: 'ignisDamage', label: 'Ignis Damage', value: 8, unit: '%' },
     ],
     [
       { id: 'atk', label: 'ATK', value: 428 },

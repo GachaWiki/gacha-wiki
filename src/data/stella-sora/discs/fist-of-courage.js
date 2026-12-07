@@ -61,7 +61,7 @@ export const disc = {
     {
       "name": "Passion of the Captain",
       "icon": "DiscSkill_4",
-      "description": "Increases the Skill DMG of Ignis Trekkers in the squad by <color=#ec6d21>{1}</color>.\u000bWhen an Ignis Trekker deals Skill DMG, increases Ignis Trekkers' ATK by <color=#ec6d21>{2}</color> for {3}s.",
+      "description": "Increases the Skill DMG of Ignis Trekkers in the squad by <color=#ec6d21>{1}</color>.\u000bWhen an Ignis Trekker deals Skill DMG, increases the ATK of Ignis Trekkers in the squad and their Minions by <color=#ec6d21>{2}</color> for {3}s.",
       "params": [
         [
           "5%",
@@ -341,7 +341,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1608,19 +1608,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 883
-      },
-      {
-        "id": "ignisDamage",
-        "label": "Ignis Damage",
-        "value": 12,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 887
       },
       {
         "id": "ignisDamage",

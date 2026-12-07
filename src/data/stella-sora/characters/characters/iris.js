@@ -1,3 +1,6 @@
+// Iris Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Iris = {
   "id": 111,
   "name": "Iris",
@@ -49,6 +52,12 @@ export const Iris = {
       "icon": "DatingSPCG_111303",
       "clue": "Visit the Academy to unlock",
       "secondChoice": "Gonna look around inside the library."
+    },
+    {
+      "name": "Childish Antics",
+      "icon": "DatingSPCG_111304",
+      "clue": "Visit Hot Spring Resort to unlock",
+      "secondChoice": "Let's go soak in the hot springs."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Iris = {
   "normalAttack": {
     "name": "Method of Fluxions",
     "icon": "Icon/Skill/11101_Normal",
-    "description": "Shoots 3 Frost Arrows at the target.\u000bStrike 1: <color=#fb8037>&Param1& of ATK</color> as Aqua DMG.\u000bStrike 2: <color=#fb8037>&Param2& of ATK</color> as Aqua DMG.\u000bStrike 3: <color=#fb8037>&Param3& of ATK ×3</color> as Aqua DMG.\u000bWhen close, swings her school bag to attack, dealing <color=#fb8037>&Param4& of ATK</color> as Aqua DMG.",
+    "description": "Shoots 3 Frost Arrows at the target.\u000bStrike 1: <color=#fb8037>&Param1&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param2&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param3& x3</color> of ATK as Aqua Auto Attack DMG.\u000bWhen close, swings her school bag to attack, dealing <color=#fb8037>&Param4&</color> of ATK as Aqua Auto Attack DMG.",
     "shortDescription": "Fires Frost Arrows at the target. When close, swings her school bag to attack.",
     "params": [
       "12.4%/13.7%/14.9%/18.7%/19.9%/21.1%/23.6%/24.9%/26.1%/27.3%/28.6%/29.8%/31.1%",
@@ -78,13 +87,21 @@ export const Iris = {
   "skill": {
     "name": "Frozen Path",
     "icon": "Icon/Skill/11101_Skill_Main",
-    "description": "Fires a Glacier Greatarrow at the target, dealing <color=#fb8037>&Param1& of ATK</color> as Aqua DMG.\u000bFrozen Path (Main Skill) can trigger ##Aqua Mark: Torrent#2008#, dealing &Param2& of ATK as AoE Aqua Mark DMG and inflicting ##Chill#1027#.",
-    "shortDescription": "Fires a Glacier Greatarrow at the target.\u000bThe Main Skill can trigger ##Aqua Mark: Torrent#2008#.",
+    "description": "Fires a Glacier Greatarrow at the target, dealing <color=#fb8037>&Param1& of ATK</color> as Aqua Skill DMG.\u000bFrozen Path (Main Skill) can trigger ##Aqua Mark: Torrent#2008#, dealing &Param2& of ATK as AoE Aqua Mark DMG and inflicting ##Chill#1027#.",
+    "shortDescription": "Fires a Glacier Greatarrow at the target.\u000bThe Main Skill can trigger ##Aqua Mark: Torrent#2008# and inflict ##Chill#1027#.",
     "params": [
       "108%/119%/130%/162%/173%/184%/206%/216%/227%/238%/249%/260%/271%",
       "21.9%/26.3%/30.7%/35.1%/39.4%/43.8%/48.2%/52.6%/57%"
     ],
     "hints": {
+      "2008": {
+        "id": 2008,
+        "name": "Aqua Mark: Torrent",
+        "description": "A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters' attacks, the status is removed, and a special effect is activated.",
+        "params": [
+          "10"
+        ]
+      },
       "1027": {
         "id": 1027,
         "name": "Chill",
@@ -95,14 +112,6 @@ export const Iris = {
           "3",
           "3"
         ]
-      },
-      "2008": {
-        "id": 2008,
-        "name": "Aqua Mark: Torrent",
-        "description": "A special status applied to the target by some Aqua Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Aqua Trekkers. When triggered, deals AoE DMG and applies Chill.",
-        "params": [
-          "10"
-        ]
       }
     },
     "cooldown": "6s"
@@ -110,7 +119,7 @@ export const Iris = {
   "supportSkill": {
     "name": "Iceberg Surge",
     "icon": "Icon/Skill/11101_Skill_Support",
-    "description": "Generates a Glacier Array, dealing <color=#fb8037>&Param1& of ATK</color> as AoE Aqua DMG every 0.5s for a total of 4s. Also inflicts ##Aqua Mark: Torrent#2008#.",
+    "description": "Generates a Glacier Array, dealing <color=#fb8037>&Param1&</color> of ATK as AoE Aqua Skill DMG every 0.5s for a total of 4s. Also inflicts ##Aqua Mark: Torrent#2008#.",
     "shortDescription": "Generates a Glacier Array, dealing DMG over time.\u000bThe Support Skill can inflict ##Aqua Mark: Torrent#2008#.",
     "params": [
       "54%/59%/64%/70%/75%/80%/86%/91%/96%/102%/107%/113%/118%"
@@ -119,7 +128,7 @@ export const Iris = {
       "2008": {
         "id": 2008,
         "name": "Aqua Mark: Torrent",
-        "description": "A special status applied to the target by some Aqua Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Aqua Trekkers. When triggered, deals AoE DMG and applies Chill.",
+        "description": "A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "10"
         ]
@@ -130,7 +139,7 @@ export const Iris = {
   "ultimate": {
     "name": "Arctic Vortex",
     "icon": "Icon/Skill/11101_Ultra",
-    "description": "Creates a Snowbound Domain that deals <color=#fb8037>&Param1& of ATK</color> as Aqua DMG in a large area every 0.5s for a total of 5s.",
+    "description": "Creates a Snowbound Domain that deals <color=#fb8037>&Param1&</color> of ATK as Aqua Ultimate DMG in a large area every 0.3s for a total of 5s.",
     "shortDescription": "Creates a Snowbound Domain, continuously attacking nearby targets.",
     "params": [
       "84%/92%/101%/126%/134%/142%/159%/168%/176%/184%/193%/201%/209%"

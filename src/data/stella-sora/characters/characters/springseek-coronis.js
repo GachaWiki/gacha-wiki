@@ -1,5 +1,5 @@
 // Springseek Coronis Character Data - Stella Sora
-// Generated from live game tables (Sep 8 2026 patch, v1.15.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const SpringseekCoronis = {
   "id": 159,
@@ -31,13 +31,19 @@ export const SpringseekCoronis = {
       "name": "In Search of Totems",
       "icon": "DatingSPCG_159301",
       "clue": "Visit the Cave to unlock",
-      "secondChoice": "\"Loong culture is fascinating,\" she muses. \"Even their totems defy our standard classifications.\"\n\"Is that what we're investigating?\"\nShe doesn't answer. Instead, she beckons you deeper inside.\n\"You'll see soon enough.\""
+      "secondChoice": "Keep exploring deeper."
     },
     {
       "name": "A Peculiar Doll",
       "icon": "DatingSPCG_159302",
       "clue": "Visit the Market to unlock",
-      "secondChoice": "Startled by her voice, you turn to see she's crouched right next to you, scrutinizing the figure in her hand.\n\"Given these proportions, a human subject would be missing two ribs on either side.\""
+      "secondChoice": "Haven't been to that area yet."
+    },
+    {
+      "name": "Cake Anatomy",
+      "icon": "DatingSPCG_159303",
+      "clue": "Visit the Dessert Shop to unlock",
+      "secondChoice": "Haven't had enough. Let's order some more."
     }
   ],
   "giftPreferences": {
@@ -64,7 +70,7 @@ export const SpringseekCoronis = {
     "description": "Fires streams of chemicals, each dealing <color=#fb8037>&Param1&</color> of ATK as Terra Auto Attack DMG. Magazine capacity: 15.",
     "shortDescription": "Fires consecutive streams of chemicals to deal DMG.",
     "params": [
-      "11%/13%/14%/20%/21%/23%/26%/27%/29%/31%/34%/36%/38%"
+      "11.4%/13.1%/14.8%/20%/21.6%/23.2%/26.4%/27.7%/29.1%/31.8%/34.1%/36.4%/38.7%"
     ],
     "hints": {}
   },
@@ -75,8 +81,8 @@ export const SpringseekCoronis = {
     "shortDescription": "Deals DMG to targets in front. Drops one Auspice, which fires continuous beam that deals DMG over time.\u000bWhen casting the Main Skill, enters Crystallized State.\u000bThe Main Skill and Auspice can trigger ##Terra Mark#1020#.",
     "params": [
       "258%/297%/336%/452%/488%/524%/596%/627%/658%/720%/772%/823%/875%",
-      "17%/19%/22%/30%/32%/34%/39%/41%/43%/48%/51%/54%/58%",
-      "17%/23%/28%/33%/39%/44%/49%/55%/60%"
+      "17.2%/19.8%/22.4%/30.1%/32.5%/34.9%/39.8%/41.8%/43.9%/48%/51.5%/54.9%/58.3%",
+      "17.8%/23.2%/28.5%/33.8%/39.2%/44.5%/49.8%/55.1%/60.5%"
     ],
     "hints": {
       "1020": {
@@ -93,7 +99,7 @@ export const SpringseekCoronis = {
     "description": "Throws 6 Rose Vials and 1 Wither Vial, dealing DMG over time 1s after landing.\u000bRose Vial: Deals <color=#fb8037>&Param1&</color> of ATK as AoE Terra Skill DMG every 0.8s.\u000bWither Vial: Deals <color=#fb8037>&Param2&</color> of ATK as AoE Terra Skill DMG every 0.8s and also inflicts Wither. Wither: Lasts 5s; stacks up to 5 times; at max stacks, deals <color=#fb8037>&Param3&</color> of ATK as Terra Skill DMG and removes all stacks.\u000bEach potion lasts 6s and inflicts ##Terra Mark: Earth Vein#2029# when dealing DMG.",
     "shortDescription": "Throws 6 Rose Vials and 1 Wither Vial.\u000bRose Vial: Deals DMG over time.\u000bWither Vial: Deals DMG over time and also inflicts Wither. Deals DMG at max stacks of Wither with all stacks removed afterward.",
     "params": [
-      "24%/28%/32%/43%/46%/50%/57%/60%/63%/69%/74%/79%/84%",
+      "24.8%/28.5%/32.2%/43.4%/46.8%/50.3%/57.2%/60.2%/63.2%/69.1%/74.1%/79%/84%",
       "67%/77%/87%/117%/126%/136%/154%/162%/170%/186%/200%/213%/226%",
       "114%/131%/148%/199%/215%/230%/262%/276%/289%/317%/339%/362%/385%"
     ],
@@ -211,7 +217,7 @@ export const SpringseekCoronis = {
           "name": "Eternal Flame",
           "description": "When any Trekker inflicts ##Terra Mark#1020# on a target, increases Springseek Coronis's Skill DMG by <color=#0abec5>&Param1&</color> for &Param2&s.",
           "params": [
-            "0.57%",
+            "28.5%",
             "6"
           ]
         },
@@ -461,7 +467,7 @@ export const SpringseekCoronis = {
           "name": "Fresh Start",
           "description": "Increases Springseek Coronis's Terra DMG to elite or higher-tier targets by <color=#0abec5>&Param1&</color>.",
           "params": [
-            "0.19%"
+            "24%"
           ]
         },
         {

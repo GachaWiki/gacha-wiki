@@ -1,3 +1,6 @@
+// Fuyuka Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Fuyuka = {
   "id": 134,
   "name": "Fuyuka",
@@ -49,6 +52,12 @@ export const Fuyuka = {
       "icon": "DatingSPCG_134302",
       "clue": "Visit the Cave to unlock",
       "secondChoice": "Don't go any deeper. Stop here and take a rest."
+    },
+    {
+      "name": "Healthy Habit",
+      "icon": "DatingSPCG_134303",
+      "clue": "Visit Hot Spring Resort to unlock",
+      "secondChoice": "Wander around for a bit."
     }
   ],
   "giftPreferences": {
@@ -72,7 +81,7 @@ export const Fuyuka = {
   "normalAttack": {
     "name": "Blitz Combo",
     "icon": "Icon/Skill/13401_Normal",
-    "description": "Punches and kicks the target.\u000bStrike 1: <color=#fb8037>&Param1& of ATK x2</color> as Ignis DMG.\u000bStrike 2: <color=#fb8037>&Param2& of ATK</color> as Ignis DMG.\u000bStrike 3: <color=#fb8037>&Param3& of ATK x2</color> as Ignis DMG.\u000bStrike 4: <color=#fb8037>&Param4& of ATK x5</color> as Ignis DMG.\u000bStrike 5: <color=#fb8037>&Param5& of ATK x2</color> as Ignis DMG.\u000bCasts Fiery Punches when ammo is available.\u000bStrike 1: <color=#fb8037>&Param6& of ATK</color> as Ignis DMG.\u000bStrike 2: <color=#fb8037>&Param7& of ATK</color> as Ignis DMG.\u000bStrike 3: <color=#fb8037>&Param8& of ATK</color> as Ignis DMG.\u000bBlitz Combo and Fiery Punches deal <color=#fb8037>&Param9& of ATK</color> as AoE Ignis DMG to other targets behind the target hit by them.",
+    "description": "Punches and kicks the target.\u000bStrike 1: <color=#fb8037>&Param1& x2</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param2&</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param3& x2</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 4: <color=#fb8037>&Param4& x5</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 5: <color=#fb8037>&Param5& x2</color> of ATK as Ignis Auto Attack DMG.\u000bCasts Fiery Punches when ammo is available.\u000bStrike 1: <color=#fb8037>&Param6&</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param7&</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param8&</color> of ATK as Ignis Auto Attack DMG.\u000bBlitz Combo and Fiery Punches deal <color=#fb8037>&Param9&</color> of ATK as AoE Ignis Auto Attack DMG to other targets behind the target hit by them.",
     "shortDescription": "Punches rapidly, dealing multiple phases of DMG.\u000bCasts Fiery Punches when ammo is available.",
     "params": [
       "10.2%/11.8%/13.3%/17.9%/19.3%/20.8%/23.6%/24.8%/26.1%/28.5%/30.6%/32.6%/34.7%",
@@ -91,8 +100,8 @@ export const Fuyuka = {
   "skill": {
     "name": "Ignis Infusion",
     "icon": "Icon/Skill/13401_Skill_Main",
-    "description": "Strikes a Soaring Dragon Punch, dealing <color=#fb8037>&Param1& of ATK</color> as Ignis DMG, then slams the ground for an additional <color=#fb8037>&Param3& of ATK</color> as Ignis DMG and fully reloads ammo. Magazine capacity: 3 rounds.\u000b\"&Param2&\" (Main Skill) can trigger ##Ignis Mark#1016#, dealing &Param4& of ATK as Ignis Mark DMG to nearby targets.",
-    "shortDescription": "Strikes a Soaring Dragon Punch that deals two instances of DMG and receives ammo.\u000bThe Main Skill can trigger ##Ignis Mark#1016#.",
+    "description": "Strikes a Soaring Dragon Punch, dealing <color=#fb8037>&Param1&</color> of ATK as Ignis Skill DMG, then slams the ground for an additional <color=#fb8037>&Param3&</color> of ATK as Ignis Skill DMG and fully reloads ammo. Magazine capacity: 3 rounds.\u000b&Param2& (Main Skill) can trigger ##Ignis Mark#1016# and inflict Conflagration, dealing &Param4& of ATK as Ignis Mark DMG to nearby targets.",
+    "shortDescription": "Strikes a Soaring Dragon Punch that deals two instances of DMG and receives ammo.\u000bThe Main Skill can trigger ##Ignis Mark#1016# and inflict Conflagration.",
     "params": [
       "153%/176%/199%/267%/289%/310%/353%/371%/389%/426%/457%/487%/518%",
       "Ignis Infusion",
@@ -112,8 +121,8 @@ export const Fuyuka = {
   "supportSkill": {
     "name": "Eruption Punch",
     "icon": "Icon/Skill/13401_Skill_Support",
-    "description": "Charges at the target and strikes a gale-like punch, dealing <color=#fb8037>&Param1& of ATK x11</color> as AoE Ignis DMG.\u000b&Param2& (Support Skill) can trigger ##Ignis Mark#1016#, dealing &Param3& of ATK as Ignis Mark DMG to nearby targets.",
-    "shortDescription": "Charges at the target and strikes a gale-like punch, dealing DMG over time.\u000bThe Support Skill can trigger ##Ignis Mark#1016#.",
+    "description": "Charges at the target and strikes a gale-like punch, dealing <color=#fb8037>&Param1& x11</color> of ATK as AoE Ignis Skill DMG.\u000b&Param2& (Support Skill) can trigger ##Ignis Mark#1016# and inflict Conflagration, dealing &Param3& of ATK as Ignis Mark DMG to nearby targets.",
+    "shortDescription": "Charges at the target and strikes a gale-like punch, dealing DMG over time.\u000bThe Support Skill can trigger ##Ignis Mark#1016# and inflict Conflagration.",
     "params": [
       "54%/62%/70%/94%/101%/109%/124%/130%/137%/149%/160%/171%/182%",
       "Eruption Punch",
@@ -132,8 +141,8 @@ export const Fuyuka = {
   "ultimate": {
     "name": "Blaze Unsealed",
     "icon": "Icon/Skill/13401_Ultra",
-    "description": "Fuyuka lifts the seal and fires her gauntlet, dealing <color=#fb8037>&Param1& of ATK</color> as Ignis DMG.\u000bThen, Fuyuka keeps attacking nearby targets, dealing <color=#fb8037>&Param2& of ATK x5</color> and <color=#fb8037>&Param3& of ATK</color> as Ignis DMG.\u000b\"&Param4&\" (Ultimate) can trigger ##Ignis Mark#1016#, dealing &Param5& of ATK as Ignis Mark DMG to nearby targets.",
-    "shortDescription": "Fires a gauntlet, lifts the seal and keeps striking the target.\u000bThe Ultimate can trigger ##Ignis Mark#1016#.",
+    "description": "Fuyuka lifts the seal and fires her gauntlet, dealing <color=#fb8037>&Param1&</color> of ATK as Ignis Ultimate DMG.\u000bThen, Fuyuka keeps attacking nearby targets, dealing <color=#fb8037>&Param2& x5</color> and <color=#fb8037>&Param3&</color> of ATK as Ignis Ultimate DMG.\u000b&Param4& (Ultimate) can trigger ##Ignis Mark#1016# and inflict Conflagration, dealing &Param5& of ATK as Ignis Mark DMG to nearby targets.",
+    "shortDescription": "Fires a gauntlet, lifts the seal and keeps striking the target.\u000bThe Ultimate can trigger ##Ignis Mark#1016# and inflict Conflagration.",
     "params": [
       "413%/475%/537%/723%/781%/839%/954%/1004%/1053%/1153%/1235%/1318%/1400%",
       "280%/322%/364%/489%/529%/568%/646%/680%/713%/780%/836%/892%/948%",

@@ -22,7 +22,7 @@ export const disc = {
   "mainSkill": {
     "name": "Fireworks",
     "icon": "DiscSkill_214017",
-    "description": "The main Ignis Trekker gains {1} stacks of Explosive Flame after casting a skill. Each stack increases Auto Attack DMG by <color=#ec6d21>{2}</color>, stacking up to {3} times. Each ammo used by the main Ignis Trekker grants one additional stack.\u000bWhen Explosive Flame is at max stacks, increases the main Ignis Trekker's Ignis Auto Attack DMG to targets by <color=#ec6d21>{4}</color> for {5}s. All Explosive Flame stacks are removed after {6}s.",
+    "description": "The Main Ignis Trekker gains {1} stacks of Explosive Flame after casting a skill. Each stack increases Auto Attack DMG by <color=#ec6d21>{2}</color>, stacking up to {3} times. Each ammo used by the Main Ignis Trekker grants one additional stack.\u000bWhen Explosive Flame is at max stacks, the Main Ignis Trekker's Auto Attack DMG inflicts the following on the target: increases Ignis Auto Attack DMG taken by <color=#ec6d21>{4}</color> for {5}s. All Explosive Flame stacks are removed after {6}s.",
     "params": [
       [
         "3",
@@ -349,7 +349,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1616,19 +1616,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 981
-      },
-      {
-        "id": "ignisDamage",
-        "label": "Ignis Damage",
-        "value": 15,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 985
       },
       {
         "id": "ignisDamage",

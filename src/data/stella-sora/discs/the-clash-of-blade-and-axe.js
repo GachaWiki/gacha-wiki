@@ -73,7 +73,7 @@ export const disc = {
     {
       "name": "Surging Slash",
       "icon": "DiscSkill_12",
-      "description": "If the main Trekker is inflicted with Bless, increases the squad's Aqua DMG to elite or higher-tier targets by <color=#ec6d21>{1}</color>.",
+      "description": "If the Main Trekker has Bless, increases all friendly units' Aqua DMG to elite or higher-tier targets by <color=#ec6d21>{1}</color>.",
       "params": [
         [
           "6%"
@@ -148,7 +148,7 @@ export const disc = {
     {
       "name": "Preferred Enemy",
       "icon": "DiscSkill_1",
-      "description": "When the target is killed, if the main Trekker is inflicted with Bless, increases Aqua squadmates' ATK by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "description": "When the target is killed, if the Main Trekker has Bless, increases the ATK of Aqua Trekkers in the squad and their Minions by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
       "params": [
         [
           "1%",
@@ -343,7 +343,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1610,19 +1610,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 932
-      },
-      {
-        "id": "aquaDamage",
-        "label": "Aqua Damage",
-        "value": 15,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 936
       },
       {
         "id": "aquaDamage",

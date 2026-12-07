@@ -1,3 +1,6 @@
+// Cosette Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Cosette = {
   "id": 142,
   "name": "Cosette",
@@ -49,6 +52,12 @@ export const Cosette = {
       "icon": "DatingSPCG_142302",
       "clue": "Visit the Market to unlock",
       "secondChoice": "Haven't been to that area yet."
+    },
+    {
+      "name": "Hitting the Books",
+      "icon": "DatingSPCG_142303",
+      "clue": "Visit the Academy to unlock",
+      "secondChoice": "Gonna look around inside the library."
     }
   ],
   "giftPreferences": {
@@ -72,7 +81,7 @@ export const Cosette = {
   "normalAttack": {
     "name": "Abyssal Swipe",
     "icon": "Icon/Skill/14201_Normal",
-    "description": "Lashes out with both claws.\u000bStrike 1: <color=#ec6d21>&Param1& of ATK</color> as Umbra DMG.\u000bStrike 2: <color=#ec6d21>&Param2& of ATK</color> as Umbra DMG.\u000bStrike 3: <color=#ec6d21>&Param3& of ATK x2</color> as Umbra DMG.\u000bStrike 4: <color=#ec6d21>&Param4& of ATK x2</color> as Umbra DMG.\u000bStrike 5: <color=#ec6d21>&Param5& of ATK</color> as Umbra DMG.",
+    "description": "Lashes out with both claws.\u000bStrike 1: <color=#ec6d21>&Param1&</color> of ATK as Umbra Auto Attack DMG.\u000bStrike 2: <color=#ec6d21>&Param2&</color> of ATK as Umbra Auto Attack DMG.\u000bStrike 3: <color=#ec6d21>&Param3& x2</color> of ATK as Umbra Auto Attack DMG.\u000bStrike 4: <color=#ec6d21>&Param4& x2</color> of ATK as Umbra Auto Attack DMG.\u000bStrike 5: <color=#ec6d21>&Param5&</color> of ATK as Umbra Auto Attack DMG.",
     "shortDescription": "Lashes out with both claws, dealing multiple instances of damage.",
     "params": [
       "12%/13.2%/14.4%/18%/19.2%/20.4%/22.8%/24%/25.2%/27.6%/28.8%/30%/31.2%",
@@ -86,7 +95,7 @@ export const Cosette = {
   "skill": {
     "name": "Nocturn Hooks",
     "icon": "Icon/Skill/14201_Skill_Main",
-    "description": "Attacks with double hook punches, each dealing <color=#ec6d21>&Param1& of ATK x2</color>/<color=#ec6d21>&Param2& of ATK x4</color> as Umbra DMG. Inflicts ##Umbra Mark: Gloom#2018#.\u000bWhen Nocturn Hooks (Main Skill) deals DMG, increases the target's &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s.",
+    "description": "Attacks with double hook punches, each dealing <color=#ec6d21>&Param1& x2</color> and <color=#ec6d21>&Param2& x4</color> of ATK as Umbra Skill DMG. Inflicts ##Umbra Mark: Gloom#2018#.\u000bWhen Nocturn Hooks (Main Skill) deals DMG, increases the target's &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s.",
     "shortDescription": "Attacks with hook punches that deal multiple instances of DMG and inflicts ##Umbra Mark: Gloom#2018#. When the Main Skill deals DMG, increases the target's &Param3&.",
     "params": [
       "32%/35%/39%/48%/52%/55%/61%/64%/68%/74%/77%/80%/84%",
@@ -108,7 +117,7 @@ export const Cosette = {
   "supportSkill": {
     "name": "Abyssal Hunter",
     "icon": "Icon/Skill/14201_Skill_Support",
-    "description": "Strikes quickly with the steel claws, dealing <color=#ec6d21>&Param1& of ATK x8</color> as AoE Umbra DMG, and inflicting ##Umbra Mark: Gloom#2018#.\u000bWhen the Support Skill Abyssal Hunter deals DMG, increases the target's &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.",
+    "description": "Strikes quickly with the steel claws, dealing <color=#ec6d21>&Param1& x9</color> of ATK as AoE Umbra Skill DMG, and inflicting ##Umbra Mark: Gloom#2018#.\u000bWhen the Support Skill Abyssal Hunter deals DMG, increases the target's &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s.",
     "shortDescription": "Deals multiple instances of AoE DMG and inflicts ##Umbra Mark: Gloom#2018#. When the Support Skill deals DMG, increases the target's &Param2&.",
     "params": [
       "23.2%/25.5%/27.8%/34.8%/37.1%/39.4%/44.1%/46.4%/48.7%/53.4%/55.7%/58%/60.3%",
@@ -129,7 +138,7 @@ export const Cosette = {
   "ultimate": {
     "name": "Dark Apocalypse",
     "icon": "Icon/Skill/14201_Ultra",
-    "description": "Channels energy and keeps pulling nearby enemies close, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Umbra DMG and inflicting ##Umbra Mark: Gloom#2018#.",
+    "description": "Channels energy and keeps pulling nearby enemies close, dealing <color=#ec6d21>&Param1&</color> of ATK as AoE Umbra Ultimate DMG and inflicting ##Umbra Mark: Gloom#2018#.",
     "shortDescription": "Pulls enemies in constantly, dealing AoE DMG and inflicting ##Umbra Mark: Gloom#2018#.",
     "params": [
       "718%/790%/862%/1077%/1149%/1221%/1364%/1436%/1508%/1652%/1723%/1795%/1867%"

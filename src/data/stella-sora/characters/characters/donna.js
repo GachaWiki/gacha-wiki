@@ -1,5 +1,5 @@
 // Donna Character Data - Stella Sora
-// Generated from live game tables (Sep 8 2026 patch, v1.15.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Donna = {
   "id": 130,
@@ -10,7 +10,9 @@ export const Donna = {
   "description": "Donna, brimming with energy and optimism, is the heart and leader of Post Haste. Her arrows make short work of anything standing in the mail's way.",
   "voiceActor": {
     "cn": "Su Wan",
-    "jp": "Kana Asumi"
+    "cnLocalized": "苏婉",
+    "jp": "Kana Asumi",
+    "jpLocalized": "阿澄佳奈"
   },
   "birthday": "10.9",
   "grade": 5,
@@ -29,13 +31,19 @@ export const Donna = {
       "name": "The Teddy Bear",
       "icon": "DatingSPCG_130301",
       "clue": "Visit the Market to unlock",
-      "secondChoice": "Something strange happened. No matter how many times Donna's arrows hit the teddy bear, it remained firmly seated on the wooden board. You began to suspect something was wrong.\n\n\"Is that bear ... fixed to the board?\"\n\n\"So this is just a scam?!\"\n\nThe stall owner's eyes darted away, but he still insisted that Donna had only failed because her archery wasn't good enough."
+      "secondChoice": "There's an event you can join in the game area."
     },
     {
       "name": "Old Letters",
       "icon": "DatingSPCG_130302",
       "clue": "Visit the Academy to unlock",
-      "secondChoice": "\"This one, and this one.\" She picks up two letters from the top. \"I delivered these.\"\n\nShe flips further down—the postmarks show they're years old. \"Their recipients must have graduated by now.\""
+      "secondChoice": "Gonna look around inside the library."
+    },
+    {
+      "name": "Blown Away",
+      "icon": "DatingSPCG_130303",
+      "clue": "Visit the Cave to unlock",
+      "secondChoice": "Keep exploring deeper."
     }
   ],
   "giftPreferences": {
@@ -62,8 +70,8 @@ export const Donna = {
     "description": "Fires an ice arrow in a stationary stance, piercing through the target, dealing <color=#fb8037>&Param1&</color> of ATK as Aqua Auto Attack DMG. Moving will immediately interrupt shooting.\u000bWhen Donna is in ##Agile#2015# State, her Auto Attack deals <color=#fb8037>&Param2&</color> of ATK as Aqua Auto Attack DMG.",
     "shortDescription": "Fires an ice arrow in a stationary stance, piercing through the target and dealing DMG. Moving will immediately interrupt shooting.",
     "params": [
-      "15%/18%/20%/27%/29%/31%/36%/38%/39%/43%/46%/49%/53%",
-      "18%/21%/23%/32%/34%/37%/42%/44%/46%/51%/54%/58%/62%"
+      "15.6%/18%/20.3%/27.3%/29.5%/31.7%/36.1%/38%/39.9%/43.6%/46.7%/49.9%/53%",
+      "18.3%/21.1%/23.8%/32.1%/34.6%/37.2%/42.3%/44.5%/46.7%/51.1%/54.8%/58.4%/62.1%"
     ],
     "hints": {
       "2015": {
@@ -79,9 +87,9 @@ export const Donna = {
     "shortDescription": "Summons a ##Advertising Doll#4017# that deals DMG over time and taunts the target.\u000bWhen the doll is on the battlefield, Donna enters ##Agile#2015# state, with her Auto Attacks enhanced and can trigger ##Aqua Mark: Torrent#1018# and inflict ##Chill#1027#.",
     "params": [
       "125%/143%/162%/218%/235%/253%/288%/303%/318%/348%/372%/397%/422%",
-      "18%/21%/23%/32%/34%/37%/42%/44%/46%/51%/54%/58%/62%",
-      "18%/21%/23%/32%/34%/37%/42%/44%/46%/51%/54%/58%/62%",
-      "22%/29%/35%/42%/49%/56%/62%/69%/76%"
+      "18.3%/21.1%/23.8%/32.1%/34.6%/37.2%/42.3%/44.5%/46.7%/51.1%/54.8%/58.4%/62.1%",
+      "18.3%/21.1%/23.8%/32.1%/34.6%/37.2%/42.3%/44.5%/46.7%/51.1%/54.8%/58.4%/62.1%",
+      "22.5%/29.2%/35.9%/42.6%/49.4%/56.1%/62.8%/69.5%/76.2%"
     ],
     "hints": {
       "4017": {
@@ -481,7 +489,7 @@ export const Donna = {
           "name": "Our Post Haste",
           "description": "Increases Donna's Skill DMG dealt to elite or higher-tier targets by <color=#0abec5>&Param1&</color>.",
           "params": [
-            "0.57%"
+            "34%"
           ]
         },
         {

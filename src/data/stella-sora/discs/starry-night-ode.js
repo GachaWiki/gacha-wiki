@@ -1420,18 +1420,6 @@ export const disc = {
         "label": "ATK",
         "value": 654
       }
-    ],
-    [
-      {
-        "id": "hp",
-        "label": "HP",
-        "value": 5620
-      },
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 657
-      }
     ]
   ],
   "dupe": [

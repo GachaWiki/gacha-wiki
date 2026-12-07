@@ -53,7 +53,7 @@ export const disc = {
     {
       "name": "Livestream Prep",
       "icon": "DiscSkill_1",
-      "description": "When any Terra Trekker casts an Ultimate, increases Terra squadmates' ATK by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "description": "When any Terra Trekker casts an Ultimate, increases the ATK of Terra Trekkers in the squad and their Minions by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
       "params": [
         [
           "1.8%",
@@ -1411,18 +1411,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 651
-      }
-    ],
-    [
-      {
-        "id": "hp",
-        "label": "HP",
-        "value": 5620
-      },
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 654
       }
     ],
     [

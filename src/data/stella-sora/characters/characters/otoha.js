@@ -1,5 +1,5 @@
 // Otoha Character Data - Stella Sora
-// Generated from live game tables (Sep 8 2026 patch, v1.15.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Otoha = {
   "id": 145,
@@ -31,13 +31,19 @@ export const Otoha = {
       "name": "Dietary Discipline",
       "icon": "DatingSPCG_145301",
       "clue": "Visit the Dessert Shop to unlock",
-      "secondChoice": "For once, you caught a hint of nostalgia on Otoha's face.\n\n\"Back when it first started, this place was just a little roadside stall. Their strawberry cake was the go-to item. I used to buy a slice every time I came home.\"\n\n\"Until... She figured it out.\""
+      "secondChoice": "Haven't had enough. Let's order some more."
     },
     {
       "name": "Beyond the Horizon",
       "icon": "DatingSPCG_145302",
       "clue": "Visit the Port to unlock",
-      "secondChoice": "\"What did it feel like the first time you saw the sea, Boss?\"\nAfter a long while, Otoha asked softly.\n\n\"Honestly... Nothing special. I just remember how vast it was. It made me wonder ... what might lie on the other side of the ocean.\"\n\n\"I used to think the same way,\" Otoha said, her voice drifting into a distant memory. \"Until I actually crossed the sea and saw a world I had never imagined.\""
+      "secondChoice": "Take a small boat out for some coastal sightseeing."
+    },
+    {
+      "name": "Campus Rendezvous",
+      "icon": "DatingSPCG_145303",
+      "clue": "Visit the Academy to unlock",
+      "secondChoice": "Gonna look around inside the library."
     }
   ],
   "giftPreferences": {
@@ -66,7 +72,7 @@ export const Otoha = {
     "params": [
       "30%/35%/39%/53%/57%/62%/70%/74%/77%/85%/91%/97%/103%",
       "30%/35%/39%/53%/57%/62%/70%/74%/77%/85%/91%/97%/103%",
-      "10%/11%/13%/17%/19%/20%/23%/24%/25%/28%/30%/32%/34%"
+      "10.1%/11.6%/13.2%/17.7%/19.1%/20.5%/23.4%/24.6%/25.8%/28.2%/30.2%/32.3%/34.3%"
     ],
     "hints": {}
   },
@@ -77,7 +83,7 @@ export const Otoha = {
     "shortDescription": "Moves rapidly and shoots, dealing AoE DMG in a large area and triggering ##Umbra Mark#1019#.",
     "params": [
       "117%/134%/152%/204%/221%/237%/270%/284%/298%/326%/349%/372%/395%",
-      "17%/22%/28%/33%/38%/44%/49%/54%/59%"
+      "17.7%/22.9%/28.2%/33.5%/38.8%/44.1%/49.3%/54.6%/59.9%"
     ],
     "hints": {
       "1019": {
@@ -99,8 +105,8 @@ export const Otoha = {
     "shortDescription": "Summons a forward-moving Weeping Sky that deals multi-hit AoE DMG. Weeping Sky can inflict Soul Rend to deal multi-hit single-target DMG. Both Weeping Sky and Soul Rend can inflict ##Umbra Mark: Gloom#2018#.",
     "params": [
       "227%/261%/295%/398%/430%/461%/525%/552%/580%/634%/680%/725%/770%",
-      "19%/21%/24%/33%/35%/38%/43%/46%/48%/52%/56%/60%/64%",
-      ""
+      "19%/21.8%/24.6%/33.2%/35.8%/38.5%/43.8%/46%/48.3%/52.9%/56.7%/60.4%/64.2%",
+      "6"
     ],
     "hints": {
       "2018": {
@@ -117,7 +123,7 @@ export const Otoha = {
     "description": "Throws a parasol that spins, which deals <color=#ec6d21>&Param1&</color> of ATK as Umbra Ultimate DMG. Then, detonates the parasol, dealing <color=#ec6d21>&Param2&</color> of ATK, <color=#ec6d21>&Param3&</color> of ATK, and <color=#ec6d21>&Param4&</color> of ATK as Umbra Ultimate DMG in a large area.",
     "shortDescription": "Throws and detonates a parasol, dealing multi-hit DMG in a large area.",
     "params": [
-      "1%/1%/2%/2%/3%/3%/3%/3%/4%/4%/4%/5%/5%",
+      "1.6%/1.9%/2.1%/2.8%/3%/3.3%/3.7%/3.9%/4.1%/4.5%/4.8%/5.1%/5.5%",
       "86%/99%/112%/150%/163%/175%/199%/209%/219%/240%/257%/274%/292%",
       "202%/232%/263%/354%/382%/410%/467%/491%/515%/564%/604%/645%/685%",
       "76%/87%/99%/133%/143%/154%/175%/184%/193%/212%/227%/242%/257%"
@@ -140,70 +146,70 @@ export const Otoha = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Umbra DMG Boost",
           "description": "Increases Umbra DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Umbra DMG Boost",
           "description": "Increases Umbra DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
@@ -223,70 +229,70 @@ export const Otoha = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Umbra DMG Boost",
           "description": "Increases Umbra DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Umbra DMG Boost",
           "description": "Increases Umbra DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
@@ -306,70 +312,70 @@ export const Otoha = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Umbra DMG Boost",
           "description": "Increases Umbra DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Umbra DMG Boost",
           "description": "Increases Umbra DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
@@ -389,70 +395,70 @@ export const Otoha = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Umbra DMG Boost",
           "description": "Increases Umbra DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Umbra DMG Boost",
           "description": "Increases Umbra DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
@@ -467,74 +473,74 @@ export const Otoha = {
           "name": "Heart to Heart",
           "description": "Increases Otoha's Umbra DMG to elite or higher-tier targets by <color=#0abec5>&Param1&</color>.",
           "params": [
-            "0.22%"
+            "24%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Umbra DMG Boost",
           "description": "Increases Umbra DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Umbra DMG Boost",
           "description": "Increases Umbra DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"

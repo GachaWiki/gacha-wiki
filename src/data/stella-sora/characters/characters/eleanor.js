@@ -1,5 +1,5 @@
 // Eleanor Character Data - Stella Sora
-// Generated from live game tables (Sep 8 2026 patch, v1.15.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Eleanor = {
   "id": 137,
@@ -31,13 +31,13 @@ export const Eleanor = {
       "name": "Feeding Time",
       "icon": "DatingSPCG_137301",
       "clue": "Visit the Dessert Shop to unlock",
-      "secondChoice": "\"Looks like you have pretty high standards when it comes to cake.\"\n\"Well, since I'm out with you, I made sure to pick a place with good reviews. I'd hate for the food to disappoint you.\"\n\"I'm not that picky as you d... Mmph.\"\nBefore you can finish, a bite of cake is slipped into your mouth."
+      "secondChoice": "Haven't had enough. Let's order some more."
     },
     {
       "name": "Diving in the Hot Spring",
       "icon": "DatingSPCG_137302",
       "clue": "Visit Hot Spring Resort to unlock",
-      "secondChoice": "Fortunately, you soon notice something.\nBubbles begin rising to the surface, and a figure suddenly bursts out of the water.\nIt is Eleanor—wearing a diving mask.\n\"You're diving?! In here?\"\nYou are stunned by the bizarre idea."
+      "secondChoice": "Let's go soak in the hot springs."
     }
   ],
   "giftPreferences": {
@@ -64,13 +64,13 @@ export const Eleanor = {
     "description": "Quickly switches among multiple weapons to attack.\u000bStrike 1: <color=#ec6d21>&Param1&</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 2: <color=#ec6d21>&Param2& x5</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 3: <color=#ec6d21>&Param3& x5</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 4: <color=#ec6d21>&Param4& x6</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 5: <color=#ec6d21>&Param5& x7</color> of ATK as Ventus Auto Attack DMG.\u000bEleanor has ##Tactical Energy#4048#. She can automatically spend 10 ##Tactical Energy#4048# to activate Cross Slash, dealing <color=#ec6d21>&Param6&</color> of ATK as AoE Ventus Auto Attack DMG. Cross Slash can trigger ##Ventus Mark#1017# and create a Blossom, dealing &Param7& of ATK as AoE Ventus Mark DMG.",
     "shortDescription": "Quickly switches weapons to unleash ruthless strikes, dealing multiple rapid instances of DMG. Eleanor can automatically spend ##Tactical Energy#4048# to activate Cross Slash, dealing AoE DMG.",
     "params": [
-      "31%/36%/41%/55%/59%/64%/73%/76%/80%/88%/94%/101%/107%",
-      "20%/23%/26%/35%/38%/40%/46%/48%/51%/56%/60%/64%/68%",
-      "32%/37%/41%/56%/60%/65%/74%/78%/82%/89%/96%/102%/109%",
-      "25%/28%/32%/44%/47%/51%/58%/61%/64%/70%/75%/80%/85%",
-      "11%/13%/14%/20%/21%/23%/26%/27%/29%/32%/34%/36%/38%",
-      "57%/65%/74%/100%/108%/116%/132%/139%/146%/160%/171%/182%/194%",
-      "24%/28%/32%/43%/46%/50%/57%/60%/63%"
+      "31.7%/36.4%/41.2%/55.4%/59.8%/64.3%/73.1%/76.9%/80.7%/88.3%/94.7%/101%/107.3%",
+      "20.1%/23.2%/26.2%/35.3%/38.1%/40.9%/46.5%/48.9%/51.4%/56.2%/60.2%/64.3%/68.3%",
+      "32.2%/37%/41.8%/56.3%/60.8%/65.3%/74.4%/78.2%/82.1%/89.8%/96.2%/102.7%/109.1%",
+      "25.2%/28.9%/32.7%/44%/47.5%/51.1%/58.1%/61.1%/64.1%/70.2%/75.2%/80.2%/85.3%",
+      "11.5%/13.2%/14.9%/20.1%/21.7%/23.3%/26.5%/27.9%/29.3%/32%/34.3%/36.6%/38.9%",
+      "57.3%/65.9%/74.5%/100.3%/108.4%/116.4%/132.4%/139.3%/146.2%/160%/171.4%/182.9%/194.3%",
+      "24.8%/28.6%/32.3%/43.5%/46.9%/50.4%/57.4%/60.4%/63.3%"
     ],
     "hints": {
       "4048": {
@@ -94,7 +94,7 @@ export const Eleanor = {
       "94%/108%/122%/164%/178%/191%/217%/228%/240%/262%/281%/300%/319%",
       "10",
       "116%/133%/150%/202%/219%/235%/267%/281%/295%/323%/346%/369%/392%",
-      "24%/28%/32%/43%/46%/50%/57%/60%/63%"
+      "24.8%/28.6%/32.3%/43.5%/46.9%/50.4%/57.4%/60.4%/63.3%"
     ],
     "hints": {
       "4050": {
@@ -116,8 +116,8 @@ export const Eleanor = {
     "description": "Performs multiple jump slams, triggering explosions that deal <color=#ec6d21>&Param1& x9</color> of ATK as AoE Ventus Skill DMG. Every third slam generates 1 ##Sentry#4050# for 3s. Up to 3 Sentries can exist at the same time. ##Sentries#4050# can fire bullets that deal <color=#ec6d21>&Param2&</color> of Eleanor's ATK as Ventus Auto Attack DMG. Armed Assault (Support Skill) can inflict ##Ventus Mark: Breeze#2017#.",
     "shortDescription": "Performs multiple jump slams, dealing AoE DMG. Slams generate ##Sentries#4050# that attack targets and deal DMG.",
     "params": [
-      "78%/90%/101%/137%/148%/159%/181%/190%/199%/218%/234%/250%/265%",
-      "47%/54%/61%/82%/89%/95%/108%/114%/120%/131%/141%/150%/159%"
+      "78.4%/90.1%/101.9%/137.1%/148.1%/159.1%/181%/190.4%/199.8%/218.6%/234.3%/250%/265.6%",
+      "47.1%/54.2%/61.3%/82.5%/89.1%/95.7%/108.9%/114.6%/120.2%/131.5%/141%/150.4%/159.8%"
     ],
     "hints": {
       "4050": {
@@ -159,70 +159,70 @@ export const Eleanor = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Auto Attack DMG Boost",
           "description": "Increases Auto Attack DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Auto Attack DMG Boost",
           "description": "Increases Auto Attack DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
@@ -244,70 +244,70 @@ export const Eleanor = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Auto Attack DMG Boost",
           "description": "Increases Auto Attack DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Auto Attack DMG Boost",
           "description": "Increases Auto Attack DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
@@ -328,70 +328,70 @@ export const Eleanor = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Auto Attack DMG Boost",
           "description": "Increases Auto Attack DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Auto Attack DMG Boost",
           "description": "Increases Auto Attack DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
@@ -412,70 +412,70 @@ export const Eleanor = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Auto Attack DMG Boost",
           "description": "Increases Auto Attack DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Auto Attack DMG Boost",
           "description": "Increases Auto Attack DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
@@ -490,74 +490,74 @@ export const Eleanor = {
           "name": "Party Time",
           "description": "Increases Eleanor's Ventus DMG dealt to elite or higher-tier targets by <color=#0abec5>&Param1&</color>.",
           "params": [
-            "0.2%"
+            "30%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Auto Attack DMG Boost",
           "description": "Increases Auto Attack DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "50"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "575"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Auto Attack DMG Boost",
           "description": "Increases Auto Attack DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "2.1%"

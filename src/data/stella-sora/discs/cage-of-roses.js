@@ -60,7 +60,7 @@ export const disc = {
     {
       "name": "Thorning Rose",
       "icon": "DiscSkill_13",
-      "description": "When the main Ignis Trekker is hit, increases the squad's Ignis DMG by <color=#ec6d21>{1}</color> for {2}s.",
+      "description": "When the Ignis Main Trekker is hit, increases all friendly units' Ignis DMG by <color=#ec6d21>{1}</color> for {2}s.",
       "params": [
         [
           "4%",
@@ -1425,18 +1425,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 654
-      }
-    ],
-    [
-      {
-        "id": "hp",
-        "label": "HP",
-        "value": 5620
-      },
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 657
       }
     ]
   ],

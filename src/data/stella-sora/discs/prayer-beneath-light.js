@@ -67,7 +67,7 @@ export const disc = {
     {
       "name": "Light of Mercy",
       "icon": "DiscSkill_14",
-      "description": "When the main Lux Trekker gains a shield, increases the squad's Lux DMG by <color=#ec6d21>{1}</color> for {2}s.",
+      "description": "When the Lux Main Trekker gains a shield, increases all friendly units' Lux DMG by <color=#ec6d21>{1}</color> for {2}s.",
       "params": [
         [
           "5%",
@@ -337,7 +337,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1604,19 +1604,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 883
-      },
-      {
-        "id": "luxDamage",
-        "label": "Lux Damage",
-        "value": 12,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 887
       },
       {
         "id": "luxDamage",

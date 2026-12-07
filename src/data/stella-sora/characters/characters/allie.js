@@ -1,5 +1,5 @@
 // Allie Character Data - Stella Sora
-// Generated from live game tables (v1.16.0 update (Sep 28 2026))
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Allie = {
   "id": 139,
@@ -31,13 +31,13 @@ export const Allie = {
       "name": "Call Your Parents",
       "icon": "DatingSPCG_139301",
       "clue": "Visit the Academy to unlock",
-      "secondChoice": "The professor's glare is so intense you don't dare correct him. You grit your teeth and follow him into the classroom.\nThe second you step through the door, he puts you in charge of handing out the exams and announces that the pop quiz is starting.\nYou fully intend to ditch through the back door the moment the last paper leaves your hand, but he catches you in the act. He marches you straight back to a seat, then casually hands you an exam paper and a pen."
+      "secondChoice": "Gonna look around inside the library."
     },
     {
       "name": "The Charcoal Cake",
       "icon": "DatingSPCG_139302",
       "clue": "Visit the Dessert Shop to unlock",
-      "secondChoice": "With a few professional pastry chefs walking you through it, the two of you get straight to work.\nSurprisingly, the prep phase actually goes off without a hitch. Whipping the cream, folding the dough, mixing in the eggs and milk, no disasters whatsoever.\nSo you both slide your cake batter into the oven."
+      "secondChoice": "Haven't had enough. Let's order some more."
     }
   ],
   "giftPreferences": {
@@ -64,14 +64,14 @@ export const Allie = {
     "description": "Wields the long blade to deal DMG multiple times.\u000bStrike 1: <color=#fb8037>&Param1&</color> and <color=#fb8037>&Param2&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param3&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param4& x2</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 4: <color=#fb8037>&Param5&</color>, <color=#fb8037>&Param6&</color>, and <color=#fb8037>&Param7&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 5: <color=#fb8037>&Param8&</color> of ATK as Aqua Auto Attack DMG.",
     "shortDescription": "Wields the long blade to deal DMG multiple times.",
     "params": [
-      "17%/19%/22%/30%/32%/34%/39%/41%/43%/47%/51%/54%/58%",
-      "19%/21%/24%/33%/35%/38%/43%/46%/48%/52%/56%/60%/64%",
-      "29%/33%/37%/51%/55%/59%/67%/70%/74%/81%/87%/93%/98%",
-      "6%/7%/8%/11%/12%/13%/15%/16%/17%/19%/20%/21%/23%",
-      "17%/20%/22%/30%/33%/35%/40%/42%/45%/49%/52%/56%/59%",
-      "19%/22%/25%/33%/36%/39%/44%/46%/49%/53%/57%/61%/65%",
-      "20%/24%/27%/36%/39%/42%/48%/50%/53%/58%/62%/66%/70%",
-      "28%/33%/37%/50%/54%/58%/66%/70%/73%/80%/86%/92%/97%"
+      "17.1%/19.7%/22.3%/30%/32.4%/34.8%/39.5%/41.6%/43.6%/47.8%/51.2%/54.6%/58%",
+      "19%/21.8%/24.6%/33.2%/35.8%/38.5%/43.8%/46.1%/48.3%/52.9%/56.7%/60.5%/64.3%",
+      "29.2%/33.5%/37.9%/51%/55.1%/59.2%/67.3%/70.8%/74.3%/81.3%/87.2%/93%/98.8%",
+      "6.8%/7.8%/8.9%/11.9%/12.9%/13.8%/15.7%/16.6%/17.4%/19%/20.4%/21.7%/23.1%",
+      "17.6%/20.3%/22.9%/30.9%/33.4%/35.8%/40.8%/42.9%/45%/49.2%/52.8%/56.3%/59.8%",
+      "19.3%/22.1%/25%/33.7%/36.4%/39.1%/44.5%/46.8%/49.1%/53.7%/57.6%/61.4%/65.3%",
+      "20.9%/24%/27.1%/36.5%/39.4%/42.3%/48.2%/50.7%/53.2%/58.2%/62.3%/66.5%/70.7%",
+      "28.9%/33.2%/37.5%/50.5%/54.6%/58.6%/66.7%/70.1%/73.6%/80.5%/86.3%/92.1%/97.8%"
     ],
     "hints": {}
   },
@@ -82,8 +82,8 @@ export const Allie = {
     "shortDescription": "Dashes to the target's location, dealing AoE Aqua Skill DMG, which can trigger ##Aqua Mark#1018#.\u000bWhen Sweeping Rush (Main Skill) deals DMG, obtains 1 Sweep Mark: increases own &Param2&.",
     "params": [
       "248%/285%/322%/434%/469%/503%/573%/603%/632%/692%/741%/791%/841%",
-      "",
-      "",
+      "Aqua DMG",
+      "3.3%",
       "12",
       "3",
       "217%/250%/282%/380%/410%/440%/501%/527%/553%/605%/649%/692%/736%",
@@ -141,7 +141,7 @@ export const Allie = {
     "params": [
       "423%/486%/550%/740%/799%/859%/977%/1028%/1078%/1180%/1265%/1349%/1434%",
       "ATK",
-      "11%/14%/18%/27%/30%/33%/40%/42%/45%",
+      "11%/14%/18%/27%/30%/33%/40%/42%/45%/50%/55%/59%/63%",
       "15",
       "358%/412%/466%/627%/677%/728%/828%/871%/914%/1000%/1072%/1143%/1215%",
       "",
@@ -176,70 +176,70 @@ export const Allie = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "60"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "690"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "60"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "690"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
@@ -261,70 +261,70 @@ export const Allie = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "60"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "690"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "60"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "690"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
@@ -345,70 +345,70 @@ export const Allie = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "60"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "690"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "60"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "690"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
@@ -430,70 +430,70 @@ export const Allie = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "60"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "690"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "60"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "690"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
@@ -512,70 +512,70 @@ export const Allie = {
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "60"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "690"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases Base ATK by <color=#0abec5>&Param1&</color>.",
           "params": [
             "60"
           ]
         },
         {
-          "name": "",
+          "name": "DEF Enhancement",
           "description": "Increases Base DEF by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10"
           ]
         },
         {
-          "name": "",
+          "name": "HP Enhancement",
           "description": "Increases Base HP by <color=#0abec5>&Param1&</color>.",
           "params": [
             "690"
           ]
         },
         {
-          "name": "",
+          "name": "ATK Enhancement",
           "description": "Increases ATK by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"
           ]
         },
         {
-          "name": "",
+          "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
             "1.5%"

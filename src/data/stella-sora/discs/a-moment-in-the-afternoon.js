@@ -148,7 +148,7 @@ export const disc = {
     {
       "name": "Relaxing Tea",
       "icon": "DiscSkill_14",
-      "description": "When any Lux Trekker kills a target inflicted with Shock, increases the squad's Lux DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "description": "When any Lux Trekker kills a target inflicted with Shock, increases all friendly units' Lux DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
       "params": [
         [
           "1%",
@@ -1610,19 +1610,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 932
-      },
-      {
-        "id": "luxDamage",
-        "label": "Lux Damage",
-        "value": 15,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 936
       },
       {
         "id": "luxDamage",

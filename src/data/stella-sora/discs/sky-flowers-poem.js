@@ -148,7 +148,7 @@ export const disc = {
     {
       "name": "Fragrance of Heart",
       "icon": "DiscSkill_9",
-      "description": "When any Ventus Trekker kills a target inflicted with Laceration, increases the squad's Ventus DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "description": "When any Ventus Trekker kills a target inflicted with Laceration, increases all friendly units' Ventus DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
       "params": [
         [
           "1%",
@@ -343,7 +343,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1610,19 +1610,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 932
-      },
-      {
-        "id": "ventusDamage",
-        "label": "Ventus Damage",
-        "value": 15,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 936
       },
       {
         "id": "ventusDamage",

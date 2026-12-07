@@ -1,3 +1,6 @@
+// Laru Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Laru = {
   "id": 150,
   "name": "Laru",
@@ -25,7 +28,7 @@ export const Laru = {
     "jp": "Aimi Tanaka",
     "jpLocalized": "田中あいみ"
   },
-  "birthday": "8.2",
+  "birthday": "8.20",
   "grade": 4,
   "element": "Lux",
   "position": "Vanguard",
@@ -49,6 +52,12 @@ export const Laru = {
       "icon": "DatingSPCG_150303",
       "clue": "Visit the Port to unlock",
       "secondChoice": "How about doing some night fishing?"
+    },
+    {
+      "name": "Hot Spring Fish",
+      "icon": "DatingSPCG_150304",
+      "clue": "Visit Hot Spring Resort to unlock",
+      "secondChoice": "Let's go soak in the hot springs."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Laru = {
   "normalAttack": {
     "name": "Stormpiercer Dance",
     "icon": "Icon/Skill/15001_Normal",
-    "description": "Wields the lance to launch consecutive attacks.\u000bStrike 1: <color=#fb8037>&Param1& of ATK x2</color> as Lux DMG.\u000bStrike 2: <color=#fb8037>&Param2& of ATK</color> as Lux DMG.\u000bStrike 3: <color=#fb8037>&Param3& of ATK</color> as Lux DMG.\u000bStrike 4: <color=#fb8037>&Param4& of ATK x2</color> as Lux DMG.\u000bStrike 5: <color=#fb8037>&Param5& of ATK x2</color> and <color=#fb8037>&Param6& of ATK x6</color> as Lux DMG.",
+    "description": "Wields the lance to launch consecutive attacks.\u000bStrike 1: <color=#fb8037>&Param1& x2</color> of ATK as Lux Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param2&</color> of ATK as Lux Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param3&</color> of ATK as Lux Auto Attack DMG.\u000bStrike 4: <color=#fb8037>&Param4& x2</color> of ATK as Lux Auto Attack DMG.\u000bStrike 5: <color=#fb8037>&Param5& x2</color> and <color=#fb8037>&Param6& x6</color> of ATK as Lux Auto Attack DMG.",
     "shortDescription": "Swings the lance to attack the target repeatedly.",
     "params": [
       "9.8%/10.8%/11.8%/14.7%/15.7%/16.7%/18.6%/19.6%/20.6%/22.5%/23.5%/24.5%/25.5%",
@@ -80,8 +89,8 @@ export const Laru = {
   "skill": {
     "name": "Thunderflare Strike",
     "icon": "Icon/Skill/15001_Skill_Main",
-    "description": "Sweeps the target, dealing <color=#fb8037>&Param1& of ATK</color> as AoE Lux DMG, then fires a ray of laser, dealing <color=#fb8037>&Param2& of ATK</color> as AoE Lux DMG.\u000bThunderflare Strike (Main Skill) can trigger ##Lux Mark: Radiance#2016#, dealing &Param3& of ATK as Lux DMG.",
-    "shortDescription": "Sweeps the target and then fires a ray of laser, dealing DMG multiple times.\u000bThe Main Skill can trigger ##Lux Mark: Radiance#2016#.",
+    "description": "Sweeps the target, dealing <color=#fb8037>&Param1&</color> of ATK as AoE Lux Skill DMG, then fires a ray of laser, dealing <color=#fb8037>&Param2&</color> of ATK as AoE Lux Skill DMG.\u000bThunderflare Strike (Main Skill) can trigger ##Lux Mark: Radiance#2016# and summon a Thunderbolt, dealing &Param3& of ATK as Lux Mark DMG.",
+    "shortDescription": "Sweeps the target and then fires a ray of laser, dealing DMG multiple times.\u000bThe Main Skill can trigger ##Lux Mark: Radiance#2016# and summon a Thunderbolt.",
     "params": [
       "125%/137%/150%/187%/200%/212%/237%/250%/262%/287%/299%/312%/324%",
       "250%/274%/299%/374%/399%/424%/474%/499%/524%/574%/599%/624%/649%",
@@ -91,7 +100,7 @@ export const Laru = {
       "2016": {
         "id": 2016,
         "name": "Lux Mark: Radiance",
-        "description": "A special status applied to the target by some Lux Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Lux Trekkers. When triggered, deals DMG.",
+        "description": "Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "15"
         ]
@@ -102,8 +111,8 @@ export const Laru = {
   "supportSkill": {
     "name": "Divine Thunderquake",
     "icon": "Icon/Skill/15001_Skill_Support",
-    "description": "Infuses Lux energy into the ground, dealing <color=#fb8037>&Param4& of ATK</color>/<color=#fb8037>&Param1& of ATK x12</color> as AoE Lux DMG. Then, generates a Thunder Domain in 4 random locations, each dealing <color=#fb8037>&Param2& of ATK</color> as AoE Lux DMG.\u000bDivine Thunderquake (Support Skill) can trigger ##Lux Mark: Radiance#2016#, dealing &Param3& of ATK as Lux DMG.",
-    "shortDescription": "Infuses Lux energy into the ground and generates Thunder Domains to deal DMG to random targets.\u000bThe Support Skill can trigger ##Lux Mark: Radiance#2016#.",
+    "description": "Infuses light energy into the ground, dealing <color=#fb8037>&Param4&</color> and <color=#fb8037>&Param1& x12</color> of ATK as AoE Lux Skill DMG. Then, generates a Thunder Domain in 4 random locations, each dealing <color=#fb8037>&Param2&</color> of ATK as AoE Lux Skill DMG.\u000bDivine Thunderquake (Support Skill) can trigger ##Lux Mark: Radiance#2016# and summon a Thunderbolt, dealing &Param3& of ATK as Lux Mark DMG.",
+    "shortDescription": "Infuses light energy into the ground and generates Thunder Domains to deal DMG to random targets.\u000bThe Support Skill can trigger ##Lux Mark: Radiance#2016# and summon a Thunderbolt.",
     "params": [
       "3.3%/3.6%/3.9%/4.9%/5.3%/5.6%/6.2%/6.6%/6.9%/7.6%/7.9%/8.2%/8.6%",
       "57%/63%/68%/85%/91%/97%/108%/114%/119%/131%/136%/142%/148%",
@@ -114,7 +123,7 @@ export const Laru = {
       "2016": {
         "id": 2016,
         "name": "Lux Mark: Radiance",
-        "description": "A special status applied to the target by some Lux Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Lux Trekkers. When triggered, deals DMG.",
+        "description": "Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "15"
         ]
@@ -125,8 +134,8 @@ export const Laru = {
   "ultimate": {
     "name": "Thunderfall Thrust",
     "icon": "Icon/Skill/15001_Ultra",
-    "description": "Throws the lance, dealing <color=#fb8037>&Param1& of ATK</color> as AoE Lux DMG.\u000bThunderfall Thrust (Ultimate) can trigger ##Lux Mark: Radiance#2016#, dealing &Param2& of ATK as Lux Mark DMG.",
-    "shortDescription": "Throws a weapon, dealing massive DMG.\u000bThe Ultimate can trigger ##Lux Mark: Radiance#2016#.",
+    "description": "Throws the lance, dealing <color=#fb8037>&Param1&</color> of ATK as AoE Lux Ultimate DMG.\u000bThunderfall Thrust (Ultimate) can trigger ##Lux Mark: Radiance#2016# and summon a Thunderbolt, dealing &Param2& of ATK as Lux Mark DMG.",
+    "shortDescription": "Throws a weapon, dealing massive DMG.\u000bThe Ultimate can trigger ##Lux Mark: Radiance#2016# and summon a Thunderbolt.",
     "params": [
       "610%/671%/732%/916%/977%/1038%/1160%/1221%/1282%/1404%/1465%/1526%/1587%",
       "31%/37%/43%/49%/56%/62%/68%/74%/80%"
@@ -135,7 +144,7 @@ export const Laru = {
       "2016": {
         "id": 2016,
         "name": "Lux Mark: Radiance",
-        "description": "A special status applied to the target by some Lux Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Lux Trekkers. When triggered, deals DMG.",
+        "description": "Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "15"
         ]

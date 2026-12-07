@@ -1,3 +1,6 @@
+// Teresa Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Teresa = {
   "id": 127,
   "name": "Teresa",
@@ -49,6 +52,12 @@ export const Teresa = {
       "icon": "DatingSPCG_127302",
       "clue": "Visit the Market to unlock",
       "secondChoice": "Haven't been to that area yet."
+    },
+    {
+      "name": "A Handy Fix",
+      "icon": "DatingSPCG_127303",
+      "clue": "Visit the Academy to unlock",
+      "secondChoice": "Getting hungry. Gonna go to the cafeteria."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Teresa = {
   "normalAttack": {
     "name": "Sweep Slash",
     "icon": "Icon/Skill/12701_Normal",
-    "description": "Swings the magic sword, dealing DMG multiple times.\u000bStrike 1: <color=#fb8037>&Param1& of ATK</color> as Aqua DMG.\u000bStrike 2: <color=#fb8037>&Param2& of ATK</color> as Aqua DMG.\u000bStrike 3: <color=#fb8037>&Param3& of ATK</color> as Aqua DMG.\u000bStrike 4: <color=#fb8037>&Param4& of ATK</color> as Aqua DMG.",
+    "description": "Swings the magic sword, dealing DMG multiple times.\u000bStrike 1: <color=#fb8037>&Param1&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param2&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param3&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 4: <color=#fb8037>&Param4&</color> of ATK as Aqua Auto Attack DMG.",
     "shortDescription": "Swings the magic sword, dealing DMG multiple times.",
     "params": [
       "10.1%/11.2%/12.2%/15.2%/16.2%/17.2%/19.3%/20.3%/21.3%/22.3%/23.3%/24.3%/25.3%",
@@ -78,19 +87,19 @@ export const Teresa = {
   "skill": {
     "name": "Limpid Stream",
     "icon": "Icon/Skill/12701_Skill_Main",
-    "description": "Launches an assault with the magic sword, dealing <color=#fb8037>&Param1&</color> and <color=#fb8037>&Param2& of ATK</color> as Aqua DMG and inflicting ##Aqua Mark: Torrent#2008#. Teresa also gains a Surging Shield. \u000bSurging Shield can absorb DMG equal to <color=#fb8037>&Param3& of Teresa's Base ATK</color> for &Param4&s.",
+    "description": "Launches an assault with the magic sword, dealing <color=#fb8037>&Param1&</color> and <color=#fb8037>&Param2&</color> of ATK as Aqua Skill DMG and inflicting ##Aqua Mark: Torrent#2008#. Teresa also gains a Surging Shield.\u000bSurging Shield can absorb DMG equal to <color=#fb8037>&Param3&</color> of Teresa's Base ATK for &Param4&s.",
     "shortDescription": "Teresa gains a Surging Shield and launches an assault with the magic sword, dealing DMG multiple times and inflicting ##Aqua Mark: Torrent#2008#.",
     "params": [
       "101%/111%/121%/152%/162%/172%/192%/202%/212%/222%/232%/242%/253%",
       "151%/167%/182%/227%/242%/258%/288%/303%/318%/333%/348%/364%/379%",
       "45%/48.7%/52.5%/56.2%/60%/63.7%/67.5%/71.2%/75%/78.7%/82.5%/86.2%/90%",
-      "5"
+      "5/5/5/5/5/5/5/5/5/5/5/5/5"
     ],
     "hints": {
       "2008": {
         "id": 2008,
         "name": "Aqua Mark: Torrent",
-        "description": "A special status applied to the target by some Aqua Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Aqua Trekkers. When triggered, deals AoE DMG and applies Chill.",
+        "description": "A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "10"
         ]
@@ -101,19 +110,19 @@ export const Teresa = {
   "supportSkill": {
     "name": "Billowing Tide",
     "icon": "Icon/Skill/12701_Skill_Support",
-    "description": "Plants the magic sword in the ground, dealing <color=#fb8037>&Param1& of ATK</color> as Aqua DMG. Also creates a Tidal Domain and applies a Surging Shield to the main Trekker. \u000bTidal Domain deals <color=#fb8037>&Param2& of ATK</color> as Aqua DMG once per second for 6s, and inflicts ##Aqua Mark: Torrent#2008#. \u000bSurging Shield can absorb damage equal to <color=#fb8037>&Param3& of Teresa's Base ATK</color> for &Param4&s.",
+    "description": "Plants the magic sword in the ground, dealing <color=#fb8037>&Param1&</color> of ATK as Aqua Skill DMG. Also creates a Tidal Domain and applies a Surging Shield to the Main Trekker.\u000bTidal Domain deals <color=#fb8037>&Param2&</color> of ATK as Aqua Skill DMG once per second for 6s, and inflicts ##Aqua Mark: Torrent#2008#.\u000bSurging Shield can absorb damage equal to <color=#fb8037>&Param3&</color> of Teresa's Base ATK for &Param4&s.",
     "shortDescription": "Plants the magic sword in the ground to create a Tidal Domain and apply a Surging Shield to the main Trekker.\u000bThe Surging Shield deals DMG over time and inflicts ##Aqua Mark: Torrent#2008#.",
     "params": [
       "50%/55%/60%/75%/80%/85%/94%/99%/104%/109%/114%/119%/124%",
       "25.6%/28.2%/30.7%/38.4%/41%/43.6%/48.7%/51.2%/53.8%/56.4%/58.9%/61.5%/64%",
       "72%/78%/84%/90%/96%/102%/108%/114%/120%/126%/132%/138%/144%",
-      "4"
+      "4/4/4/4/4/4/4/4/4/4/4/4/4"
     ],
     "hints": {
       "2008": {
         "id": 2008,
         "name": "Aqua Mark: Torrent",
-        "description": "A special status applied to the target by some Aqua Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Aqua Trekkers. When triggered, deals AoE DMG and applies Chill.",
+        "description": "A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "10"
         ]
@@ -124,7 +133,7 @@ export const Teresa = {
   "ultimate": {
     "name": "Slicing Riptide",
     "icon": "Icon/Skill/12701_Ultra",
-    "description": "Unleashes a dissecting slash which splits into two waves, dealing <color=#fb8037>&Param1&</color>/<color=#fb8037>&Param2& of ATK</color> as AoE Aqua DMG and inflicting ##Aqua Mark: Torrent#2008#.",
+    "description": "Unleashes a dissecting slash which splits into two waves, dealing <color=#fb8037>&Param1&</color> and <color=#fb8037>&Param2&</color> of ATK as AoE Aqua Ultimate DMG and inflicting ##Aqua Mark: Torrent#2008#.",
     "shortDescription": "Unleashes a dissecting slash which splits into waves to deal DMG. Inflicts ##Aqua Mark: Torrent#2008#.",
     "params": [
       "427%/470%/513%/641%/684%/726%/812%/855%/897%/940%/983%/1025%/1068%",
@@ -134,7 +143,7 @@ export const Teresa = {
       "2008": {
         "id": 2008,
         "name": "Aqua Mark: Torrent",
-        "description": "A special status applied to the target by some Aqua Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Aqua Trekkers. When triggered, deals AoE DMG and applies Chill.",
+        "description": "A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "10"
         ]

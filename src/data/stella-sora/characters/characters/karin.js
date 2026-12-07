@@ -1,5 +1,5 @@
 // Karin Character Data - Stella Sora
-// Generated from live game tables (Sep 8 2026 patch, v1.15.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Karin = {
   "id": 157,
@@ -9,7 +9,7 @@ export const Karin = {
   "background": "/stella/assets/Karin_background.png",
   "description": "Karin carries her fishing harpoon and charges in alongside the fierce Boss Shark. Together, they'll raise havoc on the battlefield!",
   "voiceActor": {
-    "cn": "Karin",
+    "cn": "Hua Ling",
     "cnLocalized": "花玲",
     "jp": "Yui Ogura",
     "jpLocalized": "小仓唯"
@@ -31,13 +31,13 @@ export const Karin = {
       "name": "A Sailor's Foresight",
       "icon": "DatingSPCG_157301",
       "clue": "Visit the Port to unlock",
-      "secondChoice": "According to Karin, she prepared a special kind of bait that can catch a very special big fish.\nSure enough, after you wait for a while, the fishing line suddenly jerks. Karin springs to her feet and pours all her strength into battling the enormous fish.\nJust as it looks like she's about to run out of stamina, you quickly step in behind her and grab the fishing rod with her."
+      "secondChoice": "How about doing some night fishing?"
     },
     {
       "name": "Cute Instinct",
       "icon": "DatingSPCG_157302",
       "clue": "Visit Hot Spring Resort to unlock",
-      "secondChoice": "\"Whew... It really is different.\"\nOnce you've each settled into your own private bath, you hear Karin voicing her approval of this new experience.\n\"It feels nice, but don't stay in too long, okay? You might get dizzy.\"\n\"And it's cold outside right now, so remember to dry yourself off properly afterward. Otherwise you'll catch a cold.\"\n\"Yeah, yeah, I know, I know~\""
+      "secondChoice": "Let's go soak in the hot springs."
     }
   ],
   "giftPreferences": {
@@ -65,8 +65,8 @@ export const Karin = {
     "shortDescription": "Fires cuttlefish shells to deal DMG in a large area.\nKarin can consume Hunting Energy to fire a chain that links with a target, increasing Karin's &Param2& while the chain is active.",
     "params": [
       "49%/56%/64%/86%/92%/99%/113%/119%/125%/136%/146%/156%/166%",
-      "Normal DMG",
-      "5.8%/6.7%/7.6%/10.2%/11.1%/11.9%/13.5%/14.2%/15%"
+      "Auto Attack DMG",
+      "5.8%/6.7%/7.6%/10.2%/11.1%/11.9%/13.5%/14.2%/15%/16.4%/17.5%/18.7%/20%"
     ],
     "hints": {
       "4045": {
@@ -88,7 +88,7 @@ export const Karin = {
     "params": [
       "190%/218%/246%/332%/358%/385%/438%/461%/483%/529%/567%/605%/643%",
       "300%/345%/390%/525%/566%/608%/692%/728%/764%/836%/896%/956%/1016%",
-      "38%/49%/61%/72%/83%/95%/106%/117%/129%/0%/0%/0%/0%"
+      "38%/49%/61%/72%/83%/95%/106%/117%/129%"
     ],
     "hints": {
       "1019": {
@@ -112,7 +112,7 @@ export const Karin = {
       "49%/56%/64%/86%/93%/100%/113%/119%/125%/137%/147%/156%/166%",
       "38%/43%/49%/66%/71%/76%/87%/91%/96%/105%/113%/120%/128%",
       "240%/276%/313%/421%/454%/488%/555%/584%/613%/671%/719%/767%/815%",
-      "38%/49%/61%/72%/83%/95%/106%/117%/129%/0%/0%/0%/0%"
+      "38%/49%/61%/72%/83%/95%/106%/117%/129%"
     ],
     "hints": {
       "1019": {
@@ -134,7 +134,7 @@ export const Karin = {
     "shortDescription": "Karin and Boss Shark clash in a ferocious fight, dealing multiple instances of DMG in a large area.",
     "params": [
       "109%/125%/142%/191%/206%/221%/252%/265%/278%/304%/326%/348%/370%",
-      "38%/49%/61%/72%/83%/95%/106%/117%/129%/0%/0%/0%/0%"
+      "38%/49%/61%/72%/83%/95%/106%/117%/129%"
     ],
     "hints": {
       "1019": {
@@ -492,7 +492,7 @@ export const Karin = {
           "name": "Heart as Waves",
           "description": "Increases Karin's Umbra DMG dealt to elite or higher-tier targets by <color=#0abec5>&Param1&</color>.",
           "params": [
-            "0.22%"
+            "30%"
           ]
         },
         {

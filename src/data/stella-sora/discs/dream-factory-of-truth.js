@@ -153,7 +153,7 @@ export const disc = {
     {
       "name": "News Spree",
       "icon": "DiscSkill_10",
-      "description": "When any Umbra Trekker kills a target inflicted with Corrosion, increases the squad's Umbra DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "description": "When any Umbra Trekker kills a target inflicted with Corrosion, increases all friendly units' Umbra DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
       "params": [
         [
           "1%",
@@ -348,7 +348,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1615,19 +1615,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 932
-      },
-      {
-        "id": "umbraDamage",
-        "label": "Umbra Damage",
-        "value": 15,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 936
       },
       {
         "id": "umbraDamage",

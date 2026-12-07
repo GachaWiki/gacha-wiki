@@ -67,7 +67,7 @@ export const disc = {
     {
       "name": "Fruity & Fragrant",
       "icon": "DiscSkill_11",
-      "description": "When the main Terra Trekker gains a shield, increases the squad's Terra DMG by <color=#ec6d21>{1}</color> for {2}s.",
+      "description": "When the Terra Main Trekker gains a shield, increases all friendly units' Terra DMG by <color=#ec6d21>{1}</color> for {2}s.",
       "params": [
         [
           "5%",
@@ -337,7 +337,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1604,19 +1604,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 883
-      },
-      {
-        "id": "ultimateDamage",
-        "label": "Ultimate Damage",
-        "value": 40,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 887
       },
       {
         "id": "ultimateDamage",

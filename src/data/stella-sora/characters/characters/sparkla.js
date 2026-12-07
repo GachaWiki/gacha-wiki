@@ -1,5 +1,5 @@
 // Sparkla Character Data - Stella Sora
-// Generated from live game tables (Sep 8 2026 patch, v1.15.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Sparkla = {
   "id": 140,
@@ -31,13 +31,13 @@ export const Sparkla = {
       "name": "Arcade Amateurs",
       "icon": "DatingSPCG_140301",
       "clue": "Visit the Market to unlock",
-      "secondChoice": "\"I just don't own many records, so mine mostly gather dust. But Trekkers like you travel everywhere, so you must have plenty, right? Let's win this thing and set it up on Lucky Oasis.\"\nYou two are on the exact same wavelength. Teaming up, you step up to win the grand prize.\""
+      "secondChoice": "There's an event you can join in the game area."
     },
     {
       "name": "Fairy Tale Fanatic",
       "icon": "DatingSPCG_140302",
       "clue": "Visit the Academy to unlock",
-      "secondChoice": "Once in the stacks, Sparkla is right at home. She hauls a massive pile of books to a reading desk. You peek over her shoulder, fully expecting dense formulas and abstract theories—only to find pages packed with cute illustrations.\n\"They have such a great collection of fairy tales here. I approve.\" Sparkla turns the page, looking as intensely focused as if she were in the middle of a high-stakes experiment."
+      "secondChoice": "Gonna look around inside the library."
     }
   ],
   "giftPreferences": {
@@ -78,7 +78,7 @@ export const Sparkla = {
     "params": [
       "213%/245%/277%/373%/403%/433%/493%/518%/544%/595%/638%/681%/723%",
       "57%/66%/74%/100%/108%/116%/132%/139%/146%/159%/171%/182%/193%",
-      "37%/48%/59%/70%/81%/92%/103%/114%/125%"
+      "37%/48.1%/59.1%/70.2%/81.2%/92.3%/103.4%/114.4%/125.5%"
     ],
     "hints": {
       "4034": {
@@ -105,8 +105,8 @@ export const Sparkla = {
     "description": "Sparkla's wheelchair-mounted mechanical arms fire Bunny Fireworks at the target location, with 2 Bunny Fireworks per volley, 13 volleys in total.\u000bThe Bunny Fireworks land near the target in random patterns, each dealing <color=#fb8037>&Param1& of ATK</color> as Terra Skill DMG.\u000bBunny Fireworks can trigger ##Terra Mark#1020#, dealing &Param2& of ATK as AoE Terra Mark DMG.",
     "shortDescription": "Sparkla's wheelchair-mounted mechanical arms fire multiple Bunny Fireworks at the target location, dealing damage.\u000bBunny Fireworks can trigger##Terra Mark#1020#.",
     "params": [
-      "10%/11%/13%/17%/19%/20%/23%/24%/25%/28%/30%/32%/34%",
-      "37%/48%/59%/70%/81%/92%/103%/114%/125%"
+      "10.1%/11.7%/13.2%/17.7%/19.2%/20.6%/23.4%/24.6%/25.8%/28.3%/30.3%/32.3%/34.4%",
+      "37%/48.1%/59.1%/70.2%/81.2%/92.3%/103.4%/114.4%/125.5%"
     ],
     "hints": {
       "1020": {
@@ -125,7 +125,7 @@ export const Sparkla = {
     "params": [
       "194%/223%/252%/339%/367%/394%/448%/471%/495%/541%/580%/619%/658%",
       "978%/1125%/1271%/1711%/1848%/1985%/2259%/2376%/2494%/2729%/2924%/3120%/3315%",
-      "37%/48%/59%/70%/81%/92%/103%/114%/125%"
+      "37%/48.1%/59.1%/70.2%/81.2%/92.3%/103.4%/114.4%/125.5%"
     ],
     "hints": {
       "1020": {
@@ -480,7 +480,7 @@ export const Sparkla = {
           "name": "Rhymes of the Wonderbox",
           "description": "Increases the Terra DMG dealt by Sparkla to elite or higher-tier targets by <color=#0abec5>&Param1&</color>.",
           "params": [
-            "0.19%"
+            "24%"
           ]
         },
         {

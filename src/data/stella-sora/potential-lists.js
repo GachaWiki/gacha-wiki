@@ -5290,4 +5290,262 @@ export const POTENTIAL_LISTS = {
           }
     ],
   },
+  "leafia": {
+    "cid": 161,
+    "masterSpec": [
+      {
+        "id": 516101,
+        "name": "Crystal Overclock"
+      },
+      {
+        "id": 516102,
+        "name": "Focused Penetration"
+      },
+      {
+        "id": 516103,
+        "name": "Field Echo"
+      },
+      {
+        "id": 516104,
+        "name": "Field Assault"
+      }
+    ],
+    "masterNorm": [
+      {
+        "id": 516105,
+        "name": "Terra DMG Amp"
+      },
+      {
+        "id": 516106,
+        "name": "Terra Mark Resonance"
+      },
+      {
+        "id": 516107,
+        "name": "Marker Overload"
+      },
+      {
+        "id": 516108,
+        "name": "Obsidian Field"
+      },
+      {
+        "id": 516109,
+        "name": "Survey Field Amp"
+      },
+      {
+        "id": 516111,
+        "name": "Mobility Amp"
+      },
+      {
+        "id": 516113,
+        "name": "Earth Vein Synergy"
+      },
+      {
+        "id": 516110,
+        "name": "Observer Array"
+      },
+      {
+        "id": 516112,
+        "name": "Terra Mark Awakening"
+      }
+    ],
+    "assistSpec": [
+      {
+        "id": 516121,
+        "name": "Tactical Co-Draw"
+      },
+      {
+        "id": 516122,
+        "name": "Observer Iteration"
+      },
+      {
+        "id": 516123,
+        "name": "Vanguard Calibration"
+      },
+      {
+        "id": 516124,
+        "name": "Calibration Detonation"
+      }
+    ],
+    "assistNorm": [
+      {
+        "id": 516125,
+        "name": "Terra DMG Etching"
+      },
+      {
+        "id": 516126,
+        "name": "Tier 2 Etching"
+      },
+      {
+        "id": 516127,
+        "name": "Ascending Draw Zone"
+      },
+      {
+        "id": 516128,
+        "name": "Calibration Expansion"
+      },
+      {
+        "id": 516130,
+        "name": "Mark Suppression"
+      },
+      {
+        "id": 516131,
+        "name": "Earth Vein Activation"
+      },
+      {
+        "id": 516132,
+        "name": "Earthen Deposition"
+      },
+      {
+        "id": 516129,
+        "name": "Mark Etching"
+      },
+      {
+        "id": 516133,
+        "name": "Leyline Amp"
+      }
+    ],
+    "commons": [
+      {
+        "id": 516141,
+        "name": "Draw Zone Ascension"
+      },
+      {
+        "id": 516142,
+        "name": "Draw Zone Bombardment"
+      },
+      {
+        "id": 516143,
+        "name": "Draw Zone Support"
+      }
+    ]
+  },
+  "kaede": {
+    "cid": 121,
+    "masterSpec": [
+      {
+        "id": 512101,
+        "name": "Crimson Cyclone"
+      },
+      {
+        "id": 512102,
+        "name": "Crimson Cascade"
+      },
+      {
+        "id": 512103,
+        "name": "Crimson Flurry"
+      },
+      {
+        "id": 512104,
+        "name": "Blazing Echo"
+      }
+    ],
+    "masterNorm": [
+      {
+        "id": 512105,
+        "name": "Hexblade Tempering"
+      },
+      {
+        "id": 512106,
+        "name": "Hexblade Resonance"
+      },
+      {
+        "id": 512107,
+        "name": "Emberheat Pursuit"
+      },
+      {
+        "id": 512108,
+        "name": "Blazing Variant"
+      },
+      {
+        "id": 512109,
+        "name": "Blazing Momentum"
+      },
+      {
+        "id": 512110,
+        "name": "Forests Aflame"
+      },
+      {
+        "id": 512111,
+        "name": "Sisterly Wish"
+      },
+      {
+        "id": 512112,
+        "name": "Sisterly Composure"
+      },
+      {
+        "id": 512113,
+        "name": "Sisterly Guard"
+      }
+    ],
+    "assistSpec": [
+      {
+        "id": 512121,
+        "name": "Wheelspin Unending"
+      },
+      {
+        "id": 512122,
+        "name": "Whirling Surge"
+      },
+      {
+        "id": 512123,
+        "name": "Ember Combo"
+      },
+      {
+        "id": 512124,
+        "name": "Scarlet Weave"
+      }
+    ],
+    "assistNorm": [
+      {
+        "id": 512125,
+        "name": "Hexblade Overflow"
+      },
+      {
+        "id": 512126,
+        "name": "Amplified Spin"
+      },
+      {
+        "id": 512127,
+        "name": "Whirl Resonance"
+      },
+      {
+        "id": 512128,
+        "name": "Crimson Riposte"
+      },
+      {
+        "id": 512129,
+        "name": "Radiant Burst"
+      },
+      {
+        "id": 512130,
+        "name": "Frontline Rally"
+      },
+      {
+        "id": 512131,
+        "name": "Sisterly Encouragement"
+      },
+      {
+        "id": 512132,
+        "name": "Sisterly Sanctuary"
+      },
+      {
+        "id": 512133,
+        "name": "Maplewoods Aflame"
+      }
+    ],
+    "commons": [
+      {
+        "id": 512141,
+        "name": "Wheelspin: Unleashed"
+      },
+      {
+        "id": 512142,
+        "name": "Wheelspin: Stillness"
+      },
+      {
+        "id": 512143,
+        "name": "Wheelspin: Blade Renewal"
+      }
+    ]
+  },
 };

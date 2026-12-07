@@ -1,3 +1,6 @@
+// Freesia Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Freesia = {
   "id": 125,
   "name": "Freesia",
@@ -49,6 +52,12 @@ export const Freesia = {
       "icon": "DatingSPCG_125302",
       "clue": "Visit the Dessert Shop to unlock",
       "secondChoice": "It's still early. Chat a bit longer."
+    },
+    {
+      "name": "A Snack",
+      "icon": "DatingSPCG_125303",
+      "clue": "Visit the Market to unlock",
+      "secondChoice": "Haven't been to that area yet."
     }
   ],
   "giftPreferences": {
@@ -72,7 +81,7 @@ export const Freesia = {
   "normalAttack": {
     "name": "Power of Reason",
     "icon": "Icon/Skill/12501_Normal",
-    "description": "Swings the great axe to attack the target.\u000bStrike 1: <color=#fb8037>&Param1& of ATK</color> as Aqua DMG.\u000bStrike 2: <color=#fb8037>&Param2& of ATK</color> as Aqua DMG.\u000bStrike 3: <color=#fb8037>&Param3& of ATK</color> as Aqua DMG.\u000bStrike 4: <color=#fb8037>&Param4& of ATK</color> as Aqua DMG.\u000bStrike 5: <color=#fb8037>&Param5& of ATK</color> as Aqua DMG.\u000bIn ##Berserk#2014# state, rapidly hacks at enemies instead.\u000bStrike 1: <color=#fb8037>&Param6& of ATK x2</color> as Aqua DMG.\u000bStrike 2: <color=#fb8037>&Param7& of ATK x2</color> as Aqua DMG.\u000bStrike 3: <color=#fb8037>&Param8& of ATK</color>, <color=#fb8037>&Param9& of ATK x4</color>, and <color=#fb8037>&Param10& of ATK</color> as Aqua DMG.",
+    "description": "Swings the great axe to attack the target.\u000bStrike 1: <color=#fb8037>&Param1& of ATK</color> as Aqua Auto ATK DMG.\u000bStrike 2: <color=#fb8037>&Param2& of ATK</color> as Aqua Auto ATK DMG.\u000bStrike 3: <color=#fb8037>&Param3&x2 of ATK</color> as Aqua Auto ATK DMG.\u000bStrike 4: <color=#fb8037>&Param4&x3 of ATK</color> as Aqua Auto ATK DMG.\u000bStrike 5: <color=#fb8037>&Param5& of ATK</color> as Aqua Auto ATK DMG.\u000bIn ##Berserk#2014# state, rapidly hacks at enemies instead.\u000bStrike 1: <color=#fb8037>&Param6& of ATK x2</color> as Aqua Auto ATK DMG.\u000bStrike 2: <color=#fb8037>&Param7& of ATK x2</color> as Aqua Auto ATK DMG.\u000bStrike 3: <color=#fb8037>&Param8& of ATK</color>, <color=#fb8037>&Param9& of ATK x4</color>, and <color=#fb8037>&Param10& of ATK</color> as Aqua Auto ATK DMG.",
     "shortDescription": "Swings the greataxe to attack enemies. If Freesia is in ##Berserk#2014#, she rapidly hacks at enemies instead.",
     "params": [
       "49%/56%/63%/85%/92%/99%/113%/118%/124%/136%/146%/155%/165%",
@@ -101,8 +110,8 @@ export const Freesia = {
   "skill": {
     "name": "Freezing Swirl",
     "icon": "Icon/Skill/12501_Skill_Support",
-    "description": "Charges up to unleash a Whirlwind Slash, dealing <color=#fb8037>&Param1& of ATK</color> as Aqua DMG to nearby targets every 0.3s. Charging increases the skill's duration.\u000bFreezing Swirl (Main Skill) can trigger ##Aqua Mark#1018#, dealing &Param2& of ATK as AoE Aqua Mark DMG and inflicting ##Chill#1027#.",
-    "shortDescription": "Charges up and continuously deals DMG to nearby targets.\u000bThe Main Skill can trigger ##Aqua Mark#1018#.",
+    "description": "Charges up to unleash a Whirlwind Slash, dealing <color=#fb8037>&Param1& of ATK</color> as Aqua Skill DMG to nearby targets every 0.3s. Charging increases the skill's duration and keeps striking the target for up to 3.6s.\u000bFreezing Swirl (Main Skill) can trigger ##Aqua Mark#1018#, dealing &Param2& of ATK as AoE Aqua Mark DMG and inflicting ##Chill#1027#.",
+    "shortDescription": "Charges up and continuously deals DMG to nearby targets.\u000bThe Main Skill can trigger ##Aqua Mark#1018# and inflict ##Chill#1027#.",
     "params": [
       "25.2%/28.9%/32.7%/44%/47.5%/51.1%/58.1%/61.1%/64.1%/70.2%/75.2%/80.2%/85.3%",
       "52%/67%/82%/98%/113%/129%/144%/159%/175%"
@@ -131,7 +140,7 @@ export const Freesia = {
   "supportSkill": {
     "name": "Frost Bloom",
     "icon": "Icon/Skill/12501_Skill_Main",
-    "description": "Creates a field of Ice Flowers ahead, dealing <color=#fb8037>&Param1&</color> of ATK as AoE Aqua DMG.\u000bAfter 1s, the Ice Flowers burst, dealing <color=#fb8037>&Param2&</color> of ATK as AoE Aqua DMG.\u000bFrost Bloom (Support Skill) can inflict ##Aqua Mark: Torrent#2008#.",
+    "description": "Creates a field of Ice Flowers ahead, dealing <color=#fb8037>&Param1&</color> of ATK as AoE Aqua Skill DMG.\u000bAfter 1s, the Ice Flowers burst, dealing <color=#fb8037>&Param2&</color> of ATK as AoE Aqua Skill DMG.\u000bFrost Bloom (Support Skill) can inflict ##Aqua Mark: Torrent#2008#.",
     "shortDescription": "Generates Ice Flowers to deal DMG.\u000bThe Support Skill can inflict ##Aqua Mark: Torrent#2008#.",
     "params": [
       "69%/79%/90%/121%/131%/140%/160%/168%/176%/193%/207%/220%/234%",
@@ -141,7 +150,7 @@ export const Freesia = {
       "2008": {
         "id": 2008,
         "name": "Aqua Mark: Torrent",
-        "description": "A special status applied to the target by some Aqua Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Aqua Trekkers. When triggered, deals AoE DMG and applies Chill.",
+        "description": "A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "10"
         ]
@@ -152,7 +161,7 @@ export const Freesia = {
   "ultimate": {
     "name": "Elegy of Frost",
     "icon": "Icon/Skill/12501_Ultra",
-    "description": "Freesia growls furiously, dealing <color=#fb8037>&Param1& of ATK</color> and <color=#fb8037>&Param2&of ATK</color> as Aqua DMG in a large area. She then deals <color=#fb8037>&Param3& of ATK</color> as AoE Aqua DMG and enters the ##Berserk#2014# status for 20s.\u000bWhen Freesia is in ##Berserk#2014# status as a support Trekker, she will automatically attack nearby enemies.",
+    "description": "Freesia growls furiously, dealing <color=#fb8037>&Param1&</color> and <color=#fb8037>&Param2&</color> of ATK as Aqua Ultimate DMG in a large area. She then deals <color=#fb8037>&Param3&</color> of ATK as AoE Aqua Ultimate DMG and enters the ##Berserk#2014# status for 20s.\u000bWhen Freesia is in ##Berserk#2014# status as a support Trekker, she will automatically attack nearby enemies.",
     "shortDescription": "Deals damage to nearby targets and enters ##Berserk#2014#.",
     "params": [
       "40%/46%/52%/70%/75%/81%/92%/97%/102%/111%/119%/127%/135%",
@@ -428,7 +437,7 @@ export const Freesia = {
       "talents": [
         {
           "name": "Debate of Truth",
-          "description": "When Freesia is om the ##Berserk#2014# state, her Crit Rate is increased by <color=#0abec5>&Param1&</color>.",
+          "description": "When Freesia is on the ##Berserk#2014# state, her Crit Rate is increased by <color=#0abec5>&Param1&</color>.",
           "params": [
             "10%"
           ]

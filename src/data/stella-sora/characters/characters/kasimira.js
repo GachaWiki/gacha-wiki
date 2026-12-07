@@ -1,3 +1,6 @@
+// Kasimira Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Kasimira = {
   "id": 108,
   "name": "Kasimira",
@@ -49,6 +52,12 @@ export const Kasimira = {
       "icon": "DatingSPCG_108302",
       "clue": "Visit the Market to unlock",
       "secondChoice": "There's an event you can join in the game area."
+    },
+    {
+      "name": "One Lucky Monkey",
+      "icon": "DatingSPCG_108303",
+      "clue": "Visit Hot Spring Resort to unlock",
+      "secondChoice": "Let's go soak in the hot springs."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Kasimira = {
   "normalAttack": {
     "name": "Purging Flames",
     "icon": "Icon/Skill/10801_Normal",
-    "description": "Fires a volley of pellets, each dealing <color=#fb8037>&Param1& of ATK</color> as Ignis DMG. Magazine capacity: 1.",
+    "description": "Fires a volley of pellets, each dealing <color=#fb8037>&Param1&</color> of ATK as Ignis Auto Attack DMG. Magazine capacity: 1.",
     "shortDescription": "Fires the shotgun at the target.",
     "params": [
       "3.7%/4.1%/4.4%/5.5%/5.9%/6.3%/7%/7.4%/7.7%/8.5%/8.9%/9.2%/9.6%"
@@ -75,10 +84,10 @@ export const Kasimira = {
   "skill": {
     "name": "Banishing Barrage",
     "icon": "Icon/Skill/10801_Skill_Main",
-    "description": "Each use of this skill loads 1 Incendiary Shell. Each shell deals <color=#fb8037>&Param2& of ATK</color> as Ignis DMG.\u000bWhen Incendiary Shells (Main Skill) triggers ##Ignis Mark: Sacred Flame#2013#, deals &Param3& of ATK as AoE Ignis Mark DMG.\u000bUp to 10 shells can be loaded.",
-    "shortDescription": "Loads Incendiary Shells and shoots the target.\u000bThe Main Skill can trigger ##Ignis Mark: Sacred Flame#2013#.",
+    "description": "Each use of this skill loads 1 Incendiary Shell. Each shell deals <color=#fb8037>&Param2&</color> of ATK as Ignis Skill DMG.\u000bWhen Incendiary Shells (Main Skill) triggers ##Ignis Mark: Sacred Flame#2013#, inflicts Incineration and deals &Param3& of ATK as AoE Ignis Mark DMG.\u000bUp to 10 shells can be loaded.",
+    "shortDescription": "Loads Incendiary Shells and shoots the target.\u000bThe Main Skill can trigger ##Ignis Mark: Sacred Flame#2013# and inflict Incineration.",
     "params": [
-      "OnceAdditionalAttribute,LevelUp,10893001,Value1,10KHdPct",
+      "",
       "5.3%/5.8%/6.4%/8%/8.5%/9%/10.1%/10.6%/11.1%/12.2%/12.7%/13.3%/13.8%",
       "30%/36%/42%/48%/53%/59%/65%/71%/77%"
     ],
@@ -86,7 +95,7 @@ export const Kasimira = {
       "2013": {
         "id": 2013,
         "name": "Ignis Mark: Sacred Flame",
-        "description": "A special status applied to the target by some Ignis Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ignis Trekkers. When triggered, deals large AoE DMG.",
+        "description": "Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "10"
         ]
@@ -97,7 +106,7 @@ export const Kasimira = {
   "supportSkill": {
     "name": "Precision Strike",
     "icon": "Icon/Skill/10801_Skill_Support",
-    "description": "Drops 3 bombs, each dealing <color=#fb8037>&Param1& of ATK</color> as AoE Ignis DMG and inflicting ##Ignis Mark: Sacred Flame#2013#.",
+    "description": "Drops 3 bombs, each dealing <color=#fb8037>&Param1&</color> of ATK as AoE Ignis Skill DMG and inflicting ##Ignis Mark: Sacred Flame#2013#.",
     "shortDescription": "Drops bombs onto the target.\u000bThe Support Skill can inflict ##Ignis Mark: Sacred Flame#2013#.",
     "params": [
       "118%/130%/142%/177%/189%/201%/224%/236%/248%/272%/283%/295%/307%"
@@ -106,7 +115,7 @@ export const Kasimira = {
       "2013": {
         "id": 2013,
         "name": "Ignis Mark: Sacred Flame",
-        "description": "A special status applied to the target by some Ignis Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ignis Trekkers. When triggered, deals large AoE DMG.",
+        "description": "Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "10"
         ]
@@ -117,7 +126,7 @@ export const Kasimira = {
   "ultimate": {
     "name": "Sweeping Blast",
     "icon": "Icon/Skill/10801_Ultra",
-    "description": "Continuously fires 6 rounds of pellets, each dealing <color=#fb8037>&Param1& of ATK</color> as Ignis DMG. Concludes with a final full-blast salvo, with each pellet dealing <color=#fb8037>&Param2& of ATK</color> as Ignis DMG.",
+    "description": "Continuously fires 6 rounds of pellets, each dealing <color=#fb8037>&Param1&</color> of ATK as Ignis Ultimate DMG. Concludes with a final full-blast salvo, with each pellet dealing <color=#fb8037>&Param2&</color> of ATK as Ignis Ultimate DMG.",
     "shortDescription": "Fires a barrage of shots at the target.",
     "params": [
       "7.9%/8.6%/9.4%/11.8%/12.6%/13.4%/14.9%/15.7%/16.5%/18.1%/18.9%/19.7%/20.5%",

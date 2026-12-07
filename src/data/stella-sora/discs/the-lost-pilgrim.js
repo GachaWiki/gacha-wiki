@@ -61,7 +61,7 @@ export const disc = {
     {
       "name": "Iron Love Embrace",
       "icon": "DiscSkill_1",
-      "description": "Increases Terra Trekkers' ATK by <color=#ec6d21>{1}</color>.\u000bWhen any Terra Trekker deals Skill DMG, if a support Terra Trekker is on the battlefield, increases the Skill DMG by <color=#ec6d21>{2}</color>.",
+      "description": "Increases Terra Trekkers' ATK by <color=#ec6d21>{1}</color>.\u000bWhen any Terra Trekker deals Skill DMG, if a Support Terra Trekker is on the battlefield, increases this Skill DMG by <color=#ec6d21>{2}</color>.",
       "params": [
         [
           "2.5%",
@@ -141,7 +141,7 @@ export const disc = {
     {
       "name": "Prison of Passion",
       "icon": "DiscSkill_11",
-      "description": "When any Trekker triggers ##Terra Mark#1020#, increases Terra squadmates' ATK by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "description": "When any Trekker triggers ##Terra Mark#1020#, increases the ATK of Terra Trekkers in the squad and their Minions by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
       "params": [
         [
           "1%",
@@ -336,7 +336,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1603,19 +1603,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 932
-      },
-      {
-        "id": "terraDamage",
-        "label": "Terra Damage",
-        "value": 15,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 936
       },
       {
         "id": "terraDamage",

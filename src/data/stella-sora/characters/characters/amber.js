@@ -1,3 +1,6 @@
+// Amber Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Amber = {
   "id": 103,
   "name": "Amber",
@@ -49,6 +52,12 @@ export const Amber = {
       "icon": "DatingSPCG_103303",
       "clue": "Visit the Academy to unlock",
       "secondChoice": "Getting hungry. Gonna go to the cafeteria."
+    },
+    {
+      "name": "Bouncy Ball Showdown",
+      "icon": "DatingSPCG_103304",
+      "clue": "Visit Hot Spring Resort to unlock",
+      "secondChoice": "Let's play some ping-pong."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Amber = {
   "normalAttack": {
     "name": "Duet",
     "icon": "Icon/Skill/10301_Normal",
-    "description": "Fires both pistols. Each shot deals <color=#fb8037>&Param1& of ATK</color> as Ignis DMG. Magazine holds 12 ammo.",
+    "description": "Fires both pistols. Each shot deals <color=#fb8037>&Param1&</color> of ATK as Ignis Auto Attack DMG. Magazine holds 12 ammo.",
     "shortDescription": "Fires both pistols at the target rapidly.",
     "params": [
       "9.9%/10.9%/11.8%/14.8%/15.8%/16.8%/18.8%/19.7%/20.7%/22.7%/23.7%/24.7%/25.7%"
@@ -75,8 +84,8 @@ export const Amber = {
   "skill": {
     "name": "Fireworks Jam",
     "icon": "Icon/Skill/10301_Skill_Main_1",
-    "description": "Fires both pistols in a sweeping motion, dealing <color=#fb8037>&Param1& of ATK x2</color> and <color=#fb8037>&Param2& of ATK x4</color> as AoE Ignis DMG, and increasing Auto Attack DMG by &Param4& for &Param5&s.\u000bFireworks Jam (Main Skill) can trigger ##Ignis Mark: Sacred Flame#2013#, dealing &Param3& of ATK as AoE Ignis Mark DMG.",
-    "shortDescription": "Fires both pistols in a sweeping motion three times.\u000bThe Main Skill can trigger ##Ignis Mark: Sacred Flame#2013#.",
+    "description": "Fires both pistols in a sweeping motion, dealing <color=#fb8037>&Param1& x2</color> and <color=#fb8037>&Param2& x4</color> of ATK as AoE Ignis Skill DMG, and increasing Auto Attack DMG by &Param4& for &Param5&s.\u000bFireworks Jam (Main Skill) can trigger ##Ignis Mark: Sacred Flame#2013# and inflict Incineration, dealing &Param3& of ATK as AoE Ignis Mark DMG.",
+    "shortDescription": "Fires both pistols in a sweeping motion three times.\u000bThe Main Skill can trigger ##Ignis Mark: Sacred Flame#2013# and inflict Incineration.",
     "params": [
       "46%/51%/55%/69%/73%/78%/87%/92%/96%/106%/110%/115%/119%",
       "3.3%/3.6%/3.9%/4.9%/5.3%/5.6%/6.2%/6.6%/6.9%/7.6%/7.9%/8.2%/8.6%",
@@ -88,7 +97,7 @@ export const Amber = {
       "2013": {
         "id": 2013,
         "name": "Ignis Mark: Sacred Flame",
-        "description": "A special status applied to the target by some Ignis Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ignis Trekkers. When triggered, deals large AoE DMG.",
+        "description": "Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "10"
         ]
@@ -99,8 +108,8 @@ export const Amber = {
   "supportSkill": {
     "name": "Bullet Waltz",
     "icon": "Icon/Skill/10301_Skill_Support",
-    "description": "Charges forward swiftly, dealing <color=#fb8037>&Param1&</color> of ATK as AoE Ignis DMG.\u000bBullet Waltz (Support Skill) can trigger ##Ignis Mark: Sacred Flame#2013#, dealing &Param2& of ATK as AoE Ignis Mark DMG.",
-    "shortDescription": "Charges at the target and deals DMG.\u000bThe Support Skill can trigger ##Ignis Mark: Sacred Flame#2013#.",
+    "description": "Charges forward swiftly, dealing <color=#fb8037>&Param1&</color> of ATK as AoE Ignis Skill DMG.\u000bBullet Waltz (Support Skill) can trigger ##Ignis Mark: Sacred Flame#2013# and inflict Incineration, dealing &Param2& of ATK as AoE Ignis Mark DMG.",
+    "shortDescription": "Charges at the target and deals DMG.\u000bThe Support Skill can trigger ##Ignis Mark: Sacred Flame#2013# and inflict Incineration.",
     "params": [
       "30%/33%/36%/44%/47%/50%/56%/59%/62%/68%/71%/74%/77%",
       "54%/65%/76%/87%/98%/109%/120%/131%/142%"
@@ -109,7 +118,7 @@ export const Amber = {
       "2013": {
         "id": 2013,
         "name": "Ignis Mark: Sacred Flame",
-        "description": "A special status applied to the target by some Ignis Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ignis Trekkers. When triggered, deals large AoE DMG.",
+        "description": "Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "10"
         ]
@@ -120,8 +129,8 @@ export const Amber = {
   "ultimate": {
     "name": "Spark of Finality",
     "icon": "Icon/Skill/10301_Ultra",
-    "description": "Shoots a beam at the target, dealing <color=#fb8037>&Param1& of ATK</color> as AoE Ignis DMG.\u000bSpark of Finality (Ultimate) can trigger ##Ignis Mark: Sacred Flame#2013#, dealing &Param2& of ATK as AoE Ignis Mark DMG.",
-    "shortDescription": "Shoots a beam at the target.\u000bThe Ultimate can trigger ##Ignis Mark: Sacred Flame#2013#.",
+    "description": "Shoots a beam at the target, dealing <color=#fb8037>&Param1&</color> of ATK as AoE Ignis Ultimate DMG.\u000bSpark of Finality (Ultimate) can trigger ##Ignis Mark: Sacred Flame#2013# and inflict Incineration, dealing &Param2& of ATK as AoE Ignis Mark DMG.",
+    "shortDescription": "Shoots a beam at the target.\u000bThe Ultimate can trigger ##Ignis Mark: Sacred Flame#2013# and inflict Incineration.",
     "params": [
       "479%/527%/574%/718%/766%/814%/910%/957%/1005%/1101%/1149%/1197%/1245%",
       "54%/65%/76%/87%/98%/109%/120%/131%/142%"
@@ -130,7 +139,7 @@ export const Amber = {
       "2013": {
         "id": 2013,
         "name": "Ignis Mark: Sacred Flame",
-        "description": "A special status applied to the target by some Ignis Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ignis Trekkers. When triggered, deals large AoE DMG.",
+        "description": "Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "10"
         ]

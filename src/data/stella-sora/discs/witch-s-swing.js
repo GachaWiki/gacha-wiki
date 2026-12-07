@@ -22,7 +22,7 @@ export const disc = {
   "mainSkill": {
     "name": "Witch's Swing",
     "icon": "DiscSkill_214006",
-    "description": "Increases the squad's Umbra DMG by <color=#ec6d21>{1}</color>.\u000bWhen any Umbra Trekker casts a Support Skill, increases the effect by an additional <color=#ec6d21>{2}</color> for {3}s.",
+    "description": "Increases all friendly units' Umbra DMG by <color=#ec6d21>{1}</color>.\u000bWhen any Umbra Trekker casts a Support Skill, increases the effect by an additional <color=#ec6d21>{2}</color> for {3} sec.",
     "params": [
       [
         "10%",
@@ -61,7 +61,7 @@ export const disc = {
     {
       "name": "Spectral Fragrance",
       "icon": "DiscSkill_1",
-      "description": "When any Umbra Trekker casts a Support Skill, increases Umbra squadmates' ATK by <color=#ec6d21>{1}</color> for {2}s.\u000bFor every minion summoned by an Umbra squadmate, increases the DMG of all allied Umbra minions on the battlefield by <color=#ec6d21>{3}</color> for {4}s, stacking up to {5} times.",
+      "description": "When any Umbra Trekker casts a Support Skill, increases the ATK of Umbra Trekkers in the squad and their Minions by <color=#ec6d21>{1}</color> for {2}s.\u000bFor every Minion summoned by an Umbra Trekker in the squad, increases the DMG of all allied Umbra Minions on the battlefield by <color=#ec6d21>{3}</color> for {4}s, stacking up to {5} times.",
       "params": [
         [
           "2.5%",
@@ -356,7 +356,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1623,19 +1623,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 932
-      },
-      {
-        "id": "umbraDamage",
-        "label": "Umbra Damage",
-        "value": 15,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 936
       },
       {
         "id": "umbraDamage",

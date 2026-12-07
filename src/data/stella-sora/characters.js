@@ -34,6 +34,8 @@ import { disc as littleParadise } from './discs/little-paradise.js';
 import { disc as veiledDawnOfSpring } from './discs/veiled-dawn-of-spring.js';
 import { disc as fleetingGlimmers } from './discs/fleeting-glimmers.js';
 import { disc as chroniclesOfSpring } from './discs/chronicles-of-spring.js';
+import { disc as beneathBillowingSails } from './discs/beneath-billowing-sails.js';
+import { disc as laborOfLove } from './discs/labor-of-love.js';
 
 // Import full character data from new character files
 import { Amber } from './characters/characters/amber.js';
@@ -77,6 +79,8 @@ import { Karin } from './characters/characters/karin.js';
 import { SuntideWillow } from './characters/characters/suntide-willow.js';
 import { Allie } from './characters/characters/allie.js';
 import { FirstlightNoya } from './characters/characters/firstlight-noya.js';
+import { Leafia } from './characters/characters/leafia.js';
+import { Kaede } from './characters/characters/kaede.js';
 
 // Map character data by slug for easy lookup
 const characterDataMap = {
@@ -124,6 +128,8 @@ const characterDataMap = {
   allie: Allie,
   'allie': Allie,
   'firstlight-noya': FirstlightNoya,
+  leafia: Leafia,
+  kaede: Kaede,
 };
 
 // Map 5-star characters to their signature discs
@@ -153,6 +159,8 @@ const characterDiscMap = {
   'springseek-coronis': veiledDawnOfSpring,
   'suntide-willow': fleetingGlimmers,
   wraith: chroniclesOfSpring,
+  leafia: beneathBillowingSails,
+  kaede: laborOfLove,
 };
 
 // Game Mechanics Reference
@@ -515,7 +523,8 @@ function normalizeCharacter(info) {
   const slug = info.slug;
   const stats = characterStats[slug];
   const baseStats = characterBaseStats[slug];
-  const skills = characterSkills[slug];
+  // skills.js is keyed by icon slug; Snowish Laru's page slug is camelCase (snowishLaru)
+  const skills = characterSkills[slug === 'snowishLaru' ? 'snowish-laru' : slug];
   const potentials = allPotentials[slug];
   const charData = characterDataMap[slug];
 

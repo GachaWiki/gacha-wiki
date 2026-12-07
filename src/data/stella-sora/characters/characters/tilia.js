@@ -1,3 +1,6 @@
+// Tilia Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Tilia = {
   "id": 107,
   "name": "Tilia",
@@ -49,6 +52,12 @@ export const Tilia = {
       "icon": "DatingSPCG_107302",
       "clue": "Visit the Market to unlock",
       "secondChoice": "What's that? Looks suspicious."
+    },
+    {
+      "name": "Training Canceled",
+      "icon": "DatingSPCG_107303",
+      "clue": "Visit Hot Spring Resort to unlock",
+      "secondChoice": "Let's go soak in the hot springs."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Tilia = {
   "normalAttack": {
     "name": "Guard Style: Melee",
     "icon": "Icon/Skill/10701_Normal",
-    "description": "Wields the shield and lance to launch consecutive attacks.\u000bStrike 1: <color=#fb8037>&Param1& of ATK</color> as Lux DMG.\u000bStrike 2: <color=#fb8037>&Param2& of ATK</color> as Lux DMG.\u000bStrike 3: <color=#fb8037>&Param3& of ATK</color> as Lux DMG.\u000bStrike 4: <color=#fb8037>&Param4& of ATK</color> as Lux DMG.",
+    "description": "Wields the shield and lance to launch consecutive attacks.\u000bStrike 1: <color=#fb8037>&Param1&</color> of ATK as Lux Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param2&</color> of ATK as Lux Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param3&</color> of ATK as Lux Auto Attack DMG.\u000bStrike 4: <color=#fb8037>&Param4&</color> of ATK as Lux Auto Attack DMG.",
     "shortDescription": "Strikes the target multiple times with her shield and lance to deal damage.",
     "params": [
       "14.5%/16%/17.4%/21.8%/23.2%/24.7%/27.6%/29%/30.5%/33.4%/34.8%/36.3%/37.7%",
@@ -78,24 +87,20 @@ export const Tilia = {
   "skill": {
     "name": "Aegis Protection",
     "icon": "Icon/Skill/10701_Skill_Main",
-    "description": "Hold the button to enter Fortify Stance for up to 8s, during which DEF is increased by &Param1&.\u000bUpon entering Fortify Stance, becomes immune to all DMG.\u000bWhen Fortify Stance ends, casts a counterattack that deals <color=#fb8037>&Param2& of ATK</color> as AoE Lux DMG and inflicts a ##Lux Mark: Radiance#2016# while boosting the squad's &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s.",
+    "description": "Hold the button to enter Fortify Stance for up to 8s, during which DEF is increased by &Param1&.\u000bImmune to all DMG the instant Fortify Stance is entered.\u000bWhen Fortify Stance ends, casts a counterattack that deals <color=#fb8037>&Param2&</color> of ATK as AoE Lux Skill DMG and inflicts a ##Lux Mark: Radiance#2016#, while boosting the squad's &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s.",
     "shortDescription": "Hold the Skill button to enter Fortify Stance with increased DEF. When Fortify Stance ends, deals DMG to nearby enemies.\u000bThe Main Skill can inflict ##Lux Mark: Radiance#2016#.",
     "params": [
       "500",
       "168%/185%/202%/252%/269%/286%/319%/336%/353%/386%/403%/420%/437%",
       "ATK",
       "12%/14%/17%/24%/26%/29%/33%/36%/38%/43%/45%/47%/50%",
-      "10",
-      "Effect,LevelUp,10793006,EffectTypeParam4,Fixed",
-      "Effect,LevelUp,10793006,EffectTypeParam1,HdPct",
-      "Effect,LevelUp,10793006,EffectTypeFirstSubtype,Enum,EAT",
-      "Effect,LevelUp,10793006,EffectTypeParam6,HdPct"
+      "10"
     ],
     "hints": {
       "2016": {
         "id": 2016,
         "name": "Lux Mark: Radiance",
-        "description": "A special status applied to the target by some Lux Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Lux Trekkers. When triggered, deals DMG.",
+        "description": "Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "15"
         ]
@@ -106,7 +111,7 @@ export const Tilia = {
   "supportSkill": {
     "name": "Aegis Intervention",
     "icon": "Icon/Skill/10701_Skill_Support",
-    "description": "Tilia throws the Aegis of Light, dealing <color=#fb8037>&Param1& of ATK</color> as Lux DMG and stunning the target for &Param2&s, while inflicting ##Lux Mark: Radiance#2016#.\u000bWhen this skill deals DMG, increases the squad's &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s.",
+    "description": "Tilia throws the Aegis of Light that bounces up to 6 times, dealing <color=#fb8037>&Param1&</color> of ATK as Lux Skill DMG and stunning the target for &Param2&s, while inflicting ##Lux Mark: Radiance#2016#.\u000bWhen this skill deals DMG, increases the squad's &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s.",
     "shortDescription": "Throws the Aegis of Light, which bounces multiple times and deals DMG.\u000bThe Support Skill can inflict ##Lux Mark: Radiance#2016#.",
     "params": [
       "41%/45%/49%/61%/65%/69%/77%/81%/85%/94%/98%/102%/106%",
@@ -114,16 +119,15 @@ export const Tilia = {
       "ATK",
       "15%/18%/21%/30%/33%/36%/42%/45%/48%/53%/56%/59%/62%",
       "10",
-      "Effect,LevelUp,10795003,EffectTypeParam4,Fixed",
-      "Effect,LevelUp,10795003,EffectTypeParam1,HdPct",
-      "ATK",
-      "Effect,LevelUp,10795003,EffectTypeParam6,HdPct"
+      "",
+      "",
+      "ATK"
     ],
     "hints": {
       "2016": {
         "id": 2016,
         "name": "Lux Mark: Radiance",
-        "description": "A special status applied to the target by some Lux Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Lux Trekkers. When triggered, deals DMG.",
+        "description": "Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "15"
         ]
@@ -134,7 +138,7 @@ export const Tilia = {
   "ultimate": {
     "name": "Glorious Smite",
     "icon": "Icon/Skill/10701_Ultra",
-    "description": "Leaps and slams down onto the ground, dealing <color=#fb8037>&Param1& of ATK</color> as Lux DMG in a large area. Meanwhile, creates a sphere that deals <color=#fb8037>&Param2& of ATK</color> as AoE Lux DMG and inflicts ##Lux Mark: Radiance#2016# for 8s.",
+    "description": "Leaps and slams down onto the ground, dealing <color=#fb8037>&Param1&</color> of ATK as Lux Ultimate DMG in a large area. Meanwhile, creates a sphere that deals <color=#fb8037>&Param2&</color> of ATK as AoE Lux Skill DMG and inflicts ##Lux Mark: Radiance#2016# for 8s.",
     "shortDescription": "Leaps and slams down onto the ground, dealing DMG in a large area.\u000bThe Ultimate can inflict ##Lux Mark: Radiance#2016#.",
     "params": [
       "335%/369%/402%/503%/536%/570%/637%/670%/704%/771%/804%/838%/871%",
@@ -144,7 +148,7 @@ export const Tilia = {
       "2016": {
         "id": 2016,
         "name": "Lux Mark: Radiance",
-        "description": "A special status applied to the target by some Lux Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Lux Trekkers. When triggered, deals DMG.",
+        "description": "Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "15"
         ]

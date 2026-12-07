@@ -1,3 +1,6 @@
+// Shimiao Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Shimiao = {
   "id": 113,
   "name": "Shimiao",
@@ -49,6 +52,12 @@ export const Shimiao = {
       "icon": "DatingSPCG_113302",
       "clue": "Visit the Market to unlock",
       "secondChoice": "There's an event you can join in the game area."
+    },
+    {
+      "name": "Heat-Acclimation Training",
+      "icon": "DatingSPCG_113303",
+      "clue": "Visit Hot Spring Resort to unlock",
+      "secondChoice": "Let's go soak in the hot springs."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Shimiao = {
   "normalAttack": {
     "name": "Chilling Drizzle",
     "icon": "Icon/Skill/11301_Normal",
-    "description": "Use surging waves to attack 6 times, dealing DMG multiple times.\u000bStrike 1: <color=#fb8037>&Param1& of ATK</color> as Aqua DMG.\u000bStrike 2: <color=#fb8037>&Param1& of ATK</color> as Aqua DMG.\u000bStrike 3: <color=#fb8037>&Param2& of ATK</color> as Aqua DMG.\u000bStrike 4: <color=#fb8037>&Param3& of ATK</color> as Aqua DMG.\u000bStrike 5: <color=#fb8037>&Param3& of ATK</color> as Aqua DMG.\u000bStrike 6: <color=#fb8037>&Param4& of ATK</color> as Aqua DMG.",
+    "description": "Use surging waves to attack 6 times, dealing DMG multiple times.\u000bStrike 1: <color=#fb8037>&Param1&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param1&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param2&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 4: <color=#fb8037>&Param3&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 5: <color=#fb8037>&Param3&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 6: <color=#fb8037>&Param4&</color> of ATK as Aqua Auto Attack DMG.",
     "shortDescription": "Creates surging waves, dealing damage multiple times.",
     "params": [
       "20.5%/22.5%/24.6%/30.7%/32.8%/34.8%/38.9%/41%/43%/47.1%/49.2%/51.2%/53.3%",
@@ -78,7 +87,7 @@ export const Shimiao = {
   "skill": {
     "name": "Rising Tides",
     "icon": "Icon/Skill/11301_Skill_Main",
-    "description": "Rising Tides is cast in two phases.\u000bPhase 1: Creates water waves, dealing <color=#fb8037>&Param1& of ATK x6</color> as Aqua DMG.\u000bPhase 2: Spins swiftly, dealing <color=#fb8037>&Param2& of ATK x6</color> as Aqua DMG.\u000bRising Tides (Main Skill) can trigger ##Aqua Mark: Torrent#2008#, dealing &Param3& of ATK as Aqua Mark DMG and inflicting ##Chill#1027#.",
+    "description": "Rising Tides is cast in two phases.\u000bPhase 1: Creates water waves, dealing <color=#fb8037>&Param1& x6</color> of ATK as Aqua Skill DMG.\u000bPhase 2: Spins swiftly, dealing <color=#fb8037>&Param2& x6</color> of ATK as Aqua Skill DMG.\u000bRising Tides (Main Skill) can trigger ##Aqua Mark: Torrent#2008#, dealing &Param3& of ATK as Aqua Mark DMG and inflicting ##Chill#1027#.",
     "shortDescription": "This skill is cast in two phases, dealing multiple instances of DMG during each phase. The Main Skill can trigger ##Aqua Mark: Torrent#2008#.",
     "params": [
       "51%/57%/62%/77%/82%/87%/98%/103%/108%/118%/123%/129%/134%",
@@ -86,6 +95,14 @@ export const Shimiao = {
       "48%/58%/68%/77%/87%/97%/106%/116%/126%"
     ],
     "hints": {
+      "2008": {
+        "id": 2008,
+        "name": "Aqua Mark: Torrent",
+        "description": "A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters' attacks, the status is removed, and a special effect is activated.",
+        "params": [
+          "10"
+        ]
+      },
       "1027": {
         "id": 1027,
         "name": "Chill",
@@ -95,14 +112,6 @@ export const Shimiao = {
           "10",
           "3",
           "3"
-        ]
-      },
-      "2008": {
-        "id": 2008,
-        "name": "Aqua Mark: Torrent",
-        "description": "A special status applied to the target by some Aqua Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Aqua Trekkers. When triggered, deals AoE DMG and applies Chill.",
-        "params": [
-          "10"
         ]
       }
     },
@@ -111,7 +120,7 @@ export const Shimiao = {
   "supportSkill": {
     "name": "Aqua Aide",
     "icon": "Icon/Skill/11301_Skill_Support",
-    "description": "Splashes water to deal <color=#fb8037>&Param1& of ATK</color> as Aqua DMG. Then, launches 7 rounds of water blades at enemies, each round dealing <color=#fb8037>&Param2& of ATK x5</color> as Aqua DMG.\u000bAqua Aide (Support Skill) can trigger ##Aqua Mark: Torrent#2008#, dealing &Param3& of ATK as Aqua Mark DMG and inflicting ##Chill#1027#.",
+    "description": "Splashes water to deal <color=#fb8037>&Param1&</color> of ATK as Aqua Skill DMG. Then, launches 7 rounds of water blades at enemies, each round dealing <color=#fb8037>&Param2& x5</color> of ATK as Aqua Skill DMG.\u000bAqua Aide (Support Skill) can trigger ##Aqua Mark: Torrent#2008#, dealing &Param3& of ATK as Aqua Mark DMG and inflicting ##Chill#1027#.",
     "shortDescription": "Splashes water and launches water blades constantly to deal DMG. The Support Skill can trigger ##Aqua Mark: Torrent#2008#.",
     "params": [
       "12.8%/14.1%/15.3%/19.2%/20.4%/21.7%/24.3%/25.6%/26.8%/29.4%/30.7%/31.9%/33.2%",
@@ -119,6 +128,14 @@ export const Shimiao = {
       "48%/58%/68%/77%/87%/97%/106%/116%/126%"
     ],
     "hints": {
+      "2008": {
+        "id": 2008,
+        "name": "Aqua Mark: Torrent",
+        "description": "A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters' attacks, the status is removed, and a special effect is activated.",
+        "params": [
+          "10"
+        ]
+      },
       "1027": {
         "id": 1027,
         "name": "Chill",
@@ -128,14 +145,6 @@ export const Shimiao = {
           "10",
           "3",
           "3"
-        ]
-      },
-      "2008": {
-        "id": 2008,
-        "name": "Aqua Mark: Torrent",
-        "description": "A special status applied to the target by some Aqua Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Aqua Trekkers. When triggered, deals AoE DMG and applies Chill.",
-        "params": [
-          "10"
         ]
       }
     },
@@ -144,14 +153,22 @@ export const Shimiao = {
   "ultimate": {
     "name": "Flood Mantra",
     "icon": "Icon/Skill/11301_Ultra",
-    "description": "Roars and unleashes horizontal sweeps, dealing <color=#fb8037>&Param3&</color> and <color=#fb8037>&Param1& x4</color> as Aqua DMG in a large area.\u000bFlood Mantra (Ultimate) can trigger ##Aqua Mark: Torrent#2008#, dealing &Param2& of ATK as Aqua Mark DMG and inflicting ##Chill#1027#.",
+    "description": "Roars and unleashes horizontal sweeps, dealing <color=#fb8037>&Param3&</color> and <color=#fb8037>&Param1& x4</color> as Aqua Ultimate DMG in a large area.\u000bFlood Mantra (Ultimate) can trigger ##Aqua Mark: Torrent#2008#, dealing &Param2& of ATK as Aqua Mark DMG and inflicting ##Chill#1027#.",
     "shortDescription": "Roars and unleashes horizontal sweeps to deal multiple instances of DMG. The Ultimate can trigger ##Aqua Mark: Torrent#2008#.",
     "params": [
       "145%/160%/174%/218%/232%/247%/276%/290%/305%/334%/348%/363%/377%",
       "48%/58%/68%/77%/87%/97%/106%/116%/126%",
-      "12.8%/14.1%/15.3%/19.2%/20.4%/21.7%/24.3%/25.6%/26.8%/29.4%/30.7%/31.9%/33.2%"
+      "293%/322%/351%/439%/468%/498%/556%/586%/615%/673%/703%/732%/761%"
     ],
     "hints": {
+      "2008": {
+        "id": 2008,
+        "name": "Aqua Mark: Torrent",
+        "description": "A special status applied by some Aqua characters to the target for 10 sec.\u000bWhen triggered by specific Aqua characters' attacks, the status is removed, and a special effect is activated.",
+        "params": [
+          "10"
+        ]
+      },
       "1027": {
         "id": 1027,
         "name": "Chill",
@@ -161,14 +178,6 @@ export const Shimiao = {
           "10",
           "3",
           "3"
-        ]
-      },
-      "2008": {
-        "id": 2008,
-        "name": "Aqua Mark: Torrent",
-        "description": "A special status applied to the target by some Aqua Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Aqua Trekkers. When triggered, deals AoE DMG and applies Chill.",
-        "params": [
-          "10"
         ]
       }
     },

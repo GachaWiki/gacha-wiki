@@ -1,5 +1,5 @@
 // Snowish Laru Character Data - Stella Sora
-// Generated from live game tables (Sep 8 2026 patch, v1.15.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const SnowishLaru = {
   "id": 158,
@@ -31,13 +31,19 @@ export const SnowishLaru = {
       "name": "The Photo",
       "icon": "DatingSPCG_158301",
       "clue": "Visit the Market to unlock",
-      "secondChoice": "The market is bustling as always, still brimming with the festive atmosphere of Snowish Festival as decorations hang everywhere.\n\nOut of nowhere, Laru finds a reindeer headband identical to hers.\n\nShe looks at you expectantly, until you finally give in and put it on."
+      "secondChoice": "Haven't been to that area yet."
     },
     {
       "name": "Where Are the Fish?",
       "icon": "DatingSPCG_158302",
       "clue": "Visit the Port to unlock",
-      "secondChoice": "Laru takes you to a platform where ships dock. Under the dim lights, she proudly and confidently tells you something.\n\n\"I had someone in the Trekker Association work it out for me that luminous fish will be riding the current and passing by here tonight. This time, I'll make sure you see fish that actually glow!\"\n\nAs she speaks, she takes out her timekeeping artifact, counting down."
+      "secondChoice": "How about doing some night fishing?"
+    },
+    {
+      "name": "Surprise",
+      "icon": "DatingSPCG_158303",
+      "clue": "Visit the Cave to unlock",
+      "secondChoice": "Keep exploring deeper."
     }
   ],
   "giftPreferences": {
@@ -64,12 +70,12 @@ export const SnowishLaru = {
     "description": "Wields the whip to perform multiple attacks.\u000bStrike 1: <color=#fb8037>&Param1&</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param2&</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param3&</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 4: <color=#fb8037>&Param4& x5</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 5: <color=#fb8037>&Param5& x3</color> of ATK as Ignis Auto Attack DMG.\u000bUses toy ##Colonel Walnut#4020# to attack the target. Its Auto Attack deals <color=#fb8037>&Param6&</color> of ATK as Ignis Minion DMG and grants 1 stack of Morale.\u000bWhen ##Colonel Walnut#4020#'s Morale reaches &Param7& stacks, it evolves into ##General Curly#4021#. Its Auto Attack deals <color=#fb8037>&Param8& x2</color> of ATK as Ignis Minion DMG and consumes 4 stacks of Morale.\u000bWhen ##General Curly#4021#'s Morale reaches zero, it devolves into ##Colonel Walnut#4020#.",
     "shortDescription": "Wields the whip to perform multiple attacks.\u000bCarries toy: ##Colonel Walnut#4020# to attack targets.\u000bWhen ##Colonel Walnut#4020#'s Morale is fully stacked, it evolves into toy: ##General Curly#4021#.",
     "params": [
-      "8%/9%/11%/14%/16%/17%/19%/20%/21%/23%/25%/27%/28%",
-      "11%/13%/15%/20%/22%/23%/26%/28%/29%/32%/34%/37%/39%",
-      "11%/13%/15%/20%/22%/23%/26%/28%/29%/32%/34%/37%/39%",
-      "3%/3%/4%/5%/5%/6%/7%/7%/7%/8%/9%/9%/10%",
-      "4%/5%/5%/7%/8%/8%/10%/10%/11%/12%/12%/13%/14%",
-      "41%/47%/54%/72%/78%/84%/96%/101%/106%/116%/124%/132%/141%",
+      "8.5%/9.8%/11%/14.9%/16%/17.2%/19.6%/20.6%/21.7%/23.7%/25.4%/27.1%/28.8%",
+      "11.6%/13.4%/15.1%/20.3%/22%/23.6%/26.9%/28.3%/29.7%/32.5%/34.8%/37.1%/39.4%",
+      "11.6%/13.4%/15.1%/20.3%/22%/23.6%/26.9%/28.3%/29.7%/32.5%/34.8%/37.1%/39.4%",
+      "3.1%/3.5%/4%/5.4%/5.8%/6.2%/7.1%/7.5%/7.8%/8.6%/9.2%/9.8%/10.4%",
+      "4.3%/5%/5.6%/7.6%/8.2%/8.8%/10%/10.5%/11%/12%/12.9%/13.8%/14.6%",
+      "41.6%/47.9%/54.1%/72.8%/78.7%/84.5%/96.1%/101.1%/106.1%/116.1%/124.4%/132.8%/141.1%",
       "20",
       "155%/178%/201%/271%/292%/314%/357%/376%/394%/431%/462%/493%/524%"
     ],
@@ -125,7 +131,7 @@ export const SnowishLaru = {
     "params": [
       "168%/193%/218%/293%/317%/340%/387%/408%/428%/468%/485%/501%/518%",
       "119%/137%/154%/208%/225%/241%/274%/289%/303%/331%/343%/355%/367%",
-      "17%/19%/22%/30%/32%/34%/39%/41%/43%/47%/49%/51%/52%"
+      "17.1%/19.7%/22.3%/30%/32.4%/34.8%/39.5%/41.6%/43.6%/47.8%/49.5%/51.2%/52.9%"
     ],
     "hints": {
       "4023": {
@@ -333,7 +339,7 @@ export const SnowishLaru = {
           "name": "Block Paradise",
           "description": "Increases Snowish Laru and her minions' Ignis DMG dealt to an elite or higher-tier target by <color=#0abec5>&Param1&</color>.",
           "params": [
-            "0.18%"
+            "24%"
           ]
         },
         {

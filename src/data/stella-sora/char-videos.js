@@ -109,4 +109,10 @@ export const CHAR_VIDEOS = {
     video: 'pv/allie.mp4',
     poster: 'pv/allie.webp',
   },
+  leafia: {
+    title: 'Leafia Trekker PV',
+    duration: '1:45',
+    video: 'pv/leafia.mp4',
+    poster: 'pv/leafia.webp',
+  },
 };

@@ -1,3 +1,6 @@
+// Nazuka Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Nazuka = {
   "id": 133,
   "name": "Nazuka",
@@ -22,10 +25,10 @@ export const Nazuka = {
   "voiceActor": {
     "cn": "Liu Fourteen",
     "cnLocalized": "刘十四",
-    "jp": "Shizuka Ito",
+    "jp": "Shizuka Itoh",
     "jpLocalized": "伊藤静"
   },
-  "birthday": "1.1",
+  "birthday": "6.17",
   "grade": 5,
   "element": "Ventus",
   "position": "Versatile",
@@ -49,6 +52,12 @@ export const Nazuka = {
       "icon": "DatingSPCG_133302",
       "clue": "Visit the Port to unlock",
       "secondChoice": "Take a small boat out for some coastal sightseeing."
+    },
+    {
+      "name": "Poems for You",
+      "icon": "DatingSPCG_133303",
+      "clue": "Visit the Academy to unlock",
+      "secondChoice": "Gonna look around inside the library."
     }
   ],
   "giftPreferences": {
@@ -72,7 +81,7 @@ export const Nazuka = {
   "normalAttack": {
     "name": "Wind Pellets",
     "icon": "Icon/Skill/13301_Normal",
-    "description": "Fires consecutive wind bullets.\u000bStrike 1: <color=#ec6d21>&Param1& of ATK</color> as Ventus DMG.\u000bStrike 2: <color=#ec6d21>&Param2& of ATK</color> as Ventus DMG.\u000bStrike 3: <color=#ec6d21>&Param3& of ATK x3</color> as Ventus DMG.",
+    "description": "Fires consecutive wind bullets.\u000bStrike 1: <color=#ec6d21>&Param1&</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 2: <color=#ec6d21>&Param2&</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 3: <color=#ec6d21>&Param3& x3</color> of ATK as Ventus Auto Attack DMG.",
     "shortDescription": "Fires consecutive wind bullets to deal DMG.",
     "params": [
       "28%/32%/36%/49%/53%/57%/65%/68%/72%/78%/84%/90%/95%",
@@ -84,8 +93,8 @@ export const Nazuka = {
   "skill": {
     "name": "Blooming Draught",
     "icon": "Icon/Skill/13301_Skill_Main",
-    "description": "The windmill blows ahead, dealing <color=#ec6d21>&Param1& of ATK x7</color> as Ventus Skill DMG.\u000bBlooming Draught (Main Skill) can trigger ##Ventus Mark#1017#, dealing &Param2& of ATK as AoE Ventus Mark DMG.",
-    "shortDescription": "The windmill blows ahead to deal DMG.\u000bThe Main Skill can trigger ##Ventus Mark#1017#.",
+    "description": "The windmill blows ahead, dealing <color=#ec6d21>&Param1& x7</color> of ATK as Ventus Skill DMG.\u000bBlooming Draught (Main Skill) can trigger ##Ventus Mark#1017# and create a Blossom, dealing &Param2& of ATK as AoE Ventus Mark DMG.",
+    "shortDescription": "The windmill blows ahead to deal DMG.\u000bThe Main Skill can trigger ##Ventus Mark#1017# and create a Blossom.",
     "params": [
       "11.8%/13.5%/15.3%/20.6%/22.2%/23.9%/27.2%/28.6%/30%/32.8%/35.2%/37.5%/39.9%",
       "20.5%/26.6%/32.7%/38.8%/44.9%/51%/57.1%/63.2%/69.3%"
@@ -103,7 +112,7 @@ export const Nazuka = {
   "supportSkill": {
     "name": "Bouquet Blast",
     "icon": "Icon/Skill/13301_Skill_Support",
-    "description": "Fires a flower bouquet, dealing <color=#ec6d21>&Param1& of ATK</color> as Ventus Skill DMG. The flower bouquet then blasts, generating a Flower Formation and shoots 6 Flower Petals.\u000bFlower Formation: Reduces the Movement SPD of targets within its range by 25%. Deals <color=#ec6d21>&Param3& of ATK</color> as Ventus Skill DMG per second for 6s.\u000bFlower Petals: Deals <color=#ec6d21>&Param2& of ATK</color> as Ventus Skill DMG.\u000bBouquet Blast (Support Skill) can inflict ##Ventus Mark: Breeze#2017#.",
+    "description": "Fires a flower bouquet, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Ventus Skill DMG. The flower bouquet then blasts, generating a Flower Formation and shoots 6 Flower Petals.\u000bFlower Formation: Reduces the Movement SPD of targets within its range by 25%. Deals <color=#ec6d21>&Param3& of ATK</color> as AoE Ventus Skill DMG per second for 6s.\u000bFlower Petals: Deals <color=#ec6d21>&Param2& of ATK</color> as Ventus Skill DMG.\u000bBouquet Blast (Support Skill) can inflict ##Ventus Mark: Breeze#2017#.",
     "shortDescription": "Fires a flower bouquet that deals DMG. The flower bouquet then blasts, generating a Flower Formation and shoots several Flower Petals.\u000bThe Support Skill can inflict ##Ventus Mark: Breeze#2017#.",
     "params": [
       "196%/225%/255%/343%/370%/398%/453%/476%/500%/547%/586%/625%/664%",

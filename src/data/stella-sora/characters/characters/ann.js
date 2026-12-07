@@ -1,3 +1,6 @@
+// Ann Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Ann = {
   "id": 123,
   "name": "Ann",
@@ -49,6 +52,12 @@ export const Ann = {
       "icon": "DatingSPCG_123302",
       "clue": "Visit the Market to unlock",
       "secondChoice": "There's an event you can join in the game area."
+    },
+    {
+      "name": "Eager to Learn",
+      "icon": "DatingSPCG_123303",
+      "clue": "Visit the Academy to unlock",
+      "secondChoice": "Gonna look around inside the library."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Ann = {
   "normalAttack": {
     "name": "Fierce Bite",
     "icon": "Icon/Skill/12301_Normal",
-    "description": "Coco the Firefang pounces and bites multiple times.\u000bStrike 1: <color=#ec6d21>&Param1& of ATK</color> as Ventus DMG.\u000bStrike 2: <color=#ec6d21>&Param2& of ATK</color> as Ventus DMG.\u000bStrike 3: <color=#ec6d21>&Param3& of ATK ×2</color> as Ventus DMG.\u000bStrike 4: <color=#ec6d21>&Param4& of ATK</color> as Ventus DMG.",
+    "description": "Coco the Firefang pounces and bites multiple times.\u000bStrike 1: <color=#ec6d21>&Param1&</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 2: <color=#ec6d21>&Param2&</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 3: <color=#ec6d21>&Param3& x2</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 4: <color=#ec6d21>&Param4&</color> of ATK as Ventus Auto Attack DMG.",
     "shortDescription": "Coco the Firefang pounces on the target repeatedly.",
     "params": [
       "10.9%/12%/13.1%/16.3%/17.4%/18.5%/20.7%/21.8%/22.9%/25%/26.1%/27.2%/28.3%",
@@ -78,8 +87,8 @@ export const Ann = {
   "skill": {
     "name": "Puffloon Spits",
     "icon": "Icon/Skill/12301_Skill_Main",
-    "description": "Summons Bubble the Puffloon who spits wind bullets, dealing <color=#ec6d21>&Param1& of ATK</color> as Ventus Minion DMG. \u000bBubble has 100% Ann's ATK and lasts for 15s. \u000bWhen Bubble deals DMG, there is a 25% chance to create a Wind Burst, dealing <color=#ec6d21>&Param2& of ATK</color> as Ventus Minion DMG, and inflicting ##Ventus Mark: Breeze#2017#. This effect can only be triggered once per second. \u000bWhen Bubble is on the field, increases the squad's &Param3& by <color=#fb8037>&Param4&</color>.",
-    "shortDescription": "Summons Bubble the Puffloon to attack the target, with a chance to create a Wind Burst. Inflicts ##Ventus Mark: Breeze#2017#.\u000bWhen Bubble is on the battlefield, increases the squad's &Param3&.",
+    "description": "Summons ##Bubble#4013# the Puffloon who spits wind bullets, dealing <color=#ec6d21>&Param1&</color> of ATK as Ventus Minion DMG.\u000bWhen ##Bubble#4013# deals DMG, there is a 25% chance to create a Wind Burst, dealing <color=#ec6d21>&Param2&</color> of ATK as Ventus Minion DMG, and inflicting ##Ventus Mark: Breeze#2017#. This effect can only be triggered once per second.\u000bWhen ##Bubble#4013# is on the field, increases the squad's &Param3& by <color=#fb8037>&Param4&</color>.",
+    "shortDescription": "Summons ##Bubble#4013# the Puffloon to attack the target, with a chance to create a Wind Burst. Inflicts ##Ventus Mark: Breeze#2017#.\u000bWhen ##Bubble#4013# is on the battlefield, increases the squad's &Param3&.",
     "params": [
       "7.6%/8.4%/9.1%/11.4%/12.2%/12.9%/14.5%/15.2%/16%/17.5%/18.3%/19%/19.8%",
       "13.7%/15.1%/16.4%/20.5%/21.9%/23.3%/26%/27.4%/28.8%/31.5%/32.9%/34.2%/35.6%",
@@ -88,6 +97,11 @@ export const Ann = {
       "-1"
     ],
     "hints": {
+      "4013": {
+        "id": 4013,
+        "name": "Bubble",
+        "description": "Bubble inherits 100% of Ann's ATK for 15s, during which it is immune to DMG."
+      },
       "2017": {
         "id": 2017,
         "name": "Ventus Mark: Breeze",
@@ -121,7 +135,7 @@ export const Ann = {
   "ultimate": {
     "name": "Call of the Wild",
     "icon": "Icon/Skill/12301_Ultra",
-    "description": "Coco the Firefang lets forth a wild howl, repels hostile projectiles, and then fires wind bullets, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Ventus DMG and inflicting ##Ventus Mark: Breeze#2017#.",
+    "description": "Coco the Firefang lets forth a wild howl, repels hostile projectiles, and then fires wind bullets, dealing <color=#ec6d21>&Param1&</color> of ATK as AoE Ventus Ultimate DMG and inflicting ##Ventus Mark: Breeze#2017#.",
     "shortDescription": "Coco the Firefang repels hostile projectiles, fires wind bullets, dealing AoE DMG and inflicting ##Ventus Mark: Breeze#2017#.",
     "params": [
       "509%/560%/610%/763%/814%/865%/966%/1017%/1068%/1170%/1221%/1272%/1322%"

@@ -1,3 +1,6 @@
+// Mistique Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Mistique = {
   "id": 135,
   "name": "Mistique",
@@ -49,6 +52,12 @@ export const Mistique = {
       "icon": "DatingSPCG_135302",
       "clue": "Visit the Academy to unlock",
       "secondChoice": "Gonna look around inside the library."
+    },
+    {
+      "name": "Broom and Vroom",
+      "icon": "DatingSPCG_135303",
+      "clue": "Visit the Market to unlock",
+      "secondChoice": "There's an event you can join in the game area."
     }
   ],
   "giftPreferences": {
@@ -72,7 +81,7 @@ export const Mistique = {
   "normalAttack": {
     "name": "Comet Sweep",
     "icon": "Icon/Skill/13501_Normal",
-    "description": "Sweeps her broom to attack repeatedly.\u000bStrike 1: <color=#ec6d21>&Param1& of ATK</color> as Umbra DMG.\u000bStrike 2: <color=#ec6d21>&Param2& of ATK</color> as Umbra DMG.\u000bStrike 3: <color=#ec6d21>&Param3& of ATK</color> as Umbra DMG.\u000bStrike 4: <color=#ec6d21>&Param4& of ATK</color> as Umbra DMG.",
+    "description": "Sweeps her broom to attack repeatedly.\u000bStrike 1: <color=#ec6d21>&Param1&</color> of ATK as Umbra Auto Attack DMG.\u000bStrike 2: <color=#ec6d21>&Param2&</color> of ATK as Umbra Auto Attack DMG.\u000bStrike 3: <color=#ec6d21>&Param3& x2</color> of ATK as Umbra Auto Attack DMG.\u000bStrike 4: <color=#ec6d21>&Param4&</color> of ATK as Umbra Auto Attack DMG.",
     "shortDescription": "Sweeps her broom to attack repeatedly.",
     "params": [
       "6.5%/7.3%/8.2%/9%/9.9%/10.7%/11.9%/13%/14.2%/15.3%/16.5%/17.7%/18.8%",
@@ -85,8 +94,8 @@ export const Mistique = {
   "skill": {
     "name": "Pumpka Pummel",
     "icon": "Icon/Skill/13501_Skill_Main",
-    "description": "Mistique takes a photo to deal <color=#ec6d21>&Param6&</color> of ATK as AoE Umbra Skill DMG, then enters Exposure status: Summons one Pumpka Phantom every 3s for 15s.\u000bPumpka Phantoms automatically attack the target, dealing <color=#ec6d21>&Param1& of ATK</color> and <color=#ec6d21>&Param2& of ATK</color> as Umbra Minion DMG.\u000bEach Pumpka Phantom has 25% of Mistique's Base Max HP, 100% of her ATK, and lasts for 15s. Up to 4 Pumpka Phantoms can be present at the same time.\u000bPumpka Pummel (Main Skill) and Pumpka Phantoms can trigger ##Umbra Mark#1019#, dealing &Param3& of ATK as Umbra Mark DMG and inflicting Umbra Burn, which deals DMG to the target every 0.5s for &Param5&s, totaling to &Param4& of ATK as Umbra Mark DMG.\u000bWhen Pumpka Pummel (Main Skill) is interrupted, its cooldown is partially reduced.",
-    "shortDescription": "Takes a photo to deal DMG and enters Exposure status. While in Exposure, summons multiple Pumpka Phantoms. The Main Skill and Pumpka Phantoms can trigger ##Umbra Mark#1019#.",
+    "description": "Mistique takes a photo to deal <color=#ec6d21>&Param6&</color> of ATK as AoE Umbra Skill DMG, then enters Exposure status: Summons one ##Pumpka Phantom#4007# every 3s for 15s.\u000b##Pumpka Phantoms#4007# automatically attack the target, dealing <color=#ec6d21>&Param1&</color> and <color=#ec6d21>&Param2&</color> of ATK as Umbra Minion DMG.\u000bPumpka Pummel (Main Skill) and ##Pumpka Phantoms#4007# can trigger ##Umbra Mark#1019#, dealing &Param3& of ATK as Umbra Mark DMG and inflicting ##Dark Burn.#4009#\u000bWhen Pumpka Pummel (Main Skill) is interrupted, its cooldown is partially reduced.",
+    "shortDescription": "Takes a photo to deal DMG and enters Exposure status. While in Exposure, summons multiple ##Pumpka Phantoms#4007#. The Main Skill and ##Pumpka Phantoms#4007# can trigger ##Umbra Mark#1019#.",
     "params": [
       "3.9%/4.4%/4.9%/5.4%/5.9%/6.4%/7%/7.7%/8.4%/9.1%/9.8%/10.5%/11.2%",
       "3.3%/3.7%/4.2%/4.6%/5%/5.5%/6.1%/6.6%/7.2%/7.8%/8.4%/9%/9.6%",
@@ -96,11 +105,20 @@ export const Mistique = {
       "38.8%/43.8%/48.9%/53.9%/59%/64%/70.9%/77.8%/84.7%/91.6%/98.6%/105.5%/112.4%"
     ],
     "hints": {
+      "4007": {
+        "id": 4007,
+        "name": "Pumpka Phantom",
+        "description": "Pumpka Phantom inherits 25% of Mistique's Base Max HP and 100% of her ATK, lasting for 15s. Up to 4 can exist at the same time."
+      },
       "1019": {
         "id": 1019,
         "name": "Umbra Mark",
         "description": "The generic name for all Umbra Marks.\u000bWhen triggered by specific Umbra Trekkers' attacks, the status is removed, and a special effect is activated.",
         "params": []
+      },
+      "4009": {
+        "id": 4009,
+        "name": "Dark Burn"
       }
     },
     "cooldown": "11s"
@@ -108,12 +126,17 @@ export const Mistique = {
   "supportSkill": {
     "name": "Summoning Circle",
     "icon": "Icon/Skill/13501_Skill_Support",
-    "description": "Draws a magic circle on the ground, summoning a Lanterna Phantom every 0.5s for 6s.\u000bLanterna Phantom will explode, dealing <color=#ec6d21>&Param1& of ATK</color> as Umbra Minion DMG and inflicting ##Umbra Mark: Gloom#2018#.\u000bEach Lanterna Phantom has 3% of Mistique's Base Max HP and 100% of her ATK, lasting for 8s.",
-    "shortDescription": "Draws a magic circle on the ground, summoning self-exploding Lanterna Phantoms. Their explosion can inflict ##Umbra Mark: Gloom#2018#.",
+    "description": "Draws a magic circle, summoning a ##Lanterna Phantom#4008# every 0.5s for 6s.\u000b##Lanterna Phantom#4008# will explode, dealing <color=#ec6d21>&Param1&</color> of ATK as Umbra Minion DMG. The explosion can inflict ##Umbra Mark: Gloom#2018#.",
+    "shortDescription": "Draws a magic circle on the ground, summoning self-exploding ##Lanterna Phantoms#4008#. Their explosion can inflict ##Umbra Mark: Gloom#2018#.",
     "params": [
       "93%/105%/117%/129%/141%/153%/170%/187%/203%/220%/236%/253%/269%"
     ],
     "hints": {
+      "4008": {
+        "id": 4008,
+        "name": "Lanterna Phantom",
+        "description": "Lanterna Phantom inherits 3% of Mistique's Base Max HP and 100% of her ATK, lasting for 8s."
+      },
       "2018": {
         "id": 2018,
         "name": "Umbra Mark: Gloom",
@@ -126,7 +149,7 @@ export const Mistique = {
   "ultimate": {
     "name": "Midnight ★ Terror",
     "icon": "Icon/Skill/13501_Ultra",
-    "description": "Summons a massive phantom, dealing <color=#ec6d21>&Param1& of ATK x8</color>/<color=#ec6d21>&Param2& of ATK</color> as Umbra DMG in a large area.",
+    "description": "Summons a massive phantom, dealing <color=#ec6d21>&Param1& of ATK x8</color>/<color=#ec6d21>&Param2& of ATK</color> as Umbra Ultimate DMG in a large area.",
     "shortDescription": "Summons a massive phantom, dealing damage in a large area.",
     "params": [
       "172%/195%/217%/240%/262%/284%/315%/346%/376%/407%/438%/468%/499%",

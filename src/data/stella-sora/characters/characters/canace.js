@@ -1,3 +1,6 @@
+// Canace Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Canace = {
   "id": 120,
   "name": "Canace",
@@ -49,6 +52,12 @@ export const Canace = {
       "icon": "DatingSPCG_120303",
       "clue": "Visit the Academy to unlock",
       "secondChoice": "Getting hungry. Gonna go to the cafeteria."
+    },
+    {
+      "name": "The Mirror Never Lies",
+      "icon": "DatingSPCG_120304",
+      "clue": "Visit the Market to unlock",
+      "secondChoice": "Haven't been to that area yet."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Canace = {
   "normalAttack": {
     "name": "Gush Shots",
     "icon": "Icon/Skill/12001_Normal",
-    "description": "Fires consecutive Ventus-imbued bullets to deal DMG.\u000bStrike 1-4: <color=#ec6d21>&Param1& of ATK</color> as Ventus DMG.\u000bStrike 5: <color=#ec6d21>&Param2& of ATK x2</color> as Ventus DMG.",
+    "description": "Fires consecutive Ventus-imbued bullets to deal DMG.\u000bStrike 1-4: <color=#ec6d21>&Param1&</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 5: <color=#ec6d21>&Param2& x2</color> of ATK as Ventus Auto Attack DMG.",
     "shortDescription": "Fires consecutive Ventus-imbued bullets to deal DMG.",
     "params": [
       "11.1%/12.2%/13.3%/16.7%/17.8%/18.9%/21.1%/22.2%/23.3%/25.6%/26.7%/27.8%/28.9%",
@@ -76,8 +85,8 @@ export const Canace = {
   "skill": {
     "name": "Verdant Shroud",
     "icon": "Icon/Skill/12001_Skill_Main",
-    "description": "Deals <color=#ec6d21>&Param1& of ATK</color> as Ventus DMG to nearby targets, and then summons 2 Flying Leaves.\u000bA Flying Leaf can pierce through the target and deal <color=#ec6d21>&Param2&</color> of ATK as Ventus DMG for 7.2s.\u000bVerdant Shroud (Main Skill) can trigger ##Ventus Mark: Breeze#2017#, dealing &Param3& of ATK as AoE Ventus Mark DMG.",
-    "shortDescription": "Deals DMG to nearby targets and summons Flying Leaves that orbit around herself.\u000bThe Main Skill can trigger ##Breeze#2025#.",
+    "description": "Deals <color=#ec6d21>&Param1&</color> of ATK as Ventus Skill DMG to nearby targets, and then summons 2 Flying Leaves.\u000bA Flying Leaf can pierce through the target and deal <color=#ec6d21>&Param2&</color> of ATK as Ventus Skill DMG for 7.2s.\u000bVerdant Shroud (Main Skill) can trigger ##Ventus Mark: Breeze#2017# and create a Blossom, dealing &Param3& of ATK as AoE Ventus Mark DMG.",
+    "shortDescription": "Deals DMG to nearby targets and summons Flying Leaves that orbit around herself.\u000bThe Main Skill can trigger ##Ventus Mark: Breeze#2017# and create a Blossom.",
     "params": [
       "6.6%/7.3%/8%/9.9%/10.6%/11.3%/12.6%/13.3%/13.9%/15.2%/15.9%/16.6%/17.2%",
       "16.3%/18%/19.6%/24.5%/26.1%/27.7%/31%/32.6%/34.3%/37.5%/39.2%/40.8%/42.4%",
@@ -89,12 +98,6 @@ export const Canace = {
         "name": "Ventus Mark: Breeze",
         "description": "A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.",
         "params": []
-      },
-      "2025": {
-        "id": 2025,
-        "name": "Breeze",
-        "description": "A special status applied to the target by some Ventus Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ventus Trekkers. When triggered, removes the status and activates special effects.",
-        "params": []
       }
     },
     "cooldown": "12s"
@@ -102,7 +105,7 @@ export const Canace = {
   "supportSkill": {
     "name": "Laurel Halo",
     "icon": "Icon/Skill/12001_Skill_Support",
-    "description": "Tosses a Laurel Wreath at the main Trekker. \u000bThe Laurel Wreath deals <color=#ec6d21>&Param1& of ATK</color> as Ventus DMG every 0.4s for a total of 6s, and inflicts ##Ventus Mark: Breeze#2017#.",
+    "description": "Tosses a Laurel Wreath at the Main Trekker.\u000bThe Laurel Wreath deals <color=#ec6d21>&Param1&</color> of ATK as Ventus Skill DMG every 0.4s for a total of 6s, and inflicts ##Ventus Mark: Breeze#2017#.",
     "shortDescription": "Tosses a Laurel Wreath that circles around the main Trekker and inflicts ##Ventus Mark: Breeze#2017#.",
     "params": [
       "27%/30%/32%/40%/43%/46%/51%/54%/57%/62%/65%/67%/70%"
@@ -120,7 +123,7 @@ export const Canace = {
   "ultimate": {
     "name": "Double Tempest",
     "icon": "Icon/Skill/12001_Ultra",
-    "description": "Creates 2 cyclones, each dealing <color=#ec6d21>&Param1& of ATK x9</color> as AoE Ventus DMG, lasting for 4s.",
+    "description": "Creates 2 cyclones, each dealing <color=#ec6d21>&Param1& x9</color> of ATK as AoE Ventus Ultimate DMG, lasting for 4s.",
     "shortDescription": "Creates cyclones to deal damage.",
     "params": [
       "80%/88%/96%/120%/128%/136%/152%/160%/168%/184%/192%/199%/207%"

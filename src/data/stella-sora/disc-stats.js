@@ -42,7 +42,7 @@ import { disc as lemonBlackTea } from './discs/lemon-black-tea.js';
 import { disc as lonelyDunes } from './discs/lonely-dunes.js';
 import { disc as loveRiversCurse } from './discs/love-river-s-curse.js';
 import { disc as meowRhythm } from './discs/meow-rhythm.js';
-import { disc as meowingCat } from './discs/meowing-cat.js';
+import { disc as meowingCat } from './discs/meowing-cat-god.js';
 import { disc as miraculousAnthem } from './discs/miraculous-anthem.js';
 import { disc as newStarPrelude } from './discs/new-star-prelude.js';
 import { disc as oneShotOneDown } from './discs/one-shot-one-down.js';
@@ -95,6 +95,10 @@ import { disc as AllThatWasBeautiful } from './discs/all-that-was-beautiful.js';
 import { disc as BedtimeStory } from './discs/bedtime-story.js';
 import { disc as MyGuidingStar } from './discs/my-guiding-star.js';
 import { disc as EternalBrilliance } from './discs/eternal-brilliance.js';
+import { disc as BeneathBillowingSails } from './discs/beneath-billowing-sails.js';
+import { disc as EmergencyEvacuation } from './discs/emergency-evacuation.js';
+import { disc as LaborOfLove } from './discs/labor-of-love.js';
+import { disc as WelcomeBack } from './discs/welcome-back.js';
 import { disc as MomentOfGlory } from './discs/moment-of-glory.js';
 import { disc as FlyOCagedBird } from './discs/fly-o-caged-bird.js';
 import { disc as SummerMarch } from './discs/summer-march.js';
@@ -203,6 +207,10 @@ const allDiscs = [
   BedtimeStory,
   MyGuidingStar,
   EternalBrilliance,
+  BeneathBillowingSails,
+  EmergencyEvacuation,
+  LaborOfLove,
+  WelcomeBack,
   MomentOfGlory,
   FlyOCagedBird,
   SummerMarch,

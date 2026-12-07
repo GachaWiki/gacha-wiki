@@ -1,3 +1,6 @@
+// Flora Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Flora = {
   "id": 126,
   "name": "Flora",
@@ -21,7 +24,7 @@ export const Flora = {
   "description": "Flora goes on tour in Nova to perform her original magic performance. Her fiery butterflies may seem fragile, but they are perfect fire starters that can burn her enemies into ashes.",
   "voiceActor": {
     "cn": "Mu Fei",
-    "cnLocalized": "沐菲",
+    "cnLocalized": "沐霏",
     "jp": "Ikumi Hasegawa",
     "jpLocalized": "長谷川育美"
   },
@@ -49,6 +52,12 @@ export const Flora = {
       "icon": "DatingSPCG_126302",
       "clue": "Visit the Market to unlock",
       "secondChoice": "There's a show over there."
+    },
+    {
+      "name": "Perfect Improv",
+      "icon": "DatingSPCG_126303",
+      "clue": "Visit the Academy to unlock",
+      "secondChoice": "Gonna look around inside the library."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Flora = {
   "normalAttack": {
     "name": "Three-Act Show",
     "icon": "Icon/Skill/12601_Normal",
-    "description": "Consecutively spawns fiery birds to deal DMG.\u000bStrike 1: <color=#fb8037>&Param1& of ATK</color> as Ignis DMG.\u000bStrike 2: <color=#fb8037>&Param2& of ATK</color> as Ignis DMG.\u000bStrike 3: <color=#fb8037>&Param3& of ATK</color> as Ignis DMG.",
+    "description": "Consecutively spawns fiery birds to deal DMG.\u000bStrike 1: <color=#fb8037>&Param1&</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param2&</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param3&</color> of ATK as Ignis Auto Attack DMG.",
     "shortDescription": "Consecutively spawns fiery birds to deal DMG.",
     "params": [
       "12.5%/13.7%/15%/18.7%/20%/21.2%/23.7%/25%/26.2%/28.7%/30%/31.2%/32.5%",
@@ -77,23 +86,24 @@ export const Flora = {
   "skill": {
     "name": "Hat Toss",
     "icon": "Icon/Skill/12601_Skill_Main",
-    "description": "Throws the top hat, dealing <color=#fb8037>&Param1& of ATK</color> as Ignis DMG every 0.5s for a total of 5s, and inflicting ##Ignis Mark: Sacred Flame#2013#. \u000bWhen casting this skill, increases the squad's &Param9& by <color=#fb8037>&Param7&</color> for &Param4&s.",
+    "description": "Throws the Top Hat, dealing <color=#fb8037>&Param1&</color> of ATK as Ignis Skill DMG every 0.5s for a total of 5s, and inflicting ##Ignis Mark: Sacred Flame#2013#.\u000bWhen casting this skill, increases the squad's &Param9& by <color=#fb8037>&Param7&</color> for &Param4&s.",
     "shortDescription": "Throws the top hat, dealing DMG multiple times and inflicting ##Ignis Mark: Sacred Flame#2013#.",
     "params": [
       "31%/34%/37%/46%/49%/52%/58%/61%/64%/70%/73%/77%/80%",
       "12%/14.4%/16.7%/23.8%/26.1%/28.5%/33.2%/35.6%/37.9%/42.6%/45%/47.3%/49.7%",
-      "8",
-      "Effect,LevelUp,12693002,EffectTypeParam5,Fixed",
-      "Effect,LevelUp,12693002,EffectTypeParam4,Fixed",
       "12%/14.4%/16.7%/23.8%/26.1%/28.5%/33.2%/35.6%/37.9%/42.6%/45%/47.3%/49.7%",
-      "Effect,LevelUp,12693002,EffectTypeParam6,HdPct",
+      "8",
+      "",
+      "12%/14.4%/16.7%/23.8%/26.1%/28.5%/33.2%/35.6%/37.9%/42.6%/45%/47.3%/49.7%",
+      "12%/14.4%/16.7%/23.8%/26.1%/28.5%/33.2%/35.6%/37.9%/42.6%/45%/47.3%/49.7%",
+      "ATK",
       "ATK"
     ],
     "hints": {
       "2013": {
         "id": 2013,
         "name": "Ignis Mark: Sacred Flame",
-        "description": "A special status applied to the target by some Ignis Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ignis Trekkers. When triggered, deals large AoE DMG.",
+        "description": "Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "10"
         ]
@@ -104,7 +114,7 @@ export const Flora = {
   "supportSkill": {
     "name": "Flutter Flare",
     "icon": "Icon/Skill/12601_Skill_Support",
-    "description": "Spawns 3 Mindflare Butterflies and 3 Soulflare Butterflies with different effects.\u000bMindflare Butterfly: Increases the main Trekker's &Param9& by <color=#fb8037>&Param7&</color>. Each Mindflare Butterfly also boosts the main Trekker's &Param4& by &Param1& for &Param5&s.\u000bSoulflare Butterfly: Deals <color=#fb8037>&Param2& of ATK</color> as Ignis DMG and inflicts 1 stack of ##Butterfly Mark#2021# and ##Ignis Mark: Sacred Flame#2013#.",
+    "description": "Spawns 3 Mindflare Butterflies and 3 Soulflare Butterflies with different effects.\u000bMindflare Butterfly: Increases the Main Trekker's &Param9& by <color=#fb8037>&Param7&</color>. Each Mindflare Butterfly also boosts the Main Trekker's &Param4& by &Param1& for &Param5&s.\u000bSoulflare Butterfly: Deals <color=#fb8037>&Param2&</color> of ATK as Ignis Skill DMG and inflicts 1 stack of ##Butterfly Mark#2021# and ##Ignis Mark: Sacred Flame#2013#.",
     "shortDescription": "Spawns 3 Mindflare Butterflies and 3 Soulflare Butterflies that work on the main Trekker and the target respectively.\u000bMindflare Butterfly: Increases the main Trekker's &Param4& and &Param9&.\u000bSoulflare Butterfly: Deals Ignis DMG and inflicts ##Ignis Mark: Sacred Flame#2013#.",
     "params": [
       "3%",
@@ -113,23 +123,25 @@ export const Flora = {
       "Crit Rate",
       "10",
       "6.9%/8.3%/9.6%/13.7%/15%/16.4%/19.1%/20.4%/21.8%/24.5%/25.9%/27.2%/28.6%",
+      "6.9%/8.3%/9.6%/13.7%/15%/16.4%/19.1%/20.4%/21.8%/24.5%/25.9%/27.2%/28.6%",
+      "",
       "Crit DMG"
     ],
     "hints": {
-      "2013": {
-        "id": 2013,
-        "name": "Ignis Mark: Sacred Flame",
-        "description": "A special status applied to the target by some Ignis Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ignis Trekkers. When triggered, deals large AoE DMG.",
-        "params": [
-          "10"
-        ]
-      },
       "2021": {
         "id": 2021,
         "name": "Butterfly Mark",
         "description": "Each stack of Butterfly Mark increases the target's &Param1&, up to 3 stacks, for 6s.",
         "params": [
           "Ignis DMG Taken"
+        ]
+      },
+      "2013": {
+        "id": 2013,
+        "name": "Ignis Mark: Sacred Flame",
+        "description": "Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters' attacks, the status is removed, and a special effect is activated.",
+        "params": [
+          "10"
         ]
       }
     },
@@ -138,7 +150,7 @@ export const Flora = {
   "ultimate": {
     "name": "Undying Phoenix",
     "icon": "Icon/Skill/12601_Ultra",
-    "description": "Spawns a Celestial Phoenix, dealing <color=#fb8037>&Param1& of ATK</color> as AoE Ignis DMG before turning into an Phoenix Egg, lasting for 8s. \u000bThe Phoenix Egg draws in nearby targets, dealing <color=#fb8037>&Param2& of ATK</color> as Ignis DMG per second and inflicting ##Ignis Mark: Sacred Flame#2013#.",
+    "description": "Spawns a Celestial Phoenix, dealing <color=#fb8037>&Param1&</color> of ATK as AoE Ignis Ultimate DMG before turning into a Phoenix Egg, lasting for 8s.\u000bThe Phoenix Egg draws in nearby targets, dealing <color=#fb8037>&Param2&</color> of ATK as Ignis Ultimate DMG per second and inflicting ##Ignis Mark: Sacred Flame#2013#.",
     "shortDescription": "Spawns a Celestial Phoenix, dealing AoE DMG before turning into a Phoenix Egg. Inflicts ##Ignis Mark: Sacred Flame#2013#.",
     "params": [
       "287%/316%/345%/431%/460%/488%/546%/574%/603%/661%/689%/718%/747%",
@@ -148,7 +160,7 @@ export const Flora = {
       "2013": {
         "id": 2013,
         "name": "Ignis Mark: Sacred Flame",
-        "description": "A special status applied to the target by some Ignis Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Ignis Trekkers. When triggered, deals large AoE DMG.",
+        "description": "Some Ignis characters apply a special status to the target for 10 sec.\u000bWhen triggered by specific Ignis characters' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "10"
         ]

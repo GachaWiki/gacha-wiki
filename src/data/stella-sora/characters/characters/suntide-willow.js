@@ -1,5 +1,5 @@
 // Suntide Willow Character Data - Stella Sora
-// Generated from live game tables (Sep 8 2026 patch, v1.15.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const SuntideWillow = {
   "id": 160,
@@ -31,13 +31,13 @@ export const SuntideWillow = {
       "name": "Deep Inside the Cave",
       "icon": "DatingSPCG_160301",
       "clue": "Visit the Cave to unlock",
-      "secondChoice": "You and Willow made a circuit of the cave and discovered that it was a dead end, nothing special.\n\"Looks like there isn't anything dangerous...\"\nBefore you could finish, Willow shook her head.\n\"No, there is still danger here.\"\nYou looked in the direction Willow was pointing, but couldn't make out anything dangerous in the darkness.\nWillow walked over, crouched down, and began prying at the stones on the ground. A moment later, you saw her pry up one of the \"stones\"—upon closer inspection, it turned out to be an enormous black-and-gold abalone."
+      "secondChoice": "Keep exploring deeper."
     },
     {
       "name": "By Your Side",
       "icon": "DatingSPCG_160302",
       "clue": "Visit Hot Spring Resort to unlock",
-      "secondChoice": "Inside the inn room, you found Willow still wearing the clothes she had worn earlier. She was sitting at the desk, completely absorbed in the documents spread out before her. Only then did she notice you. \"Ah... What brings you here?\"\n\"I waited for ages and started to think something had happened to you,\" you said and sighed. \"Weren't you supposed to be changing clothes so we could go watch the fireworks?\"\n\"Ah... Sorry, sorry. I ran into a Trekker I know on the way back, and he asked me to deliver some documents to the Association. Before I knew it, I slipped right back into work mode...\""
+      "secondChoice": "Wander around for a bit."
     }
   ],
   "giftPreferences": {
@@ -60,13 +60,13 @@ export const SuntideWillow = {
     "description": "Tap the Main Skill button to switch between weapon modes.\u000b<color=#0abec5>Bubble Machine mode</color>\u000bStrike 1 to 3: Deals <color=#fb8037>&Param1&</color> of ATK as Aqua Auto Attack DMG multiple times.\u000bStrike 4: Deals <color=#fb8037>&Param2&</color> of ATK as Aqua Auto Attack DMG\u000bIn this mode, Auto Attacks inflict ##Bubble Mark#4041# when dealing DMG.\u000b<color=#0abec5>Megaphone mode</color>\u000bStrike 1 to 3: Deals <color=#fb8037>&Param6&</color> of ATK as Aqua Auto Attack DMG multiple times.\u000bStrike 4: Deals <color=#fb8037>&Param7&</color> of ATK as Aqua Auto Attack DMG.",
     "shortDescription": "Tap the Main Skill button to switch between weapon modes: Bubble Machine and Megaphone. Both modes continuously fire bubbles to deal DMG. In Bubble Machine mode, inflicts ##Bubble Mark#4041#.",
     "params": [
-      "29%/34%/38%/51%/55%/60%/68%/71%/75%/82%/88%/94%/100%",
-      "59%/68%/76%/103%/111%/120%/136%/143%/150%/165%/177%/189%/200%",
-      "",
-      "0.17%",
+      "29.5%/34%/38.4%/51.7%/55.8%/60%/68.3%/71.8%/75.4%/82%/88%/94%/100%",
+      "59.1%/68%/76.8%/103.4%/111.7%/120%/136.5%/143.6%/150.7%/165%/177%/189%/200%",
+      "Aqua DMG",
+      "25%",
       "4",
-      "22%/25%/29%/39%/42%/45%/52%/54%/57%/63%/67%/72%/76%",
-      "60%/69%/78%/105%/113%/121%/138%/145%/152%/167%/179%/191%/203%"
+      "22.5%/25.9%/29.2%/39.4%/42.5%/45.7%/52%/54.7%/57.3%/63%/67%/72%/76%",
+      "60%/69%/78%/105%/113.3%/121.7%/138.5%/145.7%/152.9%/167%/179%/191%/203%"
     ],
     "hints": {
       "4041": {
@@ -81,9 +81,9 @@ export const SuntideWillow = {
     "description": "When tapping the Main Skill button, different effects occur based on the current ##Decibels#4038#.\u000b<color=#0abec5>Current Decibels below 100:</color>\u000bSwitches back and forth between Bubble Machine and Megaphone modes.\u000b<color=#0abec5>Current Decibels at 100:</color>\u000bConsumes all Decibels at once and launches a Bubble Frog: every bounce creates an impact dealing <color=#fb8037>&Param1&</color> of ATK as AoE Aqua Skill DMG and inflicting ##Aqua Mark: Torrent#2008#, bouncing once every 3s. When Bubble Frog deals DMG, increases the squad's &Param2& by <color=#fb8037>&Param3&</color> for &Param4&s, stacking up to &Param5& times.",
     "shortDescription": "When tapping the Main Skill button, different effects occur based on the current ##Decibels#4038#.\u000b<color=#0abec5>Current Decibels below 100:</color>\u000bSwitches back and forth between Bubble Machine and Megaphone modes.\u000b<color=#0abec5>Current Decibels at 100:</color>\u000bConsumes all Decibels at once and launches a Bubble Frog: every bounce creates an impact dealing AoE Aqua Skill DMG and inflicting ##Aqua Mark: Torrent#2008#. When Bubble Frog deals DMG, increases the squad's &Param2&.",
     "params": [
-      "122%/141%/159%/214%/231%/248%/283%/297%/312%/342%/367%/391%/416%",
+      "122.6%/141%/159.4%/214.5%/231.7%/248.8%/283.2%/297.9%/312.6%/342%/367%/391%/416%",
       "ATK",
-      "4.8%/5.5%/6.2%/8.4%/9%/9.7%/11%/11.6%/12.2%",
+      "4.8%/5.5%/6.2%/8.4%/9%/9.7%/11%/11.6%/12.2%/13.3%/14.3%/15.3%/16.2%",
       "6",
       "5"
     ],
@@ -104,16 +104,16 @@ export const SuntideWillow = {
   "supportSkill": {
     "name": "Frolic in the Sea",
     "icon": "Icon/Skill/16001_Skill_Support",
-    "description": "Willow dives into the water, dealing <color=#fb8037>&Param1&</color> of ATK as Aqua Skill DMG in a large area and generating a 7m-radius Bubble Bath that deals <color=#fb8037>&Param2&</color> of ATK as AoE Aqua Skill DMG every 2s.\u000bWillow then follows the Main Trekker, slowly firing bubbles, continuously dealing <color=#fb8037>&Param3& of ATK</color> as Aqua Skill DMG for 17s. All of the above DMG can inflict ##Aqua Mark: Torrent#2008#.\u000bWhile Willow is on the field, she provides different statuses to the squad based on the current ##Decibels#4039#:\u000bGentle Warning: Decibels ≤40, increases &Param4& by <color=#fb8037>&Param5&</color>\u000bSafety Alert: 40< Decibels ≤100, additionally increases &Param6& by <color=#fb8037>&Param7&</color>.",
+    "description": "Willow dives into the water, dealing <color=#fb8037>&Param1&</color> of ATK as Aqua Skill DMG in a large area and generating a 7m-radius Bubble Bath that deals <color=#fb8037>&Param2&</color> of ATK as AoE Aqua Skill DMG every 3s.\u000bWillow then follows the Main Trekker, slowly firing bubbles, continuously dealing <color=#fb8037>&Param3& of ATK</color> as Aqua Skill DMG for 17s. All of the above DMG can inflict ##Aqua Mark: Torrent#2008#.\u000bWhile Willow is on the field, she provides different statuses to the squad based on the current ##Decibels#4039#:\u000bGentle Warning: Decibels ≤40, increases &Param4& by <color=#fb8037>&Param5&</color>\u000bSafety Alert: 40< Decibels ≤100, additionally increases &Param6& by <color=#fb8037>&Param7&</color>.",
     "shortDescription": "Willow dives into the water, dealing Aqua Skill DMG in a large area and generating a 7m-radius Bubble Bath that continuously deals AoE Aqua Skill DMG.\u000bWillow then follows the Main Trekker, slowly firing bubbles that continuously deal Aqua Skill DMG for 17s. All of the above DMG can inflict ##Aqua Mark: Torrent#2008#.\u000bWhile Willow is on the field, she provides different statuses to the squad based on the current ##Decibels#4039#:\u000bGentle Warning: Decibels ≤40, increases &Param4&\u000bSafety Alert: 40< Decibels ≤100, additionally increases &Param6&",
     "params": [
       "144%/166%/188%/253%/273%/293%/333%/351%/368%/403%/431%/460%/489%",
       "36%/41%/46%/62%/67%/72%/82%/87%/91%/99%/107%/114%/121%",
       "22%/26%/29%/39%/42%/45%/51%/54%/57%/62%/66%/71%/75%",
-      "Wee",
-      "5%/7%/8%/13%/14%/15%/18%/19%/21%",
+      "Aqua DMG",
+      "5%/7%/8%/13%/14%/15%/18%/19%/21%/23%/25%/27%/29%",
       "ATK",
-      "10%/13%/16%/25%/28%/31%/36%/39%/41%"
+      "10%/13%/16%/25%/28%/31%/36%/39%/41%/46%/50%/54%/58%"
     ],
     "hints": {
       "2008": {
@@ -138,7 +138,7 @@ export const SuntideWillow = {
       "172%/198%/223%/301%/325%/349%/397%/417%/438%/479%/514%/548%/582%",
       "301%/346%/391%/526%/568%/610%/694%/730%/766%/839%/899%/959%/1019%",
       "ATK",
-      "2.5%/3.3%/4%/6.3%/7%/7.7%/9.1%/9.7%/10.3%",
+      "2.5%/3.3%/4%/6.3%/7%/7.7%/9.1%/9.7%/10.3%/11.5%/12.5%/13.5%/14.5%",
       "20",
       "5"
     ],

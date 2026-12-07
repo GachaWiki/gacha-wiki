@@ -1,5 +1,5 @@
 // Stella Sora System Presets - the game's built-in recommended teams (Main + 2 Supports).
-// Decoded from the SystemPreset table (78 rows). Each team member carries its OWN
+// Decoded from the SystemPreset table (86 rows). Each team member carries its OWN
 // potential selection: main = master build, supports = their own assist builds.
 export const SYSTEM_PRESETS = [
   {
@@ -4633,6 +4633,339 @@ export const SYSTEM_PRESETS = [
                 }
               ],
               "commons": []
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kaede",
+    "name": "Kaede",
+    "element": "Ignis",
+    "grade": 5,
+    "baseUnit": "12101",
+    "presets": [
+      {
+        "label": "Default Preset 1",
+        "skin": 12101,
+        "skinType": "base",
+        "code": "AAAAjQAAAHkAAAB+wbAAjAnMaAMCAMxIFAGA",
+        "members": [
+          {
+            "slug": "chixia",
+            "name": "Chixia",
+            "element": "Ignis",
+            "role": "Main",
+            "baseUnit": "14101",
+            "selection": {
+              "cores": [
+                {
+                  "icon": "514101",
+                  "name": "Sleepless Flame",
+                  "level": null
+                },
+                {
+                  "icon": "514102",
+                  "name": "Shooting Star",
+                  "level": null
+                }
+              ],
+              "normals": [
+                {
+                  "icon": "514106",
+                  "name": "Ashes of the Firepit",
+                  "level": 6
+                },
+                {
+                  "icon": "514107",
+                  "name": "Flame Resonance",
+                  "level": 6
+                },
+                {
+                  "icon": "514113",
+                  "name": "Ink Brilliance",
+                  "level": 1
+                },
+                {
+                  "icon": "514112",
+                  "name": "Finishing Touch",
+                  "level": 6
+                }
+              ],
+              "commons": [
+                {
+                  "icon": "514142",
+                  "name": "Blazing Vortex",
+                  "level": 1
+                },
+                {
+                  "icon": "514143",
+                  "name": "Dragon Breath",
+                  "level": 1
+                }
+              ]
+            }
+          },
+          {
+            "slug": "kaede",
+            "name": "Kaede",
+            "element": "Ignis",
+            "role": "Support",
+            "baseUnit": "12101",
+            "selection": {
+              "cores": [
+                {
+                  "icon": "512121",
+                  "name": "Wheelspin Unending",
+                  "level": null
+                },
+                {
+                  "icon": "512122",
+                  "name": "Whirling Surge",
+                  "level": null
+                }
+              ],
+              "normals": [
+                {
+                  "icon": "512125",
+                  "name": "Hexblade Overflow",
+                  "level": 6
+                },
+                {
+                  "icon": "512126",
+                  "name": "Amplified Spin",
+                  "level": 1
+                },
+                {
+                  "icon": "512127",
+                  "name": "Whirl Resonance",
+                  "level": 5
+                },
+                {
+                  "icon": "512131",
+                  "name": "Sisterly Encouragement",
+                  "level": 6
+                },
+                {
+                  "icon": "512133",
+                  "name": "Maplewoods Aflame",
+                  "level": 1
+                }
+              ],
+              "commons": []
+            }
+          },
+          {
+            "slug": "flora",
+            "name": "Flora",
+            "element": "Ignis",
+            "role": "Support",
+            "baseUnit": "12601",
+            "selection": {
+              "cores": [
+                {
+                  "icon": "512621",
+                  "name": "Ember of Tomorrow",
+                  "level": null
+                },
+                {
+                  "icon": "512622",
+                  "name": "Ember Rekindled",
+                  "level": null
+                }
+              ],
+              "normals": [
+                {
+                  "icon": "512625",
+                  "name": "Foreshadowing Verification",
+                  "level": 6
+                },
+                {
+                  "icon": "512626",
+                  "name": "Crowd Effect",
+                  "level": 1
+                },
+                {
+                  "icon": "512627",
+                  "name": "Perfect Acting",
+                  "level": 1
+                },
+                {
+                  "icon": "512631",
+                  "name": "Guest Performer",
+                  "level": 5
+                }
+              ],
+              "commons": [
+                {
+                  "icon": "512641",
+                  "name": "Lethal Inferno",
+                  "level": 6
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kaede Default Preset 2",
+        "skin": 12102,
+        "skinType": "awakened",
+        "code": "AAAAjQAAAHkAAAB+wbAAjAkwBqcCAMxIFAGA",
+        "members": [
+          {
+            "slug": "chixia",
+            "name": "Chixia",
+            "element": "Ignis",
+            "role": "Main",
+            "baseUnit": "14101",
+            "selection": {
+              "cores": [
+                {
+                  "icon": "514101",
+                  "name": "Sleepless Flame",
+                  "level": null
+                },
+                {
+                  "icon": "514102",
+                  "name": "Shooting Star",
+                  "level": null
+                }
+              ],
+              "normals": [
+                {
+                  "icon": "514106",
+                  "name": "Ashes of the Firepit",
+                  "level": 6
+                },
+                {
+                  "icon": "514107",
+                  "name": "Flame Resonance",
+                  "level": 6
+                },
+                {
+                  "icon": "514113",
+                  "name": "Ink Brilliance",
+                  "level": 1
+                },
+                {
+                  "icon": "514112",
+                  "name": "Finishing Touch",
+                  "level": 6
+                }
+              ],
+              "commons": [
+                {
+                  "icon": "514142",
+                  "name": "Blazing Vortex",
+                  "level": 1
+                },
+                {
+                  "icon": "514143",
+                  "name": "Dragon Breath",
+                  "level": 1
+                }
+              ]
+            }
+          },
+          {
+            "slug": "kaede",
+            "name": "Kaede",
+            "element": "Ignis",
+            "role": "Support",
+            "baseUnit": "12101",
+            "selection": {
+              "cores": [
+                {
+                  "icon": "512123",
+                  "name": "Ember Combo",
+                  "level": null
+                },
+                {
+                  "icon": "512124",
+                  "name": "Scarlet Weave",
+                  "level": null
+                }
+              ],
+              "normals": [
+                {
+                  "icon": "512128",
+                  "name": "Crimson Riposte",
+                  "level": 6
+                },
+                {
+                  "icon": "512129",
+                  "name": "Radiant Burst",
+                  "level": 5
+                },
+                {
+                  "icon": "512130",
+                  "name": "Frontline Rally",
+                  "level": 1
+                },
+                {
+                  "icon": "512131",
+                  "name": "Sisterly Encouragement",
+                  "level": 6
+                },
+                {
+                  "icon": "512133",
+                  "name": "Maplewoods Aflame",
+                  "level": 1
+                }
+              ],
+              "commons": []
+            }
+          },
+          {
+            "slug": "flora",
+            "name": "Flora",
+            "element": "Ignis",
+            "role": "Support",
+            "baseUnit": "12601",
+            "selection": {
+              "cores": [
+                {
+                  "icon": "512621",
+                  "name": "Ember of Tomorrow",
+                  "level": null
+                },
+                {
+                  "icon": "512622",
+                  "name": "Ember Rekindled",
+                  "level": null
+                }
+              ],
+              "normals": [
+                {
+                  "icon": "512625",
+                  "name": "Foreshadowing Verification",
+                  "level": 6
+                },
+                {
+                  "icon": "512626",
+                  "name": "Crowd Effect",
+                  "level": 1
+                },
+                {
+                  "icon": "512627",
+                  "name": "Perfect Acting",
+                  "level": 1
+                },
+                {
+                  "icon": "512631",
+                  "name": "Guest Performer",
+                  "level": 5
+                }
+              ],
+              "commons": [
+                {
+                  "icon": "512641",
+                  "name": "Lethal Inferno",
+                  "level": 6
+                }
+              ]
             }
           }
         ]
@@ -13152,6 +13485,323 @@ export const SYSTEM_PRESETS = [
                   "icon": "512542",
                   "name": "Wuthering Cold Snap",
                   "level": 1
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "leafia",
+    "name": "Leafia",
+    "element": "Terra",
+    "grade": 5,
+    "baseUnit": "16101",
+    "presets": [
+      {
+        "label": "Default Preset 1",
+        "skin": 16101,
+        "skinType": "base",
+        "code": "AAAAnAAAAKEAAACVwQEDPAbMSAAMAGAAOwwA",
+        "members": [
+          {
+            "slug": "nazuna",
+            "name": "Nazuna",
+            "element": "Terra",
+            "role": "Main",
+            "baseUnit": "15601",
+            "selection": {
+              "cores": [
+                {
+                  "icon": "515601",
+                  "name": "Small Force",
+                  "level": null
+                },
+                {
+                  "icon": "515602",
+                  "name": "Wobble Dance",
+                  "level": null
+                }
+              ],
+              "normals": [
+                {
+                  "icon": "515606",
+                  "name": "Cutie's Rally",
+                  "level": 4
+                },
+                {
+                  "icon": "515608",
+                  "name": "Clean Sweep",
+                  "level": 1
+                },
+                {
+                  "icon": "515613",
+                  "name": "Wily Wonder",
+                  "level": 6
+                },
+                {
+                  "icon": "515610",
+                  "name": "Focus Fire",
+                  "level": 3
+                },
+                {
+                  "icon": "515612",
+                  "name": "Touch of Nature",
+                  "level": 6
+                }
+              ],
+              "commons": [
+                {
+                  "icon": "515643",
+                  "name": "Rocket Cart",
+                  "level": 6
+                }
+              ]
+            }
+          },
+          {
+            "slug": "leafia",
+            "name": "Leafia",
+            "element": "Terra",
+            "role": "Support",
+            "baseUnit": "16101",
+            "selection": {
+              "cores": [
+                {
+                  "icon": "516121",
+                  "name": "Tactical Co-Draw",
+                  "level": null
+                },
+                {
+                  "icon": "516122",
+                  "name": "Observer Iteration",
+                  "level": null
+                }
+              ],
+              "normals": [
+                {
+                  "icon": "516125",
+                  "name": "Terra DMG Etching",
+                  "level": 6
+                },
+                {
+                  "icon": "516126",
+                  "name": "Tier 2 Etching",
+                  "level": 1
+                },
+                {
+                  "icon": "516127",
+                  "name": "Ascending Draw Zone",
+                  "level": 1
+                },
+                {
+                  "icon": "516133",
+                  "name": "Leyline Amp",
+                  "level": 6
+                }
+              ],
+              "commons": []
+            }
+          },
+          {
+            "slug": "gerie",
+            "name": "Gerie",
+            "element": "Terra",
+            "role": "Support",
+            "baseUnit": "14901",
+            "selection": {
+              "cores": [
+                {
+                  "icon": "514922",
+                  "name": "Curtain Call",
+                  "level": null
+                },
+                {
+                  "icon": "514923",
+                  "name": "Sin-Bound Echo",
+                  "level": null
+                }
+              ],
+              "normals": [
+                {
+                  "icon": "514930",
+                  "name": "Hexacalamity: Famine",
+                  "level": 1
+                },
+                {
+                  "icon": "514931",
+                  "name": "Twilight's Verdict",
+                  "level": 6
+                },
+                {
+                  "icon": "514932",
+                  "name": "Twilight's Hunt",
+                  "level": 6
+                },
+                {
+                  "icon": "514933",
+                  "name": "Anima Resonance",
+                  "level": 6
+                }
+              ],
+              "commons": []
+            }
+          }
+        ]
+      },
+      {
+        "label": "Leafia Default Preset 2",
+        "skin": 16102,
+        "skinType": "awakened",
+        "code": "AAAAlQAAAKEAAACcxLAFgEAwBsBsADAGGBIG",
+        "members": [
+          {
+            "slug": "gerie",
+            "name": "Gerie",
+            "element": "Terra",
+            "role": "Main",
+            "baseUnit": "14901",
+            "selection": {
+              "cores": [
+                {
+                  "icon": "514901",
+                  "name": "Beyond All Control",
+                  "level": null
+                },
+                {
+                  "icon": "514902",
+                  "name": "Avalanche of Stone",
+                  "level": null
+                }
+              ],
+              "normals": [
+                {
+                  "icon": "514905",
+                  "name": "Delight in Ruin",
+                  "level": 2
+                },
+                {
+                  "icon": "514906",
+                  "name": "No Safeword",
+                  "level": 2
+                },
+                {
+                  "icon": "514907",
+                  "name": "Lingering Hunger",
+                  "level": 6
+                },
+                {
+                  "icon": "514911",
+                  "name": "Hunt is On",
+                  "level": 1
+                },
+                {
+                  "icon": "514913",
+                  "name": "Shared Sensation",
+                  "level": 3
+                }
+              ],
+              "commons": [
+                {
+                  "icon": "514941",
+                  "name": "Emberwing's Proclamation",
+                  "level": 1
+                }
+              ]
+            }
+          },
+          {
+            "slug": "leafia",
+            "name": "Leafia",
+            "element": "Terra",
+            "role": "Support",
+            "baseUnit": "16101",
+            "selection": {
+              "cores": [
+                {
+                  "icon": "516123",
+                  "name": "Vanguard Calibration",
+                  "level": null
+                },
+                {
+                  "icon": "516124",
+                  "name": "Calibration Detonation",
+                  "level": null
+                }
+              ],
+              "normals": [
+                {
+                  "icon": "516128",
+                  "name": "Calibration Expansion",
+                  "level": 6
+                },
+                {
+                  "icon": "516130",
+                  "name": "Mark Suppression",
+                  "level": 6
+                },
+                {
+                  "icon": "516129",
+                  "name": "Mark Etching",
+                  "level": 6
+                },
+                {
+                  "icon": "516133",
+                  "name": "Leyline Amp",
+                  "level": 6
+                }
+              ],
+              "commons": []
+            }
+          },
+          {
+            "slug": "nazuna",
+            "name": "Nazuna",
+            "element": "Terra",
+            "role": "Support",
+            "baseUnit": "15601",
+            "selection": {
+              "cores": [
+                {
+                  "icon": "515623",
+                  "name": "Arrow of Affection",
+                  "level": null
+                },
+                {
+                  "icon": "515624",
+                  "name": "Sweetheart Bloom",
+                  "level": null
+                }
+              ],
+              "normals": [
+                {
+                  "icon": "515628",
+                  "name": "Love's True Strike",
+                  "level": 6
+                },
+                {
+                  "icon": "515631",
+                  "name": "Lucky Drop",
+                  "level": 6
+                },
+                {
+                  "icon": "515629",
+                  "name": "Rain of Passion",
+                  "level": 1
+                },
+                {
+                  "icon": "515633",
+                  "name": "Double Delight",
+                  "level": 1
+                }
+              ],
+              "commons": [
+                {
+                  "icon": "515643",
+                  "name": "Rocket Cart",
+                  "level": 6
                 }
               ]
             }

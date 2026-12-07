@@ -1,3 +1,6 @@
+// Shia Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Shia = {
   "id": 155,
   "name": "Shia",
@@ -25,7 +28,7 @@ export const Shia = {
     "jp": "Yui Horie",
     "jpLocalized": "堀江由衣"
   },
-  "birthday": "1.1",
+  "birthday": "8.26",
   "grade": 5,
   "element": "Lux",
   "position": "Vanguard",
@@ -49,6 +52,12 @@ export const Shia = {
       "icon": "DatingSPCG_155302",
       "clue": "Visit the Cave to unlock",
       "secondChoice": "Keep exploring deeper."
+    },
+    {
+      "name": "Sky-gazy Pie",
+      "icon": "DatingSPCG_155303",
+      "clue": "Visit the Dessert Shop to unlock",
+      "secondChoice": "Haven't had enough. Let's order some more."
     }
   ],
   "giftPreferences": {
@@ -72,7 +81,7 @@ export const Shia = {
   "normalAttack": {
     "name": "Sail of Twin Moons",
     "icon": "Icon/Skill/15501_Normal",
-    "description": "Commands drones to attack the target in turn.\u000bStrike 1: Snow Rabbit fires bullets in a sweeping motion, dealing <color=#fb8037>&Param1&</color> of ATK as Lux DMG.\u000bStrike 2: Night Rabbit fires missiles, dealing <color=#fb8037>&Param2&</color> of ATK as Lux DMG.\u000bStrike 3: Snow Rabbit fires bullets in a sweeping motion, dealing <color=#fb8037>&Param3&</color> of ATK as Lux DMG.\u000bStrike 4: Night Rabbit fires missiles, dealing <color=#fb8037>&Param4&</color> of ATK as Lux DMG.",
+    "description": "Commands drones to attack the target in turn.\u000bStrike 1: Snow Rabbit fires bullets in a sweeping motion, dealing <color=#fb8037>&Param1&</color> of ATK as Lux Auto Attack DMG.\u000bStrike 2: Night Rabbit fires missiles, dealing <color=#fb8037>&Param2&</color> of ATK as Lux Auto Attack DMG.\u000bStrike 3: Snow Rabbit fires bullets in a sweeping motion, dealing <color=#fb8037>&Param3&</color> of ATK as Lux Auto Attack DMG.\u000bStrike 4: Night Rabbit fires missiles, dealing <color=#fb8037>&Param4&</color> of ATK as Lux Auto Attack DMG.",
     "shortDescription": "Commands Snow Rabbit and Night Rabbit to attack the target in turn to deal DMG.",
     "params": [
       "8%/9.2%/10.4%/14%/15.1%/16.2%/18.4%/19.4%/20.4%/22.3%/23.9%/25.4%/27%",
@@ -85,8 +94,8 @@ export const Shia = {
   "skill": {
     "name": "Whirling Waves",
     "icon": "Icon/Skill/15501_Skill_Main",
-    "description": "Calls for support. Commands 2 Snow Rabbits and 1 Night Rabbit to circle and attack the target for 10s.\u000bSnow Rabbits fire bullets in a sweeping motion, dealing <color=#fb8037>&Param1& of ATK</color> as Lux DMG.\u000bNight Rabbit fires missiles, dealing <color=#fb8037>&Param2& of ATK</color> as Lux DMG, and then explodes, dealing <color=#fb8037>&Param3& of ATK</color> as AoE Lux DMG.\u000bWhirling Waves (Main Skill) can trigger ##Lux Mark#1015#, dealing &Param4& of ATK as Lux DMG.",
-    "shortDescription": "Summons several drones to attack the target repeatedly, dealing DMG.\u000bThe Main Skill can trigger ##Lux Mark#1015#.",
+    "description": "Calls for support. Commands 2 Snow Rabbits and 1 Night Rabbit to circle and attack the target for 10s.\u000bSnow Rabbits fire bullets in a sweeping motion, dealing <color=#fb8037>&Param1&</color> of ATK as Lux Skill DMG.\u000bNight Rabbit fires missiles, dealing <color=#fb8037>&Param2&</color> of ATK as Lux Skill DMG, and then explodes, dealing <color=#fb8037>&Param3&</color> of ATK as AoE Lux Skill DMG.\u000bWhirling Waves (Main Skill) can trigger ##Lux Mark#1015# and summon a Thunderbolt, dealing &Param4& of ATK as Lux Mark DMG.",
+    "shortDescription": "Summons several drones to attack the target repeatedly, dealing DMG.\u000bThe Main Skill can trigger ##Lux Mark#1015# and summon a Thunderbolt.",
     "params": [
       "8.3%/9.6%/10.8%/14.6%/15.7%/16.9%/19.2%/20.2%/21.2%/23.2%/24.9%/26.5%/28.2%",
       "11.7%/13.5%/15.2%/20.5%/22.1%/23.8%/27.1%/28.5%/29.9%/32.7%/35%/37.4%/39.7%",
@@ -106,8 +115,8 @@ export const Shia = {
   "supportSkill": {
     "name": "Surfing Rondo",
     "icon": "Icon/Skill/15501_Skill_Support",
-    "description": "Surfs 2 times, each dealing <color=#fb8037>&Param1& of ATK x2</color> as AoE Lux DMG.\u000bRide 1: Snow Rabbit fires bullets in a sweeping motion, dealing <color=#fb8037>&Param2& of ATK</color> as Lux DMG every 0.3s.\u000bRide 2: Night Rabbit fires missiles, each dealing <color=#fb8037>&Param3& of ATK</color> as Lux DMG.\u000bSurfing Rondo (Support Skill) can trigger ##Lux Mark#1015#, dealing &Param4& of ATK as Lux DMG.",
-    "shortDescription": "Surfs with the drones, dealing DMG to targets along the way.\u000bThe Support Skill can trigger ##Lux Mark#1015#.",
+    "description": "Surfs 2 times, each dealing <color=#fb8037>&Param1& x2</color> of ATK as AoE Lux Skill DMG.\u000bRide 1: Snow Rabbit fires bullets in a sweeping motion, dealing <color=#fb8037>&Param2&</color> of ATK as Lux Skill DMG every 0.3s.\u000bRide 2: Night Rabbit fires missiles, each dealing <color=#fb8037>&Param3&</color> of ATK as Lux Skill DMG.\u000bSurfing Rondo (Support Skill) can trigger ##Lux Mark#1015# and summon a Thunderbolt, dealing &Param4& of ATK as Lux Mark DMG.",
+    "shortDescription": "Surfs with the drones, dealing DMG to targets along the way.\u000bThe Support Skill can trigger ##Lux Mark#1015# and summon a Thunderbolt.",
     "params": [
       "77%/89%/100%/135%/146%/156%/178%/187%/197%/215%/230%/246%/261%",
       "36%/41%/47%/63%/68%/73%/83%/87%/91%/100%/107%/114%/121%",
@@ -127,8 +136,8 @@ export const Shia = {
   "ultimate": {
     "name": "Divine Deluge",
     "icon": "Icon/Skill/15501_Ultra",
-    "description": "Fires the laser cannon at the target, dealing <color=#fb8037>&Param1& of ATK</color> as Lux DMG multiple times for 5s.\u000bThe Ultimate Divine Deluge can trigger ##Lux Mark#1015#, dealing &Param2& of ATK as Lux DMG.",
-    "shortDescription": "Fires the laser cannon repeatedly at the target, dealing DMG.\u000bThe Ultimate can trigger ##Lux Mark#1015#.",
+    "description": "Fires the laser cannon at the target, dealing <color=#fb8037>&Param1&</color> of ATK as Lux Ultimate DMG multiple times for 5s.\u000bThe Ultimate Divine Deluge can trigger ##Lux Mark#1015# and summon a Thunderbolt, dealing &Param2& of ATK as Lux Mark DMG.",
+    "shortDescription": "Fires the laser cannon repeatedly at the target, dealing DMG.\u000bThe Ultimate can trigger ##Lux Mark#1015# and summon a Thunderbolt.",
     "params": [
       "78%/90%/101%/136%/147%/158%/180%/189%/199%/217%/233%/249%/264%",
       "71%/92%/113%/135%/156%/177%/198%/219%/241%"

@@ -1,3 +1,6 @@
+// Coronis Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Coronis = {
   "id": 118,
   "name": "Coronis",
@@ -49,6 +52,12 @@ export const Coronis = {
       "icon": "DatingSPCG_118303",
       "clue": "Visit the Academy to unlock",
       "secondChoice": "Gonna look around inside the library."
+    },
+    {
+      "name": "Alternative Use",
+      "icon": "DatingSPCG_118304",
+      "clue": "Visit the Market to unlock",
+      "secondChoice": "Haven't been to that area yet."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Coronis = {
   "normalAttack": {
     "name": "Midnight Cleave",
     "icon": "Icon/Skill/11801_Normal",
-    "description": "Wields the scythe to attack targets.\u000bStrike 1: <color=#ec6d21>&Param1& of ATK</color> as Umbra DMG.\u000bStrike 2: <color=#ec6d21>&Param2& of ATK</color> as Umbra DMG.\u000bStrike 3: <color=#ec6d21>&Param3& of ATK</color> as Umbra DMG.\u000bStrike 4: <color=#ec6d21>&Param4& of ATK</color> as Umbra DMG.",
+    "description": "Wields the scythe to attack targets.\u000bStrike 1: <color=#ec6d21>&Param1&</color> of ATK as Umbra Auto Attack DMG.\u000bStrike 2: <color=#ec6d21>&Param2&</color> of ATK as Umbra Auto Attack DMG.\u000bStrike 3: <color=#ec6d21>&Param3&</color> of ATK as Umbra Auto Attack DMG.\u000bStrike 4: <color=#ec6d21>&Param4&</color> of ATK as Umbra Auto Attack DMG.",
     "shortDescription": "Wields the scythe to attack targets.",
     "params": [
       "12.8%/14.1%/15.4%/19.2%/20.5%/21.8%/24.4%/25.6%/26.9%/29.5%/30.8%/32%/33.3%",
@@ -78,7 +87,7 @@ export const Coronis = {
   "skill": {
     "name": "Sleight of Scythe",
     "icon": "Icon/Skill/11801_Skill_Main",
-    "description": "After multiple slices, delivers a powerful smash to the target, dealing <color=#ec6d21>&Param1& of ATK x5</color>/<color=#ec6d21>&Param2& of ATK</color> as AoE Umbra DMG.\u000bSleight of Scythe (Main Skill) can trigger ##Umbra Mark: Gloom#2018#, dealing &Param3& of ATK as Umbra Mark DMG and inflicting ##Dark Shackles#2020#, lasting for &Param4&s.",
+    "description": "After multiple slices, delivers a powerful smash to the target, dealing <color=#ec6d21>&Param1& of ATK x5</color>/<color=#ec6d21>&Param2& of ATK</color> as AoE Umbra DMG.\u000bSleight of Scythe (Main Skill) can trigger ##Umbra Mark: Gloom#2018#, dealing &Param3& of ATK as Umbra Mark DMG and inflicting ##Dark Shackles#2020#.",
     "shortDescription": "After multiple slices, delivers a powerful smash to the target. The Main Skill can trigger ##Umbra Mark: Gloom#2018#.",
     "params": [
       "19.3%/21.3%/23.2%/29%/30.9%/32.9%/36.7%/38.7%/40.6%/44.5%/46.4%/48.3%/50.3%",
@@ -105,7 +114,7 @@ export const Coronis = {
   "supportSkill": {
     "name": "Bone Chain",
     "icon": "Icon/Skill/11801_Skill_Support",
-    "description": "Delivers a horizontal slash, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Umbra DMG. Then breaks the chains to pull all connected targets, dealing <color=#ec6d21>&Param2& of ATK</color> as Umbra DMG.\u000bBone Chain (Support Skill) can inflict ##Umbra Mark: Gloom#2018#.",
+    "description": "Delivers a horizontal slash, dealing <color=#ec6d21>&Param1& of ATK</color> as AoE Umbra Skill DMG. Then breaks the chains to pull all connected targets, dealing <color=#ec6d21>&Param2& of ATK</color> as Umbra Skill DMG.\u000bBone Chain (Support Skill) can inflict ##Umbra Mark: Gloom#2018#.",
     "shortDescription": "Delivers a horizontal slash, and breaks the chains to pull all connected targets. The Support Skill can inflict ##Umbra Mark: Gloom#2018#.",
     "params": [
       "300%/331%/361%/451%/481%/511%/571%/601%/631%/691%/721%/751%/781%",
@@ -124,7 +133,7 @@ export const Coronis = {
   "ultimate": {
     "name": "Void Reaper",
     "icon": "Icon/Skill/11801_Ultra",
-    "description": "Creates a dark storm of despair that constantly pulls enemies in, dealing <color=#ec6d21>&Param1& of ATK x8</color> as Umbra DMG in a large area. Ends with a powerful horizontal slash, dealing <color=#ec6d21>&Param2& of ATK</color> as Umbra DMG in a large area.",
+    "description": "Creates a dark storm of despair that constantly pulls enemies in, dealing <color=#ec6d21>&Param1& of ATK x8</color> as Umbra Ultimate DMG in a large area. Ends with a powerful horizontal slash, dealing <color=#ec6d21>&Param2& of ATK</color> as Umbra Ultimate DMG in a large area.",
     "shortDescription": "Pulls enemies in constantly, dealing multiple instances of damage in a large area.",
     "params": [
       "114%/125%/136%/171%/182%/193%/216%/227%/239%/262%/273%/284%/296%",

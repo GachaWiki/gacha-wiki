@@ -60,7 +60,7 @@ export const disc = {
     {
       "name": "Startling Moment",
       "icon": "DiscSkill_11",
-      "description": "When the main Terra Trekker is hit, increases the squad's Terra DMG by <color=#ec6d21>{1}</color> for {2}s.",
+      "description": "When the Terra Main Trekker is hit, increases all friendly units' Terra DMG by <color=#ec6d21>{1}</color> for {2}s.",
       "params": [
         [
           "4%",
@@ -1413,18 +1413,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 651
-      }
-    ],
-    [
-      {
-        "id": "hp",
-        "label": "HP",
-        "value": 5620
-      },
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 654
       }
     ],
     [

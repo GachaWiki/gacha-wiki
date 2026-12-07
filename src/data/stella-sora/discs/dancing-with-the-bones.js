@@ -67,7 +67,7 @@ export const disc = {
     {
       "name": "Truth Digger",
       "icon": "DiscSkill_1",
-      "description": "If the main Trekker is inflicted with Boulder, increases Terra squadmates' ATK by <color=#ec6d21>{1}</color>.",
+      "description": "If the Main Trekker is inflicted with Boulder, increases the ATK of Terra Trekkers in the squad and their Minions by <color=#ec6d21>{1}</color>.",
       "params": [
         [
           "5%"
@@ -142,7 +142,7 @@ export const disc = {
     {
       "name": "Buried Past",
       "icon": "DiscSkill_4",
-      "description": "When the target is killed, if the main Trekker is inflicted with Boulder, increases Terra squadmates' ATK by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "description": "When the target is eliminated, if the Main Trekker is inflicted with Boulder, increases Terra squadmates' Skill DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
       "params": [
         [
           "1.6%",
@@ -337,7 +337,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1604,19 +1604,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 932
-      },
-      {
-        "id": "terraDamage",
-        "label": "Terra Damage",
-        "value": 15,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 936
       },
       {
         "id": "terraDamage",

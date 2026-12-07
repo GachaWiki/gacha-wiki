@@ -53,7 +53,7 @@ export const disc = {
     {
       "name": "Squall",
       "icon": "DiscSkill_1",
-      "description": "When any Ventus Trekker casts an Ultimate, increases Ventus squadmates' ATK by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "description": "When any Ventus Trekker casts an Ultimate, increases the ATK of Ventus Trekkers in the squad and their Minions by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
       "params": [
         [
           "1.8%",
@@ -1423,18 +1423,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 654
-      }
-    ],
-    [
-      {
-        "id": "hp",
-        "label": "HP",
-        "value": 5620
-      },
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 657
       }
     ]
   ],

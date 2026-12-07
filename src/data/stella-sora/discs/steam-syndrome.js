@@ -20,7 +20,7 @@ export const disc = {
   "mainSkill": {
     "name": "Aromatic Steam",
     "icon": "DiscSkill_4",
-    "description": "Increases the Skill DMG of Aqua Trekkers in the squad by <color=#ec6d21>{1}</color>.\u000bIf the main Trekker's HP is above {2}, increases the DMG of this hit by <color=#ec6d21>{3}</color>.",
+    "description": "Increases the Skill DMG of Aqua Trekkers in the squad by <color=#ec6d21>{1}</color>.\u000bWhen any Aqua Trekker deals Skill DMG, if the Main Trekker's HP is above {2}, increases the DMG of this hit by <color=#ec6d21>{3}</color>.",
     "params": [
       [
         "7.5%",
@@ -1419,18 +1419,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 654
-      }
-    ],
-    [
-      {
-        "id": "hp",
-        "label": "HP",
-        "value": 5620
-      },
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 657
       }
     ]
   ],

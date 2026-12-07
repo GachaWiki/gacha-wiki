@@ -22,7 +22,7 @@ export const disc = {
   "mainSkill": {
     "name": "Sword Against Stream",
     "icon": "DiscSkill_214026",
-    "description": "Increases the squad's Aqua DMG by <color=#ec6d21>{1}</color>.\u000bWhen any Trekker triggers ##Aqua Mark#1018#, increases the squad's Aqua DMG by <color=#ec6d21>{2}</color> for {3}s.",
+    "description": "Increases the squad's Aqua DMG by <color=#ec6d21>{1}</color>.\u000bWhen any Trekker triggers ##Aqua Mark#1018#, increases all friendly units' Aqua DMG by <color=#ec6d21>{2}</color> for {3}s.",
     "params": [
       [
         "15%",
@@ -336,7 +336,7 @@ export const disc = {
       }
     ]
   ],
-  "stats":   [
+  "stats": [
     [
       {
         "id": "atk",
@@ -1603,19 +1603,6 @@ export const disc = {
         "id": "atk",
         "label": "ATK",
         "value": 981
-      },
-      {
-        "id": "aquaDamage",
-        "label": "Aqua Damage",
-        "value": 15,
-        "unit": "%"
-      }
-    ],
-    [
-      {
-        "id": "atk",
-        "label": "ATK",
-        "value": 985
       },
       {
         "id": "aquaDamage",

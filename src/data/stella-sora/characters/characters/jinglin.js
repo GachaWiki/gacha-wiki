@@ -1,3 +1,6 @@
+// Jinglin Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Jinglin = {
   "id": 117,
   "name": "Jinglin",
@@ -25,7 +28,7 @@ export const Jinglin = {
     "jp": "Saran Tajima",
     "jpLocalized": "田嶌紗蘭"
   },
-  "birthday": "5.1",
+  "birthday": "5.10",
   "grade": 4,
   "element": "Lux",
   "position": "Versatile",
@@ -49,6 +52,12 @@ export const Jinglin = {
       "icon": "DatingSPCG_117302",
       "clue": "Visit the Cave to unlock",
       "secondChoice": "Don't go any deeper. Stop here and take a rest."
+    },
+    {
+      "name": "Dividing the Eggs",
+      "icon": "DatingSPCG_117303",
+      "clue": "Visit Hot Spring Resort to unlock",
+      "secondChoice": "Let's go soak in the hot springs."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Jinglin = {
   "normalAttack": {
     "name": "Thunder Palm",
     "icon": "Icon/Skill/11701_Normal",
-    "description": "Unleashes lightning from the palm to strike the target.\u000bStrike 1: <color=#fb8037>&Param1& of ATK</color> as Lux DMG.\u000bStrike 2: <color=#fb8037>&Param2& of ATK</color> as Lux DMG.\u000bStrike 3: <color=#fb8037>&Param3& of ATK</color> as Lux DMG.",
+    "description": "Unleashes lightning from the palm to strike the target.\u000bStrike 1: <color=#fb8037>&Param1& of ATK</color> as Lux Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param2& of ATK</color> as Lux Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param3& of ATK</color> as Lux Auto Attack DMG.",
     "shortDescription": "Unleashes lightning from the palm, striking the target repeatedly and dealing damage.",
     "params": [
       "8.3%/9.1%/10%/12.5%/13.3%/14.1%/15.8%/16.6%/17.4%/19.1%/19.9%/20.8%/21.6%",
@@ -77,8 +86,8 @@ export const Jinglin = {
   "skill": {
     "name": "Thunder Strike",
     "icon": "Icon/Skill/11701_Skill_Main",
-    "description": "Summons a thunderbolt, dealing <color=#fb8037>&Param1& of ATK</color> as Lux DMG. Store up to 4 thunderbolts.\u000bThunder Strike (Main Skill) can trigger ##Lux Mark: Radiance#2016#, dealing &Param2& of ATK as Lux DMG.",
-    "shortDescription": "Summons a thunderbolt to deal DMG.\u000bThe Main Skill can trigger ##Lux Mark: Radiance#2016#.",
+    "description": "Summons a thunderbolt, dealing <color=#fb8037>&Param1&</color> of ATK as Lux Skill DMG. Stores up to 4 thunderbolts.\u000bThunder Strike (Main Skill) can trigger ##Lux Mark: Radiance#2016# and summon a Thunderbolt, dealing &Param2& of ATK as Lux Mark DMG.",
+    "shortDescription": "Summons a thunderbolt to deal DMG.\u000bThe Main Skill can trigger ##Lux Mark: Radiance#2016# and summon a Thunderbolt.",
     "params": [
       "92%/101%/110%/137%/146%/156%/174%/183%/192%/210%/220%/229%/238%",
       "74%/88%/103%/118%/132%/147%/162%/177%/191%"
@@ -87,7 +96,7 @@ export const Jinglin = {
       "2016": {
         "id": 2016,
         "name": "Lux Mark: Radiance",
-        "description": "A special status applied to the target by some Lux Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Lux Trekkers. When triggered, deals DMG.",
+        "description": "Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "15"
         ]
@@ -98,7 +107,7 @@ export const Jinglin = {
   "supportSkill": {
     "name": "Static Discharge",
     "icon": "Icon/Skill/11701_Skill_Support",
-    "description": "Creates a Lightning Domain that deals <color=#fb8037>&Param1& of ATK</color> as Lux DMG and inflicts ##Lux Mark: Radiance#2016# every 0.5s for a total of 8s.",
+    "description": "Creates a Lightning Domain that deals <color=#fb8037>&Param1& of ATK</color> as Lux Skill DMG and inflicts ##Lux Mark: Radiance#2016# every 0.5s for a total of 8s.",
     "shortDescription": "Generates a Lightning Domain, dealing DMG over time.\u000bThe Support Skill can inflict ##Lux Mark: Radiance#2016#.",
     "params": [
       "18.1%/19.9%/21.7%/27.1%/29%/30.8%/34.4%/36.2%/38%/41.6%/43.4%/45.2%/47.1%"
@@ -107,7 +116,7 @@ export const Jinglin = {
       "2016": {
         "id": 2016,
         "name": "Lux Mark: Radiance",
-        "description": "A special status applied to the target by some Lux Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Lux Trekkers. When triggered, deals DMG.",
+        "description": "Some Lux Trekkers apply a special status to the target for 10 sec.\u000bWhen triggered by specific Lux Trekkers' attacks, the status is removed, and a special effect is activated.",
         "params": [
           "15"
         ]
@@ -118,7 +127,7 @@ export const Jinglin = {
   "ultimate": {
     "name": "Roar of the Qilin",
     "icon": "Icon/Skill/11701_Ultra",
-    "description": "Summons a massive Lightning Qilin that lasts for 10s and attacks 3 random enemies every 0.5s. Each hit deals <color=#fb8037>&Param1& of ATK</color> as Lux DMG.",
+    "description": "Summons a massive Lightning Qilin that lasts for 10s and attacks 4 random enemies every 0.5s. Each hit deals <color=#fb8037>&Param1&</color> of ATK as Lux Ultimate DMG.",
     "shortDescription": "Summons a Lightning Qilin to strike targets.",
     "params": [
       "61%/67%/73%/91%/97%/103%/115%/121%/127%/139%/146%/152%/158%"

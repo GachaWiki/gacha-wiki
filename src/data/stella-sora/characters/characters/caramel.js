@@ -1,3 +1,6 @@
+// Caramel Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Caramel = {
   "id": 147,
   "name": "Caramel",
@@ -49,6 +52,12 @@ export const Caramel = {
       "icon": "DatingSPCG_147302",
       "clue": "Visit the Market to unlock",
       "secondChoice": "Haven't been to that area yet."
+    },
+    {
+      "name": "Jumbo Parfait",
+      "icon": "DatingSPCG_147303",
+      "clue": "Visit the Dessert Shop to unlock",
+      "secondChoice": "Haven't had enough. Let's order some more."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Caramel = {
   "normalAttack": {
     "name": "Solo Flash",
     "icon": "Icon/Skill/14701_Normal",
-    "description": "Fires consecutive musical notes.\u000bStrike 1: <color=#ec6d21>&Param1& of ATK</color> as Umbra DMG.\u000bStrike 2: <color=#ec6d21>&Param2& of ATK x2</color> as Umbra DMG.\u000bStrike 3: <color=#ec6d21>&Param3& of ATK x5</color> as Umbra DMG.",
+    "description": "Fires consecutive musical notes.\u000bStrike 1: <color=#ec6d21>&Param1& x2</color> of ATK as Umbra Auto Attack DMG.\u000bStrike 2: <color=#ec6d21>&Param2& x2</color> of ATK as Umbra Auto Attack DMG.\u000bStrike 3: <color=#ec6d21>&Param3& x5</color> of ATK as Umbra Auto Attack DMG.",
     "shortDescription": "Unleashes a barrage of musical notes at the target.",
     "params": [
       "6.7%/7.4%/8.1%/10.1%/10.8%/11.4%/12.8%/13.5%/14.1%/15.5%/16.2%/16.8%/17.5%",
@@ -77,23 +86,32 @@ export const Caramel = {
   "skill": {
     "name": "Co-Performance",
     "icon": "Icon/Skill/14701_Skill_Main",
-    "description": "Throws Demonic Boombox, dealing <color=#ec6d21>&Param1&</color> and <color=#ec6d21>&Param2& of ATK</color> as Umbra Minion DMG in a large area as it falls and pulsates.\u000bWhen Caramel is near the Demonic Boombox, a connection is established, increasing her &Param3& by <color=#ec6d21>&Param4&</color>.\u000bDemonic Boombox has 100% of Caramel's ATK and lasts for 15s.\u000bDemonic Boombox can trigger ##Umbra Mark: Gloom#2018#, dealing &Param5& of ATK as Umbra Mark DMG to the target, and inflict Umbra Burn, which deals DMG to the target every 0.5s for &Param7&s, totaling to &Param6& of ATK as Umbra Mark DMG.",
-    "shortDescription": "Summons Demonic Boombox to attack the target repeatedly. When near the Demonic Boombox, increases Caramel's &Param3&. Demonic Boombox can trigger ##Umbra Mark: Gloom#2018#.",
+    "description": "Summons ##Demonic Boombox#4016#, dealing <color=#ec6d21>&Param1&</color>/<color=#ec6d21>&Param2& of ATK</color> as Umbra Minion DMG in a large area as it falls and pulsates.\u000bWhen Caramel is near the ##Demonic Boombox#4016#, a connection is established, increasing her &Param3& by <color=#ec6d21>&Param4&</color>.\u000b##Demonic Boombox#4016# can trigger ##Umbra Mark: Gloom#2018#, dealing &Param5& of ATK as Umbra Mark DMG to the target, and inflict ##\"Dark Burn.\"#4010#",
+    "shortDescription": "Summons ##Demonic Boombox#4016# to attack the target repeatedly. When near the ##Demonic Boombox#4016#, increases Caramel's &Param3&. Demonic Boombox can trigger ##Umbra Mark: Gloom#2018#.",
     "params": [
       "35%/38%/42%/52%/56%/59%/66%/70%/73%/80%/84%/87%/90%",
       "18.2%/20%/21.8%/27.3%/29.1%/30.9%/34.6%/36.4%/38.2%/41.9%/43.7%/45.5%/47.3%",
       "ATK",
-      "20%",
+      "20%/20%/20%/20%/20%/20%/20%/20%/20%/20%/20%/20%/20%",
       "11.5%/13.9%/16.2%/18.5%/20.8%/23.1%/25.4%/27.7%/30%",
       "1.4%/1.7%/2.1%/2.4%/2.7%/3.1%/3.4%/3.7%/4.1%",
       "5"
     ],
     "hints": {
+      "4016": {
+        "id": 4016,
+        "name": "Demonic Boombox",
+        "description": "Demonic Boombox inherits 100% of Caramel's ATK for 15s, during which it is immune to DMG. Only 1 can exist at the same time."
+      },
       "2018": {
         "id": 2018,
         "name": "Umbra Mark: Gloom",
         "description": "A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.",
         "params": []
+      },
+      "4010": {
+        "id": 4010,
+        "name": "Dark Burn"
       }
     },
     "cooldown": "10.5s"
@@ -101,7 +119,7 @@ export const Caramel = {
   "supportSkill": {
     "name": "Melodic Sweep",
     "icon": "Icon/Skill/14701_Skill_Support",
-    "description": "Sweeps with the bass, dealing <color=#ec6d21>&Param1& of ATK x2</color> as Umbra DMG. Then, unleashes 5 musical notes to attack nearby targets, each dealing <color=#ec6d21>&Param2& of ATK</color> as Umbra DMG.\u000bMelodic Sweep (Support Skill) can trigger ##Umbra Mark: Gloom#2018#, dealing &Param3& of ATK as Umbra Mark DMG to the target and inflicting Umbra Burn, which deals DMG to the target every 0.5s for &Param5&s, totaling to &Param4& of ATK as Umbra Mark DMG.",
+    "description": "Sweeps with the bass, dealing <color=#ec6d21>&Param1& x2</color> of ATK as Umbra Skill DMG. Then, unleashes 5 Notes to attack nearby targets, each dealing <color=#ec6d21>&Param2&</color> of ATK as Umbra DMG.\u000bMelodic Sweep (Support Skill) can trigger ##Umbra Mark: Gloom#2018#, dealing &Param3& of ATK as Umbra Mark DMG to the target and inflicting ##Dark Burn#4010#.",
     "shortDescription": "Sweeps with the bass and unleashes musical notes, dealing multiple instances of DMG. Melodic Sweep (Support Skill) can trigger ##Umbra Mark: Gloom#2018#.",
     "params": [
       "33.4%/36.7%/40.1%/50.1%/53.4%/56.8%/63.5%/66.8%/70.1%/76.8%/80.2%/83.5%/86.8%",
@@ -116,6 +134,10 @@ export const Caramel = {
         "name": "Umbra Mark: Gloom",
         "description": "A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.",
         "params": []
+      },
+      "4010": {
+        "id": 4010,
+        "name": "Dark Burn"
       }
     },
     "cooldown": "12s"
@@ -123,7 +145,7 @@ export const Caramel = {
   "ultimate": {
     "name": "Melodic Seraphim",
     "icon": "Icon/Skill/14701_Ultra",
-    "description": "Plays the bass with intense passion, dealing <color=#ec6d21>&Param1& of ATK x6</color> as AoE Umbra DMG.\u000bMelodic Seraphim (Ultimate) can trigger ##Umbra Mark: Gloom#2018#, dealing &Param2& of ATK as Umbra Mark DMG and inflicting Umbra Burn, which deals DMG to the target every 0.5s for &Param4&s, totaling to &Param3& of ATK as Umbra Mark DMG.",
+    "description": "Plays the bass with intense passion, dealing <color=#ec6d21>&Param1& x6</color> of ATK as AoE Umbra Ultimate DMG.\u000bMelodic Seraphim (Ultimate) can trigger ##Umbra Mark: Gloom#2018#, dealing &Param2& of ATK as Umbra Mark DMG and inflicting ##Dark Burn#4010#.",
     "shortDescription": "Plays the bass to deal multiple instances of DMG in a large area. The Ultimate can trigger ##Umbra Mark: Gloom#2018#.",
     "params": [
       "140%/154%/168%/210%/224%/238%/266%/280%/294%/321%/335%/349%/363%",
@@ -137,6 +159,10 @@ export const Caramel = {
         "name": "Umbra Mark: Gloom",
         "description": "A special status applied to the target by some Umbra Trekkers, lasting for 10s.\u000bCan be triggered by the attacks of specific Umbra Trekkers. When triggered, removes the status and activates special effects.",
         "params": []
+      },
+      "4010": {
+        "id": 4010,
+        "name": "Dark Burn"
       }
     },
     "cooldown": "30s",

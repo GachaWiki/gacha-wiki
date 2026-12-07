@@ -1,5 +1,5 @@
 // Chixia Character Data - Stella Sora
-// Generated from live game tables (Oct 19 2026 patch, v2.0.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Chixia = {
   "id": 141,
@@ -31,43 +31,19 @@ export const Chixia = {
       "name": "The Mural Master",
       "icon": "DatingSPCG_141301",
       "clue": "Visit the Cave to unlock",
-      "secondChoice": "These murals are wildly abstract, much like the careless scribbles of a three-year-old. They look strange indeed inside the damp, dim cave.\n\nAnd then you notice that Chixia isn't scared of the dark anymore. In fact, she's so excited that sparks are flying from her tail."
+      "secondChoice": "Keep exploring deeper."
     },
     {
       "name": "Cake Artistry",
       "icon": "DatingSPCG_141302",
       "clue": "Visit the Dessert Shop to unlock",
-      "secondChoice": "\"I want that one!\"\n\nChixia's eyes light up as she points at the small cake, excitedly placing her order. However, she is told it's actually a failed practice attempt made by one of the shop's new apprentices.\n\nSeeing her stunned by the words \"failed,\" you step in quickly, have a quiet word with the staff, and manage to buy the strange little cake at a discount."
+      "secondChoice": "Haven't had enough. Let's order some more."
     },
     {
       "name": "A Hot Spring Mystery",
       "icon": "DatingSPCG_141303",
       "clue": "Visit Hot Spring Resort to unlock",
-      "secondChoice": "You were surprised to learn that there actually were people who didn't like hot spring soaks.\n\n\"The water will make the scales on my tail wet. And it will make my fire spells go wonky. Anyway, there's no way I'm getting in there!\"\n\n\"But when you take a bath, your tail gets wet, too...\"\n\nBefore you could finish, you saw the guilty look on her face. Could it be...?\n\n\"Hey, you're afraid of baths?! What are you, a cat?\""
-    },
-    {
-      "name": "",
-      "icon": "",
-      "clue": "",
-      "secondChoice": "The menu is packed with choices and you don't know where to start. After some indecision, you end up ordering the same thing as ==DATING_CHARACTER==."
-    },
-    {
-      "name": "",
-      "icon": "",
-      "clue": "",
-      "secondChoice": "As you sit down with your orders, a couple at the next table leans in close. Please, not in public...!"
-    },
-    {
-      "name": "",
-      "icon": "",
-      "clue": "",
-      "secondChoice": "Almost immediately, the comic book section draws your attention. Each of you grabs one."
-    },
-    {
-      "name": "",
-      "icon": "",
-      "clue": "",
-      "secondChoice": "You discover an old manuscript recording Stellaroid sightings. Holding one side each, you read together."
+      "secondChoice": "Let's go soak in the hot springs."
     }
   ],
   "giftPreferences": {
@@ -94,11 +70,11 @@ export const Chixia = {
     "description": "Waves the writing brush and inflicts Ink.\u000bStrike 1: <color=#fb8037>&Param1&</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param2&</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param3& x4</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 4: <color=#fb8037>&Param4& x3</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 5: <color=#fb8037>&Param5&</color> of ATK as Ignis Auto Attack DMG.",
     "shortDescription": "Hurls the writing brush to perform multiple attacks.",
     "params": [
-      "12%/14%/15%/21%/23%/24%/28%/29%/31%/34%/36%/38%/41%",
-      "14%/16%/19%/25%/27%/29%/34%/35%/37%/41%/44%/47%/50%",
-      "7%/8%/9%/12%/13%/14%/16%/17%/18%/20%/21%/23%/24%",
-      "6%/7%/8%/11%/12%/13%/15%/16%/17%/18%/20%/21%/22%",
-      "22%/25%/29%/39%/42%/45%/51%/54%/57%/62%/67%/71%/76%"
+      "12.2%/14%/15.8%/21.3%/23%/24.7%/28.1%/29.6%/31%/34%/36.4%/38.8%/41.3%",
+      "14.7%/16.9%/19.2%/25.8%/27.8%/29.9%/34%/35.8%/37.6%/41.1%/44.1%/47%/50%",
+      "7.2%/8.3%/9.4%/12.6%/13.6%/14.6%/16.6%/17.5%/18.4%/20.1%/21.5%/23%/24.4%",
+      "6.7%/7.7%/8.7%/11.8%/12.7%/13.6%/15.5%/16.3%/17.1%/18.8%/20.1%/21.4%/22.8%",
+      "22.4%/25.8%/29.1%/39.2%/42.4%/45.5%/51.8%/54.5%/57.1%/62.5%/67%/71.5%/76%"
     ],
     "hints": {}
   },
@@ -108,7 +84,7 @@ export const Chixia = {
     "description": "Spreads out a torrent of flames, dealing <color=#fb8037>&Param1&</color> of ATK as AoE Ignis Skill DMG every 0.2s for a total of 3s. When dealing DMG to targets with Ink, inflicts ##Ignite#2027#.\u000bPurifying Flames (Main Skill) can trigger ##Ignis Mark#1016# and inflict Incineration, dealing &Param3& of ATK as AoE Ignis Mark DMG.",
     "shortDescription": "Spreads out a torrent of flames ahead, dealing DMG over time.\u000bThe Main Skill can trigger ##Ignis Mark#1016# and inflict Incineration.",
     "params": [
-      "24%/28%/32%/43%/46%/50%/57%/60%/63%/68%/73%/78%/83%",
+      "24.7%/28.4%/32.1%/43.2%/46.7%/50.1%/57%/60%/63%/68.9%/73.8%/78.8%/83.7%",
       "Purifying Flames",
       "28%/36%/45%/53%/61%/70%/78%/86%/95%"
     ],
@@ -256,7 +232,7 @@ export const Chixia = {
           "description": "Increases Crit Rate by <color=#0abec5>&Param1&</color> and Crit DMG by <color=#0abec5>&Param2&</color> for Chixia's Ultimate.",
           "params": [
             "10%",
-            "0.08%"
+            "31%"
           ]
         },
         {

@@ -1,3 +1,6 @@
+// Noya Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Noya = {
   "id": 112,
   "name": "Noya",
@@ -49,6 +52,12 @@ export const Noya = {
       "icon": "DatingSPCG_112302",
       "clue": "Visit the Market to unlock",
       "secondChoice": "There's a show over there."
+    },
+    {
+      "name": "The Jukebox Queen",
+      "icon": "DatingSPCG_112303",
+      "clue": "Visit Hot Spring Resort to unlock",
+      "secondChoice": "Let's go soak in the hot springs."
     }
   ],
   "giftPreferences": {
@@ -65,7 +74,7 @@ export const Noya = {
   "normalAttack": {
     "name": "Nameless Style",
     "icon": "Icon/Skill/11201_Normal",
-    "description": "Swings the sword to attack.\u000bStrike 1: <color=#ec6d21>&Param1& of ATK</color> as Ventus DMG.\u000bStrike 2: <color=#ec6d21>&Param2& of ATK ×2</color> as Ventus DMG.\u000bStrike 3: <color=#ec6d21>&Param3& of ATK ×8</color> as Ventus DMG.\u000bStrike 4: <color=#ec6d21>&Param4& of ATK ×3</color> as Ventus DMG.",
+    "description": "Swings the sword to attack.\u000bStrike 1: <color=#ec6d21>&Param1&</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 2: <color=#ec6d21>&Param2& x2</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 3: <color=#ec6d21>&Param3& x8</color> of ATK as Ventus Auto Attack DMG.\u000bStrike 4: <color=#ec6d21>&Param4& x3</color> of ATK as Ventus Auto Attack DMG.",
     "shortDescription": "Swings the sword to perform multiple attacks.",
     "params": [
       "7%/7.7%/8.4%/10.4%/11.1%/11.8%/13.2%/13.9%/14.6%/16%/16.7%/17.4%/18.1%",
@@ -79,7 +88,7 @@ export const Noya = {
     "name": "Sonic Slash",
     "icon": "Icon/Skill/11201_Skill_Main",
     "description": "Unleashes a flurry of sword strikes, dealing <color=#ec6d21>&Param1& of ATK x6</color> as Ventus Skill DMG.\u000bSonic Slash (Main Skill) can trigger ##Ventus Mark: Breeze#2017#, generating a Cyclone that deals &Param2& of ATK x3 as AoE Ventus Mark DMG.",
-    "shortDescription": "Unleashes a flurry of sword strikes. The Main Skill can trigger ##Ventus Mark: Breeze#2017#.",
+    "shortDescription": "Unleashes a flurry of sword strikes. The Main Skill can trigger ##Ventus Mark: Breeze#2017# and generate a Cyclone.",
     "params": [
       "27.8%/30.6%/33.4%/41.7%/44.5%/47.3%/52.8%/55.6%/58.4%/64%/66.7%/69.5%/72.3%",
       "9.2%/11.1%/12.9%/14.7%/16.6%/18.4%/20.3%/22.1%/23.9%"
@@ -97,8 +106,8 @@ export const Noya = {
   "supportSkill": {
     "name": "Gale Storm",
     "icon": "Icon/Skill/11201_Skill_Support",
-    "description": "Unleashes 4 minor sword auras and 1 major sword aura.\u000bMinor sword auras deal <color=#ec6d21>&Param1& of ATK</color> as Ventus DMG.\u000bMajor sword auras deal <color=#ec6d21>&Param2& of ATK</color> as Ventus DMG.\u000bMajor sword auras of the Support Skill Gale Storm can pierce through targets and trigger ##Ventus Mark: Breeze#2017#, generating a Cyclone that deals &Param3& of ATK x3 as AoE Ventus Mark DMG.",
-    "shortDescription": "Unleashes multiple sword auras. The Support Skill's major sword auras can pierce through targets and trigger ##Ventus Mark: Breeze#2017#.",
+    "description": "Unleashes 4 minor sword auras and 1 major sword aura.\u000bMinor sword auras deal <color=#ec6d21>&Param1&</color> of ATK as Ventus Skill DMG.\u000bMajor sword auras deal <color=#ec6d21>&Param2&</color> of ATK as Ventus Skill DMG.\u000bMajor sword auras of the Support Skill Gale Storm can pierce through targets and trigger ##Ventus Mark: Breeze#2017#, generating a Cyclone that deals &Param3& x3 of ATK as AoE Ventus Mark DMG.",
+    "shortDescription": "Unleashes multiple sword auras. The Support Skill's major sword auras can pierce through targets, triggering ##Ventus Mark: Breeze#2017#, and generate a Cyclone",
     "params": [
       "36.5%/40.2%/43.8%/54.8%/58.4%/62.1%/69.4%/73%/76.7%/84%/87.6%/91.3%/94.9%",
       "119%/131%/143%/179%/191%/203%/227%/239%/251%/275%/287%/299%/311%",
@@ -117,8 +126,8 @@ export const Noya = {
   "ultimate": {
     "name": "Skyshatter Rend",
     "icon": "Icon/Skill/11201_Ultra",
-    "description": "Performs a sweeping slash, dealing <color=#ec6d21>&Param1& of ATK x2</color> as Ventus DMG.\u000bSkyshatter Rend (Ultimate) can trigger ##Ventus Mark: Breeze#2017# to generate a Cyclone that deals &Param2& of ATK x3 as AoE Ventus Mark DMG.",
-    "shortDescription": "Performs a sweeping slash to deal DMG. The Ultimate can trigger ##Ventus Mark: Breeze#2017#.",
+    "description": "Performs a sweeping slash, dealing <color=#ec6d21>&Param1& x2</color> of ATK as Ventus Ultimate DMG.\u000bSkyshatter Rend (Ultimate) can trigger ##Ventus Mark: Breeze#2017# and generate a Cyclone that deals &Param2& x3 of ATK as AoE Ventus Mark DMG.",
+    "shortDescription": "Performs a sweeping slash to deal DMG. The Ultimate can trigger ##Ventus Mark: Breeze#2017# and generate a Cyclone.",
     "params": [
       "458%/504%/549%/687%/732%/778%/870%/916%/961%/1053%/1099%/1144%/1190%",
       "9.2%/11.1%/12.9%/14.7%/16.6%/18.4%/20.3%/22.1%/23.9%"

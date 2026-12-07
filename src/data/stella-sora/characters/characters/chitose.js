@@ -1,3 +1,6 @@
+// Chitose Character Data - Stella Sora
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
+
 export const Chitose = {
   "id": 144,
   "name": "Chitose",
@@ -49,6 +52,12 @@ export const Chitose = {
       "icon": "DatingSPCG_144302",
       "clue": "Visit the Dessert Shop to unlock",
       "secondChoice": "Haven't had enough. Let's order some more."
+    },
+    {
+      "name": "A Hint of Jealousy",
+      "icon": "DatingSPCG_144303",
+      "clue": "Visit the Market to unlock",
+      "secondChoice": "Haven't been to that area yet."
     }
   ],
   "giftPreferences": {
@@ -72,25 +81,25 @@ export const Chitose = {
   "normalAttack": {
     "name": "Aeroflow",
     "icon": "Icon/Skill/14401_Normal",
-    "description": "Wields the odachi to deal DMG multiple times.\u000bStrike 1: <color=#fb8037>&Param1& of ATK x2</color> as Aqua DMG.\u000bStrike 2: <color=#fb8037>&Param2& of ATK</color> as Aqua DMG.\u000bStrike 3: <color=#fb8037>&Param3& of ATK</color> and <color=#fb8037>&Param8& of ATK</color> as Aqua DMG.\u000bStrike 4: <color=#fb8037>&Param4& of ATK x2</color> as Aqua DMG.\u000bStrike 5: <color=#fb8037>&Param5& of ATK x2</color> and <color=#fb8037>&Param9& of ATK</color> as Aqua DMG.\u000bStrike 6: <color=#fb8037>&Param6& of ATK</color> and <color=#fb8037>&Param7& of ATK</color> as Aqua DMG.",
+    "description": "Wields the odachi to deal DMG multiple times.\u000bStrike 1: <color=#fb8037>&Param1& x2</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 2: <color=#fb8037>&Param2&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 3: <color=#fb8037>&Param3&</color> and <color=#fb8037>&Param8&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 4: <color=#fb8037>&Param4& x2</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 5: <color=#fb8037>&Param5& x2</color> and <color=#fb8037>&Param9&</color> of ATK as Aqua Auto Attack DMG.\u000bStrike 6: <color=#fb8037>&Param6&</color> and <color=#fb8037>&Param7&</color> of ATK as Aqua Auto Attack DMG.",
     "shortDescription": "Wields the odachi to deal DMG multiple times.",
     "params": [
-      "9.2%/10.6%/11.9%/16.1%/17.3%/18.6%/21.2%/22.3%/23.4%/25.6%/27.4%/29.3%/31.1%",
-      "13.3%/15.3%/17.3%/23.3%/25.2%/27%/30.8%/32.4%/34%/37.2%/39.8%/42.5%/45.1%",
-      "11.3%/12.9%/14.6%/19.7%/21.3%/22.9%/26%/27.4%/28.7%/31.4%/33.7%/35.9%/38.2%",
-      "9.4%/10.8%/12.2%/16.4%/17.7%/19%/21.7%/22.8%/23.9%/26.1%/28%/29.9%/31.8%",
-      "10.1%/11.6%/13.2%/17.7%/19.1%/20.5%/23.4%/24.6%/25.8%/28.2%/30.2%/32.3%/34.3%",
+      "11.5%/13.2%/14.9%/20.1%/21.7%/23.3%/26.5%/27.9%/29.3%/32%/34.3%/36.6%/38.9%",
+      "16.7%/19.2%/21.7%/29.1%/31.5%/33.8%/38.5%/40.5%/42.5%/46.5%/49.8%/53.1%/56.5%",
+      "14.1%/16.2%/18.3%/24.6%/26.6%/28.6%/32.5%/34.2%/35.9%/39.2%/42.1%/44.9%/47.7%",
+      "11.7%/13.5%/15.2%/20.5%/22.1%/23.8%/27.1%/28.5%/29.9%/32.7%/35%/37.4%/39.7%",
+      "12.6%/14.5%/16.4%/22.1%/23.9%/25.7%/29.2%/30.7%/32.3%/35.3%/37.8%/40.3%/42.9%",
       "57%/66%/75%/100%/108%/117%/133%/139%/146%/160%/172%/183%/195%",
       "31%/35%/40%/54%/58%/62%/71%/75%/78%/86%/92%/98%/104%",
-      "26.2%/30%/34%/46%/50%/53%/61%/64%/67%/73%/78%/84%/89%",
-      "20.2%/23.3%/26.3%/35.4%/38.2%/41%/46.7%/49.1%/51.6%/56.4%/60.5%/64.5%/68.5%"
+      "32.8%/38%/43%/57%/62%/67%/76%/80%/84%/92%/98%/105%/111%",
+      "25.3%/29.1%/32.9%/44.2%/47.8%/51.3%/58.4%/61.4%/64.5%/70.5%/75.6%/80.7%/85.7%"
     ],
     "hints": {}
   },
   "skill": {
     "name": "Torrent Flash",
     "icon": "Icon/Skill/14401_Skill_Main",
-    "description": "Dashes forward, dealing <color=#fb8037>&Param1& of ATK x2</color> as AoE Aqua DMG. It can be cast 2 times initially.\u000bAfter every 2 casts of Torrent Flash, the next Torrent Flash becomes Torrent Flash: Scale: Summons a Coiling Serpent, dealing <color=#fb8037>&Param2& of ATK x3</color> as AoE Aqua DMG.\u000bTorrent Flash (Main Skill) and Torrent Flash: Scale can trigger ##Aqua Mark#1018#, dealing &Param3& of ATK as AoE Aqua Mark DMG and inflicting ##Chill#1027#.",
+    "description": "Dashes forward, dealing <color=#fb8037>&Param1& x2</color> of ATK as AoE Aqua Skill DMG. It can be cast 2 times initially.\u000bAfter every 2 casts of Torrent Flash, the next Torrent Flash becomes Torrent Flash: Scale: Summons a Coiling Serpent, dealing <color=#fb8037>&Param2& x3</color> of ATK as AoE Aqua Skill DMG.\u000bTorrent Flash (Main Skill) and Torrent Flash: Scale can trigger ##Aqua Mark#1018#, dealing &Param3& of ATK as AoE Aqua Mark DMG and inflicting ##Chill#1027#.",
     "shortDescription": "Dashes forward, dealing AoE Aqua DMG. After every 2 casts, the next cast of the skill is enhanced.\u000bThe Main Skill can trigger ##Aqua Mark#1018#.",
     "params": [
       "109%/126%/142%/191%/206%/222%/252%/265%/279%/305%/327%/349%/370%",
@@ -121,7 +130,7 @@ export const Chitose = {
   "supportSkill": {
     "name": "Water Surge",
     "icon": "Icon/Skill/14401_Skill_Support",
-    "description": "Deliver 3 rounds of rapid slashes, each round dealing <color=#fb8037>&Param1& of ATK x4</color> as AoE Aqua DMG.\u000bWhen casting the Support Skill, generates multiple Mirror Images nearby, dealing <color=#fb8037>&Param2& of ATK</color> as Aqua DMG. This effect can only be triggered up to 3 times.\u000bWater Surge (Support Skill) can trigger ##Aqua Mark#1018#, dealing &Param3& of ATK as AoE Aqua Mark DMG and inflicting ##Chill#1027#.",
+    "description": "Deliver 3 rounds of rapid slashes, each round dealing <color=#fb8037>&Param1& x4</color> of ATK as AoE Aqua Skill DMG.\u000bWhen casting the Support Skill, generates multiple Mirror Images nearby, dealing <color=#fb8037>&Param2&</color> of ATK as Aqua Skill DMG. This effect can only be triggered up to 3 times.\u000bWater Surge (Support Skill) can trigger ##Aqua Mark#1018#, dealing &Param3& of ATK as AoE Aqua Mark DMG and inflicting ##Chill#1027#.",
     "shortDescription": "Deliver several rounds of rapid slashes, dealing AoE Aqua DMG.\u000bWhen casting the Support Skill, generates multiple Mirror Images nearby, dealing Aqua DMG.\u000bThe Support Skill can trigger ##Aqua Mark#1018#.",
     "params": [
       "9.8%/11.3%/12.7%/17.1%/18.5%/19.9%/22.6%/23.8%/24.9%/27.3%/29.3%/31.2%/33.2%",
@@ -152,7 +161,7 @@ export const Chitose = {
   "ultimate": {
     "name": "Waves of Naraka",
     "icon": "Icon/Skill/14401_Ultra",
-    "description": "Dual-wields katanas, dealing <color=#fb8037>&Param1& of ATK x11</color> as Aqua DMG in a large area. Then pulls in Coiling Serpent, dealing <color=#fb8037>&Param2& of ATK</color> as Aqua DMG in a large area.\u000bNaraka Waves (Ultimate) can trigger ##Aqua Mark#1018#, dealing &Param3& of ATK as AoE Aqua Mark DMG and inflicting ##Chill#1027#.",
+    "description": "Dual-wields katanas, dealing <color=#fb8037>&Param1& x11</color> of ATK as Aqua Ultimate DMG in a large area. Then pulls in Coiling Serpent, dealing <color=#fb8037>&Param2&</color> of ATK as Aqua Ultimate DMG in a large area.\u000bWaves of Naraka (Ultimate) can trigger ##Aqua Mark#1018#, dealing &Param3& of ATK as AoE Aqua Mark DMG and inflicting ##Chill#1027#.",
     "shortDescription": "Dual-wields katanas and then pulls in Coiling Serpent, dealing Aqua DMG in a large area.\u000bThe Ultimate can trigger ##Aqua Mark#1018#.",
     "params": [
       "69%/79%/90%/121%/131%/140%/160%/168%/176%/193%/206%/220%/234%",
@@ -301,7 +310,7 @@ export const Chitose = {
           "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
-            "0.015"
+            "1.5%"
           ]
         },
         {
@@ -336,7 +345,7 @@ export const Chitose = {
           "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
-            "0.015"
+            "1.5%"
           ]
         },
         {
@@ -385,7 +394,7 @@ export const Chitose = {
           "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
-            "0.015"
+            "1.5%"
           ]
         },
         {
@@ -420,7 +429,7 @@ export const Chitose = {
           "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
-            "0.015"
+            "1.5%"
           ]
         },
         {
@@ -468,7 +477,7 @@ export const Chitose = {
           "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
-            "0.015"
+            "1.5%"
           ]
         },
         {
@@ -503,7 +512,7 @@ export const Chitose = {
           "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
-            "0.015"
+            "1.5%"
           ]
         },
         {
@@ -550,7 +559,7 @@ export const Chitose = {
           "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
-            "0.015"
+            "1.5%"
           ]
         },
         {
@@ -585,7 +594,7 @@ export const Chitose = {
           "name": "Aqua DMG Boost",
           "description": "Increases Aqua DMG by <color=#0abec5>&Param1&</color>",
           "params": [
-            "0.015"
+            "1.5%"
           ]
         },
         {

@@ -1,5 +1,5 @@
 // Gerie Character Data - Stella Sora
-// Generated from live game tables (Oct 19 2026 patch, v2.0.0)
+// Generated from live game tables (Dec 3 2026 patch, v2.2.0)
 
 export const Gerie = {
   "id": 149,
@@ -31,19 +31,19 @@ export const Gerie = {
       "name": "The Cave Mass",
       "icon": "DatingSPCG_149301",
       "clue": "Visit the Cave to unlock",
-      "secondChoice": "\"Boss, there are long-lost remains here. Please turn away, so you won't be frightened.\" She turns you around with her other hand. \"Please wait a moment and let me grant the unfortunate their final peace.\""
+      "secondChoice": "Keep exploring deeper."
     },
     {
       "name": "Sea Prayer",
       "icon": "DatingSPCG_149302",
       "clue": "Visit the Port to unlock",
-      "secondChoice": "\"It's vast and calm here.\" She takes your hands. \"Please share this stillness with me and use it to measure your own nature.\""
+      "secondChoice": "Take a small boat out for some coastal sightseeing."
     },
     {
       "name": "The Snow Spirit",
       "icon": "DatingSPCG_149303",
       "clue": "Visit Hot Spring Resort to unlock",
-      "secondChoice": "\"Just a moment, Boss~\"\n\nWith that, she walked straight into the shop. Before long, she came back out wearing a yukata.\n\n\"What do I look? Pretty scary, right?~\"\n\n\"Scary? I think it looks great.\"\n\n\"Huh...? Isn't this the look from that Goodwind horror story...?\""
+      "secondChoice": "Wander around for a bit."
     }
   ],
   "giftPreferences": {
@@ -70,12 +70,12 @@ export const Gerie = {
     "description": "Slings the chain shovel to deal DMG multiple times.\u000bStrike 1: <color=#ec6d21>&Param1&</color> of ATK as Terra Auto Attack DMG.\u000bStrike 2: <color=#ec6d21>&Param2& x2</color> of ATK as Terra Auto Attack DMG.\u000bStrike 3: <color=#ec6d21>&Param3&</color> of ATK as Terra Auto Attack DMG.\u000bStrike 4: <color=#ec6d21>&Param4& x2</color> of ATK as Terra Auto Attack DMG.\u000bStrike 5: <color=#ec6d21>&Param5&</color> and <color=#ec6d21>&Param6&</color> of ATK as Terra Auto Attack DMG.",
     "shortDescription": "Swings the chain shovel to deal DMG multiple times.",
     "params": [
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "31%/35%/40%/54%/58%/62%/71%/75%/78%/86%/92%/98%/104%",
+      "19.6%/22.5%/25.5%/34.3%/37%/39.8%/45.3%/47.6%/50%/54.7%/58.6%/62.5%/66.4%",
+      "28.1%/32.3%/36.5%/49.2%/53.1%/57.1%/64.9%/68.3%/71.7%/78.4%/84%/89.6%/95.3%",
+      "26.1%/30%/34%/46%/49%/53%/60%/64%/67%/73%/78%/83%/89%",
+      "46%/53%/59%/80%/86%/93%/106%/111%/117%/128%/137%/146%/155%",
+      "34%/39%/44%/59%/63%/68%/77%/82%/86%/94%/100%/107%/114%"
     ],
     "hints": {}
   },
@@ -85,12 +85,12 @@ export const Gerie = {
     "description": "Leaps at the target, dealing <color=#ec6d21>&Param1&</color> and <color=#ec6d21>&Param2&</color> of ATK as AoE Terra Skill DMG, and creates an Iron Cage.\u000bIron Cage: Links 2 nearby targets, dealing <color=#ec6d21>&Param3&</color> of ATK as Terra Skill DMG every second for 8s. When Gerie is near the Iron Cage, she enters the Lethal status, which increases her &Param4& by <color=#ec6d21>&Param5&</color>.\u000bThorned Inferno (Main Skill) can trigger ##Terra Mark#1020#, dealing &Param6& of ATK as AoE Terra Mark DMG.",
     "shortDescription": "Leaps at the target, dealing AoE Terra DMG, and creates an Iron Cage that deals DMG over time.\u000bWhen Gerie is near the Iron Cage, she enters the Lethal status, which increases her Auto Attack DMG.\u000bThe Main Skill can trigger ##Terra Mark#1020#.",
     "params": [
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "104%/120%/136%/183%/197%/212%/241%/254%/266%/291%/312%/333%/354%",
+      "70%/80%/90%/122%/132%/141%/161%/169%/177%/194%/208%/222%/236%",
+      "31%/35%/40%/54%/58%/62%/71%/75%/78%/86%/92%/98%/104%",
+      "Auto Attack DMG",
+      "30%",
+      "37%/48%/59%/70%/81%/92%/103%/114%/125%"
     ],
     "hints": {
       "1020": {
@@ -107,9 +107,9 @@ export const Gerie = {
     "description": "Slings the chain shovel and creates Seismic Waves, dealing <color=#ec6d21>&Param1&</color> and <color=#ec6d21>&Param2&</color> of ATK as Terra Skill DMG respectively.\u000bImmediate Execution (Support Skill) can trigger ##Terra Mark#1020#, dealing &Param3& of ATK as AoE Terra Mark DMG.",
     "shortDescription": "Slings the chain shovel and creates Seismic Waves, dealing Terra DMG respectively.\u000bThe Support Skill can trigger ##Terra Mark#1020#.",
     "params": [
-      "",
-      "",
-      ""
+      "105%/120%/136%/183%/198%/213%/242%/255%/267%/292%/313%/334%/355%",
+      "79%/91%/103%/138%/149%/160%/182%/192%/201%/220%/236%/252%/268%",
+      "37%/48%/59%/70%/81%/92%/103%/114%/125%"
     ],
     "hints": {
       "1020": {
@@ -126,9 +126,9 @@ export const Gerie = {
     "description": "Generates 3 huge chain shovels, each dealing <color=#ec6d21>&Param1& of ATK x3</color> as Terra Ultimate DMG to targets along its path.\u000bDivine: Retribution of Evil (Ultimate) can trigger ##Terra Mark#1020#, dealing &Param3& of ATK as AoE Terra Mark DMG.",
     "shortDescription": "Generates multiple huge chain shovels, each dealing Terra DMG to targets along its path.\u000bHer Ultimate can trigger ##Terra Mark#1020#.",
     "params": [
+      "390%/449%/507%/683%/737%/792%/901%/948%/995%/1089%/1167%/1245%/1323%",
       "",
-      "",
-      ""
+      "37%/48%/59%/70%/81%/92%/103%/114%/125%"
     ],
     "hints": {
       "1020": {
