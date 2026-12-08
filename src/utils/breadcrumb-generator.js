@@ -165,10 +165,10 @@ const GAME_CONFIG = {
     name: 'Muv-Luv Girls Garden',
     basePath: '/guides/muv-luv-girls-garden/',
     patterns: {
-      info: 'Game Info',
       characters: 'Characters',
       banners: 'Banner History',
       'tier-list': 'Tier List',
+      'redeem-codes': 'Redeem Codes',
     },
   },
   'gene-sys-adam': {

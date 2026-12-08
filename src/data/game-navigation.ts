@@ -544,16 +544,15 @@ export const NAV_DATA: Record<GameKey, { sections: NavigationSection[] }> = {
   'muv-luv-girls-garden': {
     sections: [
       {
-        title: 'Game',
+        title: 'Codes',
         links: [
-          { name: 'Game Info', href: '/guides/muv-luv-girls-garden/info/' },
+          { name: 'Redeem Codes', href: '/guides/muv-luv-girls-garden/redeem-codes/' },
         ],
       },
       {
         title: 'Characters',
         links: [
-          { name: 'Students (Global)', href: '/guides/muv-luv-girls-garden/students/' },
-          { name: 'Student List (Japan)', href: '/guides/muv-luv-girls-garden/characters/' },
+          { name: 'Students', href: '/guides/muv-luv-girls-garden/students/' },
           { name: 'Tier List', href: '/guides/muv-luv-girls-garden/tier-list/' },
         ],
       },

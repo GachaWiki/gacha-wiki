@@ -161,12 +161,12 @@ export const GAMES: Game[] = [
     name: 'Muv-Luv Girls Garden',
     slug: 'muv-luv-girls-garden',
     description:
-      'Idle RPG • Muv-Luv Series • 54 Students • 102 Style Cards • Japan + Worldwide Steam',
+      'Idle RPG • Muv-Luv Series • 48 Students • 96 Style Cards • Japan + Worldwide Steam',
     image: r2Url('muv-luv-girls-garden', 'gameimg/icon.webp'),
     url: '/guides/muv-luv-girls-garden/',
     status: 'active',
     themeColor: '#FA3C8C',
-    sections: ['Characters', 'Banners', 'Teams', 'Card Styles'],
+    sections: ['Characters', 'Banners', 'Card Styles', 'Redeem Codes'],
   },
   {
     id: 'agent-x',

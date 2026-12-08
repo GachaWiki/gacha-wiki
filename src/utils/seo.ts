@@ -1083,7 +1083,7 @@ const GAME_SEO_CONFIG: Record<string, GameSEOConfig> = {
       'mobile rpg',
     ] as const,
     themeColor: muvLuvGirlsGarden.themeColor,
-    description: `Muv-Luv Girls Garden (マブラヴ ガールズガーデン) wiki - full-auto idle RPG set at the Zar'tum academy city. Every student and Style Card of the worldwide Steam version with official English names, stats and skills, plus the Japan server roster, banner history, teams and profiles.`,
+    description: `Muv-Luv Girls Garden (マブラヴ ガールズガーデン) wiki - full-auto idle RPG set at the Zar'tum academy city. Every student and Style Card of the worldwide Steam version with official English names, stats and skills, plus banner history, teams and profiles.`,
     genres: ['Idle RPG', 'Gacha', 'School'] as const,
     platform: 'Mobile, PC',
     alternateName: ['マブラヴ ガールズガーデン', 'マブガル'],

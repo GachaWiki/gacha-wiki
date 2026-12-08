@@ -1,8 +1,8 @@
 ---
 // Muv-Luv Girls Garden worldwide student list: every Style Card of the
 // worldwide (English) version, one page per card, shown with the game's
-// official collector tile icons on the collection-style tile grid. The
-// Japan server's full student database lives separately at /characters/.
+// official collector tile icons on the collection-style tile grid. Student hub
+// pages (profile and card styles) live at /characters/<slug>/.
 import MLGGLayout from '../../../layouts/muv-luv-girls-garden/LandingLayout.astro';
 import MLGGImage from '../../../components/muv-luv-girls-garden/MLGGImage.astro';
 import {
@@ -71,9 +71,9 @@ const rarities = ['SSR', 'SR', 'R'];
 ---
 
 <MLGGLayout
-  title="Students (Global) - Muv-Luv Girls Garden"
+  title="Students - Muv-Luv Girls Garden"
   description={`All ${studentsWithGlobal} students of the worldwide version of Muv-Luv Girls Garden (マブラヴ ガールズガーデン) and their ${variants.length} Style Cards with official English names, stats, skills and profiles from the game's master data.`}
-  gameTitle="Students (Global)"
+  gameTitle="Students"
 >
   <section class="mlgg-section">
     <div class="mlgg-filter-bar">

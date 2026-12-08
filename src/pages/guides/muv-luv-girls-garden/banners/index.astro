@@ -28,9 +28,13 @@ const TITLE_EN = new Map(
 const NAME_EN = new Map(
   girlsGardenCharacters.filter(c => c.nameEn).map(c => [c.name, c.nameEn])
 );
-// Crossover cards that are not in the student list yet get no detail-page link.
-const knownSlugs = new Set(girlsGardenCharacters.map(c => c.slug));
-const cardHref = (slug: string) => (knownSlugs.has(slug) ? mlggVariantHref(slug) : null);
+// Cards of students without a page (students not in the worldwide version,
+// crossover cards that are not roster students) get no detail-page link.
+const cardHref = (slug: string) => mlggVariantHref(slug);
+const rosterSlugs = new Set(girlsGardenCharacters.map(c => c.slug));
+const noPageCards = entries.flatMap(e => e.cards).filter(c => !cardHref(c.slug));
+const crossoverCount = noPageCards.filter(c => !rosterSlugs.has(c.slug)).length;
+const unreleasedCount = noPageCards.length - crossoverCount;
 const totalCards = entries.reduce((n, e) => n + e.cards.length, 0);
 const totalMems = entries.reduce((n, e) => n + e.memories.length, 0);
 
@@ -60,8 +64,9 @@ function typeClass(t) {
       Banner art is the wide card illustration from each style's Japanese wiki page; where
       none is uploaded yet the card icon is shown instead. Card titles show the official
       English name from the worldwide version when it exists, otherwise the Japanese
-      original. Three crossover cards of the New World, New Dawn event are not in the
-      student list yet and have no detail page.
+      original. Cards of the {unreleasedCount} students not in the worldwide version
+      yet and the {crossoverCount} crossover cards of the New World, New Dawn event
+      have no detail page.
     </div>
   </section>
 
@@ -124,7 +129,10 @@ function typeClass(t) {
                           <span class="mlgg-banner-card-romaji">{card.name}</span>
                         </a>
                       ) : (
-                        <p class="mlgg-banner-card-name mlgg-banner-card-name-plain">{card.name}</p>
+                        <p class="mlgg-banner-card-name mlgg-banner-card-name-plain">
+                          {card.romaji || card.name}{' '}
+                          {card.romaji && <span class="mlgg-banner-card-romaji">{card.name}</span>}
+                        </p>
                       )}
                       <div class="mlgg-banner-card-badges">
                         <span class="mlgg-rarity-cell">

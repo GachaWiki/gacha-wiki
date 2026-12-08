@@ -1,0 +1,135 @@
+---
+// Muv-Luv Girls Garden redeem codes: the gift codes of the worldwide (Steam)
+// version with a copy button, how to enter them in game, and where new codes
+// are posted. Codes live in src/data/muv-luv-girls-garden/redeem-codes.js.
+import MLGGLayout from '../../../layouts/muv-luv-girls-garden/LandingLayout.astro';
+import { MLGG_CODES } from '../../../data/muv-luv-girls-garden/redeem-codes.js';
+import '../../../styles/games/muv-luv-girls-garden/mlgg-common.css';
+import '../../../styles/games/muv-luv-girls-garden/mlgg-codes.css';
+---
+
+<MLGGLayout
+  title="Redeem Codes - Muv-Luv Girls Garden"
+  description="Muv-Luv Girls Garden redeem codes for the worldwide Steam version: every active gift code with its reward, how to enter codes in game, and where new codes are posted."
+  gameTitle="Redeem Codes"
+>
+  <section class="mlgg-section">
+    <h2 class="mlgg-section-title">Active codes</h2>
+    <p class="mlgg-section-sub">
+      Gift codes for the worldwide version on Steam. Each code works once per
+      account, and no expiry date has been announced.
+    </p>
+    <div class="mlgg-card mlgg-codes-panel">
+      <div class="mlgg-codes-scroll">
+        <table class="mlgg-table mlgg-codes-table">
+          <thead>
+            <tr>
+              <th>Code</th>
+              <th>Reward</th>
+              <th>Posted</th>
+            </tr>
+          </thead>
+          <tbody>
+            {MLGG_CODES.active.map((c) => (
+              <tr>
+                <td>
+                  <span class="mlgg-code-line">
+                    <span class="mlgg-code-value">{c.code}</span>
+                    <button
+                      class="mlgg-copy-btn"
+                      type="button"
+                      data-code={c.code}
+                      aria-label={`Copy code ${c.code}`}
+                    >
+                      Copy
+                    </button>
+                  </span>
+                </td>
+                <td>
+                  {c.reward || 'Not confirmed yet'}
+                  {c.note && <div class="mlgg-code-note">{c.note}</div>}
+                </td>
+                <td>{c.posted}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="mlgg-codes-caption">
+        Rewards marked not confirmed yet come from player reports. The mining
+        codes change the small character shown while idle mining. Last checked
+        {MLGG_CODES.lastChecked}.
+      </p>
+    </div>
+  </section>
+
+  <section class="mlgg-section">
+    <h2 class="mlgg-section-title">How to redeem</h2>
+    <div class="mlgg-card mlgg-codes-panel">
+      <ol class="mlgg-codes-steps">
+        <li>Finish the prologue and the tutorial, up to stage 0-8.</li>
+        <li>Open the menu with the three-line button in the top-right corner.</li>
+        <li>Select Enter Code, paste the code and press OK.</li>
+        <li>Claim the reward from the gift box on the home screen.</li>
+      </ol>
+      <div class="mlgg-note">
+        Five wrong entries in a row lock code entry for 24 hours, so paste codes
+        instead of typing them.
+      </div>
+    </div>
+  </section>
+
+  <section class="mlgg-section">
+    <h2 class="mlgg-section-title">New codes</h2>
+    <div class="mlgg-card mlgg-codes-panel">
+      <p class="mlgg-codes-body">
+        New codes are announced on the{' '}
+        <a href={MLGG_CODES.sources[0].url} target="_blank" rel="noopener noreferrer">{MLGG_CODES.sources[0].label}</a>.
+        Players also collect them in the{' '}
+        <a href={MLGG_CODES.sources[1].url} target="_blank" rel="noopener noreferrer">{MLGG_CODES.sources[1].label}</a>{' '}
+        on Reddit.
+      </p>
+    </div>
+  </section>
+
+  {MLGG_CODES.expired.length > 0 && (
+    <section class="mlgg-section">
+      <h2 class="mlgg-section-title">Expired codes</h2>
+      <div class="mlgg-card mlgg-codes-panel">
+        <table class="mlgg-table mlgg-codes-table">
+          <thead>
+            <tr>
+              <th>Code</th>
+              <th>Reward</th>
+              <th>Expired</th>
+            </tr>
+          </thead>
+          <tbody>
+            {MLGG_CODES.expired.map((c) => (
+              <tr>
+                <td><span class="mlgg-code-value">{c.code}</span></td>
+                <td>{c.reward}</td>
+                <td>{c.expired}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
+</MLGGLayout>
+
+<script>
+  // Copy the code to the clipboard and confirm on the button itself.
+  document.querySelectorAll<HTMLButtonElement>('.mlgg-copy-btn').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(btn.dataset.code || '');
+      } catch {
+        return; // clipboard unavailable: the code stays readable next to the button
+      }
+      btn.textContent = 'Copied';
+      setTimeout(() => { btn.textContent = 'Copy'; }, 1500);
+    });
+  });
+</script>

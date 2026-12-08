@@ -192,7 +192,7 @@ export const bannerTimeline = [
     cards: [
       {
         slug: "fikatsia-latrova",
-        romaji: "",
+        romaji: "Fikatsia Latrova",
         name: "フィカーツィア・ラトロワ",
         title: "氷の魔女",
         rarity: "SSR",
@@ -205,7 +205,7 @@ export const bannerTimeline = [
       },
       {
         slug: "cui-yifei",
-        romaji: "",
+        romaji: "Cui Yifei",
         name: "崔亦菲",
         title: "暴風小隊長",
         rarity: "SSR",
@@ -230,7 +230,7 @@ export const bannerTimeline = [
     cards: [
       {
         slug: "inia-and-kriska",
-        romaji: "",
+        romaji: "Inia & Kriska",
         name: "イーニァ＆クリスカ",
         title: "スカーレット・ツイン",
         rarity: "SSR",

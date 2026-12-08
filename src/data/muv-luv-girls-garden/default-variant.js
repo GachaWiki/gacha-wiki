@@ -14,13 +14,17 @@ export function mlggCardHref(slug, card) {
   return `/guides/muv-luv-girls-garden/characters/${slug}/${variantSlug(card.titleEn)}/`;
 }
 
+// Students with at least one worldwide Style Card: the only ones that have pages.
+export function mlggGlobalStudents() {
+  return girlsGardenCharacters.filter(c => c.cards.some(k => k.titleEn));
+}
+
 // URL for the student's main card: the game's default Style Card when known,
-// else their first worldwide card; Japan-only students fall back to their
-// student hub page.
+// else their first worldwide card; Japan-only students have no page (null).
 export function mlggVariantHref(slug) {
   const ch = girlsGardenCharacters.find(c => c.slug === slug);
   const global = ch ? ch.cards.filter(c => c.titleEn) : [];
-  if (!global.length) return `/guides/muv-luv-girls-garden/characters/${slug}/`;
+  if (!global.length) return null;
   const def = Object.values(MLGG_CARDS).find(g => g.slug === slug && g.def);
   const pick = (def && global.find(c => c.n === def.n)) || global[0];
   return mlggCardHref(slug, pick);

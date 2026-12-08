@@ -77,7 +77,10 @@
   padding: 0.9rem 1rem;
 }
 
-.mlgg-banner-art-link {
+/* Art frame: a link when the card has a detail page, a bare image otherwise. */
+.mlgg-banner-art-link,
+.mlgg-banner-card > .mlgg-banner-art,
+.mlgg-banner-card > .mlgg-banner-art-fallback {
   flex-shrink: 0;
   width: 300px;
   max-width: 45%;
@@ -125,7 +128,8 @@
   text-decoration: none;
 }
 
-/* Cards without a detail page (crossover guests not in the student list). */
+/* Cards without a detail page (students and crossover guests not in the
+   worldwide version). */
 .mlgg-banner-card-name-plain {
   color: var(--mlgg-text-primary);
 }
@@ -173,7 +177,9 @@
     flex-direction: column;
   }
 
-  .mlgg-banner-art-link {
+  .mlgg-banner-art-link,
+  .mlgg-banner-card > .mlgg-banner-art,
+  .mlgg-banner-card > .mlgg-banner-art-fallback {
     width: 100%;
     max-width: 100%;
   }

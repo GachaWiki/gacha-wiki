@@ -5,25 +5,24 @@ import MLGGLayout from '../../../layouts/muv-luv-girls-garden/LandingLayout.astr
 import FormattedDate from '../../../components/FormattedDate.astro';
 import DiscordPromo from '../../../components/DiscordPromo.astro';
 import {
-  girlsGardenCharacters,
   TEAMS,
 } from '../../../data/muv-luv-girls-garden/characters.js';
+import { mlggGlobalStudents } from '../../../data/muv-luv-girls-garden/default-variant.js';
 import { bannerTimeline } from '../../../data/muv-luv-girls-garden/banners.js';
 import '../../../styles/games/muv-luv-girls-garden/mlgg-common.css';
 import '../../../styles/games/muv-luv-girls-garden/mlgg-landing.css';
 
-const students = girlsGardenCharacters.length;
-const cards = girlsGardenCharacters.reduce((n, c) => n + c.cards.length, 0);
-// Students / cards that exist in the worldwide version (they carry an official EN title).
-const globalStudents = girlsGardenCharacters.filter(c => c.cards.some(k => k.titleEn)).length;
-const globalCards = girlsGardenCharacters.reduce((n, c) => n + c.cards.filter(k => k.titleEn).length, 0);
-const teamCount = new Set(girlsGardenCharacters.map(c => c.team)).size;
+// The wiki covers the worldwide version: its students and Style Cards.
+const roster = mlggGlobalStudents();
+const students = roster.length;
+const cards = roster.reduce((n, c) => n + c.cards.filter(k => k.titleEn).length, 0);
+const teamCount = new Set(roster.map(c => c.team)).size;
 const lastUpdate = bannerTimeline[0]?.date;
 ---
 
 <MLGGLayout
   title="Home"
-  description="Muv-Luv Girls Garden wiki: every student and Style Card of the worldwide Steam version with official English names, stats and skills, plus the Japan server roster, banner history, teams, types and roles. Full-auto idle RPG in the Muv-Luv universe, live in Japan on DMM GAMES and worldwide on Steam since November 23, 2026."
+  description="Muv-Luv Girls Garden wiki: every student and Style Card of the worldwide Steam version with official English names, stats and skills, plus banner history, teams, types and roles. Full-auto idle RPG in the Muv-Luv universe, live in Japan on DMM GAMES and worldwide on Steam since November 23, 2026."
   gameTitle="Muv-Luv Girls Garden"
 >
   <!-- Ambient background video (EN version pre-registration PV) — full-bleed top, fades out by mid-page -->
@@ -45,17 +44,15 @@ const lastUpdate = bannerTimeline[0]?.date;
         Muv-Luv Girls Garden is a full-auto idle RPG by
         EXNOA and KMS. It launched in Japan on September 3, 2025 (PC browser and DMM GAMES
         PLAYER, Android via the DMM GAMES STORE since August 27, 2026) and worldwide on
-        Steam on November 23, 2026, free to play. The roster currently counts {students}
-        students across {teamCount} teams and {cards} collectible Style Cards, including
-        crossover guests from the main Muv-Luv series.
+        Steam on November 23, 2026, free to play. The worldwide version's roster currently
+        counts {students} students across {teamCount} teams and {cards} collectible Style
+        Cards, including crossover guests from the main Muv-Luv series.
       </p>
       <div class="mlgg-note">
         The worldwide version by MOEDOKI, Shiravune and aNCHOR is free to play on Steam in
         English, Simplified Chinese and Traditional Chinese, with an adult X version (Girls
-        Garden X) on EROLABS for PC and Android. {globalStudents} of the {students} students
-        ({globalCards} Style Cards) are in it so far; this wiki uses its official English
-        names, stats and skills. Cards that have not reached the worldwide version yet keep
-        their Japanese titles.
+        Garden X) on EROLABS for PC and Android. This wiki covers the worldwide version with
+        its official English names, stats and skills.
       </div>
     </div>
 
@@ -123,13 +120,12 @@ const lastUpdate = bannerTimeline[0]?.date;
         <div class="mlgg-category-header">
           <h3>Characters</h3>
           <p class="mlgg-category-description">
-            The global version's students with official English names, stats
-            and skills, plus the full Japan server student list.
+            Every student of the worldwide version with official English names, stats
+            and skills.
           </p>
         </div>
         <div class="mlgg-buttons-grid">
-          <a href="/guides/muv-luv-girls-garden/students/" class="mlgg-resource-button">Students (Global)</a>
-          <a href="/guides/muv-luv-girls-garden/characters/" class="mlgg-resource-button">Student List (Japan)</a>
+          <a href="/guides/muv-luv-girls-garden/students/" class="mlgg-resource-button">Students</a>
           <a href="/guides/muv-luv-girls-garden/tier-list/" class="mlgg-resource-button">Tier List</a>
         </div>
       </div>
@@ -149,13 +145,13 @@ const lastUpdate = bannerTimeline[0]?.date;
 
       <div class="mlgg-resource-category">
         <div class="mlgg-category-header">
-          <h3>Game</h3>
+          <h3>Codes</h3>
           <p class="mlgg-category-description">
-            Game facts, the world of Zar'tum, and every team with its school and students.
+            The current gift codes for the worldwide version and how to redeem them.
           </p>
         </div>
         <div class="mlgg-buttons-grid">
-          <a href="/guides/muv-luv-girls-garden/info/" class="mlgg-resource-button">Game Info</a>
+          <a href="/guides/muv-luv-girls-garden/redeem-codes/" class="mlgg-resource-button">Redeem Codes</a>
         </div>
       </div>
     </div>

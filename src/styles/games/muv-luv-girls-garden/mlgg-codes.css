@@ -1,0 +1,90 @@
+/* Muv-Luv Girls Garden redeem codes page (dark flat). */
+
+.mlgg-codes-panel {
+  padding: 1.1rem 1.25rem 1.25rem;
+}
+
+.mlgg-codes-scroll {
+  overflow-x: auto;
+}
+
+.mlgg-codes-table td {
+  vertical-align: middle;
+}
+
+.mlgg-code-line {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.mlgg-code-value {
+  font-family: var(--font-mono);
+  font-size: var(--text-md);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--mlgg-accent-light);
+  overflow-wrap: anywhere;
+}
+
+/* Interactive control: copies the code next to it. */
+.mlgg-copy-btn {
+  min-width: 4.2rem;
+  background: var(--mlgg-accent);
+  color: var(--mlgg-text-primary);
+  border: none;
+  border-radius: 8px;
+  padding: 0.35rem 0.8rem;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mlgg-code-note {
+  color: var(--mlgg-text-tertiary);
+  font-size: var(--text-sm);
+  margin-top: 0.2rem;
+}
+
+.mlgg-codes-caption {
+  color: var(--mlgg-text-tertiary);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  margin: 0.9rem 0 0;
+}
+
+.mlgg-codes-steps {
+  margin: 0;
+  padding-left: 1.4rem;
+  color: var(--mlgg-text-primary);
+  font-size: var(--text-md);
+  line-height: 1.7;
+}
+
+.mlgg-codes-steps li + li {
+  margin-top: 0.35rem;
+}
+
+.mlgg-codes-body {
+  margin: 0;
+  color: var(--mlgg-text-primary);
+  font-size: var(--text-md);
+  line-height: 1.7;
+}
+
+/* Source links, same look as the tier list's source links. */
+.mlgg-codes-body a {
+  color: var(--mlgg-accent-light);
+  text-decoration: none;
+}
+
+.mlgg-codes-panel .mlgg-note {
+  margin: 1rem 0 0;
+}
+
+@media (max-width: 640px) {
+  .mlgg-codes-panel {
+    padding: 0.9rem 0.9rem 1rem;
+  }
+}

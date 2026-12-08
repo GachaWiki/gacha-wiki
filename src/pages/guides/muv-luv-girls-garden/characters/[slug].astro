@@ -3,7 +3,6 @@
 import MLGGLayout from '../../../../layouts/muv-luv-girls-garden/LandingLayout.astro';
 import MLGGImage from '../../../../components/muv-luv-girls-garden/MLGGImage.astro';
 import {
-  girlsGardenCharacters,
   ATTRIBUTES,
   TYPES,
   ROLES,
@@ -11,12 +10,13 @@ import {
   TEAMS,
   ACQUISITIONS,
 } from '../../../../data/muv-luv-girls-garden/characters.js';
-import { variantSlug } from '../../../../data/muv-luv-girls-garden/default-variant.js';
+import { variantSlug, mlggGlobalStudents } from '../../../../data/muv-luv-girls-garden/default-variant.js';
 import '../../../../styles/games/muv-luv-girls-garden/mlgg-common.css';
 import '../../../../styles/games/muv-luv-girls-garden/mlgg-characters.css';
 
+// Only students of the worldwide version have a page.
 export function getStaticPaths() {
-  return girlsGardenCharacters.map(character => ({
+  return mlggGlobalStudents().map(character => ({
     params: { slug: character.slug },
     props: { character },
   }));
@@ -29,7 +29,7 @@ const positionLabel: Record<string, string> = {
 };
 
 // Teammates for the related section.
-const teammates = girlsGardenCharacters.filter(c => c.team === ch.team && c.slug !== ch.slug);
+const teammates = mlggGlobalStudents().filter(c => c.team === ch.team && c.slug !== ch.slug);
 
 const artPath = ch.art || ch.cards[ch.cards.length - 1].icon;
 const usingIconArt = !ch.art;
@@ -43,18 +43,20 @@ function positionParts(position) {
 }
 // English display name: official worldwide name when present, romaji otherwise.
 const chEn = ch.nameEn || ch.romaji;
-// Only cards that have an official English title can be listed here.
+// Only cards that have an official English title are listed.
 const globalCards = ch.cards.filter(card => card.titleEn);
 const styleCount = `${globalCards.length} card style${globalCards.length === 1 ? '' : 's'}`;
-const styleLine = globalCards.length
-  ? `${styleCount} with rarity, attribute, type and role.`
-  : 'No style cards in the worldwide version yet.';
 ---
 
 <MLGGLayout
-  title={`${chEn} - Muv-Luv Girls Garden Pilot`}
-  description={`${chEn} pilot guide for Muv-Luv Girls Garden. ${SCHOOLS[ch.school] || ch.school}, ${TEAMS[ch.team] || ch.team}. ${styleLine}`}
-  crumbName={chEn}
+  title={`${chEn} - Muv-Luv Girls Garden`}
+  description={`${chEn} student profile for Muv-Luv Girls Garden. ${SCHOOLS[ch.school] || ch.school}, ${TEAMS[ch.team] || ch.team}. ${styleCount} with rarity, attribute, type and role.`}
+  breadcrumbItems={[
+    { name: 'Home', href: '/' },
+    { name: 'Muv-Luv Girls Garden', href: '/guides/muv-luv-girls-garden/' },
+    { name: 'Students', href: '/guides/muv-luv-girls-garden/students/' },
+    { name: chEn },
+  ]}
 >
   <section class="mlgg-section">
     <div class="mlgg-detail-header">
@@ -114,8 +116,6 @@ const styleLine = globalCards.length
 
   <section class="mlgg-section">
     <h2 class="mlgg-section-title">Card Styles</h2>
-    {globalCards.length ? (
-      <Fragment>
     <p class="mlgg-section-sub">
       Every implemented style of {chEn} in the worldwide version, oldest to newest,
       with the official English titles.
@@ -178,10 +178,6 @@ const styleLine = globalCards.length
         </tbody>
       </table>
     </div>
-      </Fragment>
-    ) : (
-      <p class="mlgg-section-sub">No style cards in the worldwide version yet.</p>
-    )}
   </section>
 
   {teammates.length > 0 && (
