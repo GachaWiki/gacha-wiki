@@ -147,7 +147,7 @@ const MAP_CLEAR_CHARACTERS = {
     'kalma',
     'Lisandria',
     'Headless knight',
-    'Tx -Manticore',
+    'TX - Manticore',
     'Leah',
     'Erneste',
     'Mahari',
@@ -176,8 +176,9 @@ const MAP_CLEAR_CHARACTERS = {
     'So joo-hee',
     'Samarika',
     'Puppy shooter',
-    'Kobold mercenary',
+    'Koblod',
     'Fammene',
+    'Marika',
   ],
   A: [
     'Canisk',
@@ -199,7 +200,7 @@ const MAP_CLEAR_CHARACTERS = {
 const SPECIAL_OPERATIONS_CHARACTERS = {
   URP: ['Mu Yingying'],
   UR: ['Cora', 'Luise', 'Juza', 'Yui', 'Ahram'],
-  SSS: ['Yeonwoo', 'Leah', 'Nymset', 'Palekar', 'Juha', 'So Joo-Hee', 'Mahari', 'Matrotho', 'Eugenia', 'Nari', 'Garud', 'Kim ga-young', 'Dorothea'],
+  SSS: ['Yeonwoo', 'Leah', 'Nymset', 'Palekar', 'Juha', 'So Joo-Hee', 'Mahari', 'Matrotho', 'Eugenia', 'Nari', 'Garud', 'Kim ga-young', 'Dorothea', 'Marika'],
   SS: [
     'Vlissing',
     'Olivia',
@@ -236,7 +237,7 @@ const SPECIAL_OPERATIONS_CHARACTERS = {
     'TX - Manticore',
     'Kaul',
     'Puppy stepper',
-    'Kobold mercenary',
+    'Koblod',
   ],
   A: [
     'Min Eun-sol',
@@ -257,7 +258,7 @@ const SPECIAL_OPERATIONS_CHARACTERS = {
 
 const DOPAMIN_CHARACTERS = {
   URP: ['Mu Yingying'],
-  UR: ['Cora', 'Luise', 'Juza', 'Yui', 'Ahram'],
+  UR: ['Cora', 'Luise', 'Juza', 'Ahram'],
   SSS: [
     'Olivia',
     'Kaul',
@@ -280,6 +281,7 @@ const DOPAMIN_CHARACTERS = {
     'Garud',
     'Kim ga-young',
     'Dorothea',
+    'Marika',
   ],
   SS: [
     'Vlissing',
@@ -313,19 +315,19 @@ const DOPAMIN_CHARACTERS = {
     'Samarika',
     'Fammene',
     'delia',
-    'tx -mantocore',
+    'TX - Manticore',
     'puppy shooter',
-    'Koblod mercenary',
+    'Koblod',
   ],
   A: ['Canisk', 'Gulsni', 'Re_De_Da', 'Gulam', 'Nonoha', 'Wizard legionnaire'],
   B: [
     'Rhasadina',
-    'imperial shieldbearer merceneary',
+    'Imperial shieldbearer',
     'Grrik mercenary',
     'Goliath',
-    'swamp elf vigilante member',
+    'Swamp Elf Vigilante',
     'war mercenary',
-    'torate awrrior',
+    'Torta warrior',
     'split twigs priest',
   ],
 };
