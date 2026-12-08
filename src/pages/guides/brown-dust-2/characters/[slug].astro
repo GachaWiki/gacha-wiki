@@ -46,9 +46,12 @@ const fmtStats = (stats) =>
       return `${nm.replace(' %', '')} +${v}${isPct ? '%' : ''}`;
     })
     .join(', ');
-// bonding nodes scale effect numbers marked [[buffIdx|number]] in tier texts;
-// base views render the numbers plain
-const stripBond = (s) => (s || '').replace(/\[\[\d+\|([0-9.]+)\]\]/g, '$1');
+// bonding nodes scale effect numbers marked [[key|number]] in tier texts;
+// the key names the buff (index, a/c for its extra / conditional effect, m/t
+// for its second number / duration) and the marker holds the signed value
+// (the game shows |value + node bonus|), so base views render it plain
+const stripBond = (s) =>
+  (s || '').replace(/\[\[[\damct]+\|(-?[0-9.]+)\]\]/g, (_m, n) => String(Math.abs(Number(n))));
 ---
 
 <GameLayout
@@ -98,11 +101,9 @@ const stripBond = (s) => (s || '').replace(/\[\[\d+\|([0-9.]+)\]\]/g, '$1');
             <button
               type="button"
               class="bd2-bond-node"
-              data-v={b.v ?? 0}
               data-vi={b.vi ? JSON.stringify(b.vi) : undefined}
               data-s={b.s ?? 0}
               data-c={b.c ?? 0}
-              data-t={b.t ?? 0}
               aria-pressed="false"
             >
               {b.label}
@@ -140,6 +141,7 @@ const stripBond = (s) => (s || '').replace(/\[\[\d+\|([0-9.]+)\]\]/g, '$1');
                       data-l={t.tier && t.tier !== 'Base' ? t.tier : undefined}
                       data-v={t.value != null ? t.value : undefined}
                       data-t={t.turns != null ? t.turns : undefined}
+                      data-tk={t.tk}
                       data-s={t.sp != null ? t.sp : undefined}
                       aria-label={`Skill rank ${t.rank}${t.tier && t.tier !== 'Base' ? ` ${t.tier}` : ''}`}
                     >
@@ -416,10 +418,12 @@ const stripBond = (s) => (s || '').replace(/\[\[\d+\|([0-9.]+)\]\]/g, '$1');
 <script is:inline>
   // Skill rank selector + per-node bonding chips. Picking a rank swaps the
   // value line and description to that rank; each bonding chip toggles ONE
-  // node, and every active subset rescales the [[buffIdx|number]] markers in
-  // the descriptions plus the value line, SP costs and cooldowns. A "+15%"
-  // chip ADDS 15 to percent numbers (200 -> 215) instead of multiplying;
-  // changed numbers show "boosted (base > boosted)".
+  // node, and every active subset rescales the [[key|number]] markers in the
+  // descriptions plus the value line, SP costs and cooldowns. The key names
+  // the buff the node modifies (index, a/c link, m/t field), exactly like the
+  // chip's data-vi, so a node only moves the numbers the game applies it to.
+  // A "+15%" chip ADDS 15 to percent numbers (200 -> 215) instead of
+  // multiplying; changed numbers show "boosted (base > boosted)".
   (function () {
     var chips = [].slice.call(document.querySelectorAll('.bd2-bond-node'));
 
@@ -433,13 +437,11 @@ const stripBond = (s) => (s || '').replace(/\[\[\d+\|([0-9.]+)\]\]/g, '$1');
     }
 
     function activeSums() {
-      var sum = { v: 0, s: 0, c: 0, t: 0, vi: {} };
+      var sum = { s: 0, c: 0, vi: {} };
       chips.forEach(function (ch) {
         if (!ch.classList.contains('active')) return;
-        sum.v += parseFloat(ch.getAttribute('data-v')) || 0;
         sum.s += parseFloat(ch.getAttribute('data-s')) || 0;
         sum.c += parseFloat(ch.getAttribute('data-c')) || 0;
-        sum.t += parseFloat(ch.getAttribute('data-t')) || 0;
         var vi = ch.getAttribute('data-vi');
         if (vi) {
           try {
@@ -451,11 +453,12 @@ const stripBond = (s) => (s || '').replace(/\[\[\d+\|([0-9.]+)\]\]/g, '$1');
       return sum;
     }
 
-    // bonding fraction for a buff index; percent numbers add it x100 (a 0.15
-    // chip adds 15 to the displayed percent), flat numbers add it as-is
-    function addFor(sum, idx, isPct) {
-      var amt = sum.v + (sum.vi[String(idx)] || 0);
-      return isPct ? amt * 100 : amt;
+    // node bonus for one marker key: percent numbers add it x100 (a 0.15
+    // chip adds 15 to the displayed percent), durations (keys ending in t)
+    // add it as turns
+    function addFor(sum, key) {
+      var amt = sum.vi[key] || 0;
+      return /t$/.test(key) ? amt : amt * 100;
     }
 
     function renderGroup(group, sum) {
@@ -469,13 +472,14 @@ const stripBond = (s) => (s || '').replace(/\[\[\d+\|([0-9.]+)\]\]/g, '$1');
       var v = active.getAttribute('data-v');
       if (v != null) {
         var base = parseFloat(v);
-        var boosted = base + addFor(sum, 0, true); // value line is percent-displayed
-        parts.push(fmt(boosted) + '%' + (boosted !== base ? became(base, boosted) : ''));
+        var boosted = base + addFor(sum, '0'); // value line = first buff's percent
+        parts.push(fmt(Math.abs(boosted)) + '%' + (boosted !== base ? became(base, boosted) : ''));
       }
       var t = active.getAttribute('data-t');
       if (t != null) {
-        var tb = (parseInt(t, 10) || 0) + sum.t;
-        parts.push(tb + ' turns' + (sum.t ? ' (' + t + ' > ' + tb + ')' : ''));
+        var tk = (active.getAttribute('data-tk') || '0') + 't';
+        var tb = Math.max(0, (parseInt(t, 10) || 0) + addFor(sum, tk));
+        parts.push(tb + ' turns' + (sum.vi[tk] ? ' (' + t + ' > ' + tb + ')' : ''));
       }
       var sp = active.getAttribute('data-s');
       if (sp != null) {
@@ -484,10 +488,17 @@ const stripBond = (s) => (s || '').replace(/\[\[\d+\|([0-9.]+)\]\]/g, '$1');
       }
       value.textContent = parts.join(' · ');
       var text = active.getAttribute('data-text') || '';
-      desc.textContent = text.replace(/\[\[(\d+)\|([\d.]+)\]\](%?)/g, function (_, idx, num, pct) {
+      // markers hold signed values; the game displays |value + node bonus|.
+      // A percent sign right after the marker stays between the number and
+      // the "base > boosted" note.
+      desc.textContent = text.replace(/\[\[([\damct]+)\|(-?[\d.]+)\]\](%?)/g, function (_, key, num, pct) {
         var b = parseFloat(num);
-        var boosted = b + addFor(sum, parseInt(idx, 10), !!pct);
-        return fmt(boosted) + (pct || '') + (boosted !== b ? became(b, boosted) : '');
+        var boosted = b + addFor(sum, key);
+        return (
+          fmt(Math.abs(boosted)) +
+          pct +
+          (boosted !== b ? ' (' + fmt(Math.abs(b)) + ' > ' + fmt(Math.abs(boosted)) + ')' : '')
+        );
       });
     }
 

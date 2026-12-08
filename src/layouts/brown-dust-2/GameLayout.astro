@@ -1,5 +1,6 @@
 ---
 // Base layout for Brown Dust 2 guide pages (nav, SEO, breadcrumb, brown/gold theme).
+import GeneralBaseHead from '../../components/GeneralBaseHead.astro';
 import GameSEO from '../../components/GameSEO.astro';
 import Analytics from '../../components/Analytics.astro';
 import Header from '../../components/Header.astro';
@@ -30,7 +31,7 @@ const seoDescription =
 
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
+    <GeneralBaseHead title={title} description={seoDescription} />
     <GameSEO gameKey="brown-dust-2" title={title} description={seoDescription} />
     <Analytics />
   </head>

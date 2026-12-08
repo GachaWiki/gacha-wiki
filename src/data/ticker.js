@@ -21,10 +21,10 @@ export const tickerItems = [
   {
     date: 'Now',
     game: 'Brown Dust 2',
-    text: 'Active monthly code 2026BD2NOV, redeem until November 30, 14:59 UTC',
+    text: 'Active monthly code 2026BD2DEC, redeem until December 31, 14:59 UTC',
     href: '/guides/brown-dust-2/redeem-codes/',
     isCode: true,
-    code: { label: 'Brown Dust 2', panels: ['2026BD2NOV'], until: 'until Nov 30', isNew: false },
+    code: { label: 'Brown Dust 2', panels: ['2026BD2DEC'], until: 'until Dec 31', isNew: false },
   },
   {
     date: 'Sep 22',

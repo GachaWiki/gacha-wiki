@@ -1,5 +1,5 @@
 // Brown Dust 2 unit database: every released costume is its own playable unit
-// (189 units across 87 characters), generated from the local PC client tables
+// (193 units across 88 characters), generated from the local PC client tables
 // (Data/t SQLCipher DBs, decrypted + protobuf-decoded). Element and grade live on
 // the base character; skills, VA and images are per costume.
 
@@ -30,35 +30,35 @@ export const brownDust2Units = [
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 15 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 30 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 45 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 90 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
-          'desc': '',
-          'value': 60,
+          'desc': 'Detects the location of hidden objects for 180 seconds.',
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         }
@@ -180,7 +180,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'The Sword of Fresh Blood',
-        'desc': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit.',
+        'desc': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -189,7 +189,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 150,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -197,7 +198,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 200,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -205,7 +207,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 245,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|245]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|245]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -213,7 +216,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 245,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|245]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|245]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -221,7 +225,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 285,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|285]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|285]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -229,7 +234,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 320,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|320]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|320]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_1.webp'
@@ -238,11 +244,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/101/icon.webp',
@@ -267,35 +277,35 @@ export const brownDust2Units = [
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 15 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 30 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 45 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 90 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
-          'desc': '',
-          'value': 60,
+          'desc': 'Detects the location of hidden objects for 180 seconds.',
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         }
@@ -411,7 +421,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Ludbion Drive',
-        'desc': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit.',
+        'desc': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -420,7 +430,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 65,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -428,7 +439,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 90,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -436,7 +448,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 115,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|115]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|115]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -444,7 +457,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 115,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|115]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|115]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -452,7 +466,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 135,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|135]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|135]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -460,7 +475,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 155,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|155]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|155]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_2.webp'
@@ -469,11 +485,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'SP cost -1',
@@ -502,35 +522,35 @@ export const brownDust2Units = [
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 15 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 30 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 45 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 90 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
-          'desc': '',
-          'value': 60,
+          'desc': 'Detects the location of hidden objects for 180 seconds.',
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         }
@@ -648,7 +668,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'The Sacrifice of Fresh Blood',
-        'desc': 'Ally ATK is increased by [[0|60]]% for 4 turn(s). Ally ATK is increased by [[1|25]]% for 2 turn(s).',
+        'desc': 'Ally ATK is increased by [[0|60]]% for [[0t|4]] turn(s). Ally ATK is increased by [[1|25]]% for [[1t|2]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -657,7 +677,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 60,
             'turns': 2,
-            'text': 'Ally ATK is increased by [[0|60]]% for 4 turn(s). Ally ATK is increased by [[1|25]]% for 2 turn(s).'
+            'text': 'Ally ATK is increased by [[0|60]]% for [[0t|4]] turn(s). Ally ATK is increased by [[1|25]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -665,7 +686,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 60,
             'turns': 2,
-            'text': 'Ally ATK is increased by [[0|60]]% for 4 turn(s). Ally ATK is increased by [[1|50]]% for 2 turn(s).'
+            'text': 'Ally ATK is increased by [[0|60]]% for [[0t|4]] turn(s). Ally ATK is increased by [[1|50]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -673,7 +695,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 70,
             'turns': 2,
-            'text': 'Ally ATK is increased by [[0|70]]% for 4 turn(s). Ally ATK is increased by [[1|50]]% for 2 turn(s).'
+            'text': 'Ally ATK is increased by [[0|70]]% for [[0t|4]] turn(s). Ally ATK is increased by [[1|50]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -681,7 +704,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 70,
             'turns': 2,
-            'text': 'Ally ATK is increased by [[0|70]]% for 4 turn(s). Ally ATK is increased by [[1|50]]% for 2 turn(s).'
+            'text': 'Ally ATK is increased by [[0|70]]% for [[0t|4]] turn(s). Ally ATK is increased by [[1|50]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -689,7 +713,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 80,
             'turns': 2,
-            'text': 'Ally ATK is increased by [[0|80]]% for 4 turn(s). Ally ATK is increased by [[1|50]]% for 2 turn(s).'
+            'text': 'Ally ATK is increased by [[0|80]]% for [[0t|4]] turn(s). Ally ATK is increased by [[1|50]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -697,7 +722,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 80,
             'turns': 2,
-            'text': 'Ally ATK is increased by [[0|80]]% for 6 turn(s). Ally ATK is increased by [[1|50]]% for 2 turn(s).'
+            'text': 'Ally ATK is increased by [[0|80]]% for [[0t|6]] turn(s). Ally ATK is increased by [[1|50]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_5.webp'
@@ -712,7 +738,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Buff value +10%',
@@ -743,35 +771,35 @@ export const brownDust2Units = [
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 15 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 30 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 45 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 90 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
-          'desc': '',
-          'value': 60,
+          'desc': 'Detects the location of hidden objects for 180 seconds.',
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         }
@@ -893,7 +921,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Bloody Howl',
-        'desc': 'Preemptive ActionApply an Energy Guard (X) to yourself for 4 turn(s), equal to [[0|170]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for 4 turn(s).',
+        'desc': 'Preemptive ActionApply an Energy Guard (X) to yourself for [[0t|4]] turn(s), equal to [[0|170]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for [[1t|4]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -902,7 +930,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 170,
             'turns': 4,
-            'text': 'Preemptive ActionApply an Energy Guard (X) to yourself for 4 turn(s), equal to [[0|170]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for 4 turn(s).'
+            'text': 'Preemptive ActionApply an Energy Guard (X) to yourself for [[0t|4]] turn(s), equal to [[0|170]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -910,7 +939,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 220,
             'turns': 4,
-            'text': 'Preemptive ActionApply an Energy Guard (X) to yourself for 4 turn(s), equal to [[0|220]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for 4 turn(s).'
+            'text': 'Preemptive ActionApply an Energy Guard (X) to yourself for [[0t|4]] turn(s), equal to [[0|220]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -918,7 +948,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 270,
             'turns': 4,
-            'text': 'Preemptive ActionApply an Energy Guard (X) to yourself for 4 turn(s), equal to [[0|270]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for 4 turn(s).'
+            'text': 'Preemptive ActionApply an Energy Guard (X) to yourself for [[0t|4]] turn(s), equal to [[0|270]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -926,7 +957,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 270,
             'turns': 4,
-            'text': 'Preemptive ActionApply an Energy Guard (X) to yourself for 4 turn(s), equal to [[0|270]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for 4 turn(s).'
+            'text': 'Preemptive ActionApply an Energy Guard (X) to yourself for [[0t|4]] turn(s), equal to [[0|270]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -934,7 +966,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 320,
             'turns': 4,
-            'text': 'Preemptive ActionApply an Energy Guard (X) to yourself for 4 turn(s), equal to [[0|320]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for 4 turn(s).'
+            'text': 'Preemptive ActionApply an Energy Guard (X) to yourself for [[0t|4]] turn(s), equal to [[0|320]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -942,7 +975,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 320,
             'turns': 6,
-            'text': 'Preemptive ActionApply an Energy Guard (X) to yourself for 6 turn(s), equal to [[0|320]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for 6 turn(s).'
+            'text': 'Preemptive ActionApply an Energy Guard (X) to yourself for [[0t|6]] turn(s), equal to [[0|320]]% of your Max HP. Apply a [[1|50]]% Barrier (Physical) to yourself for [[1t|6]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_3.webp'
@@ -957,11 +991,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/104/icon.webp',
@@ -986,35 +1024,35 @@ export const brownDust2Units = [
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 15 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 30 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 45 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 90 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
-          'desc': '',
-          'value': 60,
+          'desc': 'Detects the location of hidden objects for 180 seconds.',
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         }
@@ -1136,7 +1174,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Flame of Revenge',
-        'desc': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|450]]% of your ATK.',
+        'desc': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Deal X Physical DMG to the enemy equal to [[0|450]]% of your ATK.',
         'cooldown': 5,
         'tiers': [
           {
@@ -1145,7 +1183,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 450,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|450]]% of your ATK.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Deal X Physical DMG to the enemy equal to [[0|450]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -1153,7 +1192,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 600,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|600]]% of your ATK.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Deal X Physical DMG to the enemy equal to [[0|600]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -1161,7 +1201,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 750,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|750]]% of your ATK.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Deal X Physical DMG to the enemy equal to [[0|750]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -1169,7 +1210,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 750,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|750]]% of your ATK.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Deal X Physical DMG to the enemy equal to [[0|750]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -1177,7 +1219,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 875,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|875]]% of your ATK.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Deal X Physical DMG to the enemy equal to [[0|875]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -1185,7 +1228,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1000,
             'turns': 2,
-            'text': 'Use 50% of your Current HP to increase your ATK by [[1|5]]% for 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|1000]]% of your ATK.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your ATK by [[1|50]]% for [[1t|2]] turn(s). Deal X Physical DMG to the enemy equal to [[0|1000]]% of your ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_4.webp'
@@ -1194,7 +1238,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +75%',
-        'v': 0.75
+        'vi': {
+          '0': 0.75
+        }
       },
       {
         'label': 'Buff value +10%',
@@ -1204,7 +1250,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +75%',
-        'v': 0.75
+        'vi': {
+          '0': 0.75
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/105/icon.webp',
@@ -1229,35 +1277,35 @@ export const brownDust2Units = [
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 15 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 30 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 45 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
           'desc': 'Detects the location of hidden objects for 90 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Herbalist\'s Sense',
-          'desc': '',
-          'value': 60,
+          'desc': 'Detects the location of hidden objects for 180 seconds.',
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         }
@@ -1379,7 +1427,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Shark Tornado',
-        'desc': 'Use 100% of your Current HP to increase your Crit Rate by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit.',
+        'desc': 'Use [[1m|5]]% of your Current HP to increase your Crit Rate by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit.',
         'cooldown': 3,
         'tiers': [
           {
@@ -1388,7 +1436,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 75,
             'turns': 2,
-            'text': 'Use 100% of your Current HP to increase your Crit Rate by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your Crit Rate by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -1396,7 +1445,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 93,
             'turns': 2,
-            'text': 'Use 100% of your Current HP to increase your Crit Rate by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|93]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your Crit Rate by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|93]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -1404,7 +1454,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 111,
             'turns': 2,
-            'text': 'Use 100% of your Current HP to increase your Crit Rate by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|111]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your Crit Rate by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|111]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -1412,7 +1463,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 111,
             'turns': 2,
-            'text': 'Use 100% of your Current HP to increase your Crit Rate by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|111]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your Crit Rate by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|111]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -1420,7 +1472,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 128,
             'turns': 2,
-            'text': 'Use 100% of your Current HP to increase your Crit Rate by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|128]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your Crit Rate by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|128]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -1428,7 +1481,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 145,
             'turns': 2,
-            'text': 'Use 100% of your Current HP to increase your Crit Rate by [[1|5]]% for 2 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|145]]% of your ATK per hit.'
+            'text': 'Use [[1m|5]]% of your Current HP to increase your Crit Rate by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|145]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_86.webp'
@@ -1437,11 +1491,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/106/icon.webp',
@@ -1480,21 +1538,21 @@ export const brownDust2Units = [
         {
           'name': 'Chef of the Battlefield',
           'desc': 'You can make 3rd rank B-chelin dishes.',
-          'value': 0,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         },
         {
           'name': 'Chef of the Battlefield',
-          'desc': '',
-          'value': 0,
+          'desc': 'You can make 4th rank B-chelin dishes.',
+          'value': null,
           'catalyst': 7,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         },
         {
           'name': 'Chef of the Battlefield',
           'desc': 'You can make 5th rank B-chelin dishes.',
-          'value': 0,
+          'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         }
@@ -1678,7 +1736,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -1721,21 +1781,21 @@ export const brownDust2Units = [
         {
           'name': 'Chef of the Battlefield',
           'desc': 'You can make 3rd rank B-chelin dishes.',
-          'value': 0,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         },
         {
           'name': 'Chef of the Battlefield',
-          'desc': '',
-          'value': 0,
+          'desc': 'You can make 4th rank B-chelin dishes.',
+          'value': null,
           'catalyst': 7,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         },
         {
           'name': 'Chef of the Battlefield',
           'desc': 'You can make 5th rank B-chelin dishes.',
-          'value': 0,
+          'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         }
@@ -1914,12 +1974,18 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +35%',
-        'v': 0.35
+        'label': 'Buff value +35%, Conditional effect +100%',
+        'vi': {
+          '0': 0.35,
+          '0c': 1.0
+        }
       },
       {
-        'label': 'Buff value +35%',
-        'v': 0.35
+        'label': 'Buff value +35%, Conditional effect +100%',
+        'vi': {
+          '0': 0.35,
+          '0c': 1.0
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -1962,21 +2028,21 @@ export const brownDust2Units = [
         {
           'name': 'Chef of the Battlefield',
           'desc': 'You can make 3rd rank B-chelin dishes.',
-          'value': 0,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         },
         {
           'name': 'Chef of the Battlefield',
-          'desc': '',
-          'value': 0,
+          'desc': 'You can make 4th rank B-chelin dishes.',
+          'value': null,
           'catalyst': 7,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         },
         {
           'name': 'Chef of the Battlefield',
           'desc': 'You can make 5th rank B-chelin dishes.',
-          'value': 0,
+          'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         }
@@ -2098,7 +2164,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'The Fang of Gluttony',
-        'desc': 'Your Property DMG increases by [[1|200]]% for 8 turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|150]]% of your ATK.',
+        'desc': 'Your Property DMG increases by [[1|200]]% for [[1t|8]] turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|150]]% of your ATK.',
         'cooldown': 7,
         'tiers': [
           {
@@ -2107,7 +2173,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 150,
             'turns': 8,
-            'text': 'Your Property DMG increases by [[1|200]]% for 8 turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|150]]% of your ATK.'
+            'text': 'Your Property DMG increases by [[1|200]]% for [[1t|8]] turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|150]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -2115,7 +2182,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 150,
             'turns': 8,
-            'text': 'Your Property DMG increases by [[1|200]]% for 8 turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|150]]% of your ATK.'
+            'text': 'Your Property DMG increases by [[1|200]]% for [[1t|8]] turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|150]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -2123,7 +2191,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 185,
             'turns': 8,
-            'text': 'Your Property DMG increases by [[1|250]]% for 8 turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|185]]% of your ATK.'
+            'text': 'Your Property DMG increases by [[1|250]]% for [[1t|8]] turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|185]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -2131,7 +2200,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 225,
             'turns': 8,
-            'text': 'Your Property DMG increases by [[1|300]]% for 8 turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|225]]% of your ATK.'
+            'text': 'Your Property DMG increases by [[1|300]]% for [[1t|8]] turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|225]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -2139,7 +2209,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 260,
             'turns': 8,
-            'text': 'Your Property DMG increases by [[1|350]]% for 8 turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|260]]% of your ATK.'
+            'text': 'Your Property DMG increases by [[1|350]]% for [[1t|8]] turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|260]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -2147,7 +2218,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 300,
             'turns': 8,
-            'text': 'Your Property DMG increases by [[1|400]]% for 8 turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|300]]% of your ATK.'
+            'text': 'Your Property DMG increases by [[1|400]]% for [[1t|8]] turn(s). Heal yourself for X equal to [[2|35]]% of your Max HP. Deal X Fixed DMG (Physical) to the enemy equal to [[0|300]]% of your ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_8.webp'
@@ -2156,11 +2228,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/203/icon.webp',
@@ -2199,21 +2275,21 @@ export const brownDust2Units = [
         {
           'name': 'Chef of the Battlefield',
           'desc': 'You can make 3rd rank B-chelin dishes.',
-          'value': 0,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         },
         {
           'name': 'Chef of the Battlefield',
-          'desc': '',
-          'value': 0,
+          'desc': 'You can make 4th rank B-chelin dishes.',
+          'value': null,
           'catalyst': 7,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         },
         {
           'name': 'Chef of the Battlefield',
           'desc': 'You can make 5th rank B-chelin dishes.',
-          'value': 0,
+          'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         }
@@ -2392,12 +2468,18 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +15%',
-        'v': 0.15
+        'label': 'Buff value +15%, Conditional effect +15%',
+        'vi': {
+          '0': 0.15,
+          '0c': 0.15
+        }
       },
       {
-        'label': 'Buff value +15%',
-        'v': 0.15
+        'label': 'Buff value +15%, Conditional effect +15%',
+        'vi': {
+          '0': 0.15,
+          '0c': 0.15
+        }
       },
       {
         'label': 'SP cost -1',
@@ -2440,21 +2522,21 @@ export const brownDust2Units = [
         {
           'name': 'Chef of the Battlefield',
           'desc': 'You can make 3rd rank B-chelin dishes.',
-          'value': 0,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         },
         {
           'name': 'Chef of the Battlefield',
-          'desc': '',
-          'value': 0,
+          'desc': 'You can make 4th rank B-chelin dishes.',
+          'value': null,
           'catalyst': 7,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         },
         {
           'name': 'Chef of the Battlefield',
           'desc': 'You can make 5th rank B-chelin dishes.',
-          'value': 0,
+          'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_7_s.webp'
         }
@@ -2576,7 +2658,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Food Fighter',
-        'desc': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your ATK is increased by [[1|150]]% for 8 turn(s).',
+        'desc': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|2]] times. Your ATK is increased by [[1|150]]% for [[1t|8]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -2585,7 +2667,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': 8,
-            'text': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your ATK is increased by [[1|150]]% for 8 turn(s).'
+            'text': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|2]] times. Your ATK is increased by [[1|150]]% for [[1t|8]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -2593,7 +2676,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': 8,
-            'text': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your ATK is increased by [[1|185]]% for 8 turn(s).'
+            'text': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|2]] times. Your ATK is increased by [[1|185]]% for [[1t|8]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -2601,7 +2685,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': 8,
-            'text': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade 3 times. Your ATK is increased by [[1|210]]% for 8 turn(s).'
+            'text': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|3]] times. Your ATK is increased by [[1|210]]% for [[1t|8]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -2609,7 +2694,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 1,
             'turns': 8,
-            'text': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade 3 times. Your ATK is increased by [[1|210]]% for 8 turn(s).'
+            'text': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|3]] times. Your ATK is increased by [[1|210]]% for [[1t|8]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -2617,7 +2703,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 1,
             'turns': 8,
-            'text': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade 3 times. Your ATK is increased by [[1|245]]% for 8 turn(s).'
+            'text': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|3]] times. Your ATK is increased by [[1|245]]% for [[1t|8]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -2625,7 +2712,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 1,
             'turns': 8,
-            'text': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade 4 times. Your ATK is increased by [[1|270]]% for 8 turn(s).'
+            'text': 'You have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|4]] times. Your ATK is increased by [[1|270]]% for [[1t|8]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_87.webp'
@@ -2640,7 +2728,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Duration +4 turns',
-        't': 4
+        'vi': {
+          '1t': 4
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/206/icon.webp',
@@ -2665,35 +2755,35 @@ export const brownDust2Units = [
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 1 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 2,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 2 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 3,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 3 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 6,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 4 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 12,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
-          'desc': '',
-          'value': 64,
+          'desc': 'Lv. 5 limit: You can use Alchemy.',
+          'value': null,
           'catalyst': 20,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         }
@@ -2873,11 +2963,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +30%',
-        'v': 0.3
+        'vi': {
+          '0': 0.3
+        }
       },
       {
         'label': 'Buff value +30%',
-        'v': 0.3
+        'vi': {
+          '0': 0.3
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -2906,35 +3000,35 @@ export const brownDust2Units = [
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 1 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 2,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 2 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 3,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 3 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 6,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 4 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 12,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
-          'desc': '',
-          'value': 64,
+          'desc': 'Lv. 5 limit: You can use Alchemy.',
+          'value': null,
           'catalyst': 20,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         }
@@ -3114,7 +3208,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'SP cost -1',
@@ -3143,35 +3239,35 @@ export const brownDust2Units = [
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 1 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 2,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 2 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 3,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 3 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 6,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 4 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 12,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
-          'desc': '',
-          'value': 64,
+          'desc': 'Lv. 5 limit: You can use Alchemy.',
+          'value': null,
           'catalyst': 20,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         }
@@ -3293,7 +3389,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Sapphire Boomerang',
-        'desc': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|95]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for 2 turn(s).',
+        'desc': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|95]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for [[2t|2]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -3302,7 +3398,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 95,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|95]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|95]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 1,
@@ -3310,7 +3407,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 120,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|120]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|120]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 2,
@@ -3318,7 +3416,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 145,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|145]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|145]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 3,
@@ -3326,7 +3425,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 145,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|145]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|145]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 4,
@@ -3334,7 +3434,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 165,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|165]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|165]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 5,
@@ -3342,7 +3443,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 185,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|185]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|185]]% of your Magic ATK per hit. Remove Buffs from the enemy. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_12.webp'
@@ -3351,15 +3453,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +30%',
-        'v': 0.3
+        'vi': {
+          '0': 0.3
+        }
       },
       {
         'label': 'Buff value +30%',
-        'v': 0.3
+        'vi': {
+          '0': 0.3
+        }
       },
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '2t': 2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/304/icon.webp',
@@ -3384,35 +3492,35 @@ export const brownDust2Units = [
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 1 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 2,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 2 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 3,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 3 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 6,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
           'desc': 'Lv. 4 limit: You can use Alchemy.',
-          'value': 64,
+          'value': null,
           'catalyst': 12,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         },
         {
           'name': 'Type 1 Alchemy',
-          'desc': '',
-          'value': 64,
+          'desc': 'Lv. 5 limit: You can use Alchemy.',
+          'value': null,
           'catalyst': 20,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_8_s.webp'
         }
@@ -3528,7 +3636,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Midsummer Heat Wave',
-        'desc': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove Buffs from the enemy.',
+        'desc': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal X Magic DMG equal to [[0c|140]]% of your Magic ATK instead. Remove Buffs from the enemy.',
         'cooldown': 5,
         'tiers': [
           {
@@ -3537,7 +3645,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 30,
             'turns': null,
-            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove Buffs from the enemy.'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal X Magic DMG equal to [[0c|140]]% of your Magic ATK instead. Remove Buffs from the enemy.'
           },
           {
             'rank': 1,
@@ -3545,7 +3653,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 38,
             'turns': null,
-            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|38]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove Buffs from the enemy.'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|38]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal X Magic DMG equal to [[0c|160]]% of your Magic ATK instead. Remove Buffs from the enemy.'
           },
           {
             'rank': 2,
@@ -3553,7 +3661,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 46,
             'turns': null,
-            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|46]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove Buffs from the enemy.'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|46]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal X Magic DMG equal to [[0c|180]]% of your Magic ATK instead. Remove Buffs from the enemy.'
           },
           {
             'rank': 3,
@@ -3561,7 +3669,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 46,
             'turns': null,
-            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|46]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove Buffs from the enemy.'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|46]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal X Magic DMG equal to [[0c|180]]% of your Magic ATK instead. Remove Buffs from the enemy.'
           },
           {
             'rank': 4,
@@ -3569,7 +3677,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 53,
             'turns': null,
-            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|53]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove Buffs from the enemy.'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|53]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal X Magic DMG equal to [[0c|200]]% of your Magic ATK instead. Remove Buffs from the enemy.'
           },
           {
             'rank': 5,
@@ -3577,7 +3685,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 60,
             'turns': null,
-            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|60]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove Buffs from the enemy.'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|60]]% of your Magic ATK per hit. If this attack results in the enemy having a Chain count of 15 or more, deal X Magic DMG equal to [[0c|220]]% of your Magic ATK instead. Remove Buffs from the enemy.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_88.webp'
@@ -3585,12 +3693,18 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +10%',
-        'v': 0.1
+        'label': 'Buff value +10%, Conditional effect +20%',
+        'vi': {
+          '0': 0.1,
+          '0c': 0.2
+        }
       },
       {
-        'label': 'Buff value +10%',
-        'v': 0.1
+        'label': 'Buff value +10%, Conditional effect +20%',
+        'vi': {
+          '0': 0.1,
+          '0c': 0.2
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -3625,7 +3739,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'That\'s Dangerous',
-          'desc': '',
+          'desc': 'For 12 seconds, you can spot traps and damage-dealing fiends like Gloom Glutti in a large area around you.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_12_s.webp'
@@ -3646,7 +3760,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'That\'s Dangerous',
-          'desc': '',
+          'desc': 'For 20 seconds, you can spot traps and damage-dealing fiends like Gloom Glutti in a large area around you.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_12_s.webp'
@@ -3763,7 +3877,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Triple Shot',
-        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing X Physical DMG equal to [[1|125]]% of their ATK.',
+        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing X Physical DMG equal to [[1|125]]% of their ATK.',
         'cooldown': 5,
         'tiers': [
           {
@@ -3772,7 +3886,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 65,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing X Physical DMG equal to [[1|125]]% of their ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing X Physical DMG equal to [[1|125]]% of their ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -3780,7 +3895,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 65,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing X Physical DMG equal to [[1|215]]% of their ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing X Physical DMG equal to [[1|215]]% of their ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -3788,7 +3904,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 65,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing X Physical DMG equal to [[1|295]]% of their ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing X Physical DMG equal to [[1|295]]% of their ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -3796,7 +3913,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 65,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing X Physical DMG equal to [[1|295]]% of their ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing X Physical DMG equal to [[1|295]]% of their ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -3804,7 +3922,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 65,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing X Physical DMG equal to [[1|365]]% of their ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing X Physical DMG equal to [[1|365]]% of their ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -3812,7 +3931,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 65,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing X Physical DMG equal to [[1|425]]% of their ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing X Physical DMG equal to [[1|425]]% of their ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_13.webp'
@@ -3821,11 +3941,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +30%',
-        'v': 0.3
+        'vi': {
+          '0': 0.3
+        }
       },
       {
         'label': 'Buff value +30%',
-        'v': 0.3
+        'vi': {
+          '0': 0.3
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/401/icon.webp',
@@ -3856,7 +3980,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'That\'s Dangerous',
-          'desc': '',
+          'desc': 'For 12 seconds, you can spot traps and damage-dealing fiends like Gloom Glutti in a large area around you.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_12_s.webp'
@@ -3877,7 +4001,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'That\'s Dangerous',
-          'desc': '',
+          'desc': 'For 20 seconds, you can spot traps and damage-dealing fiends like Gloom Glutti in a large area around you.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_12_s.webp'
@@ -4004,7 +4128,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'A kick to shake off obsessive fans',
-        'desc': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 2 turn(s).',
+        'desc': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|2]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -4013,7 +4137,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 35,
             'turns': 2,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 2 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -4021,7 +4146,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 50,
             'turns': 2,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 2 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -4029,7 +4155,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 65,
             'turns': 2,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 2 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -4037,7 +4164,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 65,
             'turns': 2,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 2 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -4045,7 +4173,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 75,
             'turns': 2,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 2 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -4053,7 +4182,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 85,
             'turns': 2,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|85]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 2 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|85]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_14.webp'
@@ -4062,11 +4192,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +7%',
-        'v': 0.07
+        'vi': {
+          '0': 0.07
+        }
       },
       {
         'label': 'Buff value +8%',
-        'v': 0.08
+        'vi': {
+          '0': 0.08
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -4101,7 +4235,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'That\'s Dangerous',
-          'desc': '',
+          'desc': 'For 12 seconds, you can spot traps and damage-dealing fiends like Gloom Glutti in a large area around you.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_12_s.webp'
@@ -4122,7 +4256,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'That\'s Dangerous',
-          'desc': '',
+          'desc': 'For 20 seconds, you can spot traps and damage-dealing fiends like Gloom Glutti in a large area around you.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_12_s.webp'
@@ -4239,7 +4373,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'The Flag of Honor',
-        'desc': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing Physical DMG equal to [[1|125]]% of their Magic ATK.',
+        'desc': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing Physical DMG equal to [[1|125]]% of their Magic ATK.',
         'cooldown': 5,
         'tiers': [
           {
@@ -4248,7 +4382,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 25,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing Physical DMG equal to [[1|125]]% of their Magic ATK.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing Physical DMG equal to [[1|125]]% of their Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -4256,7 +4391,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 25,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing Physical DMG equal to [[1|215]]% of their Magic ATK.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing Physical DMG equal to [[1|215]]% of their Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -4264,7 +4400,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 25,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing Physical DMG equal to [[1|295]]% of their Magic ATK.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing Physical DMG equal to [[1|295]]% of their Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -4272,7 +4409,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 25,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing Physical DMG equal to [[1|295]]% of their Magic ATK.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing Physical DMG equal to [[1|295]]% of their Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -4280,7 +4418,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 25,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing Physical DMG equal to [[1|365]]% of their Magic ATK.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing Physical DMG equal to [[1|365]]% of their Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -4288,7 +4427,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 25,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for 4 turn(s), dealing Physical DMG equal to [[1|425]]% of their Magic ATK.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Poison to the enemy for [[1t|4]] turn(s), dealing Physical DMG equal to [[1|425]]% of their Magic ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_15.webp'
@@ -4297,11 +4437,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'SP cost -1',
@@ -4336,7 +4480,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'That\'s Dangerous',
-          'desc': '',
+          'desc': 'For 12 seconds, you can spot traps and damage-dealing fiends like Gloom Glutti in a large area around you.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_12_s.webp'
@@ -4357,7 +4501,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'That\'s Dangerous',
-          'desc': '',
+          'desc': 'For 20 seconds, you can spot traps and damage-dealing fiends like Gloom Glutti in a large area around you.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_12_s.webp'
@@ -4480,7 +4624,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Waterbomb Launching!',
-        'desc': 'Your Crit Rate is increased by [[1|50]]% for 4 turn(s). Your Crit DMG is increased by [[2|50]]% for 4 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
+        'desc': 'Your Crit Rate is increased by [[1|50]]% for [[1t|4]] turn(s). Your Crit DMG is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -4489,7 +4633,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 100,
             'turns': 4,
-            'text': 'Your Crit Rate is increased by [[1|50]]% for 4 turn(s). Your Crit DMG is increased by [[2|50]]% for 4 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.'
+            'text': 'Your Crit Rate is increased by [[1|50]]% for [[1t|4]] turn(s). Your Crit DMG is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -4497,7 +4642,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 114,
             'turns': 4,
-            'text': 'Your Crit Rate is increased by [[1|50]]% for 4 turn(s). Your Crit DMG is increased by [[2|50]]% for 4 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|114]]% of your ATK per hit.'
+            'text': 'Your Crit Rate is increased by [[1|50]]% for [[1t|4]] turn(s). Your Crit DMG is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|114]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -4505,7 +4651,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 127,
             'turns': 4,
-            'text': 'Your Crit Rate is increased by [[1|50]]% for 4 turn(s). Your Crit DMG is increased by [[2|50]]% for 4 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|127]]% of your ATK per hit.'
+            'text': 'Your Crit Rate is increased by [[1|50]]% for [[1t|4]] turn(s). Your Crit DMG is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|127]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -4513,7 +4660,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 127,
             'turns': 4,
-            'text': 'Your Crit Rate is increased by [[1|50]]% for 4 turn(s). Your Crit DMG is increased by [[2|50]]% for 4 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|127]]% of your ATK per hit.'
+            'text': 'Your Crit Rate is increased by [[1|50]]% for [[1t|4]] turn(s). Your Crit DMG is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|127]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -4521,7 +4669,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 139,
             'turns': 4,
-            'text': 'Your Crit Rate is increased by [[1|50]]% for 4 turn(s). Your Crit DMG is increased by [[2|50]]% for 4 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|139]]% of your ATK per hit.'
+            'text': 'Your Crit Rate is increased by [[1|50]]% for [[1t|4]] turn(s). Your Crit DMG is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|139]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -4529,7 +4678,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 150,
             'turns': 4,
-            'text': 'Your Crit Rate is increased by [[1|50]]% for 4 turn(s). Your Crit DMG is increased by [[2|50]]% for 4 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit.'
+            'text': 'Your Crit Rate is increased by [[1|50]]% for [[1t|4]] turn(s). Your Crit DMG is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_89.webp'
@@ -4538,11 +4688,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'SP cost -1',
@@ -4570,7 +4724,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'Tiptoe Tiptoe',
-          'desc': '',
+          'desc': 'Moves for 10 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
@@ -4591,7 +4745,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Tiptoe Tiptoe',
-          'desc': '',
+          'desc': 'Moves for 18 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
@@ -4721,7 +4875,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Half Moon Kick',
-        'desc': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|75]]% of your ATK.',
+        'desc': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|100]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|75]]% of your ATK.',
         'cooldown': 3,
         'tiers': [
           {
@@ -4730,7 +4884,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|75]]% of your ATK.'
+            'text': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|100]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|75]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -4738,7 +4893,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.'
+            'text': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|100]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -4746,7 +4902,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.'
+            'text': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|150]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -4754,7 +4911,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.'
+            'text': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|150]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -4762,7 +4920,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.'
+            'text': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|200]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -4770,7 +4929,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|175]]% of your ATK.'
+            'text': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Deal 1 Physical DMG to the enemy and knock them back 3 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|200]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|175]]% of your ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_16.webp'
@@ -4778,8 +4938,10 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +12%',
-        'v': 0.12
+        'label': 'Buff value, second number +12%',
+        'vi': {
+          '0m': 0.12
+        }
       },
       {
         'label': 'Buff value +20%',
@@ -4815,7 +4977,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'Tiptoe Tiptoe',
-          'desc': '',
+          'desc': 'Moves for 10 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
@@ -4836,7 +4998,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Tiptoe Tiptoe',
-          'desc': '',
+          'desc': 'Moves for 18 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
@@ -4966,7 +5128,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'It\'s Snack Time!',
-        'desc': 'Ally Crit Rate is increased by [[0|30]]% for 6 turn(s). Ally Crit DMG is increased by [[1|150]]% for 6 turn(s). Apply an Energy Guard (X) to allies for 4 turn(s), equal to [[2|50]]% of your Max HP.',
+        'desc': 'Ally Crit Rate is increased by [[0|30]]% for [[0t|6]] turn(s). Ally Crit DMG is increased by [[1|150]]% for [[1t|6]] turn(s). Apply an Energy Guard (X) to allies for [[2t|4]] turn(s), equal to [[2|50]]% of your Max HP.',
         'cooldown': 5,
         'tiers': [
           {
@@ -4975,7 +5137,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 30,
             'turns': 6,
-            'text': 'Ally Crit Rate is increased by [[0|30]]% for 6 turn(s). Ally Crit DMG is increased by [[1|150]]% for 6 turn(s). Apply an Energy Guard (X) to allies for 4 turn(s), equal to [[2|50]]% of your Max HP.'
+            'text': 'Ally Crit Rate is increased by [[0|30]]% for [[0t|6]] turn(s). Ally Crit DMG is increased by [[1|150]]% for [[1t|6]] turn(s). Apply an Energy Guard (X) to allies for [[2t|4]] turn(s), equal to [[2|50]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -4983,7 +5146,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 40,
             'turns': 6,
-            'text': 'Ally Crit Rate is increased by [[0|40]]% for 6 turn(s). Ally Crit DMG is increased by [[1|150]]% for 6 turn(s). Apply an Energy Guard (X) to allies for 4 turn(s), equal to [[2|60]]% of your Max HP.'
+            'text': 'Ally Crit Rate is increased by [[0|40]]% for [[0t|6]] turn(s). Ally Crit DMG is increased by [[1|150]]% for [[1t|6]] turn(s). Apply an Energy Guard (X) to allies for [[2t|4]] turn(s), equal to [[2|60]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -4991,7 +5155,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 50,
             'turns': 6,
-            'text': 'Ally Crit Rate is increased by [[0|50]]% for 6 turn(s). Ally Crit DMG is increased by [[1|150]]% for 6 turn(s). Apply an Energy Guard (X) to allies for 4 turn(s), equal to [[2|70]]% of your Max HP.'
+            'text': 'Ally Crit Rate is increased by [[0|50]]% for [[0t|6]] turn(s). Ally Crit DMG is increased by [[1|150]]% for [[1t|6]] turn(s). Apply an Energy Guard (X) to allies for [[2t|4]] turn(s), equal to [[2|70]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -4999,7 +5164,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 50,
             'turns': 6,
-            'text': 'Ally Crit Rate is increased by [[0|50]]% for 6 turn(s). Ally Crit DMG is increased by [[1|150]]% for 6 turn(s). Apply an Energy Guard (X) to allies for 4 turn(s), equal to [[2|70]]% of your Max HP.'
+            'text': 'Ally Crit Rate is increased by [[0|50]]% for [[0t|6]] turn(s). Ally Crit DMG is increased by [[1|150]]% for [[1t|6]] turn(s). Apply an Energy Guard (X) to allies for [[2t|4]] turn(s), equal to [[2|70]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -5007,7 +5173,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 50,
             'turns': 6,
-            'text': 'Ally Crit Rate is increased by [[0|50]]% for 6 turn(s). Ally Crit DMG is increased by [[1|225]]% for 6 turn(s). Apply an Energy Guard (X) to allies for 4 turn(s), equal to [[2|95]]% of your Max HP.'
+            'text': 'Ally Crit Rate is increased by [[0|50]]% for [[0t|6]] turn(s). Ally Crit DMG is increased by [[1|225]]% for [[1t|6]] turn(s). Apply an Energy Guard (X) to allies for [[2t|4]] turn(s), equal to [[2|95]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -5015,7 +5182,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 50,
             'turns': 6,
-            'text': 'Ally Crit Rate is increased by [[0|50]]% for 6 turn(s). Ally Crit DMG is increased by [[1|300]]% for 6 turn(s). Apply an Energy Guard (X) to allies for 4 turn(s), equal to [[2|120]]% of your Max HP.'
+            'text': 'Ally Crit Rate is increased by [[0|50]]% for [[0t|6]] turn(s). Ally Crit DMG is increased by [[1|300]]% for [[1t|6]] turn(s). Apply an Energy Guard (X) to allies for [[2t|4]] turn(s), equal to [[2|120]]% of your Max HP.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_95.webp'
@@ -5060,7 +5228,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'Tiptoe Tiptoe',
-          'desc': '',
+          'desc': 'Moves for 10 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
@@ -5081,7 +5249,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Tiptoe Tiptoe',
-          'desc': '',
+          'desc': 'Moves for 18 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
@@ -5211,7 +5379,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Let\'s Play Hide-and-seek!',
-        'desc': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|14]]% of their Max HP per hit.',
+        'desc': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|14]]% of their Max HP per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -5220,7 +5388,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 14,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|14]]% of their Max HP per hit.'
+            'text': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|14]]% of their Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -5228,7 +5397,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 17,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|17]]% of their Max HP per hit.'
+            'text': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|17]]% of their Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -5236,7 +5406,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 19,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|19]]% of their Max HP per hit.'
+            'text': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|19]]% of their Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -5244,7 +5415,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 19,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|19]]% of their Max HP per hit.'
+            'text': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|19]]% of their Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -5252,7 +5424,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 21,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|21]]% of their Max HP per hit.'
+            'text': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|21]]% of their Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -5260,7 +5433,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 23,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[1|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 75%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|23]]% of their Max HP per hit.'
+            'text': 'For [[1t|2]] turn(s), you have a [[1|75]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[1m|5]]%. Attack the enemy 5 times, dealing Physical DMG equal to [[0|23]]% of their Max HP per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_17.webp'
@@ -5269,7 +5443,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +2%',
-        'v': 0.02
+        'vi': {
+          '0': 0.02
+        }
       },
       {
         'label': 'SP cost -1',
@@ -5297,7 +5473,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'Tiptoe Tiptoe',
-          'desc': '',
+          'desc': 'Moves for 10 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
@@ -5318,7 +5494,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Tiptoe Tiptoe',
-          'desc': '',
+          'desc': 'Moves for 18 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
@@ -5448,7 +5624,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Terra Burst',
-        'desc': 'Your Crit Rate is increased by [[1|50]]% for 1 turn(s). Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK.',
+        'desc': 'Your Crit Rate is increased by [[1|50]]% for [[1t|1]] turn(s). Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK.',
         'cooldown': 5,
         'tiers': [
           {
@@ -5457,7 +5633,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 350,
             'turns': 1,
-            'text': 'Your Crit Rate is increased by [[1|50]]% for 1 turn(s). Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK.'
+            'text': 'Your Crit Rate is increased by [[1|50]]% for [[1t|1]] turn(s). Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -5465,7 +5642,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 400,
             'turns': 1,
-            'text': 'Your Crit Rate is increased by [[1|50]]% for 1 turn(s). Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK.'
+            'text': 'Your Crit Rate is increased by [[1|50]]% for [[1t|1]] turn(s). Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -5473,7 +5651,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 450,
             'turns': 1,
-            'text': 'Your Crit Rate is increased by [[1|50]]% for 1 turn(s). Deal X Physical DMG to the enemy equal to [[0|450]]% of your ATK.'
+            'text': 'Your Crit Rate is increased by [[1|50]]% for [[1t|1]] turn(s). Deal X Physical DMG to the enemy equal to [[0|450]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -5481,7 +5660,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 500,
             'turns': 1,
-            'text': 'Your Crit Rate is increased by [[1|50]]% for 1 turn(s). Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK.'
+            'text': 'Your Crit Rate is increased by [[1|50]]% for [[1t|1]] turn(s). Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -5489,7 +5669,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 550,
             'turns': 1,
-            'text': 'Your Crit Rate is increased by [[1|50]]% for 1 turn(s). Deal X Physical DMG to the enemy equal to [[0|550]]% of your ATK.'
+            'text': 'Your Crit Rate is increased by [[1|50]]% for [[1t|1]] turn(s). Deal X Physical DMG to the enemy equal to [[0|550]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -5497,7 +5678,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 600,
             'turns': 1,
-            'text': 'Your Crit Rate is increased by [[1|50]]% for 1 turn(s). Deal X Physical DMG to the enemy equal to [[0|600]]% of your ATK.'
+            'text': 'Your Crit Rate is increased by [[1|50]]% for [[1t|1]] turn(s). Deal X Physical DMG to the enemy equal to [[0|600]]% of your ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_103.webp'
@@ -5506,7 +5688,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       },
       {
         'label': 'SP cost -1',
@@ -5514,7 +5698,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/506/icon.webp',
@@ -5545,7 +5731,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Repayment of the Cat',
-          'desc': '',
+          'desc': 'You can dispatch Ratshu, the Ruler of Rats to fetch you a bit more useful items. The dispatch ends at 9:00 AM (KST).',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
@@ -5559,7 +5745,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Repayment of the Cat',
-          'desc': '',
+          'desc': 'You can dispatch Ratshu, the Ruler of Rats and Catshu, the Guardian of the Cheese to fetch you very useful items. The dispatch ends at 9:00 AM (KST).',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
@@ -5689,7 +5875,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Silent Fury',
-        'desc': 'Restore 1 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for 4 turn(s).',
+        'desc': 'Restore 1 SP to allies and reduce the enemy\'s SP by 1 each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for [[2t|4]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -5698,7 +5884,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 1,
             'turns': 4,
-            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for 4 turn(s).'
+            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by 1 each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for [[2t|4]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 1,
@@ -5706,7 +5893,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 2,
             'turns': 4,
-            'text': 'Restore 2 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for 4 turn(s).'
+            'text': 'Restore 2 SP to allies and reduce the enemy\'s SP by 2 each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for [[2t|4]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 2,
@@ -5714,7 +5902,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 3,
             'turns': 4,
-            'text': 'Restore 3 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for 4 turn(s).'
+            'text': 'Restore 3 SP to allies and reduce the enemy\'s SP by 3 each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for [[2t|4]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 3,
@@ -5722,7 +5911,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 3,
             'turns': 4,
-            'text': 'Restore 3 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for 4 turn(s).'
+            'text': 'Restore 3 SP to allies and reduce the enemy\'s SP by 3 each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for [[2t|4]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 4,
@@ -5730,7 +5920,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 4,
             'turns': 4,
-            'text': 'Restore 4 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for 4 turn(s).'
+            'text': 'Restore 4 SP to allies and reduce the enemy\'s SP by 4 each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for [[2t|4]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 5,
@@ -5738,7 +5929,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 5,
             'turns': 4,
-            'text': 'Restore 5 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for 4 turn(s).'
+            'text': 'Restore 5 SP to allies and reduce the enemy\'s SP by 5 each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|25]]% of your Magic ATK. Apply Silence to the enemy for [[2t|4]] turn(s).',
+            'tk': '2'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_18.webp'
@@ -5753,11 +5945,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +100%',
-        'v': 1.0
+        'vi': {
+          '0': 1.0
+        }
       },
       {
-        'label': 'Buff value +100%',
-        'v': 1.0
+        'label': 'Buff value, second number +100%',
+        'vi': {
+          '0m': 1.0
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/601/icon.webp',
@@ -5788,7 +5984,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Repayment of the Cat',
-          'desc': '',
+          'desc': 'You can dispatch Ratshu, the Ruler of Rats to fetch you a bit more useful items. The dispatch ends at 9:00 AM (KST).',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
@@ -5802,7 +5998,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Repayment of the Cat',
-          'desc': '',
+          'desc': 'You can dispatch Ratshu, the Ruler of Rats and Catshu, the Guardian of the Cheese to fetch you very useful items. The dispatch ends at 9:00 AM (KST).',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
@@ -5936,7 +6132,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'The Arrival of the Cloud Dragon',
-        'desc': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-35]]% for 2 turn(s). If the enemy is a Magic Type, reduce their Magic ATK by =6=% for =5= turn(s) instead.',
+        'desc': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-35]]% for [[2t|2]] turn(s). If the enemy is a Magic Type, reduce their Magic ATK by [[2c|-35]]% for [[2ct|2]] turn(s) instead.',
         'cooldown': 5,
         'tiers': [
           {
@@ -5945,7 +6141,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 25,
             'turns': 2,
-            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-35]]% for 2 turn(s). If the enemy is a Magic Type, reduce their Magic ATK by =6=% for =5= turn(s) instead.'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-35]]% for [[2t|2]] turn(s). If the enemy is a Magic Type, reduce their Magic ATK by [[2c|-35]]% for [[2ct|2]] turn(s) instead.',
+            'tk': '2'
           },
           {
             'rank': 1,
@@ -5953,7 +6150,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 25,
             'turns': 2,
-            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-45]]% for 2 turn(s). If the enemy is a Magic Type, reduce their Magic ATK by =6=% for =5= turn(s) instead.'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-45]]% for [[2t|2]] turn(s). If the enemy is a Magic Type, reduce their Magic ATK by [[2c|-45]]% for [[2ct|2]] turn(s) instead.',
+            'tk': '2'
           },
           {
             'rank': 2,
@@ -5961,7 +6159,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 25,
             'turns': 2,
-            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-54]]% for 2 turn(s). If the enemy is a Magic Type, reduce their Magic ATK by =6=% for =5= turn(s) instead.'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-54]]% for [[2t|2]] turn(s). If the enemy is a Magic Type, reduce their Magic ATK by [[2c|-54]]% for [[2ct|2]] turn(s) instead.',
+            'tk': '2'
           },
           {
             'rank': 3,
@@ -5969,7 +6168,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 25,
             'turns': 2,
-            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-54]]% for 2 turn(s). If the enemy is a Magic Type, reduce their Magic ATK by =6=% for =5= turn(s) instead.'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-54]]% for [[2t|2]] turn(s). If the enemy is a Magic Type, reduce their Magic ATK by [[2c|-54]]% for [[2ct|2]] turn(s) instead.',
+            'tk': '2'
           },
           {
             'rank': 4,
@@ -5977,7 +6177,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 25,
             'turns': 2,
-            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-62]]% for 2 turn(s). If the enemy is a Magic Type, reduce their Magic ATK by =6=% for =5= turn(s) instead.'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-62]]% for [[2t|2]] turn(s). If the enemy is a Magic Type, reduce their Magic ATK by [[2c|-62]]% for [[2ct|2]] turn(s) instead.',
+            'tk': '2'
           },
           {
             'rank': 5,
@@ -5985,7 +6186,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 25,
             'turns': 2,
-            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-70]]% for 2 turn(s). If the enemy is a Magic Type, reduce their Magic ATK by =6=% for =5= turn(s) instead.'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Remove Stat Reinforcement effects from the enemy. Reduce the enemy\'s ATK by [[2|-70]]% for [[2t|2]] turn(s). If the enemy is a Magic Type, reduce their Magic ATK by [[2c|-70]]% for [[2ct|2]] turn(s) instead.',
+            'tk': '2'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_19.webp'
@@ -5993,8 +6195,11 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Duration +2 turns',
-        't': 2
+        'label': 'Duration +2 turns, Conditional effect duration +2 turns',
+        'vi': {
+          '2t': 2,
+          '2ct': 2
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -6021,29 +6226,36 @@ export const brownDust2Units = [
       'mark': '0',
       'skills': [
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
           'value': null,
           'catalyst': 20,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
         },
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
         },
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
           'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
         },
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
+          'value': null,
+          'catalyst': 5,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
+        },
+        {
+          'name': 'Space Jump',
+          'desc': 'You can create a Magic Circle and travel to other Magic Circles in every Map.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
@@ -6170,7 +6382,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Terra Drain',
-        'desc': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|220]]% of your Magic ATK per hit.',
+        'desc': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by 3 each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|220]]% of your Magic ATK per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -6179,7 +6391,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': null,
             'turns': null,
-            'text': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|220]]% of your Magic ATK per hit.'
+            'text': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by 3 each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|220]]% of your Magic ATK per hit.'
           },
           {
             'rank': 1,
@@ -6187,7 +6399,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': null,
             'turns': null,
-            'text': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|250]]% of your Magic ATK per hit.'
+            'text': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by 3 each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|250]]% of your Magic ATK per hit.'
           },
           {
             'rank': 2,
@@ -6195,7 +6407,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': null,
             'turns': null,
-            'text': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|280]]% of your Magic ATK per hit.'
+            'text': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by 3 each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|280]]% of your Magic ATK per hit.'
           },
           {
             'rank': 3,
@@ -6203,7 +6415,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|280]]% of your Magic ATK per hit.'
+            'text': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by 3 each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|280]]% of your Magic ATK per hit.'
           },
           {
             'rank': 4,
@@ -6211,7 +6423,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|310]]% of your Magic ATK per hit.'
+            'text': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by 3 each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|310]]% of your Magic ATK per hit.'
           },
           {
             'rank': 5,
@@ -6219,7 +6431,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|340]]% of your Magic ATK per hit.'
+            'text': 'Heal yourself for X equal to [[2|35]]% of your Max HP. Reduce the enemy\'s SP by 3 each time an attack hits an enemy. Attack the enemy 3 times, dealing X Magic DMG equal to [[1|340]]% of your Magic ATK per hit.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_20.webp'
@@ -6261,29 +6473,36 @@ export const brownDust2Units = [
       'mark': '0',
       'skills': [
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
           'value': null,
           'catalyst': 20,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
         },
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
         },
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
           'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
         },
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
+          'value': null,
+          'catalyst': 5,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
+        },
+        {
+          'name': 'Space Jump',
+          'desc': 'You can create a Magic Circle and travel to other Magic Circles in every Map.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
@@ -6406,7 +6625,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Dream Eater',
-        'desc': 'Restore 1 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for 4 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|75]]% of your Magic ATK per hit.',
+        'desc': 'Restore 1 SP to allies and reduce the enemy\'s SP by 1 each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for [[1t|4]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|75]]% of your Magic ATK per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -6415,7 +6634,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': 4,
-            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for 4 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|75]]% of your Magic ATK per hit.'
+            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by 1 each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for [[1t|4]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|75]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -6423,7 +6643,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': 4,
-            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for 4 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|100]]% of your Magic ATK per hit.'
+            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by 1 each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for [[1t|4]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|100]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -6431,7 +6652,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': 4,
-            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for 4 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|125]]% of your Magic ATK per hit.'
+            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by 1 each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for [[1t|4]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|125]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -6439,7 +6661,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': 4,
-            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for 4 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|150]]% of your Magic ATK per hit.'
+            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by 1 each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for [[1t|4]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|150]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -6447,7 +6670,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': 4,
-            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for 4 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|175]]% of your Magic ATK per hit.'
+            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by 1 each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for [[1t|4]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|175]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -6455,7 +6679,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': 4,
-            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by X each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for 4 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|200]]% of your Magic ATK per hit.'
+            'text': 'Restore 1 SP to allies and reduce the enemy\'s SP by 1 each time an attack hits an enemy. Reduce enemy Magic Resistance by [[1|-15]]% for [[1t|4]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[2|200]]% of your Magic ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_102.webp'
@@ -6501,29 +6726,36 @@ export const brownDust2Units = [
       'mark': '0',
       'skills': [
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
           'value': null,
           'catalyst': 20,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
         },
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
         },
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
           'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
         },
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
+          'value': null,
+          'catalyst': 5,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
+        },
+        {
+          'name': 'Space Jump',
+          'desc': 'You can create a Magic Circle and travel to other Magic Circles in every Map.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
@@ -6704,11 +6936,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       },
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       },
       {
         'label': 'SP cost -1',
@@ -6735,29 +6971,36 @@ export const brownDust2Units = [
       'mark': '0',
       'skills': [
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
           'value': null,
           'catalyst': 20,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
         },
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
         },
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
           'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
         },
         {
-          'name': '',
+          'name': 'Space Jump',
           'desc': 'You can create a Magic Circle and travel only to other Magic Circles in a Safe Zone.',
+          'value': null,
+          'catalyst': 5,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
+        },
+        {
+          'name': 'Space Jump',
+          'desc': 'You can create a Magic Circle and travel to other Magic Circles in every Map.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_15_s.webp'
@@ -6880,7 +7123,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Honeymoon Getaway',
-        'desc': 'Your Magic ATK is increased by [[1|50]]% for 6 turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK.',
+        'desc': 'Your Magic ATK is increased by [[1|50]]% for [[1t|6]] turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK.',
         'cooldown': 5,
         'tiers': [
           {
@@ -6889,7 +7132,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 400,
             'turns': 6,
-            'text': 'Your Magic ATK is increased by [[1|50]]% for 6 turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK.'
+            'text': 'Your Magic ATK is increased by [[1|50]]% for [[1t|6]] turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -6897,7 +7141,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 400,
             'turns': 6,
-            'text': 'Your Magic ATK is increased by [[1|50]]% for 6 turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK.'
+            'text': 'Your Magic ATK is increased by [[1|50]]% for [[1t|6]] turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -6905,7 +7150,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 450,
             'turns': 6,
-            'text': 'Your Magic ATK is increased by [[1|50]]% for 6 turn(s). Deal X Magic DMG to the enemy equal to [[0|450]]% of your Magic ATK.'
+            'text': 'Your Magic ATK is increased by [[1|50]]% for [[1t|6]] turn(s). Deal X Magic DMG to the enemy equal to [[0|450]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -6913,7 +7159,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 500,
             'turns': 6,
-            'text': 'Your Magic ATK is increased by [[1|50]]% for 6 turn(s). Deal X Magic DMG to the enemy equal to [[0|500]]% of your Magic ATK.'
+            'text': 'Your Magic ATK is increased by [[1|50]]% for [[1t|6]] turn(s). Deal X Magic DMG to the enemy equal to [[0|500]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -6921,7 +7168,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 550,
             'turns': 6,
-            'text': 'Your Magic ATK is increased by [[1|50]]% for 6 turn(s). Deal X Magic DMG to the enemy equal to [[0|550]]% of your Magic ATK.'
+            'text': 'Your Magic ATK is increased by [[1|50]]% for [[1t|6]] turn(s). Deal X Magic DMG to the enemy equal to [[0|550]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -6929,7 +7177,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 600,
             'turns': 6,
-            'text': 'Your Magic ATK is increased by [[1|50]]% for 6 turn(s). Deal X Magic DMG to the enemy equal to [[0|600]]% of your Magic ATK.'
+            'text': 'Your Magic ATK is increased by [[1|50]]% for [[1t|6]] turn(s). Deal X Magic DMG to the enemy equal to [[0|600]]% of your Magic ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_166.webp'
@@ -6950,7 +7199,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/708/icon.webp',
@@ -6973,35 +7224,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff024_Mark',
       'skills': [
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 10 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
-          'desc': '',
+          'name': 'Stepping on the Clouds',
+          'desc': 'For 12 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 25,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 14 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 20,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 16 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 20 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 10,
@@ -7125,7 +7376,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Dagger Dance',
-        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. Apply Burn to the enemy for 7 turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK.',
+        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. Apply Burn to the enemy for [[1t|7]] turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK.',
         'cooldown': 5,
         'tiers': [
           {
@@ -7134,7 +7385,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 40,
             'turns': 7,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. Apply Burn to the enemy for 7 turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. Apply Burn to the enemy for [[1t|7]] turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -7142,7 +7394,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 60,
             'turns': 7,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. Apply Burn to the enemy for 7 turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. Apply Burn to the enemy for [[1t|7]] turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -7150,7 +7403,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 75,
             'turns': 7,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit. Apply Burn to the enemy for 7 turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit. Apply Burn to the enemy for [[1t|7]] turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -7158,7 +7412,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 75,
             'turns': 7,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit. Apply Burn to the enemy for 7 turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit. Apply Burn to the enemy for [[1t|7]] turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -7166,7 +7421,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 75,
             'turns': 7,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit. Apply Burn to the enemy for 7 turn(s), dealing X Physical DMG equal to [[1|195]]% of your ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit. Apply Burn to the enemy for [[1t|7]] turn(s), dealing X Physical DMG equal to [[1|195]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -7174,7 +7430,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 75,
             'turns': 7,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit. Apply Burn to the enemy for 7 turn(s), dealing X Physical DMG equal to [[1|240]]% of your ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit. Apply Burn to the enemy for [[1t|7]] turn(s), dealing X Physical DMG equal to [[1|240]]% of your ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_21.webp'
@@ -7183,7 +7440,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +35%',
-        'v': 0.35
+        'vi': {
+          '0': 0.35
+        }
       },
       {
         'label': 'Buff value +50%',
@@ -7218,35 +7477,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff024_Mark',
       'skills': [
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 10 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
-          'desc': '',
+          'name': 'Stepping on the Clouds',
+          'desc': 'For 12 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 25,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 14 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 20,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 16 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 20 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 10,
@@ -7350,7 +7609,7 @@ export const brownDust2Units = [
       'skill': [],
       'bonding': [
         {
-          'effect': 'Skill buff value +8%',
+          'effect': 'Skill buff value +10%',
           'count': 1
         },
         {
@@ -7364,56 +7623,62 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Break Bullet',
-        'desc': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. Reduce enemy DEF by [[1|-25]]% for 4 turn(s).',
+        'desc': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. If the enemy has a DoT, instead deal X Physical DMG equal to [[0c|100]]% of your ATK. Reduce enemy DEF by [[1|-30]]% for [[1t|4]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
             'rank': 0,
             'tier': 'Base',
-            'sp': 5,
-            'value': 40,
+            'sp': 4,
+            'value': 50,
             'turns': 4,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. Reduce enemy DEF by [[1|-25]]% for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. If the enemy has a DoT, instead deal X Physical DMG equal to [[0c|100]]% of your ATK. Reduce enemy DEF by [[1|-30]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
             'tier': 'Base',
-            'sp': 5,
-            'value': 48,
+            'sp': 4,
+            'value': 60,
             'turns': 4,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|48]]% of your ATK per hit. Reduce enemy DEF by [[1|-25]]% for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. If the enemy has a DoT, instead deal X Physical DMG equal to [[0c|120]]% of your ATK. Reduce enemy DEF by [[1|-30]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
             'tier': 'Base',
-            'sp': 5,
-            'value': 56,
+            'sp': 4,
+            'value': 70,
             'turns': 4,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|56]]% of your ATK per hit. Reduce enemy DEF by [[1|-25]]% for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. If the enemy has a DoT, instead deal X Physical DMG equal to [[0c|140]]% of your ATK. Reduce enemy DEF by [[1|-30]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
             'tier': 'High',
-            'sp': 4,
-            'value': 56,
+            'sp': 3,
+            'value': 70,
             'turns': 4,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|56]]% of your ATK per hit. Reduce enemy DEF by [[1|-25]]% for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. If the enemy has a DoT, instead deal X Physical DMG equal to [[0c|140]]% of your ATK. Reduce enemy DEF by [[1|-30]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
             'tier': 'High',
-            'sp': 4,
-            'value': 64,
+            'sp': 3,
+            'value': 80,
             'turns': 4,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|64]]% of your ATK per hit. Reduce enemy DEF by [[1|-25]]% for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. If the enemy has a DoT, instead deal X Physical DMG equal to [[0c|160]]% of your ATK. Reduce enemy DEF by [[1|-30]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
             'tier': 'Highest',
-            'sp': 4,
-            'value': 72,
+            'sp': 3,
+            'value': 90,
             'turns': 4,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|72]]% of your ATK per hit. Reduce enemy DEF by [[1|-25]]% for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. If the enemy has a DoT, instead deal X Physical DMG equal to [[0c|180]]% of your ATK. Reduce enemy DEF by [[1|-30]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_22.webp'
@@ -7421,8 +7686,11 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +8%',
-        'v': 0.08
+        'label': 'Buff value +10%, Conditional effect +20%',
+        'vi': {
+          '0': 0.1,
+          '0c': 0.2
+        }
       },
       {
         'label': 'Buff value -10%',
@@ -7457,35 +7725,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff024_Mark',
       'skills': [
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 10 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
-          'desc': '',
+          'name': 'Stepping on the Clouds',
+          'desc': 'For 12 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 25,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 14 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 20,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 16 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 20 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 10,
@@ -7613,7 +7881,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Secret Service',
-        'desc': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your ATK is increased by [[2|50]]% for 4 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|120]]% of your ATK per hit.',
+        'desc': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|2]] times. Your ATK is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|120]]% of your ATK per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -7622,7 +7890,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 120,
             'turns': 2,
-            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your ATK is increased by [[2|50]]% for 4 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|120]]% of your ATK per hit.'
+            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|2]] times. Your ATK is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|120]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -7630,7 +7899,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 120,
             'turns': 2,
-            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your ATK is increased by [[2|50]]% for 4 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|120]]% of your ATK per hit.'
+            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|2]] times. Your ATK is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|120]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -7638,7 +7908,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 140,
             'turns': 2,
-            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your ATK is increased by [[2|50]]% for 4 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|140]]% of your ATK per hit.'
+            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|2]] times. Your ATK is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|140]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -7646,7 +7917,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 160,
             'turns': 2,
-            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your ATK is increased by [[2|50]]% for 4 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|160]]% of your ATK per hit.'
+            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|2]] times. Your ATK is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|160]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -7654,7 +7926,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 180,
             'turns': 2,
-            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your ATK is increased by [[2|50]]% for 4 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|180]]% of your ATK per hit.'
+            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|2]] times. Your ATK is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|180]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -7662,7 +7935,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 200,
             'turns': 2,
-            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your ATK is increased by [[2|50]]% for 4 turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit.'
+            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|2]] times. Your ATK is increased by [[2|50]]% for [[2t|4]] turn(s). Attack the enemy 2 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_112.webp'
@@ -7671,15 +7945,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '2t': 2
+        }
       },
       {
         'label': 'Duration +1 turns',
-        't': 1
+        'vi': {
+          '1t': 1
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/806/icon.webp',
@@ -7702,35 +7982,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff024_Mark',
       'skills': [
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 10 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
-          'desc': '',
+          'name': 'Stepping on the Clouds',
+          'desc': 'For 12 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 25,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 14 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 20,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 16 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_24_s.webp'
         },
         {
-          'name': 'Maid Footwork',
+          'name': 'Stepping on the Clouds',
           'desc': 'For 20 seconds, Dash skill recharge speed is increased by 95%.',
           'value': null,
           'catalyst': 10,
@@ -7854,7 +8134,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Secret Order',
-        'desc': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for 2 turn(s), dealing X Physical DMG equal to [[1|250]]% of your ATK. Apply a X% DoT Vulnerability to the enemy for 4 turn(s).',
+        'desc': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for [[1t|2]] turn(s), dealing X Physical DMG equal to [[1|250]]% of your ATK. Apply a [[2|150]]% DoT Vulnerability to the enemy for [[2t|4]] turn(s).',
         'cooldown': 3,
         'tiers': [
           {
@@ -7863,7 +8143,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 150,
             'turns': 2,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for 2 turn(s), dealing X Physical DMG equal to [[1|250]]% of your ATK. Apply a X% DoT Vulnerability to the enemy for 4 turn(s).'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for [[1t|2]] turn(s), dealing X Physical DMG equal to [[1|250]]% of your ATK. Apply a [[2|150]]% DoT Vulnerability to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -7871,7 +8152,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 150,
             'turns': 2,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for 2 turn(s), dealing X Physical DMG equal to [[1|250]]% of your ATK. Apply a X% DoT Vulnerability to the enemy for 4 turn(s).'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for [[1t|2]] turn(s), dealing X Physical DMG equal to [[1|250]]% of your ATK. Apply a [[2|150]]% DoT Vulnerability to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -7879,7 +8161,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 150,
             'turns': 2,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for 2 turn(s), dealing X Physical DMG equal to [[1|350]]% of your ATK. Apply a X% DoT Vulnerability to the enemy for 4 turn(s).'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for [[1t|2]] turn(s), dealing X Physical DMG equal to [[1|350]]% of your ATK. Apply a [[2|150]]% DoT Vulnerability to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -7887,7 +8170,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 150,
             'turns': 2,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for 2 turn(s), dealing X Physical DMG equal to [[1|350]]% of your ATK. Apply a X% DoT Vulnerability to the enemy for 4 turn(s).'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for [[1t|2]] turn(s), dealing X Physical DMG equal to [[1|350]]% of your ATK. Apply a [[2|200]]% DoT Vulnerability to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -7895,7 +8179,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 150,
             'turns': 2,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for 2 turn(s), dealing X Physical DMG equal to [[1|450]]% of your ATK. Apply a X% DoT Vulnerability to the enemy for 4 turn(s).'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for [[1t|2]] turn(s), dealing X Physical DMG equal to [[1|450]]% of your ATK. Apply a [[2|200]]% DoT Vulnerability to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -7903,7 +8188,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 150,
             'turns': 2,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for 2 turn(s), dealing X Physical DMG equal to [[1|450]]% of your ATK. Apply a X% DoT Vulnerability to the enemy for 4 turn(s).'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Apply Burn to the enemy for [[1t|2]] turn(s), dealing X Physical DMG equal to [[1|450]]% of your ATK. Apply a [[2|250]]% DoT Vulnerability to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_174.webp'
@@ -8057,7 +8343,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Steady Hands',
-        'desc': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).',
+        'desc': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -8066,7 +8352,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 100,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -8074,7 +8361,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 100,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -8082,7 +8370,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 125,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -8090,7 +8379,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 125,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -8098,7 +8388,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 175,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|175]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|175]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -8106,7 +8397,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 250,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|250]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|250]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_23.webp'
@@ -8115,7 +8407,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +70%',
-        'v': 0.7
+        'vi': {
+          '0': 0.7
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/901/icon.webp',
@@ -8145,7 +8439,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'How Much Is It Again?',
-          'desc': '',
+          'desc': 'Bargain with the shopkeeper for a 40% discount on items with an 100% chance.',
           'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_16_s.webp'
@@ -8293,7 +8587,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'The Sword Fortress',
-        'desc': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|400]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for 4 turn(s).',
+        'desc': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|400]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for [[1t|4]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -8302,7 +8596,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 400,
             'turns': 4,
-            'text': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|400]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for 4 turn(s).'
+            'text': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|400]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -8310,7 +8605,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 465,
             'turns': 4,
-            'text': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|465]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for 4 turn(s).'
+            'text': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|465]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -8318,7 +8614,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 530,
             'turns': 4,
-            'text': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|530]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for 4 turn(s).'
+            'text': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|530]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -8326,7 +8623,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 530,
             'turns': 4,
-            'text': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|530]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for 4 turn(s).'
+            'text': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|530]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -8334,7 +8632,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 595,
             'turns': 4,
-            'text': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|595]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for 4 turn(s).'
+            'text': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|595]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -8342,7 +8641,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 660,
             'turns': 4,
-            'text': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|660]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for 4 turn(s).'
+            'text': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|660]]% of your ATK. Apply a [[1|50]]% Barrier to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_24.webp'
@@ -8351,7 +8651,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       },
       {
         'label': 'SP cost -1',
@@ -8392,7 +8694,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'How Much Is It Again?',
-          'desc': '',
+          'desc': 'Bargain with the shopkeeper for a 40% discount on items with an 100% chance.',
           'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_16_s.webp'
@@ -8536,7 +8838,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Continuous Blossom Flying Sword',
-        'desc': 'Your ATK is increased by [[1|100]]% for 2 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit.',
+        'desc': 'Your ATK is increased by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -8545,7 +8847,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 25,
             'turns': 2,
-            'text': 'Your ATK is increased by [[1|100]]% for 2 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit.'
+            'text': 'Your ATK is increased by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -8553,7 +8856,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 30,
             'turns': 2,
-            'text': 'Your ATK is increased by [[1|100]]% for 2 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit.'
+            'text': 'Your ATK is increased by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -8561,7 +8865,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 30,
             'turns': 4,
-            'text': 'Your ATK is increased by [[1|150]]% for 4 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit.'
+            'text': 'Your ATK is increased by [[1|150]]% for [[1t|4]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -8569,7 +8874,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 35,
             'turns': 4,
-            'text': 'Your ATK is increased by [[1|150]]% for 4 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit.'
+            'text': 'Your ATK is increased by [[1|150]]% for [[1t|4]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -8577,7 +8883,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 40,
             'turns': 4,
-            'text': 'Your ATK is increased by [[1|150]]% for 4 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.'
+            'text': 'Your ATK is increased by [[1|150]]% for [[1t|4]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -8585,7 +8892,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 40,
             'turns': 6,
-            'text': 'Your ATK is increased by [[1|200]]% for 6 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.'
+            'text': 'Your ATK is increased by [[1|200]]% for [[1t|6]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_98.webp'
@@ -8594,11 +8902,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +2%',
-        'v': 0.02
+        'vi': {
+          '0': 0.02
+        }
       },
       {
         'label': 'Buff value +2%',
-        'v': 0.02
+        'vi': {
+          '0': 0.02
+        }
       },
       {
         'label': 'Buff value +25%',
@@ -8635,7 +8947,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'How Much Is It Again?',
-          'desc': '',
+          'desc': 'Bargain with the shopkeeper for a 40% discount on items with an 100% chance.',
           'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_16_s.webp'
@@ -8783,7 +9095,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'The Punisher',
-        'desc': 'Apply an Energy Guard (X) to yourself equal to [[1|400]]% of your ATK. This effect wears off after being hit 3 times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit.',
+        'desc': 'Apply an Energy Guard (X) to yourself equal to [[1|400]]% of your ATK. This effect wears off after being hit [[1t|3]] times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit.',
         'cooldown': 9,
         'tiers': [
           {
@@ -8792,7 +9104,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 45,
             'turns': 3,
-            'text': 'Apply an Energy Guard (X) to yourself equal to [[1|400]]% of your ATK. This effect wears off after being hit 3 times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit.'
+            'text': 'Apply an Energy Guard (X) to yourself equal to [[1|400]]% of your ATK. This effect wears off after being hit [[1t|3]] times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -8800,7 +9113,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 67,
             'turns': 3,
-            'text': 'Apply an Energy Guard (X) to yourself equal to [[1|400]]% of your ATK. This effect wears off after being hit 3 times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|67]]% of your ATK per hit.'
+            'text': 'Apply an Energy Guard (X) to yourself equal to [[1|400]]% of your ATK. This effect wears off after being hit [[1t|3]] times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|67]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -8808,7 +9122,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 67,
             'turns': 4,
-            'text': 'Apply an Energy Guard (X) to yourself equal to [[1|550]]% of your ATK. This effect wears off after being hit 4 times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|67]]% of your ATK per hit.'
+            'text': 'Apply an Energy Guard (X) to yourself equal to [[1|550]]% of your ATK. This effect wears off after being hit [[1t|4]] times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|67]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -8816,7 +9131,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 67,
             'turns': 4,
-            'text': 'Apply an Energy Guard (X) to yourself equal to [[1|550]]% of your ATK. This effect wears off after being hit 4 times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|67]]% of your ATK per hit.'
+            'text': 'Apply an Energy Guard (X) to yourself equal to [[1|550]]% of your ATK. This effect wears off after being hit [[1t|4]] times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|67]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -8824,7 +9140,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 85,
             'turns': 4,
-            'text': 'Apply an Energy Guard (X) to yourself equal to [[1|550]]% of your ATK. This effect wears off after being hit 4 times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|85]]% of your ATK per hit.'
+            'text': 'Apply an Energy Guard (X) to yourself equal to [[1|550]]% of your ATK. This effect wears off after being hit [[1t|4]] times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|85]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -8832,7 +9149,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 85,
             'turns': 5,
-            'text': 'Apply an Energy Guard (X) to yourself equal to [[1|700]]% of your ATK. This effect wears off after being hit 5 times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|85]]% of your ATK per hit.'
+            'text': 'Apply an Energy Guard (X) to yourself equal to [[1|700]]% of your ATK. This effect wears off after being hit [[1t|5]] times. Attack the enemy 5 times, dealing X Physical DMG equal to [[0|85]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_25.webp'
@@ -8845,11 +9163,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '1t': 2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/1004/icon.webp',
@@ -8880,7 +9202,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'How Much Is It Again?',
-          'desc': '',
+          'desc': 'Bargain with the shopkeeper for a 40% discount on items with an 100% chance.',
           'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_16_s.webp'
@@ -9086,11 +9408,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       },
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/1006/icon.webp',
@@ -9113,28 +9439,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff027_Mark',
       'skills': [
         {
-          'name': '',
+          'name': 'Don\'t get in my way...!',
           'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 10',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
         },
         {
-          'name': '',
+          'name': 'Don\'t get in my way...!',
           'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 15',
           'value': null,
           'catalyst': 45,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
         },
         {
-          'name': '',
+          'name': 'Don\'t get in my way...!',
+          'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 20',
+          'value': null,
+          'catalyst': 35,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
+        },
+        {
+          'name': 'Don\'t get in my way...!',
           'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 25',
           'value': null,
           'catalyst': 25,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
         },
         {
-          'name': '',
+          'name': 'Don\'t get in my way...!',
           'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 30',
           'value': null,
           'catalyst': 15,
@@ -9262,7 +9595,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Berserk Smash',
-        'desc': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|75]]% of your ATK.',
+        'desc': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|50]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|75]]% of your ATK.',
         'cooldown': 3,
         'tiers': [
           {
@@ -9271,7 +9604,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|75]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|50]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|75]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 1,
@@ -9279,7 +9613,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|50]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 2,
@@ -9287,7 +9622,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|75]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 3,
@@ -9295,7 +9631,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|75]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 4,
@@ -9303,7 +9640,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|125]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|125]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 5,
@@ -9311,7 +9649,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|175]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|125]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|175]]% of your ATK.',
+            'tk': '2'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_26.webp'
@@ -9325,8 +9664,10 @@ export const brownDust2Units = [
         }
       },
       {
-        'label': 'Buff value +25%',
-        'v': 0.25
+        'label': 'Buff value, second number +25%',
+        'vi': {
+          '0m': 0.25
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/1101/icon.webp',
@@ -9349,28 +9690,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff027_Mark',
       'skills': [
         {
-          'name': '',
+          'name': 'Don\'t get in my way...!',
           'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 10',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
         },
         {
-          'name': '',
+          'name': 'Don\'t get in my way...!',
           'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 15',
           'value': null,
           'catalyst': 45,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
         },
         {
-          'name': '',
+          'name': 'Don\'t get in my way...!',
+          'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 20',
+          'value': null,
+          'catalyst': 35,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
+        },
+        {
+          'name': 'Don\'t get in my way...!',
           'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 25',
           'value': null,
           'catalyst': 25,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
         },
         {
-          'name': '',
+          'name': 'Don\'t get in my way...!',
           'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 30',
           'value': null,
           'catalyst': 15,
@@ -9498,7 +9846,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'I-I\'ll Help!',
-        'desc': 'For 4 turn(s), increase each ally\'s ATK or Magic ATK by [[0|50]]%, depending on their attack type. Heal allies at the end of each turn for 4 turn(s), equal to [[1|25]]% of your Current HP.',
+        'desc': 'For [[0t|4]] turn(s), increase each ally\'s ATK or Magic ATK by [[0|50]]%, depending on their attack type. Heal allies at the end of each turn for [[1t|4]] turn(s), equal to [[1|25]]% of your Current HP.',
         'cooldown': 5,
         'tiers': [
           {
@@ -9507,7 +9855,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 50,
             'turns': 4,
-            'text': 'For 4 turn(s), increase each ally\'s ATK or Magic ATK by [[0|50]]%, depending on their attack type. Heal allies at the end of each turn for 4 turn(s), equal to [[1|25]]% of your Current HP.'
+            'text': 'For [[0t|4]] turn(s), increase each ally\'s ATK or Magic ATK by [[0|50]]%, depending on their attack type. Heal allies at the end of each turn for [[1t|4]] turn(s), equal to [[1|25]]% of your Current HP.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -9515,7 +9864,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 50,
             'turns': 4,
-            'text': 'For 4 turn(s), increase each ally\'s ATK or Magic ATK by [[0|50]]%, depending on their attack type. Heal allies at the end of each turn for 4 turn(s), equal to [[1|25]]% of your Current HP.'
+            'text': 'For [[0t|4]] turn(s), increase each ally\'s ATK or Magic ATK by [[0|50]]%, depending on their attack type. Heal allies at the end of each turn for [[1t|4]] turn(s), equal to [[1|25]]% of your Current HP.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -9523,7 +9873,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 70,
             'turns': 4,
-            'text': 'For 4 turn(s), increase each ally\'s ATK or Magic ATK by [[0|70]]%, depending on their attack type. Heal allies at the end of each turn for 4 turn(s), equal to [[1|25]]% of your Current HP.'
+            'text': 'For [[0t|4]] turn(s), increase each ally\'s ATK or Magic ATK by [[0|70]]%, depending on their attack type. Heal allies at the end of each turn for [[1t|4]] turn(s), equal to [[1|25]]% of your Current HP.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -9531,7 +9882,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 70,
             'turns': 4,
-            'text': 'For 4 turn(s), increase each ally\'s ATK or Magic ATK by [[0|70]]%, depending on their attack type. Heal allies at the end of each turn for 4 turn(s), equal to [[1|50]]% of your Current HP.'
+            'text': 'For [[0t|4]] turn(s), increase each ally\'s ATK or Magic ATK by [[0|70]]%, depending on their attack type. Heal allies at the end of each turn for [[1t|4]] turn(s), equal to [[1|50]]% of your Current HP.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -9539,7 +9891,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 90,
             'turns': 4,
-            'text': 'For 4 turn(s), increase each ally\'s ATK or Magic ATK by [[0|90]]%, depending on their attack type. Heal allies at the end of each turn for 4 turn(s), equal to [[1|50]]% of your Current HP.'
+            'text': 'For [[0t|4]] turn(s), increase each ally\'s ATK or Magic ATK by [[0|90]]%, depending on their attack type. Heal allies at the end of each turn for [[1t|4]] turn(s), equal to [[1|50]]% of your Current HP.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -9547,7 +9900,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 110,
             'turns': 4,
-            'text': 'For 4 turn(s), increase each ally\'s ATK or Magic ATK by [[0|110]]%, depending on their attack type. Heal allies at the end of each turn for 4 turn(s), equal to [[1|50]]% of your Current HP.'
+            'text': 'For [[0t|4]] turn(s), increase each ally\'s ATK or Magic ATK by [[0|110]]%, depending on their attack type. Heal allies at the end of each turn for [[1t|4]] turn(s), equal to [[1|50]]% of your Current HP.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_113.webp'
@@ -9555,8 +9909,11 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +10%',
-        'v': 0.1
+        'label': 'Buff value +10%, Conditional effect +10%',
+        'vi': {
+          '0': 0.1,
+          '0c': 0.1
+        }
       },
       {
         'label': 'Buff value +25%',
@@ -9585,28 +9942,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff027_Mark',
       'skills': [
         {
-          'name': '',
+          'name': 'Don\'t get in my way...!',
           'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 10',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
         },
         {
-          'name': '',
+          'name': 'Don\'t get in my way...!',
           'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 15',
           'value': null,
           'catalyst': 45,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
         },
         {
-          'name': '',
+          'name': 'Don\'t get in my way...!',
+          'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 20',
+          'value': null,
+          'catalyst': 35,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
+        },
+        {
+          'name': 'Don\'t get in my way...!',
           'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 25',
           'value': null,
           'catalyst': 25,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
         },
         {
-          'name': '',
+          'name': 'Don\'t get in my way...!',
           'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 30',
           'value': null,
           'catalyst': 15,
@@ -9730,7 +10094,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'P-Proud to Show Skin!',
-        'desc': 'Apply an Augmentation effect to allies for 4 turn(s), increasing their damage dealt by [[0|500]]% when attacking enemies with a Chain count of 5 or less.',
+        'desc': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing their damage dealt by [[0|100]]% when attacking enemies with a Chain count of 5 or less.',
         'cooldown': 5,
         'tiers': [
           {
@@ -9739,7 +10103,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing their damage dealt by [[0|500]]% when attacking enemies with a Chain count of 5 or less.'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing their damage dealt by [[0|100]]% when attacking enemies with a Chain count of 5 or less.'
           },
           {
             'rank': 1,
@@ -9747,7 +10111,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing their damage dealt by [[0|500]]% when attacking enemies with a Chain count of 5 or less.'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing their damage dealt by [[0|100]]% when attacking enemies with a Chain count of 5 or less.'
           },
           {
             'rank': 2,
@@ -9755,7 +10119,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing their damage dealt by [[0|500]]% when attacking enemies with a Chain count of 5 or less.'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing their damage dealt by [[0|120]]% when attacking enemies with a Chain count of 5 or less.'
           },
           {
             'rank': 3,
@@ -9763,7 +10127,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to allies for 8 turn(s), increasing their damage dealt by [[0|500]]% when attacking enemies with a Chain count of 5 or less.'
+            'text': 'Apply an Augmentation effect to allies for [[0t|8]] turn(s), increasing their damage dealt by [[0|120]]% when attacking enemies with a Chain count of 5 or less.'
           },
           {
             'rank': 4,
@@ -9771,7 +10135,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to allies for 8 turn(s), increasing their damage dealt by [[0|500]]% when attacking enemies with a Chain count of 5 or less.'
+            'text': 'Apply an Augmentation effect to allies for [[0t|8]] turn(s), increasing their damage dealt by [[0|140]]% when attacking enemies with a Chain count of 5 or less.'
           },
           {
             'rank': 5,
@@ -9779,7 +10143,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 2,
             'turns': null,
-            'text': 'Apply an Augmentation effect to allies for 8 turn(s), increasing their damage dealt by [[0|500]]% when attacking enemies with a Chain count of 5 or less.'
+            'text': 'Apply an Augmentation effect to allies for [[0t|8]] turn(s), increasing their damage dealt by [[0|160]]% when attacking enemies with a Chain count of 5 or less.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_131.webp'
@@ -9788,7 +10152,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'SP cost -1',
@@ -9796,7 +10162,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/1107/icon.webp',
@@ -9834,7 +10202,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Falling into Hubby\'s arms♡',
-          'desc': '',
+          'desc': 'Boosts the movement speed by 25% for 21 seconds.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
@@ -9969,7 +10337,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Air Piercing',
-        'desc': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|18]]% of your ATK per stack. Can stack up to X times.',
+        'desc': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|18]]% of your ATK per stack. Can stack up to 10 times.',
         'cooldown': 3,
         'tiers': [
           {
@@ -9978,7 +10346,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 30,
             'turns': 5,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|18]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|18]]% of your ATK per stack. Can stack up to 10 times.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -9986,7 +10355,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 30,
             'turns': 5,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|25]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|25]]% of your ATK per stack. Can stack up to 10 times.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -9994,7 +10364,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 30,
             'turns': 5,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|31]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|31]]% of your ATK per stack. Can stack up to 10 times.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -10002,7 +10373,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 30,
             'turns': 5,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|31]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|31]]% of your ATK per stack. Can stack up to 10 times.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -10010,7 +10382,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 30,
             'turns': 5,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|36]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|36]]% of your ATK per stack. Can stack up to 10 times.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -10018,7 +10391,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 30,
             'turns': 5,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|41]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|41]]% of your ATK per stack. Can stack up to 10 times.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_27.webp'
@@ -10027,7 +10401,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +4%',
@@ -10075,7 +10451,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Falling into Hubby\'s arms♡',
-          'desc': '',
+          'desc': 'Boosts the movement speed by 25% for 21 seconds.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
@@ -10216,7 +10592,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Fire Execution',
-        'desc': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|20]]% of your ATK per stack. Can stack up to X times.',
+        'desc': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|20]]% of your ATK per stack. Can stack up to 10 times.',
         'cooldown': 3,
         'tiers': [
           {
@@ -10225,7 +10601,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 35,
             'turns': 5,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|20]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|20]]% of your ATK per stack. Can stack up to 10 times.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -10233,7 +10610,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 35,
             'turns': 5,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|28]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|28]]% of your ATK per stack. Can stack up to 10 times.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -10241,7 +10619,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 47,
             'turns': 5,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|47]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|28]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|47]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|28]]% of your ATK per stack. Can stack up to 10 times.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -10249,7 +10628,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 47,
             'turns': 5,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|47]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|28]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|47]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|28]]% of your ATK per stack. Can stack up to 10 times.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -10257,7 +10637,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 47,
             'turns': 5,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|47]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|35]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|47]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|35]]% of your ATK per stack. Can stack up to 10 times.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -10265,7 +10646,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 55,
             'turns': 5,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|55]]% of your ATK per hit. Apply a stacking Burn to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|35]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|55]]% of your ATK per hit. Apply a stacking Burn to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|35]]% of your ATK per stack. Can stack up to 10 times.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_93.webp'
@@ -10274,7 +10656,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Buff value +5%',
@@ -10284,7 +10668,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '1t': 2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/1206/icon.webp',
@@ -10322,7 +10708,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Falling into Hubby\'s arms♡',
-          'desc': '',
+          'desc': 'Boosts the movement speed by 25% for 21 seconds.',
           'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
@@ -10463,7 +10849,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Maid Love♡Fire',
-        'desc': 'Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead.',
+        'desc': 'Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|700]]% of your ATK instead.',
         'cooldown': 5,
         'tiers': [
           {
@@ -10472,7 +10858,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 400,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|700]]% of your ATK instead.'
           },
           {
             'rank': 1,
@@ -10480,7 +10866,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 400,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|750]]% of your ATK instead.'
           },
           {
             'rank': 2,
@@ -10488,7 +10874,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 475,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|475]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|475]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|875]]% of your ATK instead.'
           },
           {
             'rank': 3,
@@ -10496,7 +10882,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 475,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|475]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|475]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|925]]% of your ATK instead.'
           },
           {
             'rank': 4,
@@ -10504,7 +10890,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 550,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|550]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|550]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|1050]]% of your ATK instead.'
           },
           {
             'rank': 5,
@@ -10512,7 +10898,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 550,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|550]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|550]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|1100]]% of your ATK instead.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_110.webp'
@@ -10656,7 +11042,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Jump Shot',
-        'desc': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).',
+        'desc': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -10665,7 +11051,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 100,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -10673,7 +11060,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 100,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -10681,7 +11069,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 125,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -10689,7 +11078,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 125,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -10697,7 +11087,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 175,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|175]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|175]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -10705,7 +11096,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 250,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|250]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|250]]% of your ATK per hit. Reduce enemy ATK by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_28.webp'
@@ -10714,7 +11106,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +70%',
-        'v': 0.7
+        'vi': {
+          '0': 0.7
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/1301/icon.webp',
@@ -10884,7 +11278,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Shield Slam',
-        'desc': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+        'desc': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|25]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
         'cooldown': 7,
         'tiers': [
           {
@@ -10893,7 +11287,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|25]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 1,
@@ -10901,7 +11296,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|25]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 2,
@@ -10909,7 +11305,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|35]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 3,
@@ -10917,7 +11314,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|35]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 4,
@@ -10925,7 +11323,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|50]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 5,
@@ -10933,7 +11332,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 6,
-            'text': 'Restore 4 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 4 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|50]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_29.webp'
@@ -10941,8 +11341,10 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +20%',
-        'v': 0.2
+        'label': 'Buff value, second number +20%',
+        'vi': {
+          '0m': 0.2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/1401/icon.webp',
@@ -11047,7 +11449,18 @@ export const brownDust2Units = [
         }
       }
     ],
-    'awakening': [],
+    'awakening': [
+      {
+        'stat': 'Magic RES',
+        'value': 3,
+        'pct': true
+      },
+      {
+        'stat': 'HP',
+        'value': 11,
+        'pct': true
+      }
+    ],
     'potential': {
       'permanent': [
         {
@@ -11306,7 +11719,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Drain Dagger',
-        'desc': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|50]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).',
+        'desc': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|50]]% of your ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -11315,7 +11728,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 2,
             'turns': 2,
-            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|50]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|50]]% of your ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 1,
@@ -11323,7 +11737,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 2,
             'turns': 2,
-            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|50]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|50]]% of your ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 2,
@@ -11331,7 +11746,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 2,
             'turns': 2,
-            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|70]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|70]]% of your ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 3,
@@ -11339,7 +11755,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 2,
             'turns': 2,
-            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|70]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|70]]% of your ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 4,
@@ -11347,7 +11764,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 2,
             'turns': 2,
-            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|110]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|110]]% of your ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 5,
@@ -11355,7 +11773,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 3,
             'turns': 2,
-            'text': 'Restore 3 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|110]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Restore 3 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|110]]% of your ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_31.webp'
@@ -11388,28 +11807,28 @@ export const brownDust2Units = [
         {
           'name': 'Glutti Adventurer',
           'desc': 'Greedy Patty, Troublesome Rusty can bring you useful items.\\nDispatch ends at 09 a.m. (KST)',
-          'value': 64,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
         },
         {
           'name': 'Glutti Adventurer',
           'desc': 'Greedy Patty, Troublesome Rusty, Sassy Dusty can bring you useful items.\\nDispatch ends at 09 a.m. (KST)',
-          'value': 64,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
         },
         {
           'name': 'Glutti Adventurer',
           'desc': 'Greedy Patty, Troublesome Rusty, Sassy Dusty can bring you useful items.\\nDispatch ends at 09 a.m. (KST)',
-          'value': 15936,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
         },
         {
           'name': 'Glutti Adventurer',
           'desc': 'Greedy Patty, Troublesome Rusty, Sassy Dusty can bring you a bit more useful items.\\nDispatch ends at 09 a.m. (KST)',
-          'value': 64,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
         },
@@ -11538,7 +11957,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Elemental Reverse',
-        'desc': 'Apply an Aura to yourself for 8 turn(s). Allies within the Aura gain a X% increase in Property DMG and a X% increase in Crit Rate.',
+        'desc': 'Apply an Aura to yourself for [[0t|8]] turn(s). Allies within the Aura gain a [[0a|100]]% increase in Property DMG and a [[0am|20]]% increase in Crit Rate.',
         'cooldown': 9,
         'tiers': [
           {
@@ -11547,7 +11966,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'Apply an Aura to yourself for 8 turn(s). Allies within the Aura gain a X% increase in Property DMG and a X% increase in Crit Rate.'
+            'text': 'Apply an Aura to yourself for [[0t|8]] turn(s). Allies within the Aura gain a [[0a|100]]% increase in Property DMG and a [[0am|20]]% increase in Crit Rate.'
           },
           {
             'rank': 1,
@@ -11555,7 +11974,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'Apply an Aura to yourself for 8 turn(s). Allies within the Aura gain a X% increase in Property DMG and a X% increase in Crit Rate.'
+            'text': 'Apply an Aura to yourself for [[0t|8]] turn(s). Allies within the Aura gain a [[0a|140]]% increase in Property DMG and a [[0am|20]]% increase in Crit Rate.'
           },
           {
             'rank': 2,
@@ -11563,7 +11982,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'Apply an Aura to yourself for 8 turn(s). Allies within the Aura gain a X% increase in Property DMG and a X% increase in Crit Rate.'
+            'text': 'Apply an Aura to yourself for [[0t|8]] turn(s). Allies within the Aura gain a [[0a|170]]% increase in Property DMG and a [[0am|20]]% increase in Crit Rate.'
           },
           {
             'rank': 3,
@@ -11571,7 +11990,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': null,
-            'text': 'Apply an Aura to yourself for 8 turn(s). Allies within the Aura gain a X% increase in Property DMG and a X% increase in Crit Rate.'
+            'text': 'Apply an Aura to yourself for [[0t|8]] turn(s). Allies within the Aura gain a [[0a|170]]% increase in Property DMG and a [[0am|20]]% increase in Crit Rate.'
           },
           {
             'rank': 4,
@@ -11579,7 +11998,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': null,
-            'text': 'Apply an Aura to yourself for 8 turn(s). Allies within the Aura gain a X% increase in Property DMG and a X% increase in Crit Rate.'
+            'text': 'Apply an Aura to yourself for [[0t|8]] turn(s). Allies within the Aura gain a [[0a|170]]% increase in Property DMG and a [[0am|30]]% increase in Crit Rate.'
           },
           {
             'rank': 5,
@@ -11587,13 +12006,19 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': null,
-            'text': 'Apply an Aura to yourself for 8 turn(s). Allies within the Aura gain a X% increase in Property DMG and a X% increase in Crit Rate.'
+            'text': 'Apply an Aura to yourself for [[0t|8]] turn(s). Allies within the Aura gain a [[0a|200]]% increase in Property DMG and a [[0am|30]]% increase in Crit Rate.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_35.webp'
       }
     ],
     'bonding': [
+      {
+        'label': 'Extra effect +20%',
+        'vi': {
+          '0a': 0.2
+        }
+      },
       {
         'label': 'Cooldown -2 turns',
         'c': 2
@@ -11621,28 +12046,28 @@ export const brownDust2Units = [
         {
           'name': 'Glutti Adventurer',
           'desc': 'Greedy Patty, Troublesome Rusty can bring you useful items.\\nDispatch ends at 09 a.m. (KST)',
-          'value': 64,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
         },
         {
           'name': 'Glutti Adventurer',
           'desc': 'Greedy Patty, Troublesome Rusty, Sassy Dusty can bring you useful items.\\nDispatch ends at 09 a.m. (KST)',
-          'value': 64,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
         },
         {
           'name': 'Glutti Adventurer',
           'desc': 'Greedy Patty, Troublesome Rusty, Sassy Dusty can bring you useful items.\\nDispatch ends at 09 a.m. (KST)',
-          'value': 15936,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
         },
         {
           'name': 'Glutti Adventurer',
           'desc': 'Greedy Patty, Troublesome Rusty, Sassy Dusty can bring you a bit more useful items.\\nDispatch ends at 09 a.m. (KST)',
-          'value': 64,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
         },
@@ -11767,7 +12192,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Magical Field Expansion',
-        'desc': 'Preemptive ActionUse Allied Zone Summon to create X Magic Amplifier ET001.',
+        'desc': 'Preemptive ActionUse Allied Zone Summon to create 1 Magic Amplifier ET001.',
         'cooldown': 15,
         'tiers': [
           {
@@ -11776,7 +12201,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 5030,
             'turns': null,
-            'text': 'Preemptive ActionUse Allied Zone Summon to create X Magic Amplifier ET001.'
+            'text': 'Preemptive ActionUse Allied Zone Summon to create 1 Magic Amplifier ET001.'
           },
           {
             'rank': 1,
@@ -11784,7 +12209,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 5031,
             'turns': null,
-            'text': 'Preemptive ActionUse Allied Zone Summon to create X Magic Amplifier ET001.'
+            'text': 'Preemptive ActionUse Allied Zone Summon to create 1 Magic Amplifier ET001.'
           },
           {
             'rank': 2,
@@ -11792,7 +12217,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 5032,
             'turns': null,
-            'text': 'Preemptive ActionUse Allied Zone Summon to create X Magic Amplifier ET001.'
+            'text': 'Preemptive ActionUse Allied Zone Summon to create 1 Magic Amplifier ET001.'
           },
           {
             'rank': 3,
@@ -11800,7 +12225,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 5033,
             'turns': null,
-            'text': 'Preemptive ActionUse Allied Zone Summon to create X Magic Amplifier ET001.'
+            'text': 'Preemptive ActionUse Allied Zone Summon to create 1 Magic Amplifier ET001.'
           },
           {
             'rank': 4,
@@ -11808,7 +12233,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 5034,
             'turns': null,
-            'text': 'Preemptive ActionUse Allied Zone Summon to create X Magic Amplifier ET001.'
+            'text': 'Preemptive ActionUse Allied Zone Summon to create 1 Magic Amplifier ET001.'
           },
           {
             'rank': 5,
@@ -11816,7 +12241,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 5035,
             'turns': null,
-            'text': 'Preemptive ActionUse Allied Zone Summon to create X Magic Amplifier ET001.'
+            'text': 'Preemptive ActionUse Allied Zone Summon to create 1 Magic Amplifier ET001.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_191.webp'
@@ -11854,28 +12279,28 @@ export const brownDust2Units = [
         {
           'name': 'Glutti Adventurer',
           'desc': 'Greedy Patty, Troublesome Rusty can bring you useful items.\\nDispatch ends at 09 a.m. (KST)',
-          'value': 64,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
         },
         {
           'name': 'Glutti Adventurer',
           'desc': 'Greedy Patty, Troublesome Rusty, Sassy Dusty can bring you useful items.\\nDispatch ends at 09 a.m. (KST)',
-          'value': 64,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
         },
         {
           'name': 'Glutti Adventurer',
           'desc': 'Greedy Patty, Troublesome Rusty, Sassy Dusty can bring you useful items.\\nDispatch ends at 09 a.m. (KST)',
-          'value': 15936,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
         },
         {
           'name': 'Glutti Adventurer',
           'desc': 'Greedy Patty, Troublesome Rusty, Sassy Dusty can bring you a bit more useful items.\\nDispatch ends at 09 a.m. (KST)',
-          'value': 64,
+          'value': null,
           'catalyst': 5,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_18_s.webp'
         },
@@ -12000,7 +12425,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Champagne Shower',
-        'desc': 'Apply an Aura to yourself for 2 turn(s). Allies within the Aura gain an Energy Guard equal to X% of your Magic ATK, which regenerates each turn.',
+        'desc': 'Apply an Aura to yourself for [[0t|2]] turn(s). Allies within the Aura gain an Energy Guard equal to [[0a|500]]% of your Magic ATK, which regenerates each turn.',
         'cooldown': 5,
         'tiers': [
           {
@@ -12009,7 +12434,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': null,
-            'text': 'Apply an Aura to yourself for 2 turn(s). Allies within the Aura gain an Energy Guard equal to X% of your Magic ATK, which regenerates each turn.'
+            'text': 'Apply an Aura to yourself for [[0t|2]] turn(s). Allies within the Aura gain an Energy Guard equal to [[0a|500]]% of your Magic ATK, which regenerates each turn.'
           },
           {
             'rank': 1,
@@ -12017,7 +12442,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': null,
-            'text': 'Apply an Aura to yourself for 2 turn(s). Allies within the Aura gain an Energy Guard equal to X% of your Magic ATK, which regenerates each turn.'
+            'text': 'Apply an Aura to yourself for [[0t|2]] turn(s). Allies within the Aura gain an Energy Guard equal to [[0a|500]]% of your Magic ATK, which regenerates each turn.'
           },
           {
             'rank': 2,
@@ -12025,7 +12450,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': null,
-            'text': 'Apply an Aura to yourself for 2 turn(s). Allies within the Aura gain an Energy Guard equal to X% of your Magic ATK, which regenerates each turn.'
+            'text': 'Apply an Aura to yourself for [[0t|2]] turn(s). Allies within the Aura gain an Energy Guard equal to [[0a|650]]% of your Magic ATK, which regenerates each turn.'
           },
           {
             'rank': 3,
@@ -12033,7 +12458,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': null,
-            'text': 'Apply an Aura to yourself for 2 turn(s). Allies within the Aura gain an Energy Guard equal to X% of your Magic ATK, which regenerates each turn.'
+            'text': 'Apply an Aura to yourself for [[0t|2]] turn(s). Allies within the Aura gain an Energy Guard equal to [[0a|800]]% of your Magic ATK, which regenerates each turn.'
           },
           {
             'rank': 4,
@@ -12041,7 +12466,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': null,
-            'text': 'Apply an Aura to yourself for 2 turn(s). Allies within the Aura gain an Energy Guard equal to X% of your Magic ATK, which regenerates each turn.'
+            'text': 'Apply an Aura to yourself for [[0t|2]] turn(s). Allies within the Aura gain an Energy Guard equal to [[0a|800]]% of your Magic ATK, which regenerates each turn.'
           },
           {
             'rank': 5,
@@ -12049,13 +12474,28 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': null,
-            'text': 'Apply an Aura to yourself for 2 turn(s). Allies within the Aura gain an Energy Guard equal to X% of your Magic ATK, which regenerates each turn.'
+            'text': 'Apply an Aura to yourself for [[0t|2]] turn(s). Allies within the Aura gain an Energy Guard equal to [[0a|1000]]% of your Magic ATK, which regenerates each turn.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_104.webp'
       }
     ],
-    'bonding': [],
+    'bonding': [
+      {
+        'label': 'Extra effect +50%, Extra effect, second number +50%',
+        'vi': {
+          '0a': 0.5,
+          '0am': 0.5
+        }
+      },
+      {
+        'label': 'Extra effect +50%, Extra effect, second number +50%',
+        'vi': {
+          '0a': 0.5,
+          '0am': 0.5
+        }
+      }
+    ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/2406/icon.webp',
     'body': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/2406/body.webp',
     'skillCard': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillart/002406.webp'
@@ -12355,7 +12795,18 @@ export const brownDust2Units = [
         }
       }
     ],
-    'awakening': [],
+    'awakening': [
+      {
+        'stat': 'Magic RES',
+        'value': 3,
+        'pct': true
+      },
+      {
+        'stat': 'HP',
+        'value': 11,
+        'pct': true
+      }
+    ],
     'potential': {
       'permanent': [
         {
@@ -12402,7 +12853,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Prayer of the Sanctuary',
-        'desc': 'Ally Magic ATK is increased by [[0|25]]% for 6 turn(s). Ally Crit Rate is increased by [[1|30]]% for 6 turn(s).',
+        'desc': 'Ally Magic ATK is increased by [[0|25]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|30]]% for [[1t|6]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -12411,7 +12862,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 25,
             'turns': 6,
-            'text': 'Ally Magic ATK is increased by [[0|25]]% for 6 turn(s). Ally Crit Rate is increased by [[1|30]]% for 6 turn(s).'
+            'text': 'Ally Magic ATK is increased by [[0|25]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|30]]% for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -12419,7 +12871,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 40,
             'turns': 6,
-            'text': 'Ally Magic ATK is increased by [[0|40]]% for 6 turn(s). Ally Crit Rate is increased by [[1|30]]% for 6 turn(s).'
+            'text': 'Ally Magic ATK is increased by [[0|40]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|30]]% for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -12427,7 +12880,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 40,
             'turns': 6,
-            'text': 'Ally Magic ATK is increased by [[0|40]]% for 6 turn(s). Ally Crit Rate is increased by [[1|30]]% for 6 turn(s).'
+            'text': 'Ally Magic ATK is increased by [[0|40]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|30]]% for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -12435,7 +12889,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 55,
             'turns': 6,
-            'text': 'Ally Magic ATK is increased by [[0|55]]% for 6 turn(s). Ally Crit Rate is increased by [[1|30]]% for 6 turn(s).'
+            'text': 'Ally Magic ATK is increased by [[0|55]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|30]]% for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -12443,7 +12898,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 55,
             'turns': 6,
-            'text': 'Ally Magic ATK is increased by [[0|55]]% for 6 turn(s). Ally Crit Rate is increased by [[1|35]]% for 6 turn(s).'
+            'text': 'Ally Magic ATK is increased by [[0|55]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|35]]% for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -12451,7 +12907,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 70,
             'turns': 6,
-            'text': 'Ally Magic ATK is increased by [[0|70]]% for 6 turn(s). Ally Crit Rate is increased by [[1|35]]% for 6 turn(s).'
+            'text': 'Ally Magic ATK is increased by [[0|70]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|35]]% for [[1t|6]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_118.webp'
@@ -12460,7 +12917,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3101/icon.webp',
@@ -12653,11 +13112,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +75%',
-        'v': 0.75
+        'vi': {
+          '0': 0.75
+        }
       },
       {
         'label': 'Buff value +75%',
-        'v': 0.75
+        'vi': {
+          '0': 0.75
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3201/icon.webp',
@@ -12792,7 +13255,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Explosive Dive!',
-        'desc': 'Your Magic ATK is increased by [[1|60]]% for 4 turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|200]]% of your Magic ATK per hit.',
+        'desc': 'Your Magic ATK is increased by [[1|60]]% for [[1t|4]] turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|200]]% of your Magic ATK per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -12801,7 +13264,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 200,
             'turns': 4,
-            'text': 'Your Magic ATK is increased by [[1|60]]% for 4 turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|200]]% of your Magic ATK per hit.'
+            'text': 'Your Magic ATK is increased by [[1|60]]% for [[1t|4]] turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|200]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -12809,7 +13273,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 200,
             'turns': 4,
-            'text': 'Your Magic ATK is increased by [[1|60]]% for 4 turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|200]]% of your Magic ATK per hit.'
+            'text': 'Your Magic ATK is increased by [[1|60]]% for [[1t|4]] turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|200]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -12817,7 +13282,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 215,
             'turns': 4,
-            'text': 'Your Magic ATK is increased by [[1|80]]% for 4 turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|215]]% of your Magic ATK per hit.'
+            'text': 'Your Magic ATK is increased by [[1|80]]% for [[1t|4]] turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|215]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -12825,7 +13291,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 250,
             'turns': 4,
-            'text': 'Your Magic ATK is increased by [[1|80]]% for 4 turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|250]]% of your Magic ATK per hit.'
+            'text': 'Your Magic ATK is increased by [[1|80]]% for [[1t|4]] turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|250]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -12833,7 +13300,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 265,
             'turns': 4,
-            'text': 'Your Magic ATK is increased by [[1|100]]% for 4 turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|265]]% of your Magic ATK per hit.'
+            'text': 'Your Magic ATK is increased by [[1|100]]% for [[1t|4]] turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|265]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -12841,7 +13309,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 300,
             'turns': 4,
-            'text': 'Your Magic ATK is increased by [[1|100]]% for 4 turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|300]]% of your Magic ATK per hit.'
+            'text': 'Your Magic ATK is increased by [[1|100]]% for [[1t|4]] turn(s). Attack the enemy 2 times, dealing X Magic DMG equal to [[0|300]]% of your Magic ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_129.webp'
@@ -12850,11 +13319,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       },
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -12993,56 +13466,56 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'EMP Flash',
-        'desc': 'Deal X Magic DMG to the enemy equal to [[0|75]]% of your Magic ATK. Damage increases by 50% per target.',
+        'desc': 'Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK. Damage increases by [[0m|75]]% per target.',
         'cooldown': 9,
         'tiers': [
           {
             'rank': 0,
             'tier': 'Base',
             'sp': 7,
-            'value': 50,
+            'value': 300,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|75]]% of your Magic ATK. Damage increases by 50% per target.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK. Damage increases by [[0m|75]]% per target.'
           },
           {
             'rank': 1,
             'tier': 'Base',
             'sp': 6,
-            'value': 50,
+            'value': 300,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|75]]% of your Magic ATK. Damage increases by 50% per target.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK. Damage increases by [[0m|75]]% per target.'
           },
           {
             'rank': 2,
             'tier': 'Base',
             'sp': 6,
-            'value': 50,
+            'value': 300,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|95]]% of your Magic ATK. Damage increases by 50% per target.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK. Damage increases by [[0m|95]]% per target.'
           },
           {
             'rank': 3,
             'tier': 'High',
             'sp': 6,
-            'value': 50,
+            'value': 300,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|115]]% of your Magic ATK. Damage increases by 50% per target.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK. Damage increases by [[0m|115]]% per target.'
           },
           {
             'rank': 4,
             'tier': 'High',
             'sp': 6,
-            'value': 50,
+            'value': 300,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|135]]% of your Magic ATK. Damage increases by 50% per target.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK. Damage increases by [[0m|135]]% per target.'
           },
           {
             'rank': 5,
             'tier': 'Highest',
             'sp': 6,
-            'value': 50,
+            'value': 300,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|155]]% of your Magic ATK. Damage increases by 50% per target.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK. Damage increases by [[0m|155]]% per target.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_149.webp'
@@ -13050,12 +13523,16 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +10%',
-        'v': 0.1
+        'label': 'Buff value, second number +10%',
+        'vi': {
+          '0m': 0.1
+        }
       },
       {
-        'label': 'Buff value +10%',
-        'v': 0.1
+        'label': 'Buff value, second number +10%',
+        'vi': {
+          '0m': 0.1
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3203/icon.webp',
@@ -13190,7 +13667,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Gatekeeper\'s Power',
-        'desc': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|100]]%. If you already have an Augmentation effect, increase Crit DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.',
+        'desc': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|100]]%. If you already have an Augmentation effect, increase Crit DMG by [[1c|200]]% for [[1ct|6]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.',
         'cooldown': 3,
         'tiers': [
           {
@@ -13199,7 +13676,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 125,
             'turns': 6,
-            'text': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|100]]%. If you already have an Augmentation effect, increase Crit DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|100]]%. If you already have an Augmentation effect, increase Crit DMG by [[1c|200]]% for [[1ct|6]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -13207,7 +13685,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 125,
             'turns': 6,
-            'text': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|100]]%. If you already have an Augmentation effect, increase Crit DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|100]]%. If you already have an Augmentation effect, increase Crit DMG by [[1c|200]]% for [[1ct|6]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -13215,7 +13694,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 125,
             'turns': 6,
-            'text': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|125]]%. If you already have an Augmentation effect, increase Crit DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|125]]%. If you already have an Augmentation effect, increase Crit DMG by [[1c|250]]% for [[1ct|6]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -13223,7 +13703,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 150,
             'turns': 6,
-            'text': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|125]]%. If you already have an Augmentation effect, increase Crit DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|125]]%. If you already have an Augmentation effect, increase Crit DMG by [[1c|250]]% for [[1ct|6]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -13231,7 +13712,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 150,
             'turns': 6,
-            'text': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|150]]%. If you already have an Augmentation effect, increase Crit DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|150]]%. If you already have an Augmentation effect, increase Crit DMG by [[1c|300]]% for [[1ct|6]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -13239,7 +13721,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 175,
             'turns': 6,
-            'text': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|150]]%. If you already have an Augmentation effect, increase Crit DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|175]]% of your ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|150]]%. If you already have an Augmentation effect, increase Crit DMG by [[1c|300]]% for [[1ct|6]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|175]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_142.webp'
@@ -13248,15 +13731,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3301/icon.webp',
@@ -13391,7 +13880,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'You Started It!',
-        'desc': 'Increase your ATK by [[1|50]]% for 6 turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
+        'desc': 'Increase your ATK by [[1|50]]% for [[1t|6]] turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by [[1c|50]]% for [[1ct|2]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
         'cooldown': 3,
         'tiers': [
           {
@@ -13400,7 +13889,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 100,
             'turns': 6,
-            'text': 'Increase your ATK by [[1|50]]% for 6 turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.'
+            'text': 'Increase your ATK by [[1|50]]% for [[1t|6]] turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by [[1c|50]]% for [[1ct|2]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -13408,7 +13898,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 100,
             'turns': 6,
-            'text': 'Increase your ATK by [[1|50]]% for 6 turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.'
+            'text': 'Increase your ATK by [[1|50]]% for [[1t|6]] turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by [[1c|50]]% for [[1ct|2]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -13416,7 +13907,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 120,
             'turns': 6,
-            'text': 'Increase your ATK by [[1|50]]% for 6 turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|120]]% of your ATK per hit.'
+            'text': 'Increase your ATK by [[1|50]]% for [[1t|6]] turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by [[1c|50]]% for [[1ct|2]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|120]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -13424,7 +13916,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 140,
             'turns': 10,
-            'text': 'Increase your ATK by [[1|50]]% for 10 turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|140]]% of your ATK per hit.'
+            'text': 'Increase your ATK by [[1|50]]% for [[1t|10]] turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by [[1c|50]]% for [[1ct|2]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|140]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -13432,7 +13925,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 160,
             'turns': 10,
-            'text': 'Increase your ATK by [[1|50]]% for 10 turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|160]]% of your ATK per hit.'
+            'text': 'Increase your ATK by [[1|50]]% for [[1t|10]] turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by [[1c|50]]% for [[1ct|2]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|160]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -13440,7 +13934,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 180,
             'turns': 10,
-            'text': 'Increase your ATK by [[1|50]]% for 10 turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by :6:% for :5: turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|180]]% of your ATK per hit.'
+            'text': 'Increase your ATK by [[1|50]]% for [[1t|10]] turn(s). If you\'re in a Stat Reinforcement state, increase your Property DMG by [[1c|50]]% for [[1ct|2]] turn(s) instead. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|180]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_126.webp'
@@ -13449,11 +13944,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3302/icon.webp',
@@ -13592,7 +14091,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Let Me Give It a Go',
-        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|15]]% of your ATK per hit. Simultaneously, the damage increases by 40% of your ATK for each Buff you have.',
+        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. Simultaneously, the damage increases by [[0m|15]]% of your ATK for each Buff you have.',
         'cooldown': 7,
         'tiers': [
           {
@@ -13601,7 +14100,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 40,
             'turns': null,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|15]]% of your ATK per hit. Simultaneously, the damage increases by 40% of your ATK for each Buff you have.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. Simultaneously, the damage increases by [[0m|15]]% of your ATK for each Buff you have.'
           },
           {
             'rank': 1,
@@ -13609,7 +14108,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 40,
             'turns': null,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|15]]% of your ATK per hit. Simultaneously, the damage increases by 40% of your ATK for each Buff you have.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. Simultaneously, the damage increases by [[0m|15]]% of your ATK for each Buff you have.'
           },
           {
             'rank': 2,
@@ -13617,7 +14116,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 55,
             'turns': null,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|15]]% of your ATK per hit. Simultaneously, the damage increases by 55% of your ATK for each Buff you have.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|55]]% of your ATK per hit. Simultaneously, the damage increases by [[0m|15]]% of your ATK for each Buff you have.'
           },
           {
             'rank': 3,
@@ -13625,7 +14124,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 55,
             'turns': null,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Simultaneously, the damage increases by 55% of your ATK for each Buff you have.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|55]]% of your ATK per hit. Simultaneously, the damage increases by [[0m|20]]% of your ATK for each Buff you have.'
           },
           {
             'rank': 4,
@@ -13633,7 +14132,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 70,
             'turns': null,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Simultaneously, the damage increases by 70% of your ATK for each Buff you have.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. Simultaneously, the damage increases by [[0m|20]]% of your ATK for each Buff you have.'
           },
           {
             'rank': 5,
@@ -13641,7 +14140,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 70,
             'turns': null,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Simultaneously, the damage increases by 70% of your ATK for each Buff you have.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. Simultaneously, the damage increases by [[0m|25]]% of your ATK for each Buff you have.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_145.webp'
@@ -13650,15 +14149,19 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Cooldown -2 turns',
         'c': 2
       },
       {
-        'label': 'Buff value +5%',
-        'v': 0.05
+        'label': 'Buff value, second number +5%',
+        'vi': {
+          '0m': 0.05
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3303/icon.webp',
@@ -13793,7 +14296,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Villain Persona',
-        'desc': 'Preemptive ActionUse Allied Zone Summon to create X Persona of Worship. Creates X Persona of Slander.',
+        'desc': 'Preemptive ActionUse Allied Zone Summon to create 1 Persona of Worship. Creates 1 Persona of Slander.',
         'cooldown': 3,
         'tiers': [
           {
@@ -13802,7 +14305,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 5000,
             'turns': null,
-            'text': 'Preemptive ActionUse Allied Zone Summon to create X Persona of Worship. Creates X Persona of Slander.'
+            'text': 'Preemptive ActionUse Allied Zone Summon to create 1 Persona of Worship. Creates 1 Persona of Slander.'
           },
           {
             'rank': 1,
@@ -13810,7 +14313,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 5001,
             'turns': null,
-            'text': 'Preemptive ActionUse Allied Zone Summon to create X Persona of Worship. Creates X Persona of Slander.'
+            'text': 'Preemptive ActionUse Allied Zone Summon to create 1 Persona of Worship. Creates 1 Persona of Slander.'
           },
           {
             'rank': 2,
@@ -13818,7 +14321,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 5002,
             'turns': null,
-            'text': 'Preemptive ActionUse Allied Zone Summon to create X Persona of Worship. Creates X Persona of Slander.'
+            'text': 'Preemptive ActionUse Allied Zone Summon to create 1 Persona of Worship. Creates 1 Persona of Slander.'
           },
           {
             'rank': 3,
@@ -13826,7 +14329,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 5003,
             'turns': null,
-            'text': 'Preemptive ActionUse Allied Zone Summon to create X Persona of Worship. Creates X Persona of Slander.'
+            'text': 'Preemptive ActionUse Allied Zone Summon to create 1 Persona of Worship. Creates 1 Persona of Slander.'
           },
           {
             'rank': 4,
@@ -13834,7 +14337,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 5004,
             'turns': null,
-            'text': 'Preemptive ActionUse Allied Zone Summon to create X Persona of Worship. Creates X Persona of Slander.'
+            'text': 'Preemptive ActionUse Allied Zone Summon to create 1 Persona of Worship. Creates 1 Persona of Slander.'
           },
           {
             'rank': 5,
@@ -13842,7 +14345,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 5005,
             'turns': null,
-            'text': 'Preemptive ActionUse Allied Zone Summon to create X Persona of Worship. Creates X Persona of Slander.'
+            'text': 'Preemptive ActionUse Allied Zone Summon to create 1 Persona of Worship. Creates 1 Persona of Slander.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_132.webp'
@@ -13990,7 +14493,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Daydream\'s Call',
-        'desc': 'Use Allied Zone Summon to create X Bunny Spectre.',
+        'desc': 'Use Allied Zone Summon to create 1 Bunny Spectre.',
         'cooldown': 5,
         'tiers': [
           {
@@ -13999,7 +14502,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 5020,
             'turns': null,
-            'text': 'Use Allied Zone Summon to create X Bunny Spectre.'
+            'text': 'Use Allied Zone Summon to create 1 Bunny Spectre.'
           },
           {
             'rank': 1,
@@ -14007,7 +14510,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 5021,
             'turns': null,
-            'text': 'Use Allied Zone Summon to create X Bunny Spectre.'
+            'text': 'Use Allied Zone Summon to create 1 Bunny Spectre.'
           },
           {
             'rank': 2,
@@ -14015,7 +14518,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 5022,
             'turns': null,
-            'text': 'Use Allied Zone Summon to create X Bunny Spectre.'
+            'text': 'Use Allied Zone Summon to create 1 Bunny Spectre.'
           },
           {
             'rank': 3,
@@ -14023,7 +14526,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 5023,
             'turns': null,
-            'text': 'Use Allied Zone Summon to create X Bunny Spectre.'
+            'text': 'Use Allied Zone Summon to create 1 Bunny Spectre.'
           },
           {
             'rank': 4,
@@ -14031,7 +14534,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 5024,
             'turns': null,
-            'text': 'Use Allied Zone Summon to create X Bunny Spectre.'
+            'text': 'Use Allied Zone Summon to create 1 Bunny Spectre.'
           },
           {
             'rank': 5,
@@ -14039,7 +14542,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 5025,
             'turns': null,
-            'text': 'Use Allied Zone Summon to create X Bunny Spectre.'
+            'text': 'Use Allied Zone Summon to create 1 Bunny Spectre.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_148.webp'
@@ -14191,7 +14694,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Black Order',
-        'desc': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for 2 turn(s). Apply a [[2|100]]% Summons Vulnerability to the enemy for 2 turn(s).',
+        'desc': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for [[1t|2]] turn(s). Apply a [[2|100]]% Summons Vulnerability to the enemy for [[2t|2]] turn(s).',
         'cooldown': 1,
         'tiers': [
           {
@@ -14200,7 +14703,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 100,
             'turns': 2,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for 2 turn(s). Apply a [[2|100]]% Summons Vulnerability to the enemy for 2 turn(s).'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for [[1t|2]] turn(s). Apply a [[2|100]]% Summons Vulnerability to the enemy for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -14208,7 +14712,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 100,
             'turns': 2,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for 2 turn(s). Apply a [[2|100]]% Summons Vulnerability to the enemy for 2 turn(s).'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for [[1t|2]] turn(s). Apply a [[2|100]]% Summons Vulnerability to the enemy for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -14216,7 +14721,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 125,
             'turns': 2,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|125]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for 2 turn(s). Apply a [[2|115]]% Summons Vulnerability to the enemy for 2 turn(s).'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|125]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for [[1t|2]] turn(s). Apply a [[2|115]]% Summons Vulnerability to the enemy for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -14224,7 +14730,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 150,
             'turns': 2,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|150]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for 2 turn(s). Apply a [[2|130]]% Summons Vulnerability to the enemy for 2 turn(s).'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|150]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for [[1t|2]] turn(s). Apply a [[2|130]]% Summons Vulnerability to the enemy for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -14232,7 +14739,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 175,
             'turns': 2,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|175]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for 2 turn(s). Apply a [[2|145]]% Summons Vulnerability to the enemy for 2 turn(s).'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|175]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for [[1t|2]] turn(s). Apply a [[2|145]]% Summons Vulnerability to the enemy for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -14240,7 +14748,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 200,
             'turns': 2,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for 2 turn(s). Apply a [[2|160]]% Summons Vulnerability to the enemy for 2 turn(s).'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. Apply Concentrated Fire to the Main Target enemy for [[1t|2]] turn(s). Apply a [[2|160]]% Summons Vulnerability to the enemy for [[2t|2]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_165.webp'
@@ -14396,7 +14905,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Sword of Fidelity',
-        'desc': 'Deal X Physical DMG to the enemy equal to [[0|80]]% of your ATK. Damage increases by 150% per target.',
+        'desc': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Damage increases by [[0m|80]]% per target.',
         'cooldown': 3,
         'tiers': [
           {
@@ -14405,7 +14914,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 150,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|80]]% of your ATK. Damage increases by 150% per target.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Damage increases by [[0m|80]]% per target.'
           },
           {
             'rank': 1,
@@ -14413,7 +14922,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 150,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|80]]% of your ATK. Damage increases by 150% per target.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|150]]% of your ATK. Damage increases by [[0m|80]]% per target.'
           },
           {
             'rank': 2,
@@ -14421,7 +14930,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 300,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|80]]% of your ATK. Damage increases by 300% per target.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK. Damage increases by [[0m|80]]% per target.'
           },
           {
             'rank': 3,
@@ -14429,7 +14938,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 300,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|105]]% of your ATK. Damage increases by 300% per target.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK. Damage increases by [[0m|105]]% per target.'
           },
           {
             'rank': 4,
@@ -14437,7 +14946,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 300,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|105]]% of your ATK. Damage increases by 300% per target.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK. Damage increases by [[0m|105]]% per target.'
           },
           {
             'rank': 5,
@@ -14445,7 +14954,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 300,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|130]]% of your ATK. Damage increases by 300% per target.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK. Damage increases by [[0m|130]]% per target.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_127.webp'
@@ -14453,17 +14962,234 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +10%',
-        'v': 0.1
+        'label': 'Buff value, second number +10%',
+        'vi': {
+          '0m': 0.1
+        }
       },
       {
-        'label': 'Buff value +10%',
-        'v': 0.1
+        'label': 'Buff value, second number +10%',
+        'vi': {
+          '0m': 0.1
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3501/icon.webp',
     'body': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3501/body.webp',
     'skillCard': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillart/003501.webp'
+  },
+  {
+    'id': 3502,
+    'slug': 'pure-santa-sacred-justia',
+    'name': 'Pure Santa',
+    'nameJp': 'ピュア・サンタ',
+    'nameKr': '퓨어 산타',
+    'charSlug': 'sacred-justia',
+    'charName': 'Sacred Justia',
+    'element': 3,
+    'grade': 5,
+    'vaJp': 'Azumi Waki',
+    'talent': null,
+    'stats': {
+      'hp': 101.0,
+      'physAtk': 32.0,
+      'physDef': null,
+      'critChance': 0.1,
+      'critDmg': 0.5
+    },
+    'growth': [
+      {
+        'grade': 1,
+        'cap': 20,
+        'gains': {
+          'Health': 42.0,
+          'PhysicalPower': 21.0,
+          'MagicPower': 21.0
+        }
+      },
+      {
+        'grade': 2,
+        'cap': 40,
+        'gains': {
+          'Health': 164.0,
+          'PhysicalPower': 82.0,
+          'MagicPower': 82.0
+        }
+      },
+      {
+        'grade': 3,
+        'cap': 60,
+        'gains': {
+          'Health': 366.0,
+          'PhysicalPower': 183.0,
+          'MagicPower': 183.0
+        }
+      },
+      {
+        'grade': 4,
+        'cap': 80,
+        'gains': {
+          'Health': 648.0,
+          'PhysicalPower': 324.0,
+          'MagicPower': 324.0
+        }
+      },
+      {
+        'grade': 5,
+        'cap': 100,
+        'gains': {
+          'Health': 1010.0,
+          'PhysicalPower': 505.0,
+          'MagicPower': 505.0
+        }
+      }
+    ],
+    'awakening': [
+      {
+        'stat': 'ATK',
+        'value': 12,
+        'pct': true
+      },
+      {
+        'stat': 'Light dmg',
+        'value': 10,
+        'pct': true
+      }
+    ],
+    'potential': {
+      'permanent': [
+        {
+          'stat': 'ATK',
+          'value': 11.0,
+          'pct': false,
+          'count': 4
+        },
+        {
+          'stat': 'ATK',
+          'value': 4.0,
+          'pct': false,
+          'count': 4
+        },
+        {
+          'stat': 'Crit damage',
+          'value': 14.2,
+          'pct': true,
+          'count': 2
+        },
+        {
+          'stat': 'ATK',
+          'value': 18.0,
+          'pct': false,
+          'count': 2
+        },
+        {
+          'stat': 'Light dmg',
+          'value': 15.0,
+          'pct': true,
+          'count': 2
+        }
+      ],
+      'skill': [],
+      'bonding': [
+        {
+          'effect': 'Skill buff value +50%',
+          'count': 1
+        },
+        {
+          'effect': 'Skill buff value +5%',
+          'count': 2
+        }
+      ]
+    },
+    'vaKr': 'Jung Hye-won',
+    'maxLevel': 5,
+    'skills': [
+      {
+        'name': 'Santa\'s Gift',
+        'desc': 'For [[1t|4]] turn(s), increase your ATK by [[1|15]]% per target. Apply 1 SP Cost Reduction to yourself per target for [[2t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK.',
+        'cooldown': 5,
+        'tiers': [
+          {
+            'rank': 0,
+            'tier': 'Base',
+            'sp': 6,
+            'value': 350,
+            'turns': 4,
+            'text': 'For [[1t|4]] turn(s), increase your ATK by [[1|15]]% per target. Apply 1 SP Cost Reduction to yourself per target for [[2t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK.',
+            'tk': '1'
+          },
+          {
+            'rank': 1,
+            'tier': 'Base',
+            'sp': 5,
+            'value': 350,
+            'turns': 4,
+            'text': 'For [[1t|4]] turn(s), increase your ATK by [[1|15]]% per target. Apply 1 SP Cost Reduction to yourself per target for [[2t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK.',
+            'tk': '1'
+          },
+          {
+            'rank': 2,
+            'tier': 'Base',
+            'sp': 5,
+            'value': 400,
+            'turns': 4,
+            'text': 'For [[1t|4]] turn(s), increase your ATK by [[1|20]]% per target. Apply 1 SP Cost Reduction to yourself per target for [[2t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK.',
+            'tk': '1'
+          },
+          {
+            'rank': 3,
+            'tier': 'High',
+            'sp': 5,
+            'value': 400,
+            'turns': 6,
+            'text': 'For [[1t|6]] turn(s), increase your ATK by [[1|20]]% per target. Apply 1 SP Cost Reduction to yourself per target for [[2t|6]] turn(s). Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK.',
+            'tk': '1'
+          },
+          {
+            'rank': 4,
+            'tier': 'High',
+            'sp': 5,
+            'value': 450,
+            'turns': 6,
+            'text': 'For [[1t|6]] turn(s), increase your ATK by [[1|25]]% per target. Apply 1 SP Cost Reduction to yourself per target for [[2t|6]] turn(s). Deal X Physical DMG to the enemy equal to [[0|450]]% of your ATK.',
+            'tk': '1'
+          },
+          {
+            'rank': 5,
+            'tier': 'Highest',
+            'sp': 5,
+            'value': 500,
+            'turns': 6,
+            'text': 'For [[1t|6]] turn(s), increase your ATK by [[1|30]]% per target. Apply 1 SP Cost Reduction to yourself per target for [[2t|6]] turn(s). Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK.',
+            'tk': '1'
+          }
+        ],
+        'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_226.webp'
+      }
+    ],
+    'bonding': [
+      {
+        'label': 'Buff value +50%',
+        'vi': {
+          '0': 0.5
+        }
+      },
+      {
+        'label': 'Buff value +5%',
+        'vi': {
+          '1': 0.05
+        }
+      },
+      {
+        'label': 'Buff value +5%',
+        'vi': {
+          '1': 0.05
+        }
+      }
+    ],
+    'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3502/icon.webp',
+    'body': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3502/body.webp',
+    'skillCard': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillart/003502.webp'
   },
   {
     'id': 3601,
@@ -14593,7 +15319,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Faithful Flash',
-        'desc': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|30]]% of your Magic ATK. Damage increases by 150% per target.',
+        'desc': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|150]]% of your Magic ATK. Damage increases by [[1m|30]]% per target.',
         'cooldown': 3,
         'tiers': [
           {
@@ -14602,7 +15328,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|30]]% of your Magic ATK. Damage increases by 150% per target.'
+            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|150]]% of your Magic ATK. Damage increases by [[1m|30]]% per target.'
           },
           {
             'rank': 1,
@@ -14610,7 +15336,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': null,
-            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|30]]% of your Magic ATK. Damage increases by 150% per target.'
+            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|150]]% of your Magic ATK. Damage increases by [[1m|30]]% per target.'
           },
           {
             'rank': 2,
@@ -14618,7 +15344,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': null,
-            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|34]]% of your Magic ATK. Damage increases by 170% per target.'
+            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|170]]% of your Magic ATK. Damage increases by [[1m|34]]% per target.'
           },
           {
             'rank': 3,
@@ -14626,7 +15352,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': null,
-            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|38]]% of your Magic ATK. Damage increases by 190% per target.'
+            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|190]]% of your Magic ATK. Damage increases by [[1m|38]]% per target.'
           },
           {
             'rank': 4,
@@ -14634,7 +15360,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': null,
-            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|42]]% of your Magic ATK. Damage increases by 210% per target.'
+            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|210]]% of your Magic ATK. Damage increases by [[1m|42]]% per target.'
           },
           {
             'rank': 5,
@@ -14642,7 +15368,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': null,
-            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|46]]% of your Magic ATK. Damage increases by 230% per target.'
+            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Deal X Magic DMG to the enemy equal to [[1|230]]% of your Magic ATK. Damage increases by [[1m|46]]% per target.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_134.webp'
@@ -14662,9 +15388,9 @@ export const brownDust2Units = [
         }
       },
       {
-        'label': 'Buff value +4%',
+        'label': 'Buff value, second number +4%',
         'vi': {
-          '1': 0.04
+          '1m': 0.04
         }
       }
     ],
@@ -14800,7 +15526,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Unbreakable Command',
-        'desc': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your Magic ATK is increased by [[1|50]]% for 8 turn(s).',
+        'desc': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|2]] times. Your Magic ATK is increased by [[1|50]]% for [[1t|8]] turn(s).',
         'cooldown': 9,
         'tiers': [
           {
@@ -14809,7 +15535,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': 8,
-            'text': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your Magic ATK is increased by [[1|50]]% for 8 turn(s).'
+            'text': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|2]] times. Your Magic ATK is increased by [[1|50]]% for [[1t|8]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -14817,7 +15544,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 1,
             'turns': 8,
-            'text': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your Magic ATK is increased by [[1|50]]% for 8 turn(s).'
+            'text': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|2]] times. Your Magic ATK is increased by [[1|50]]% for [[1t|8]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -14825,7 +15553,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 1,
             'turns': 8,
-            'text': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade 2 times. Your Magic ATK is increased by [[1|56]]% for 8 turn(s).'
+            'text': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|2]] times. Your Magic ATK is increased by [[1|56]]% for [[1t|8]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -14833,7 +15562,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 1,
             'turns': 8,
-            'text': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade 3 times. Your Magic ATK is increased by [[1|56]]% for 8 turn(s).'
+            'text': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|3]] times. Your Magic ATK is increased by [[1|56]]% for [[1t|8]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -14841,7 +15571,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 1,
             'turns': 8,
-            'text': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade 3 times. Your Magic ATK is increased by [[1|62]]% for 8 turn(s).'
+            'text': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|3]] times. Your Magic ATK is increased by [[1|62]]% for [[1t|8]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -14849,7 +15580,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 1,
             'turns': 8,
-            'text': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade 3 times. Your Magic ATK is increased by [[1|68]]% for 8 turn(s).'
+            'text': 'Preemptive ActionYou have a [[0|100]]% chance to evade enemy attacks until you successfully evade [[0t|3]] times. Your Magic ATK is increased by [[1|68]]% for [[1t|8]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_172.webp'
@@ -14870,7 +15602,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '1t': 2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3602/icon.webp',
@@ -15009,7 +15743,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Purging Flash',
-        'desc': 'Deal X Magic DMG equal to [[0|60]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by 150% for each additional SP consumed.',
+        'desc': 'Deal X Magic DMG equal to [[0|150]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by [[0m|60]]% for each additional SP consumed.',
         'cooldown': 3,
         'tiers': [
           {
@@ -15018,7 +15752,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 150,
             'turns': null,
-            'text': 'Deal X Magic DMG equal to [[0|60]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by 150% for each additional SP consumed.'
+            'text': 'Deal X Magic DMG equal to [[0|150]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by [[0m|60]]% for each additional SP consumed.'
           },
           {
             'rank': 1,
@@ -15026,7 +15760,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 150,
             'turns': null,
-            'text': 'Deal X Magic DMG equal to [[0|60]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by 150% for each additional SP consumed.'
+            'text': 'Deal X Magic DMG equal to [[0|150]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by [[0m|60]]% for each additional SP consumed.'
           },
           {
             'rank': 2,
@@ -15034,7 +15768,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 170,
             'turns': null,
-            'text': 'Deal X Magic DMG equal to [[0|68]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by 170% for each additional SP consumed.'
+            'text': 'Deal X Magic DMG equal to [[0|170]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by [[0m|68]]% for each additional SP consumed.'
           },
           {
             'rank': 3,
@@ -15042,7 +15776,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 190,
             'turns': null,
-            'text': 'Deal X Magic DMG equal to [[0|76]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by 190% for each additional SP consumed.'
+            'text': 'Deal X Magic DMG equal to [[0|190]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by [[0m|76]]% for each additional SP consumed.'
           },
           {
             'rank': 4,
@@ -15050,7 +15784,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 210,
             'turns': null,
-            'text': 'Deal X Magic DMG equal to [[0|84]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by 210% for each additional SP consumed.'
+            'text': 'Deal X Magic DMG equal to [[0|210]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by [[0m|84]]% for each additional SP consumed.'
           },
           {
             'rank': 5,
@@ -15058,7 +15792,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 230,
             'turns': null,
-            'text': 'Deal X Magic DMG equal to [[0|92]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by 230% for each additional SP consumed.'
+            'text': 'Deal X Magic DMG equal to [[0|230]]% of your Magic ATK. Triggers Rampage, dealing additional damage. Damage is increased by [[0m|92]]% for each additional SP consumed.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_171.webp'
@@ -15067,11 +15801,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
-        'label': 'Buff value +8%',
-        'v': 0.08
+        'label': 'Buff value, second number +8%',
+        'vi': {
+          '0m': 0.08
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3603/icon.webp',
@@ -15210,7 +15948,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Sparkle☆Shower!',
-        'desc': 'Create a Domain on the battlefield for 10 turn(s), increasing allies\' Magic ATK by [[2|60]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit.',
+        'desc': 'Create a Domain on the battlefield for [[2t|10]] turn(s), increasing allies\' Magic ATK by [[2|60]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit.',
         'cooldown': 15,
         'tiers': [
           {
@@ -15219,7 +15957,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 50,
             'turns': 10,
-            'text': 'Create a Domain on the battlefield for 10 turn(s), increasing allies\' Magic ATK by [[2|60]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit.'
+            'text': 'Create a Domain on the battlefield for [[2t|10]] turn(s), increasing allies\' Magic ATK by [[2|60]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit.',
+            'tk': '2'
           },
           {
             'rank': 1,
@@ -15227,7 +15966,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 50,
             'turns': 10,
-            'text': 'Create a Domain on the battlefield for 10 turn(s), increasing allies\' Magic ATK by [[2|60]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit.'
+            'text': 'Create a Domain on the battlefield for [[2t|10]] turn(s), increasing allies\' Magic ATK by [[2|60]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit.',
+            'tk': '2'
           },
           {
             'rank': 2,
@@ -15235,7 +15975,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 50,
             'turns': 10,
-            'text': 'Create a Domain on the battlefield for 10 turn(s), increasing allies\' Magic ATK by [[2|80]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit.'
+            'text': 'Create a Domain on the battlefield for [[2t|10]] turn(s), increasing allies\' Magic ATK by [[2|80]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit.',
+            'tk': '2'
           },
           {
             'rank': 3,
@@ -15243,7 +15984,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 65,
             'turns': 10,
-            'text': 'Create a Domain on the battlefield for 10 turn(s), increasing allies\' Magic ATK by [[2|80]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|65]]% of your Magic ATK per hit.'
+            'text': 'Create a Domain on the battlefield for [[2t|10]] turn(s), increasing allies\' Magic ATK by [[2|80]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|65]]% of your Magic ATK per hit.',
+            'tk': '2'
           },
           {
             'rank': 4,
@@ -15251,7 +15993,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 65,
             'turns': 10,
-            'text': 'Create a Domain on the battlefield for 10 turn(s), increasing allies\' Magic ATK by [[2|100]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|65]]% of your Magic ATK per hit.'
+            'text': 'Create a Domain on the battlefield for [[2t|10]] turn(s), increasing allies\' Magic ATK by [[2|100]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|65]]% of your Magic ATK per hit.',
+            'tk': '2'
           },
           {
             'rank': 5,
@@ -15259,7 +16002,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 80,
             'turns': 10,
-            'text': 'Create a Domain on the battlefield for 10 turn(s), increasing allies\' Magic ATK by [[2|100]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|80]]% of your Magic ATK per hit.'
+            'text': 'Create a Domain on the battlefield for [[2t|10]] turn(s), increasing allies\' Magic ATK by [[2|100]]%. Attack the enemy 6 times, dealing X Magic DMG equal to [[0|80]]% of your Magic ATK per hit.',
+            'tk': '2'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_192.webp'
@@ -15268,7 +16012,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'SP cost -1',
@@ -15415,7 +16161,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Abyssal Gaze',
-        'desc': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|300]]% of your ATK. This effect wears off after being hit 8 times. Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK.',
+        'desc': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|100]]% of your ATK. This effect wears off after being hit [[1t|8]] times. Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK.',
         'cooldown': 5,
         'tiers': [
           {
@@ -15424,7 +16170,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 300,
             'turns': 8,
-            'text': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|300]]% of your ATK. This effect wears off after being hit 8 times. Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK.'
+            'text': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|100]]% of your ATK. This effect wears off after being hit [[1t|8]] times. Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -15432,7 +16179,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 380,
             'turns': 8,
-            'text': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|300]]% of your ATK. This effect wears off after being hit 8 times. Deal X Physical DMG to the enemy equal to [[0|380]]% of your ATK.'
+            'text': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|120]]% of your ATK. This effect wears off after being hit [[1t|8]] times. Deal X Physical DMG to the enemy equal to [[0|380]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -15440,7 +16188,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 380,
             'turns': 10,
-            'text': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|300]]% of your ATK. This effect wears off after being hit 10 times. Deal X Physical DMG to the enemy equal to [[0|380]]% of your ATK.'
+            'text': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|120]]% of your ATK. This effect wears off after being hit [[1t|10]] times. Deal X Physical DMG to the enemy equal to [[0|380]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -15448,7 +16197,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 460,
             'turns': 10,
-            'text': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|300]]% of your ATK. This effect wears off after being hit 10 times. Deal X Physical DMG to the enemy equal to [[0|460]]% of your ATK.'
+            'text': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|140]]% of your ATK. This effect wears off after being hit [[1t|10]] times. Deal X Physical DMG to the enemy equal to [[0|460]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -15456,7 +16206,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 540,
             'turns': 10,
-            'text': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|300]]% of your ATK. This effect wears off after being hit 10 times. Deal X Physical DMG to the enemy equal to [[0|540]]% of your ATK.'
+            'text': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|160]]% of your ATK. This effect wears off after being hit [[1t|10]] times. Deal X Physical DMG to the enemy equal to [[0|540]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -15464,7 +16215,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 620,
             'turns': 10,
-            'text': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|300]]% of your ATK. This effect wears off after being hit 10 times. Deal X Physical DMG to the enemy equal to [[0|620]]% of your ATK.'
+            'text': 'Counter whenever you receive an attack. Each Counter deals X Physical DMG to all enemies equal to [[1|180]]% of your ATK. This effect wears off after being hit [[1t|10]] times. Deal X Physical DMG to the enemy equal to [[0|620]]% of your ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_161.webp'
@@ -15473,7 +16225,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +80%',
-        'v': 0.8
+        'vi': {
+          '0': 0.8
+        }
       },
       {
         'label': 'Buff value +20%',
@@ -15602,7 +16356,7 @@ export const brownDust2Units = [
           'count': 2
         },
         {
-          'effect': 'Skill buff value +10%',
+          'effect': 'Skill buff value +20%',
           'count': 1
         }
       ]
@@ -15612,7 +16366,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Moonfall Slash',
-        'desc': 'Deal X Physical DMG to the enemy equal to [[0|70]]% of your ATK. Deal additonal damage equal to 350% of ATK for each Debuff on the enemy.',
+        'desc': 'Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK. Deal additonal damage equal to [[0m|90]]% of ATK for each Debuff on the enemy.',
         'cooldown': 5,
         'tiers': [
           {
@@ -15621,7 +16375,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 350,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|70]]% of your ATK. Deal additonal damage equal to 350% of ATK for each Debuff on the enemy.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK. Deal additonal damage equal to [[0m|90]]% of ATK for each Debuff on the enemy.'
           },
           {
             'rank': 1,
@@ -15629,7 +16383,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 350,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|70]]% of your ATK. Deal additonal damage equal to 350% of ATK for each Debuff on the enemy.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK. Deal additonal damage equal to [[0m|90]]% of ATK for each Debuff on the enemy.'
           },
           {
             'rank': 2,
@@ -15637,7 +16391,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 425,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|70]]% of your ATK. Deal additonal damage equal to 425% of ATK for each Debuff on the enemy.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|425]]% of your ATK. Deal additonal damage equal to [[0m|90]]% of ATK for each Debuff on the enemy.'
           },
           {
             'rank': 3,
@@ -15645,7 +16399,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 425,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|90]]% of your ATK. Deal additonal damage equal to 425% of ATK for each Debuff on the enemy.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|425]]% of your ATK. Deal additonal damage equal to [[0m|115]]% of ATK for each Debuff on the enemy.'
           },
           {
             'rank': 4,
@@ -15653,7 +16407,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 500,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|90]]% of your ATK. Deal additonal damage equal to 500% of ATK for each Debuff on the enemy.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK. Deal additonal damage equal to [[0m|115]]% of ATK for each Debuff on the enemy.'
           },
           {
             'rank': 5,
@@ -15661,7 +16415,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 500,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|110]]% of your ATK. Deal additonal damage equal to 500% of ATK for each Debuff on the enemy.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK. Deal additonal damage equal to [[0m|140]]% of ATK for each Debuff on the enemy.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_154.webp'
@@ -15670,15 +16424,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       },
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       },
       {
-        'label': 'Buff value +10%',
-        'v': 0.1
+        'label': 'Buff value, second number +20%',
+        'vi': {
+          '0m': 0.2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3702/icon.webp',
@@ -15813,7 +16573,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Ruthless Fervor',
-        'desc': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).',
+        'desc': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply a [[1c|100]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).',
         'cooldown': 3,
         'tiers': [
           {
@@ -15822,7 +16582,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 50,
             'turns': null,
-            'text': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).'
+            'text': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply a [[1c|100]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).'
           },
           {
             'rank': 1,
@@ -15830,7 +16590,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 50,
             'turns': null,
-            'text': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).'
+            'text': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply a [[1c|100]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).'
           },
           {
             'rank': 2,
@@ -15838,7 +16598,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 70,
             'turns': null,
-            'text': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).'
+            'text': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. Apply a [[1c|110]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).'
           },
           {
             'rank': 3,
@@ -15846,7 +16606,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 90,
             'turns': null,
-            'text': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).'
+            'text': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. Apply a [[1c|120]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).'
           },
           {
             'rank': 4,
@@ -15854,7 +16614,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 110,
             'turns': null,
-            'text': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).'
+            'text': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. Apply a [[1c|130]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).'
           },
           {
             'rank': 5,
@@ -15862,7 +16622,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 130,
             'turns': null,
-            'text': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|130]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).'
+            'text': 'Attack the enemy 4 times, dealing X Physical DMG equal to [[0|130]]% of your ATK per hit. Apply a [[1c|140]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_162.webp'
@@ -15871,7 +16631,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
+      },
+      {
+        'label': 'Conditional effect +10%',
+        'vi': {
+          '1c': 0.1
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3703/icon.webp',
@@ -15895,7 +16663,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'I\'ll take this as a tip.',
-          'desc': '',
+          'desc': 'Uses Absorption to absorb Finds on the map. If Search Finds are in an acquirable state, they can also be absorbed.\\n● Number of daily usage: 3 times',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_26_s.webp'
@@ -16046,7 +16814,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Prayer of Duality',
-        'desc': 'Restore 3 SP to allies. Ally ATK is increased by [[0|35]]% for 4 turn(s). Ally Crit Rate is increased by [[1|25]]% for 4 turn(s).',
+        'desc': 'Restore 3 SP to allies. Ally ATK is increased by [[0|35]]% for [[0t|4]] turn(s). Ally Crit Rate is increased by [[1|25]]% for [[1t|4]] turn(s).',
         'cooldown': 3,
         'tiers': [
           {
@@ -16055,7 +16823,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 35,
             'turns': 4,
-            'text': 'Restore 3 SP to allies. Ally ATK is increased by [[0|35]]% for 4 turn(s). Ally Crit Rate is increased by [[1|25]]% for 4 turn(s).'
+            'text': 'Restore 3 SP to allies. Ally ATK is increased by [[0|35]]% for [[0t|4]] turn(s). Ally Crit Rate is increased by [[1|25]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -16063,7 +16832,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 35,
             'turns': 4,
-            'text': 'Restore 3 SP to allies. Ally ATK is increased by [[0|35]]% for 4 turn(s). Ally Crit Rate is increased by [[1|25]]% for 4 turn(s).'
+            'text': 'Restore 3 SP to allies. Ally ATK is increased by [[0|35]]% for [[0t|4]] turn(s). Ally Crit Rate is increased by [[1|25]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -16071,7 +16841,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 50,
             'turns': 4,
-            'text': 'Restore 3 SP to allies. Ally ATK is increased by [[0|50]]% for 4 turn(s). Ally Crit Rate is increased by [[1|25]]% for 4 turn(s).'
+            'text': 'Restore 3 SP to allies. Ally ATK is increased by [[0|50]]% for [[0t|4]] turn(s). Ally Crit Rate is increased by [[1|25]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -16079,7 +16850,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 50,
             'turns': 4,
-            'text': 'Restore 3 SP to allies. Ally ATK is increased by [[0|50]]% for 4 turn(s). Ally Crit Rate is increased by [[1|50]]% for 4 turn(s).'
+            'text': 'Restore 3 SP to allies. Ally ATK is increased by [[0|50]]% for [[0t|4]] turn(s). Ally Crit Rate is increased by [[1|50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -16087,7 +16859,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 65,
             'turns': 4,
-            'text': 'Restore 3 SP to allies. Ally ATK is increased by [[0|65]]% for 4 turn(s). Ally Crit Rate is increased by [[1|50]]% for 4 turn(s).'
+            'text': 'Restore 3 SP to allies. Ally ATK is increased by [[0|65]]% for [[0t|4]] turn(s). Ally Crit Rate is increased by [[1|50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -16095,7 +16868,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 85,
             'turns': 4,
-            'text': 'Restore 3 SP to allies. Ally ATK is increased by [[0|85]]% for 4 turn(s). Ally Crit Rate is increased by [[1|50]]% for 4 turn(s).'
+            'text': 'Restore 3 SP to allies. Ally ATK is increased by [[0|85]]% for [[0t|4]] turn(s). Ally Crit Rate is increased by [[1|50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_160.webp'
@@ -16104,11 +16878,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'SP cost -1',
@@ -16136,7 +16914,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'I\'ll take this as a tip.',
-          'desc': '',
+          'desc': 'Uses Absorption to absorb Finds on the map. If Search Finds are in an acquirable state, they can also be absorbed.\\n● Number of daily usage: 3 times',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_26_s.webp'
@@ -16287,7 +17065,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'It\'s the Protection of the Oni!',
-        'desc': 'Apply an Augmentation effect to allies for 4 turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|1000]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for 4 turn(s).',
+        'desc': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|80]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for [[1t|4]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -16296,7 +17074,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': 4,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|1000]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for 4 turn(s).'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|80]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -16304,7 +17083,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': 4,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|1000]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for 4 turn(s).'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|80]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -16312,7 +17092,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': 4,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|1000]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for 4 turn(s).'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|90]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -16320,7 +17101,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': 4,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|1000]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for 4 turn(s).'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|100]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -16328,7 +17110,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': 4,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|1000]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for 4 turn(s).'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|110]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -16336,7 +17119,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': 4,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|1000]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for 4 turn(s).'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing the damage dealt to enemies with 10 Chains or more by [[0|120]]%. Heal each ally for [[1|15]]% of their own Max HP at the end of each turn for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_155.webp'
@@ -16345,7 +17129,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Buff value +10%',
@@ -16355,7 +17141,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '0t': 2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/3802/icon.webp',
@@ -16379,7 +17167,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'I\'ll take this as a tip.',
-          'desc': '',
+          'desc': 'Uses Absorption to absorb Finds on the map. If Search Finds are in an acquirable state, they can also be absorbed.\\n● Number of daily usage: 3 times',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_26_s.webp'
@@ -16530,7 +17318,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Rose☆Soul Empower',
-        'desc': 'Your Crit Rate is increased by [[1|40]]% for 1 turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|7]]% of your Max HP per hit.',
+        'desc': 'Your Crit Rate is increased by [[1|40]]% for [[1t|1]] turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|7]]% of your Max HP per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -16539,7 +17327,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 7,
             'turns': 1,
-            'text': 'Your Crit Rate is increased by [[1|40]]% for 1 turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|7]]% of your Max HP per hit.'
+            'text': 'Your Crit Rate is increased by [[1|40]]% for [[1t|1]] turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|7]]% of your Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -16547,7 +17336,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 7,
             'turns': 1,
-            'text': 'Your Crit Rate is increased by [[1|40]]% for 1 turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|7]]% of your Max HP per hit.'
+            'text': 'Your Crit Rate is increased by [[1|40]]% for [[1t|1]] turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|7]]% of your Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -16555,7 +17345,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 8,
             'turns': 1,
-            'text': 'Your Crit Rate is increased by [[1|40]]% for 1 turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|8]]% of your Max HP per hit.'
+            'text': 'Your Crit Rate is increased by [[1|40]]% for [[1t|1]] turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|8]]% of your Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -16563,7 +17354,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 8,
             'turns': 1,
-            'text': 'Your Crit Rate is increased by [[1|70]]% for 1 turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|8]]% of your Max HP per hit.'
+            'text': 'Your Crit Rate is increased by [[1|70]]% for [[1t|1]] turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|8]]% of your Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -16571,7 +17363,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 9,
             'turns': 1,
-            'text': 'Your Crit Rate is increased by [[1|70]]% for 1 turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|9]]% of your Max HP per hit.'
+            'text': 'Your Crit Rate is increased by [[1|70]]% for [[1t|1]] turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|9]]% of your Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -16579,7 +17372,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 10,
             'turns': 1,
-            'text': 'Your Crit Rate is increased by [[1|70]]% for 1 turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|10]]% of your Max HP per hit.'
+            'text': 'Your Crit Rate is increased by [[1|70]]% for [[1t|1]] turn(s). Attack the enemy 5 times, dealing X Physical DMG equal to [[0|10]]% of your Max HP per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_197.webp'
@@ -16588,11 +17382,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +1%',
-        'v': 0.01
+        'vi': {
+          '0': 0.01
+        }
       },
       {
         'label': 'Buff value +1%',
-        'v': 0.01
+        'vi': {
+          '0': 0.01
+        }
       },
       {
         'label': 'Buff value +30%',
@@ -16643,7 +17441,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Whispering Call',
-          'desc': '',
+          'desc': 'Assembles all field fiends located on the current map that give rewards.\\n● Daily limit: 6 times',
           'value': null,
           'catalyst': 1,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_28_s.webp'
@@ -16773,7 +17571,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'It\'s Your Time, Tanya',
-        'desc': 'Apply a [[0|55]]% Vulnerability to the enemy for 4 turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply &6&% Dark Vulnerability for &5& turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.',
+        'desc': 'Apply a [[0|55]]% Vulnerability to the enemy for [[0t|4]] turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply [[0c|75]]% Dark Vulnerability for [[0ct|4]] turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.',
         'cooldown': 3,
         'tiers': [
           {
@@ -16782,7 +17580,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|55]]% Vulnerability to the enemy for 4 turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply &6&% Dark Vulnerability for &5& turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.'
+            'text': 'Apply a [[0|55]]% Vulnerability to the enemy for [[0t|4]] turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply [[0c|75]]% Dark Vulnerability for [[0ct|4]] turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.'
           },
           {
             'rank': 1,
@@ -16790,7 +17588,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|55]]% Vulnerability to the enemy for 4 turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply &6&% Dark Vulnerability for &5& turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.'
+            'text': 'Apply a [[0|55]]% Vulnerability to the enemy for [[0t|4]] turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply [[0c|75]]% Dark Vulnerability for [[0ct|4]] turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.'
           },
           {
             'rank': 2,
@@ -16798,7 +17596,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|80]]% Vulnerability to the enemy for 4 turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply &6&% Dark Vulnerability for &5& turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.'
+            'text': 'Apply a [[0|80]]% Vulnerability to the enemy for [[0t|4]] turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply [[0c|115]]% Dark Vulnerability for [[0ct|4]] turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.'
           },
           {
             'rank': 3,
@@ -16806,7 +17604,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|80]]% Vulnerability to the enemy for 4 turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply &6&% Dark Vulnerability for &5& turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|400]]% of your Magic ATK.'
+            'text': 'Apply a [[0|80]]% Vulnerability to the enemy for [[0t|4]] turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply [[0c|115]]% Dark Vulnerability for [[0ct|4]] turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|400]]% of your Magic ATK.'
           },
           {
             'rank': 4,
@@ -16814,7 +17612,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|105]]% Vulnerability to the enemy for 4 turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply &6&% Dark Vulnerability for &5& turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|400]]% of your Magic ATK.'
+            'text': 'Apply a [[0|105]]% Vulnerability to the enemy for [[0t|4]] turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply [[0c|155]]% Dark Vulnerability for [[0ct|4]] turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|400]]% of your Magic ATK.'
           },
           {
             'rank': 5,
@@ -16822,7 +17620,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|105]]% Vulnerability to the enemy for 4 turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply &6&% Dark Vulnerability for &5& turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|500]]% of your Magic ATK.'
+            'text': 'Apply a [[0|105]]% Vulnerability to the enemy for [[0t|4]] turn(s).If this attack results in the enemy having a Chain count of 6 or more, apply [[0c|155]]% Dark Vulnerability for [[0ct|4]] turn(s) instead. Deal X Magic DMG to the enemy equal to [[1|500]]% of your Magic ATK.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_176.webp'
@@ -16830,12 +17628,18 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +10%',
-        'v': 0.1
+        'label': 'Buff value +10%, Conditional effect +10%',
+        'vi': {
+          '0': 0.1,
+          '0c': 0.1
+        }
       },
       {
-        'label': 'Buff value +10%',
-        'v': 0.1
+        'label': 'Buff value +10%, Conditional effect +10%',
+        'vi': {
+          '0': 0.1,
+          '0c': 0.1
+        }
       },
       {
         'label': 'Buff value +50%',
@@ -16886,7 +17690,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Whispering Call',
-          'desc': '',
+          'desc': 'Assembles all field fiends located on the current map that give rewards.\\n● Daily limit: 6 times',
           'value': null,
           'catalyst': 1,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_28_s.webp'
@@ -17016,7 +17820,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Hehe, It\'s Tanya Time!',
-        'desc': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. Apply Nightmare to the enemy for 2 turn(s), dealing X Magic DMG equal to [[1|45]]% of your Magic ATK.',
+        'desc': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. Apply Nightmare to the enemy for [[1t|2]] turn(s), dealing X Magic DMG equal to [[1|45]]% of your Magic ATK.',
         'cooldown': 3,
         'tiers': [
           {
@@ -17025,7 +17829,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 200,
             'turns': 2,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. Apply Nightmare to the enemy for 2 turn(s), dealing X Magic DMG equal to [[1|45]]% of your Magic ATK.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. Apply Nightmare to the enemy for [[1t|2]] turn(s), dealing X Magic DMG equal to [[1|45]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -17033,7 +17838,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 200,
             'turns': 2,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. Apply Nightmare to the enemy for 2 turn(s), dealing X Magic DMG equal to [[1|45]]% of your Magic ATK.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. Apply Nightmare to the enemy for [[1t|2]] turn(s), dealing X Magic DMG equal to [[1|45]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -17041,7 +17847,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 225,
             'turns': 2,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|225]]% of your Magic ATK. Apply Nightmare to the enemy for 2 turn(s), dealing X Magic DMG equal to [[1|60]]% of your Magic ATK.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|225]]% of your Magic ATK. Apply Nightmare to the enemy for [[1t|2]] turn(s), dealing X Magic DMG equal to [[1|60]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -17049,7 +17856,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 225,
             'turns': 4,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|225]]% of your Magic ATK. Apply Nightmare to the enemy for 4 turn(s), dealing X Magic DMG equal to [[1|60]]% of your Magic ATK.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|225]]% of your Magic ATK. Apply Nightmare to the enemy for [[1t|4]] turn(s), dealing X Magic DMG equal to [[1|60]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -17057,7 +17865,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 250,
             'turns': 4,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|250]]% of your Magic ATK. Apply Nightmare to the enemy for 4 turn(s), dealing X Magic DMG equal to [[1|75]]% of your Magic ATK.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|250]]% of your Magic ATK. Apply Nightmare to the enemy for [[1t|4]] turn(s), dealing X Magic DMG equal to [[1|75]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -17065,7 +17874,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 275,
             'turns': 4,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|275]]% of your Magic ATK. Apply Nightmare to the enemy for 4 turn(s), dealing X Magic DMG equal to [[1|90]]% of your Magic ATK.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|275]]% of your Magic ATK. Apply Nightmare to the enemy for [[1t|4]] turn(s), dealing X Magic DMG equal to [[1|90]]% of your Magic ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_180.webp'
@@ -17074,7 +17884,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       },
       {
         'label': 'Buff value +5%',
@@ -17217,7 +18029,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'For Mother\'s Dream',
-        'desc': 'Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.',
+        'desc': 'Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK. For the Main Target enemy, deal X Physical DMG equal to [[0c|775]]% of your ATK instead.',
         'cooldown': 3,
         'tiers': [
           {
@@ -17226,7 +18038,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 500,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK. For the Main Target enemy, deal X Physical DMG equal to [[0c|775]]% of your ATK instead.'
           },
           {
             'rank': 1,
@@ -17234,7 +18046,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 500,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK. For the Main Target enemy, deal X Physical DMG equal to [[0c|775]]% of your ATK instead.'
           },
           {
             'rank': 2,
@@ -17242,7 +18054,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 600,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|600]]% of your ATK. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|600]]% of your ATK. For the Main Target enemy, deal X Physical DMG equal to [[0c|775]]% of your ATK instead.'
           },
           {
             'rank': 3,
@@ -17250,7 +18062,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 600,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|600]]% of your ATK. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|600]]% of your ATK. For the Main Target enemy, deal X Physical DMG equal to [[0c|950]]% of your ATK instead.'
           },
           {
             'rank': 4,
@@ -17258,7 +18070,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 700,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|700]]% of your ATK. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|700]]% of your ATK. For the Main Target enemy, deal X Physical DMG equal to [[0c|950]]% of your ATK instead.'
           },
           {
             'rank': 5,
@@ -17266,7 +18078,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 700,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|700]]% of your ATK. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|700]]% of your ATK. For the Main Target enemy, deal X Physical DMG equal to [[0c|1125]]% of your ATK instead.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_177.webp'
@@ -17275,11 +18087,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +100%',
-        'v': 1.0
+        'vi': {
+          '0': 1.0
+        }
+      },
+      {
+        'label': 'Conditional effect +175%',
+        'vi': {
+          '0c': 1.75
+        }
       },
       {
         'label': 'Buff value +100%',
-        'v': 1.0
+        'vi': {
+          '0': 1.0
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/4001/icon.webp',
@@ -17414,7 +18236,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Snow Flower',
-        'desc': 'For every target, this skill\'s cooldown is reduced by -2 . Deal X Physical DMG to the enemy equal to [[0|200]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead. Apply stacking Frostbite to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|110]]% of your ATK per stack. Can stack up to X times.',
+        'desc': 'For every target, this skill\'s cooldown is reduced by 2 . Deal X Physical DMG to the enemy equal to [[0|200]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|400]]% of your ATK instead. Apply stacking Frostbite to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|110]]% of your ATK per stack. Can stack up to 7 times.',
         'cooldown': 17,
         'tiers': [
           {
@@ -17423,7 +18245,8 @@ export const brownDust2Units = [
             'sp': 7,
             'value': 200,
             'turns': 5,
-            'text': 'For every target, this skill\'s cooldown is reduced by -2 . Deal X Physical DMG to the enemy equal to [[0|200]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead. Apply stacking Frostbite to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|110]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'For every target, this skill\'s cooldown is reduced by 2 . Deal X Physical DMG to the enemy equal to [[0|200]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|400]]% of your ATK instead. Apply stacking Frostbite to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|110]]% of your ATK per stack. Can stack up to 7 times.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -17431,7 +18254,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 200,
             'turns': 5,
-            'text': 'For every target, this skill\'s cooldown is reduced by -2 . Deal X Physical DMG to the enemy equal to [[0|200]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead. Apply stacking Frostbite to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|110]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'For every target, this skill\'s cooldown is reduced by 2 . Deal X Physical DMG to the enemy equal to [[0|200]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|400]]% of your ATK instead. Apply stacking Frostbite to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|110]]% of your ATK per stack. Can stack up to 7 times.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -17439,7 +18263,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 200,
             'turns': 5,
-            'text': 'For every target, this skill\'s cooldown is reduced by -2 . Deal X Physical DMG to the enemy equal to [[0|200]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead. Apply stacking Frostbite to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|110]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'For every target, this skill\'s cooldown is reduced by 2 . Deal X Physical DMG to the enemy equal to [[0|200]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|400]]% of your ATK instead. Apply stacking Frostbite to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|110]]% of your ATK per stack. Can stack up to 7 times.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -17447,7 +18272,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 275,
             'turns': 5,
-            'text': 'For every target, this skill\'s cooldown is reduced by -2 . Deal X Physical DMG to the enemy equal to [[0|275]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead. Apply stacking Frostbite to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|110]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'For every target, this skill\'s cooldown is reduced by 2 . Deal X Physical DMG to the enemy equal to [[0|275]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|475]]% of your ATK instead. Apply stacking Frostbite to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|110]]% of your ATK per stack. Can stack up to 7 times.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -17455,7 +18281,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 275,
             'turns': 5,
-            'text': 'For every target, this skill\'s cooldown is reduced by -2 . Deal X Physical DMG to the enemy equal to [[0|275]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead. Apply stacking Frostbite to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'For every target, this skill\'s cooldown is reduced by 2 . Deal X Physical DMG to the enemy equal to [[0|275]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|475]]% of your ATK instead. Apply stacking Frostbite to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK per stack. Can stack up to 7 times.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -17463,7 +18290,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 350,
             'turns': 5,
-            'text': 'For every target, this skill\'s cooldown is reduced by -2 . Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK. If the enemy is under DoT effects, deal &1& Physical DMG equal to &6&% of your ATK instead. Apply stacking Frostbite to the enemy for 5 turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK per stack. Can stack up to X times.'
+            'text': 'For every target, this skill\'s cooldown is reduced by 2 . Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK. If the enemy is under DoT effects, deal X Physical DMG equal to [[0c|550]]% of your ATK instead. Apply stacking Frostbite to the enemy for [[1t|5]] turn(s), dealing X Physical DMG equal to [[1|150]]% of your ATK per stack. Can stack up to 7 times.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_181.webp'
@@ -17478,7 +18306,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
+      },
+      {
+        'label': 'Conditional effect +50%',
+        'vi': {
+          '0c': 0.5
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/4002/icon.webp',
@@ -17502,7 +18338,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'Treasure Hunt!',
-          'desc': '',
+          'desc': 'Uses Absorption to absorb Finds on the map. If Search Finds are in an acquirable state, they can also be absorbed.\\n● Number of daily usage: 3 times',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_26_s.webp'
@@ -17653,7 +18489,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'If Only I Could Protect',
-        'desc': 'Apply 2 SP Cost Increase to yourself for 6 turn(s). Deal X Physical DMG to the enemy equal to [[0|700]]% of your ATK.',
+        'desc': 'Apply 2 SP Cost Increase to yourself for [[1t|6]] turn(s). Deal X Physical DMG to the enemy equal to [[0|700]]% of your ATK.',
         'cooldown': 3,
         'tiers': [
           {
@@ -17662,7 +18498,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 700,
             'turns': 6,
-            'text': 'Apply 2 SP Cost Increase to yourself for 6 turn(s). Deal X Physical DMG to the enemy equal to [[0|700]]% of your ATK.'
+            'text': 'Apply 2 SP Cost Increase to yourself for [[1t|6]] turn(s). Deal X Physical DMG to the enemy equal to [[0|700]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -17670,7 +18507,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 700,
             'turns': 6,
-            'text': 'Apply 2 SP Cost Increase to yourself for 6 turn(s). Deal X Physical DMG to the enemy equal to [[0|700]]% of your ATK.'
+            'text': 'Apply 2 SP Cost Increase to yourself for [[1t|6]] turn(s). Deal X Physical DMG to the enemy equal to [[0|700]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -17678,7 +18516,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 825,
             'turns': 6,
-            'text': 'Apply 2 SP Cost Increase to yourself for 6 turn(s). Deal X Physical DMG to the enemy equal to [[0|825]]% of your ATK.'
+            'text': 'Apply 2 SP Cost Increase to yourself for [[1t|6]] turn(s). Deal X Physical DMG to the enemy equal to [[0|825]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -17686,7 +18525,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 950,
             'turns': 6,
-            'text': 'Apply 2 SP Cost Increase to yourself for 6 turn(s). Deal X Physical DMG to the enemy equal to [[0|950]]% of your ATK.'
+            'text': 'Apply 2 SP Cost Increase to yourself for [[1t|6]] turn(s). Deal X Physical DMG to the enemy equal to [[0|950]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -17694,7 +18534,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 1075,
             'turns': 6,
-            'text': 'Apply 2 SP Cost Increase to yourself for 6 turn(s). Deal X Physical DMG to the enemy equal to [[0|1075]]% of your ATK.'
+            'text': 'Apply 2 SP Cost Increase to yourself for [[1t|6]] turn(s). Deal X Physical DMG to the enemy equal to [[0|1075]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -17702,7 +18543,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 1200,
             'turns': 6,
-            'text': 'Apply 2 SP Cost Increase to yourself for 6 turn(s). Deal X Physical DMG to the enemy equal to [[0|1200]]% of your ATK.'
+            'text': 'Apply 2 SP Cost Increase to yourself for [[1t|6]] turn(s). Deal X Physical DMG to the enemy equal to [[0|1200]]% of your ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_178.webp'
@@ -17715,11 +18557,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +100%',
-        'v': 1.0
+        'vi': {
+          '0': 1.0
+        }
       },
       {
         'label': 'Buff value +100%',
-        'v': 1.0
+        'vi': {
+          '0': 1.0
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/4101/icon.webp',
@@ -17743,7 +18589,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'Treasure Hunt!',
-          'desc': '',
+          'desc': 'Uses Absorption to absorb Finds on the map. If Search Finds are in an acquirable state, they can also be absorbed.\\n● Number of daily usage: 3 times',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_26_s.webp'
@@ -17884,7 +18730,7 @@ export const brownDust2Units = [
           'count': 1
         },
         {
-          'effect': 'Skill buff value +10%',
+          'effect': 'Skill buff value +15%',
           'count': 2
         }
       ]
@@ -17894,7 +18740,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'I\'ll Be Brave',
-        'desc': 'Apply 2 SP Cost Increase to yourself for 8 turn(s). Deal X Physical DMG to the enemy equal to [[0|100]]% of your ATK. Damage dealt increases by 125% for each SP consumed when using this skill.',
+        'desc': 'Apply 2 SP Cost Increase to yourself for [[1t|8]] turn(s). Deal X Physical DMG to the enemy equal to [[0|125]]% of your ATK. Damage dealt increases by [[0m|130]]% for each SP consumed when using this skill.',
         'cooldown': 5,
         'tiers': [
           {
@@ -17903,7 +18749,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 125,
             'turns': 8,
-            'text': 'Apply 2 SP Cost Increase to yourself for 8 turn(s). Deal X Physical DMG to the enemy equal to [[0|100]]% of your ATK. Damage dealt increases by 125% for each SP consumed when using this skill.'
+            'text': 'Apply 2 SP Cost Increase to yourself for [[1t|8]] turn(s). Deal X Physical DMG to the enemy equal to [[0|125]]% of your ATK. Damage dealt increases by [[0m|130]]% for each SP consumed when using this skill.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -17911,7 +18758,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 175,
             'turns': 8,
-            'text': 'Apply 2 SP Cost Increase to yourself for 8 turn(s). Deal X Physical DMG to the enemy equal to [[0|100]]% of your ATK. Damage dealt increases by 175% for each SP consumed when using this skill.'
+            'text': 'Apply 2 SP Cost Increase to yourself for [[1t|8]] turn(s). Deal X Physical DMG to the enemy equal to [[0|175]]% of your ATK. Damage dealt increases by [[0m|130]]% for each SP consumed when using this skill.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -17919,7 +18767,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 175,
             'turns': 8,
-            'text': 'Apply 2 SP Cost Increase to yourself for 8 turn(s). Deal X Physical DMG to the enemy equal to [[0|130]]% of your ATK. Damage dealt increases by 175% for each SP consumed when using this skill.'
+            'text': 'Apply 2 SP Cost Increase to yourself for [[1t|8]] turn(s). Deal X Physical DMG to the enemy equal to [[0|175]]% of your ATK. Damage dealt increases by [[0m|160]]% for each SP consumed when using this skill.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -17927,7 +18776,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 225,
             'turns': 8,
-            'text': 'Apply 2 SP Cost Increase to yourself for 8 turn(s). Deal X Physical DMG to the enemy equal to [[0|130]]% of your ATK. Damage dealt increases by 225% for each SP consumed when using this skill.'
+            'text': 'Apply 2 SP Cost Increase to yourself for [[1t|8]] turn(s). Deal X Physical DMG to the enemy equal to [[0|225]]% of your ATK. Damage dealt increases by [[0m|160]]% for each SP consumed when using this skill.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -17935,7 +18785,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 225,
             'turns': 8,
-            'text': 'Apply 2 SP Cost Increase to yourself for 8 turn(s). Deal X Physical DMG to the enemy equal to [[0|160]]% of your ATK. Damage dealt increases by 225% for each SP consumed when using this skill.'
+            'text': 'Apply 2 SP Cost Increase to yourself for [[1t|8]] turn(s). Deal X Physical DMG to the enemy equal to [[0|225]]% of your ATK. Damage dealt increases by [[0m|190]]% for each SP consumed when using this skill.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -17943,7 +18794,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 275,
             'turns': 8,
-            'text': 'Apply 2 SP Cost Increase to yourself for 8 turn(s). Deal X Physical DMG to the enemy equal to [[0|160]]% of your ATK. Damage dealt increases by 275% for each SP consumed when using this skill.'
+            'text': 'Apply 2 SP Cost Increase to yourself for [[1t|8]] turn(s). Deal X Physical DMG to the enemy equal to [[0|275]]% of your ATK. Damage dealt increases by [[0m|190]]% for each SP consumed when using this skill.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_182.webp'
@@ -17952,15 +18804,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       },
       {
-        'label': 'Buff value +10%',
-        'v': 0.1
+        'label': 'Buff value, second number +15%',
+        'vi': {
+          '0m': 0.15
+        }
       },
       {
-        'label': 'Buff value +10%',
-        'v': 0.1
+        'label': 'Buff value, second number +15%',
+        'vi': {
+          '0m': 0.15
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/4102/icon.webp',
@@ -18153,11 +19011,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       },
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/4201/icon.webp',
@@ -18288,7 +19150,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Violet☆Ultra Rush',
-        'desc': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|35]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.',
+        'desc': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|35]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal X Magic DMG equal to [[0c|110]]% of your Magic ATK instead.',
         'cooldown': 3,
         'tiers': [
           {
@@ -18297,7 +19159,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 35,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|35]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|35]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal X Magic DMG equal to [[0c|110]]% of your Magic ATK instead.'
           },
           {
             'rank': 1,
@@ -18305,7 +19167,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 35,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|35]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|35]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal X Magic DMG equal to [[0c|110]]% of your Magic ATK instead.'
           },
           {
             'rank': 2,
@@ -18313,7 +19175,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 40,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|40]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|40]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal X Magic DMG equal to [[0c|125]]% of your Magic ATK instead.'
           },
           {
             'rank': 3,
@@ -18321,7 +19183,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 45,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|45]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|45]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal X Magic DMG equal to [[0c|140]]% of your Magic ATK instead.'
           },
           {
             'rank': 4,
@@ -18329,7 +19191,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 50,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal X Magic DMG equal to [[0c|155]]% of your Magic ATK instead.'
           },
           {
             'rank': 5,
@@ -18337,7 +19199,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 55,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|55]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|55]]% of your Magic ATK per hit. If the target has 7 or more Debuffs, deal X Magic DMG equal to [[0c|170]]% of your Magic ATK instead.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_196.webp'
@@ -18346,7 +19208,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
+      },
+      {
+        'label': 'Conditional effect +15%',
+        'vi': {
+          '0c': 0.15
+        }
+      },
+      {
+        'label': 'Conditional effect +15%',
+        'vi': {
+          '0c': 0.15
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/4202/icon.webp',
@@ -18485,7 +19361,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Fatal Line',
-        'desc': 'For 4 turn(s), apply a Mark to the enemy. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[1|45]]% of your Magic ATK per hit.',
+        'desc': 'For [[0t|4]] turn(s), apply a Mark to the enemy. Attack the enemy 10 times, dealing X Magic DMG equal to [[1|45]]% of your Magic ATK per hit.',
         'cooldown': 3,
         'tiers': [
           {
@@ -18494,7 +19370,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': null,
             'turns': null,
-            'text': 'For 4 turn(s), apply a Mark to the enemy. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[1|45]]% of your Magic ATK per hit.'
+            'text': 'For [[0t|4]] turn(s), apply a Mark to the enemy. Attack the enemy 10 times, dealing X Magic DMG equal to [[1|45]]% of your Magic ATK per hit.'
           },
           {
             'rank': 1,
@@ -18502,7 +19378,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'For 4 turn(s), apply a Mark to the enemy. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[1|45]]% of your Magic ATK per hit.'
+            'text': 'For [[0t|4]] turn(s), apply a Mark to the enemy. Attack the enemy 10 times, dealing X Magic DMG equal to [[1|45]]% of your Magic ATK per hit.'
           },
           {
             'rank': 2,
@@ -18510,7 +19386,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'For 4 turn(s), apply a Mark to the enemy. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[1|55]]% of your Magic ATK per hit.'
+            'text': 'For [[0t|4]] turn(s), apply a Mark to the enemy. Attack the enemy 10 times, dealing X Magic DMG equal to [[1|55]]% of your Magic ATK per hit.'
           },
           {
             'rank': 3,
@@ -18518,7 +19394,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'For 4 turn(s), apply a Mark to the enemy. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[1|65]]% of your Magic ATK per hit.'
+            'text': 'For [[0t|4]] turn(s), apply a Mark to the enemy. Attack the enemy 10 times, dealing X Magic DMG equal to [[1|65]]% of your Magic ATK per hit.'
           },
           {
             'rank': 4,
@@ -18526,7 +19402,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'For 4 turn(s), apply a Mark to the enemy. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[1|75]]% of your Magic ATK per hit.'
+            'text': 'For [[0t|4]] turn(s), apply a Mark to the enemy. Attack the enemy 10 times, dealing X Magic DMG equal to [[1|75]]% of your Magic ATK per hit.'
           },
           {
             'rank': 5,
@@ -18534,7 +19410,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'For 4 turn(s), apply a Mark to the enemy. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[1|85]]% of your Magic ATK per hit.'
+            'text': 'For [[0t|4]] turn(s), apply a Mark to the enemy. Attack the enemy 10 times, dealing X Magic DMG equal to [[1|85]]% of your Magic ATK per hit.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_200.webp'
@@ -18543,7 +19419,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '0t': 2
+        }
       },
       {
         'label': 'Buff value +5%',
@@ -18684,7 +19562,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Initiating Cleanup',
-        'desc': 'Resonate with targets who have a Mark on the battlefield. For }5} turn(s), apply }13} stack(s) of }6}% Chain DMG Increase (Dealt) to yourself per target. Can stack up to }15} times. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|60]]% of your Magic ATK per hit.',
+        'desc': 'Resonate with targets who have a Mark on the battlefield. For [[1at|2]] turn(s), apply 1 stack(s) of [[1a|2]]% Chain DMG Increase (Dealt) to yourself per target. Can stack up to 10 times. Attack the enemy 10 times, dealing X Magic DMG equal to [[0|60]]% of your Magic ATK per hit.',
         'cooldown': 3,
         'tiers': [
           {
@@ -18693,7 +19571,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 60,
             'turns': null,
-            'text': 'Resonate with targets who have a Mark on the battlefield. For }5} turn(s), apply }13} stack(s) of }6}% Chain DMG Increase (Dealt) to yourself per target. Can stack up to }15} times. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|60]]% of your Magic ATK per hit.'
+            'text': 'Resonate with targets who have a Mark on the battlefield. For [[1at|2]] turn(s), apply 1 stack(s) of [[1a|2]]% Chain DMG Increase (Dealt) to yourself per target. Can stack up to 10 times. Attack the enemy 10 times, dealing X Magic DMG equal to [[0|60]]% of your Magic ATK per hit.'
           },
           {
             'rank': 1,
@@ -18701,7 +19579,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 60,
             'turns': null,
-            'text': 'Resonate with targets who have a Mark on the battlefield. For }5} turn(s), apply }13} stack(s) of }6}% Chain DMG Increase (Dealt) to yourself per target. Can stack up to }15} times. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|60]]% of your Magic ATK per hit.'
+            'text': 'Resonate with targets who have a Mark on the battlefield. For [[1at|2]] turn(s), apply 1 stack(s) of [[1a|2]]% Chain DMG Increase (Dealt) to yourself per target. Can stack up to 10 times. Attack the enemy 10 times, dealing X Magic DMG equal to [[0|60]]% of your Magic ATK per hit.'
           },
           {
             'rank': 2,
@@ -18709,7 +19587,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 65,
             'turns': null,
-            'text': 'Resonate with targets who have a Mark on the battlefield. For }5} turn(s), apply }13} stack(s) of }6}% Chain DMG Increase (Dealt) to yourself per target. Can stack up to }15} times. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|65]]% of your Magic ATK per hit.'
+            'text': 'Resonate with targets who have a Mark on the battlefield. For [[1at|2]] turn(s), apply 1 stack(s) of [[1a|2]]% Chain DMG Increase (Dealt) to yourself per target. Can stack up to 10 times. Attack the enemy 10 times, dealing X Magic DMG equal to [[0|65]]% of your Magic ATK per hit.'
           },
           {
             'rank': 3,
@@ -18717,7 +19595,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 70,
             'turns': null,
-            'text': 'Resonate with targets who have a Mark on the battlefield. For }5} turn(s), apply }13} stack(s) of }6}% Chain DMG Increase (Dealt) to yourself per target. Can stack up to }15} times. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|70]]% of your Magic ATK per hit.'
+            'text': 'Resonate with targets who have a Mark on the battlefield. For [[1at|2]] turn(s), apply 1 stack(s) of [[1a|2]]% Chain DMG Increase (Dealt) to yourself per target. Can stack up to 10 times. Attack the enemy 10 times, dealing X Magic DMG equal to [[0|70]]% of your Magic ATK per hit.'
           },
           {
             'rank': 4,
@@ -18725,7 +19603,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 75,
             'turns': null,
-            'text': 'Resonate with targets who have a Mark on the battlefield. For }5} turn(s), apply }13} stack(s) of }6}% Chain DMG Increase (Dealt) to yourself per target. Can stack up to }15} times. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|75]]% of your Magic ATK per hit.'
+            'text': 'Resonate with targets who have a Mark on the battlefield. For [[1at|2]] turn(s), apply 1 stack(s) of [[1a|2]]% Chain DMG Increase (Dealt) to yourself per target. Can stack up to 10 times. Attack the enemy 10 times, dealing X Magic DMG equal to [[0|75]]% of your Magic ATK per hit.'
           },
           {
             'rank': 5,
@@ -18733,7 +19611,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 80,
             'turns': null,
-            'text': 'Resonate with targets who have a Mark on the battlefield. For }5} turn(s), apply }13} stack(s) of }6}% Chain DMG Increase (Dealt) to yourself per target. Can stack up to }15} times. Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|80]]% of your Magic ATK per hit.'
+            'text': 'Resonate with targets who have a Mark on the battlefield. For [[1at|2]] turn(s), apply 1 stack(s) of [[1a|2]]% Chain DMG Increase (Dealt) to yourself per target. Can stack up to 10 times. Attack the enemy 10 times, dealing X Magic DMG equal to [[0|80]]% of your Magic ATK per hit.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_220.webp'
@@ -18742,11 +19620,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/4302/icon.webp',
@@ -18877,7 +19759,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Crimson Flash',
-        'desc': 'Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal &1& Physical DMG equal to &6&% of your ATK instead.',
+        'desc': 'Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal X Physical DMG equal to [[0c|600]]% of your ATK instead.',
         'cooldown': 3,
         'tiers': [
           {
@@ -18886,7 +19768,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 300,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal X Physical DMG equal to [[0c|600]]% of your ATK instead.'
           },
           {
             'rank': 1,
@@ -18894,7 +19776,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 300,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|300]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal X Physical DMG equal to [[0c|600]]% of your ATK instead.'
           },
           {
             'rank': 2,
@@ -18902,7 +19784,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 375,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|375]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|375]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal X Physical DMG equal to [[0c|675]]% of your ATK instead.'
           },
           {
             'rank': 3,
@@ -18910,7 +19792,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 450,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|450]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|450]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal X Physical DMG equal to [[0c|750]]% of your ATK instead.'
           },
           {
             'rank': 4,
@@ -18918,7 +19800,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 525,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|525]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|525]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal X Physical DMG equal to [[0c|825]]% of your ATK instead.'
           },
           {
             'rank': 5,
@@ -18926,7 +19808,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 600,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|600]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|600]]% of your ATK. If this attack results in the enemy having a Chain count of 7 or less, deal X Physical DMG equal to [[0c|900]]% of your ATK instead.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_120.webp'
@@ -18934,8 +19816,22 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
+        'label': 'Conditional effect +100%',
+        'vi': {
+          '0c': 1.0
+        }
+      },
+      {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
+      },
+      {
+        'label': 'Conditional effect +100%',
+        'vi': {
+          '0c': 1.0
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/20001/icon.webp',
@@ -19073,7 +19969,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Doldia Tribe\'s Secret Technique',
-        'desc': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).',
+        'desc': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a [[1c|100]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).',
         'cooldown': 3,
         'tiers': [
           {
@@ -19082,7 +19978,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 30,
             'turns': null,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a [[1c|100]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).'
           },
           {
             'rank': 1,
@@ -19090,7 +19986,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 30,
             'turns': null,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a [[1c|100]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).'
           },
           {
             'rank': 2,
@@ -19098,7 +19994,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 30,
             'turns': null,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. Apply a [[1c|125]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).'
           },
           {
             'rank': 3,
@@ -19106,7 +20002,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 45,
             'turns': null,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit. Apply a [[1c|125]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).'
           },
           {
             'rank': 4,
@@ -19114,7 +20010,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 45,
             'turns': null,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit. Apply a [[1c|150]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).'
           },
           {
             'rank': 5,
@@ -19122,7 +20018,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 60,
             'turns': null,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. Apply a :6:% Vulnerability (Physical) to the Main Target enemy for :5: turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. Apply a [[1c|150]]% Vulnerability (Physical) to the Main Target enemy for [[1ct|4]] turn(s).'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_123.webp'
@@ -19131,7 +20027,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'SP cost -1',
@@ -19265,7 +20163,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Cumulonimbus',
-        'desc': 'Deal X Magic DMG to the enemy equal to [[0|140]]% of your Magic ATK. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.',
+        'desc': 'Deal X Magic DMG to the enemy equal to [[0|140]]% of your Magic ATK. For the Main Target enemy, deal X Magic DMG equal to [[0c|300]]% of your Magic ATK instead.',
         'cooldown': 3,
         'tiers': [
           {
@@ -19274,7 +20172,7 @@ export const brownDust2Units = [
             'sp': 7,
             'value': 140,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|140]]% of your Magic ATK. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|140]]% of your Magic ATK. For the Main Target enemy, deal X Magic DMG equal to [[0c|300]]% of your Magic ATK instead.'
           },
           {
             'rank': 1,
@@ -19282,7 +20180,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 140,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|140]]% of your Magic ATK. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|140]]% of your Magic ATK. For the Main Target enemy, deal X Magic DMG equal to [[0c|300]]% of your Magic ATK instead.'
           },
           {
             'rank': 2,
@@ -19290,7 +20188,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 210,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|210]]% of your Magic ATK. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|210]]% of your Magic ATK. For the Main Target enemy, deal X Magic DMG equal to [[0c|300]]% of your Magic ATK instead.'
           },
           {
             'rank': 3,
@@ -19298,7 +20196,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 280,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|280]]% of your Magic ATK. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|280]]% of your Magic ATK. For the Main Target enemy, deal X Magic DMG equal to [[0c|300]]% of your Magic ATK instead.'
           },
           {
             'rank': 4,
@@ -19306,7 +20204,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 280,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|280]]% of your Magic ATK. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|280]]% of your Magic ATK. For the Main Target enemy, deal X Magic DMG equal to [[0c|450]]% of your Magic ATK instead.'
           },
           {
             'rank': 5,
@@ -19314,7 +20212,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 350,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK. For the Main Target enemy, deal X Magic DMG equal to [[0c|450]]% of your Magic ATK instead.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_121.webp'
@@ -19323,7 +20221,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
+      },
+      {
+        'label': 'Conditional effect +75%',
+        'vi': {
+          '0c': 0.75
+        }
+      },
+      {
+        'label': 'Conditional effect +75%',
+        'vi': {
+          '0c': 0.75
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/20101/icon.webp',
@@ -19457,7 +20369,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Silent Night',
-        'desc': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).',
+        'desc': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
         'cooldown': 3,
         'tiers': [
           {
@@ -19466,7 +20378,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 30,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -19474,7 +20387,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 30,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -19482,7 +20396,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 37,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|37]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|37]]% of your Magic ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -19490,7 +20405,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 44,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|44]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|44]]% of your Magic ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -19498,7 +20414,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 51,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|51]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|51]]% of your Magic ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -19506,7 +20423,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 58,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|58]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|58]]% of your Magic ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_122.webp'
@@ -19515,11 +20433,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +6%',
-        'v': 0.06
+        'vi': {
+          '0': 0.06
+        }
       },
       {
         'label': 'Buff value +6%',
-        'v': 0.06
+        'vi': {
+          '0': 0.06
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/20102/icon.webp',
@@ -19711,11 +20633,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'SP cost -1',
@@ -19854,7 +20780,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': '10,000 Palm Fists of Paradise Hell',
-        'desc': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|400]]%. This effect lasts until you perform 1 Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|150]]% of your Magic ATK per hit.',
+        'desc': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|400]]%. This effect lasts until you perform [[1t|1]] Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|150]]% of your Magic ATK per hit.',
         'cooldown': 3,
         'tiers': [
           {
@@ -19863,7 +20789,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 150,
             'turns': 1,
-            'text': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|400]]%. This effect lasts until you perform 1 Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|150]]% of your Magic ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|400]]%. This effect lasts until you perform [[1t|1]] Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|150]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -19871,7 +20798,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 150,
             'turns': 1,
-            'text': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|400]]%. This effect lasts until you perform 1 Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|150]]% of your Magic ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|400]]%. This effect lasts until you perform [[1t|1]] Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|150]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -19879,7 +20807,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 195,
             'turns': 1,
-            'text': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|400]]%. This effect lasts until you perform 1 Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|195]]% of your Magic ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|400]]%. This effect lasts until you perform [[1t|1]] Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|195]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -19887,7 +20816,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 195,
             'turns': 1,
-            'text': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|650]]%. This effect lasts until you perform 1 Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|195]]% of your Magic ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|650]]%. This effect lasts until you perform [[1t|1]] Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|195]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -19895,7 +20825,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 240,
             'turns': 1,
-            'text': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|650]]%. This effect lasts until you perform 1 Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|240]]% of your Magic ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|650]]%. This effect lasts until you perform [[1t|1]] Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|240]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -19903,7 +20834,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 240,
             'turns': 1,
-            'text': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|900]]%. This effect lasts until you perform 1 Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|240]]% of your Magic ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself, increasing your Basic Attack DMG by [[1|900]]%. This effect lasts until you perform [[1t|1]] Basic Attacks. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|240]]% of your Magic ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_137.webp'
@@ -19912,7 +20844,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +45%',
-        'v': 0.45
+        'vi': {
+          '0': 0.45
+        }
       },
       {
         'label': 'Buff value +150%',
@@ -20063,7 +20997,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Ice Pillar Fan',
-        'desc': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for 3 turn(s), dealing X Magic DMG equal to [[1|10]]% of your Magic ATK per stack. Can stack up to X times.',
+        'desc': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for [[1t|3]] turn(s), dealing X Magic DMG equal to [[1|10]]% of your Magic ATK per stack. Can stack up to 99 times.',
         'cooldown': 1,
         'tiers': [
           {
@@ -20072,7 +21006,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 30,
             'turns': 3,
-            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for 3 turn(s), dealing X Magic DMG equal to [[1|10]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for [[1t|3]] turn(s), dealing X Magic DMG equal to [[1|10]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -20080,7 +21015,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 30,
             'turns': 3,
-            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for 3 turn(s), dealing X Magic DMG equal to [[1|10]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for [[1t|3]] turn(s), dealing X Magic DMG equal to [[1|10]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -20088,7 +21024,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 60,
             'turns': 3,
-            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|60]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for 3 turn(s), dealing X Magic DMG equal to [[1|10]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|60]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for [[1t|3]] turn(s), dealing X Magic DMG equal to [[1|10]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -20096,7 +21033,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 60,
             'turns': 3,
-            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|60]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for 3 turn(s), dealing X Magic DMG equal to [[1|15]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|60]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for [[1t|3]] turn(s), dealing X Magic DMG equal to [[1|15]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -20104,7 +21042,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 90,
             'turns': 3,
-            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|90]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for 3 turn(s), dealing X Magic DMG equal to [[1|15]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|90]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for [[1t|3]] turn(s), dealing X Magic DMG equal to [[1|15]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -20112,7 +21051,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 90,
             'turns': 3,
-            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|90]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for 3 turn(s), dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|90]]% of your Magic ATK per hit. Apply stacking Frostbite to the enemy for [[1t|3]] turn(s), dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_138.webp'
@@ -20121,7 +21061,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +30%',
-        'v': 0.3
+        'vi': {
+          '0': 0.3
+        }
       },
       {
         'label': 'SP cost -1',
@@ -20318,11 +21260,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'SP cost -1',
@@ -20461,7 +21407,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Goblin Annihilation',
-        'desc': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.',
+        'desc': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.',
         'cooldown': 1,
         'tiers': [
           {
@@ -20470,7 +21416,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 125,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.'
+            'text': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -20478,7 +21425,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 125,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.'
+            'text': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -20486,7 +21434,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 150,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit.'
+            'text': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -20494,7 +21443,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 175,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|175]]% of your ATK per hit.'
+            'text': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|175]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -20502,7 +21452,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 200,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit.'
+            'text': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -20510,7 +21461,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 225,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|225]]% of your ATK per hit.'
+            'text': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Restore 6 SP to allies. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|225]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_156.webp'
@@ -20519,11 +21471,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +25%',
@@ -20663,7 +21619,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Holy Light',
-        'desc': 'Apply a [[0|50]]% Vulnerability (Magic) to the enemy for 2 turn(s). Deal X Magic DMG to the enemy equal to [[1|250]]% of your Magic ATK.',
+        'desc': 'Apply a [[0|50]]% Vulnerability (Magic) to the enemy for [[0t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[1|250]]% of your Magic ATK.',
         'cooldown': 1,
         'tiers': [
           {
@@ -20672,7 +21628,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 0,
             'turns': null,
-            'text': 'Apply a [[0|50]]% Vulnerability (Magic) to the enemy for 2 turn(s). Deal X Magic DMG to the enemy equal to [[1|250]]% of your Magic ATK.'
+            'text': 'Apply a [[0|50]]% Vulnerability (Magic) to the enemy for [[0t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[1|250]]% of your Magic ATK.'
           },
           {
             'rank': 1,
@@ -20680,7 +21636,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 0,
             'turns': null,
-            'text': 'Apply a [[0|50]]% Vulnerability (Magic) to the enemy for 2 turn(s). Deal X Magic DMG to the enemy equal to [[1|250]]% of your Magic ATK.'
+            'text': 'Apply a [[0|50]]% Vulnerability (Magic) to the enemy for [[0t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[1|250]]% of your Magic ATK.'
           },
           {
             'rank': 2,
@@ -20688,7 +21644,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|60]]% Vulnerability (Magic) to the enemy for 2 turn(s). Deal X Magic DMG to the enemy equal to [[1|250]]% of your Magic ATK.'
+            'text': 'Apply a [[0|60]]% Vulnerability (Magic) to the enemy for [[0t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[1|250]]% of your Magic ATK.'
           },
           {
             'rank': 3,
@@ -20696,7 +21652,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|60]]% Vulnerability (Magic) to the enemy for 2 turn(s). Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.'
+            'text': 'Apply a [[0|60]]% Vulnerability (Magic) to the enemy for [[0t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.'
           },
           {
             'rank': 4,
@@ -20704,7 +21660,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|70]]% Vulnerability (Magic) to the enemy for 2 turn(s). Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.'
+            'text': 'Apply a [[0|70]]% Vulnerability (Magic) to the enemy for [[0t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.'
           },
           {
             'rank': 5,
@@ -20712,7 +21668,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|70]]% Vulnerability (Magic) to the enemy for 2 turn(s). Deal X Magic DMG to the enemy equal to [[1|350]]% of your Magic ATK.'
+            'text': 'Apply a [[0|70]]% Vulnerability (Magic) to the enemy for [[0t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[1|350]]% of your Magic ATK.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_157.webp'
@@ -20721,7 +21677,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Buff value +25%',
@@ -20867,7 +21825,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'High Elf Archery',
-        'desc': 'Your Crit Rate is increased by [[1|100]]% for 2 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit.',
+        'desc': 'Your Crit Rate is increased by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit.',
         'cooldown': 1,
         'tiers': [
           {
@@ -20876,7 +21834,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 75,
             'turns': 2,
-            'text': 'Your Crit Rate is increased by [[1|100]]% for 2 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit.'
+            'text': 'Your Crit Rate is increased by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -20884,7 +21843,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 75,
             'turns': 2,
-            'text': 'Your Crit Rate is increased by [[1|100]]% for 2 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit.'
+            'text': 'Your Crit Rate is increased by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -20892,7 +21852,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 87,
             'turns': 2,
-            'text': 'Your Crit Rate is increased by [[1|100]]% for 2 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|87]]% of your ATK per hit.'
+            'text': 'Your Crit Rate is increased by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|87]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -20900,7 +21861,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 100,
             'turns': 2,
-            'text': 'Your Crit Rate is increased by [[1|100]]% for 2 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.'
+            'text': 'Your Crit Rate is increased by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -20908,7 +21870,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 112,
             'turns': 2,
-            'text': 'Your Crit Rate is increased by [[1|100]]% for 2 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|112]]% of your ATK per hit.'
+            'text': 'Your Crit Rate is increased by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|112]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -20916,7 +21879,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 125,
             'turns': 2,
-            'text': 'Your Crit Rate is increased by [[1|100]]% for 2 turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.'
+            'text': 'Your Crit Rate is increased by [[1|100]]% for [[1t|2]] turn(s). Attack the enemy 4 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_158.webp'
@@ -20925,11 +21889,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/20801/icon.webp',
@@ -21117,15 +22085,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/20901/icon.webp',
@@ -21259,7 +22233,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Hien Hōsen: Mode One',
-        'desc': 'Apply X stacks of an effect that increases ATK by [[1|60]]%. Can stack up to X times. This effect wears off after being hit 1 times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.',
+        'desc': 'Apply 1 stacks of an effect that increases ATK by [[1|60]]%. Can stack up to 3 times. This effect wears off after being hit [[1t|1]] times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.',
         'cooldown': 3,
         'tiers': [
           {
@@ -21268,7 +22242,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 40,
             'turns': 1,
-            'text': 'Apply X stacks of an effect that increases ATK by [[1|60]]%. Can stack up to X times. This effect wears off after being hit 1 times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.'
+            'text': 'Apply 1 stacks of an effect that increases ATK by [[1|60]]%. Can stack up to 3 times. This effect wears off after being hit [[1t|1]] times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -21276,7 +22251,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 40,
             'turns': 1,
-            'text': 'Apply X stacks of an effect that increases ATK by [[1|60]]%. Can stack up to X times. This effect wears off after being hit 1 times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.'
+            'text': 'Apply 1 stacks of an effect that increases ATK by [[1|60]]%. Can stack up to 3 times. This effect wears off after being hit [[1t|1]] times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -21284,7 +22260,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 40,
             'turns': 1,
-            'text': 'Apply X stacks of an effect that increases ATK by [[1|80]]%. Can stack up to X times. This effect wears off after being hit 1 times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.'
+            'text': 'Apply 1 stacks of an effect that increases ATK by [[1|80]]%. Can stack up to 3 times. This effect wears off after being hit [[1t|1]] times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -21292,7 +22269,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 60,
             'turns': 1,
-            'text': 'Apply X stacks of an effect that increases ATK by [[1|80]]%. Can stack up to X times. This effect wears off after being hit 1 times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit.'
+            'text': 'Apply 1 stacks of an effect that increases ATK by [[1|80]]%. Can stack up to 3 times. This effect wears off after being hit [[1t|1]] times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -21300,7 +22278,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 60,
             'turns': 1,
-            'text': 'Apply X stacks of an effect that increases ATK by [[1|100]]%. Can stack up to X times. This effect wears off after being hit 1 times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit.'
+            'text': 'Apply 1 stacks of an effect that increases ATK by [[1|100]]%. Can stack up to 3 times. This effect wears off after being hit [[1t|1]] times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -21308,7 +22287,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 80,
             'turns': 1,
-            'text': 'Apply X stacks of an effect that increases ATK by [[1|100]]%. Can stack up to X times. This effect wears off after being hit 1 times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit.'
+            'text': 'Apply 1 stacks of an effect that increases ATK by [[1|100]]%. Can stack up to 3 times. This effect wears off after being hit [[1t|1]] times. Attack the enemy 6 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_194.webp'
@@ -21321,11 +22301,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/21001/icon.webp',
@@ -21456,7 +22440,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Time to Submit!',
-        'desc': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|300]]% of your ATK per hit.',
+        'desc': 'Attack the enemy 1 times, dealing X Physical DMG equal to [[0|300]]% of your ATK per hit.',
         'cooldown': 9,
         'tiers': [
           {
@@ -21465,7 +22449,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 300,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|300]]% of your ATK per hit.'
+            'text': 'Attack the enemy 1 times, dealing X Physical DMG equal to [[0|300]]% of your ATK per hit.'
           },
           {
             'rank': 1,
@@ -21473,7 +22457,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 300,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|300]]% of your ATK per hit.'
+            'text': 'Attack the enemy 1 times, dealing X Physical DMG equal to [[0|300]]% of your ATK per hit.'
           },
           {
             'rank': 2,
@@ -21481,7 +22465,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 300,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|300]]% of your ATK per hit.'
+            'text': 'Attack the enemy 1 times, dealing X Physical DMG equal to [[0|300]]% of your ATK per hit.'
           },
           {
             'rank': 3,
@@ -21489,7 +22473,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 350,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|350]]% of your ATK per hit.'
+            'text': 'Attack the enemy 1 times, dealing X Physical DMG equal to [[0|350]]% of your ATK per hit.'
           },
           {
             'rank': 4,
@@ -21497,7 +22481,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 400,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|400]]% of your ATK per hit.'
+            'text': 'Attack the enemy 1 times, dealing X Physical DMG equal to [[0|400]]% of your ATK per hit.'
           },
           {
             'rank': 5,
@@ -21505,7 +22489,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 450,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|450]]% of your ATK per hit.'
+            'text': 'Attack the enemy 1 times, dealing X Physical DMG equal to [[0|450]]% of your ATK per hit.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_210.webp'
@@ -21514,15 +22498,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       },
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       },
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/21101/icon.webp',
@@ -21653,7 +22643,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Right Where I Want You!',
-        'desc': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|240]]% of your Magic ATK per hit.',
+        'desc': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|240]]% of your Magic ATK per hit.',
         'cooldown': 3,
         'tiers': [
           {
@@ -21662,7 +22652,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 240,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|240]]% of your Magic ATK per hit.'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|240]]% of your Magic ATK per hit.'
           },
           {
             'rank': 1,
@@ -21670,7 +22660,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 240,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|240]]% of your Magic ATK per hit.'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|240]]% of your Magic ATK per hit.'
           },
           {
             'rank': 2,
@@ -21678,7 +22668,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 260,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|260]]% of your Magic ATK per hit.'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|260]]% of your Magic ATK per hit.'
           },
           {
             'rank': 3,
@@ -21686,7 +22676,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 280,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|280]]% of your Magic ATK per hit.'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|280]]% of your Magic ATK per hit.'
           },
           {
             'rank': 4,
@@ -21694,7 +22684,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 300,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|300]]% of your Magic ATK per hit.'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|300]]% of your Magic ATK per hit.'
           },
           {
             'rank': 5,
@@ -21702,7 +22692,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 320,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|320]]% of your Magic ATK per hit.'
+            'text': 'Attack the enemy 3 times, dealing X Magic DMG equal to [[0|320]]% of your Magic ATK per hit.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_211.webp'
@@ -21711,15 +22701,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/21201/icon.webp',
@@ -21854,7 +22850,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Time for Discipline!',
-        'desc': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 1 times. Deal X Magic DMG to the enemy equal to [[0|600]]% of your Magic ATK.',
+        'desc': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|1]] times. Deal X Magic DMG to the enemy equal to [[0|600]]% of your Magic ATK.',
         'cooldown': 1,
         'tiers': [
           {
@@ -21863,7 +22859,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 600,
             'turns': 1,
-            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 1 times. Deal X Magic DMG to the enemy equal to [[0|600]]% of your Magic ATK.'
+            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|1]] times. Deal X Magic DMG to the enemy equal to [[0|600]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -21871,7 +22868,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 600,
             'turns': 1,
-            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 1 times. Deal X Magic DMG to the enemy equal to [[0|600]]% of your Magic ATK.'
+            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|1]] times. Deal X Magic DMG to the enemy equal to [[0|600]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -21879,7 +22877,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 680,
             'turns': 1,
-            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 1 times. Deal X Magic DMG to the enemy equal to [[0|680]]% of your Magic ATK.'
+            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|1]] times. Deal X Magic DMG to the enemy equal to [[0|680]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -21887,7 +22886,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 760,
             'turns': 1,
-            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 1 times. Deal X Magic DMG to the enemy equal to [[0|760]]% of your Magic ATK.'
+            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|1]] times. Deal X Magic DMG to the enemy equal to [[0|760]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -21895,7 +22895,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 840,
             'turns': 1,
-            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 1 times. Deal X Magic DMG to the enemy equal to [[0|840]]% of your Magic ATK.'
+            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|1]] times. Deal X Magic DMG to the enemy equal to [[0|840]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -21903,7 +22904,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 920,
             'turns': 1,
-            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade 1 times. Deal X Magic DMG to the enemy equal to [[0|920]]% of your Magic ATK.'
+            'text': 'You have a [[1|100]]% chance to evade enemy attacks until you successfully evade [[1t|1]] times. Deal X Magic DMG to the enemy equal to [[0|920]]% of your Magic ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_212.webp'
@@ -21916,11 +22918,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +40%',
-        'v': 0.4
+        'vi': {
+          '0': 0.4
+        }
       },
       {
         'label': 'Buff value +40%',
-        'v': 0.4
+        'vi': {
+          '0': 0.4
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/21301/icon.webp',
@@ -21945,28 +22951,28 @@ export const brownDust2Units = [
         {
           'name': 'Explosion Forever!',
           'desc': 'In a fatigued state, you revive with 100% HP after the battle ends.',
-          'value': 64,
+          'value': null,
           'catalyst': null,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_14_s.webp'
         },
         {
           'name': 'Explosion Forever!',
           'desc': 'In a fatigued state, you revive with 100% HP after the battle ends.',
-          'value': 64,
+          'value': null,
           'catalyst': null,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_14_s.webp'
         },
         {
           'name': 'Explosion Forever!',
           'desc': 'In a fatigued state, you revive with 100% HP after the battle ends.',
-          'value': 64,
+          'value': null,
           'catalyst': null,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_14_s.webp'
         },
         {
           'name': 'Explosion Forever!',
-          'desc': '',
-          'value': 64,
+          'desc': 'In a fatigued state, you revive with 100% HP after the battle ends.',
+          'value': null,
           'catalyst': null,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_14_s.webp'
         }
@@ -22160,28 +23166,28 @@ export const brownDust2Units = [
         {
           'name': 'Explosion Forever!',
           'desc': 'In a fatigued state, you revive with 100% HP after the battle ends.',
-          'value': 64,
+          'value': null,
           'catalyst': null,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_14_s.webp'
         },
         {
           'name': 'Explosion Forever!',
           'desc': 'In a fatigued state, you revive with 100% HP after the battle ends.',
-          'value': 64,
+          'value': null,
           'catalyst': null,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_14_s.webp'
         },
         {
           'name': 'Explosion Forever!',
           'desc': 'In a fatigued state, you revive with 100% HP after the battle ends.',
-          'value': 64,
+          'value': null,
           'catalyst': null,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_14_s.webp'
         },
         {
           'name': 'Explosion Forever!',
-          'desc': '',
-          'value': 64,
+          'desc': 'In a fatigued state, you revive with 100% HP after the battle ends.',
+          'value': null,
           'catalyst': null,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_14_s.webp'
         }
@@ -22299,7 +23305,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Dancing with Bombs',
-        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for 3 turn(s), dealing X Physical DMG equal to [[1|75]]% of your ATK.',
+        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for [[1t|3]] turn(s), dealing X Physical DMG equal to [[1|75]]% of your ATK.',
         'cooldown': 7,
         'tiers': [
           {
@@ -22308,7 +23314,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 20,
             'turns': 3,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for 3 turn(s), dealing X Physical DMG equal to [[1|75]]% of your ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for [[1t|3]] turn(s), dealing X Physical DMG equal to [[1|75]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -22316,7 +23323,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 20,
             'turns': 3,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for 3 turn(s), dealing X Physical DMG equal to [[1|75]]% of your ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for [[1t|3]] turn(s), dealing X Physical DMG equal to [[1|75]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -22324,7 +23332,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 20,
             'turns': 3,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for 3 turn(s), dealing X Physical DMG equal to [[1|90]]% of your ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for [[1t|3]] turn(s), dealing X Physical DMG equal to [[1|90]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -22332,7 +23341,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 20,
             'turns': 3,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for 3 turn(s), dealing X Physical DMG equal to [[1|90]]% of your ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for [[1t|3]] turn(s), dealing X Physical DMG equal to [[1|90]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -22340,7 +23350,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 20,
             'turns': 3,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for 3 turn(s), dealing X Physical DMG equal to [[1|115]]% of your ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for [[1t|3]] turn(s), dealing X Physical DMG equal to [[1|115]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -22348,7 +23359,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 20,
             'turns': 3,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for 3 turn(s), dealing X Physical DMG equal to [[1|155]]% of your ATK.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|20]]% of your ATK per hit. Apply Burn to the enemy for [[1t|3]] turn(s), dealing X Physical DMG equal to [[1|155]]% of your ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_38.webp'
@@ -22462,7 +23474,18 @@ export const brownDust2Units = [
         }
       }
     ],
-    'awakening': [],
+    'awakening': [
+      {
+        'stat': 'MAG',
+        'value': 10,
+        'pct': true
+      },
+      {
+        'stat': 'Dark dmg',
+        'value': 8,
+        'pct': true
+      }
+    ],
     'potential': {
       'permanent': [
         {
@@ -22509,7 +23532,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Seductive Gesture',
-        'desc': 'Restore 1 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).',
+        'desc': 'Restore 1 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -22518,7 +23541,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': 2,
-            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 1,
@@ -22526,7 +23550,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': 2,
-            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Restore 1 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 2,
@@ -22534,7 +23559,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 2,
             'turns': 2,
-            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 3,
@@ -22542,7 +23568,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 2,
             'turns': 2,
-            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Restore 2 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 4,
@@ -22550,7 +23577,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 3,
             'turns': 2,
-            'text': 'Restore 3 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Restore 3 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for [[2t|2]] turn(s).',
+            'tk': '2'
           },
           {
             'rank': 5,
@@ -22558,7 +23586,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 3,
             'turns': 6,
-            'text': 'Restore 3 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for 6 turn(s).'
+            'text': 'Restore 3 SP to allies each time an attack hits an enemy. Attack the enemy 2 times, dealing X Magic DMG equal to [[1|20]]% of your Magic ATK per hit. Apply Silence to the enemy for [[2t|6]] turn(s).',
+            'tk': '2'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_39.webp'
@@ -22801,11 +23830,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +100%',
-        'v': 1.0
+        'vi': {
+          '0': 1.0
+        }
       },
       {
         'label': 'Buff value +100%',
-        'v': 1.0
+        'vi': {
+          '0': 1.0
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -23046,7 +24079,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +60%',
-        'v': 0.6
+        'vi': {
+          '0': 0.6
+        }
       },
       {
         'label': 'SP cost -1',
@@ -23078,7 +24113,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'Terra Bacchus',
-          'desc': '',
+          'desc': 'Uses Absorption to absorb Finds on the map. If Search Finds are in an acquirable state, they can also be absorbed.\\n● Number of daily usage: 3 times',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_26_s.webp'
@@ -23229,7 +24264,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Miming Clowns',
-        'desc': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|18]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-35]]% for 4 turn(s).',
+        'desc': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|18]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-35]]% for [[1t|4]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -23238,7 +24273,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 18,
             'turns': 4,
-            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|18]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-35]]% for 4 turn(s).'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|18]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-35]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -23246,7 +24282,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 21,
             'turns': 4,
-            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|21]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-45]]% for 4 turn(s).'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|21]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-45]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -23254,7 +24291,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 24,
             'turns': 4,
-            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|24]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-55]]% for 4 turn(s).'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|24]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-55]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -23262,7 +24300,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 24,
             'turns': 4,
-            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|24]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-55]]% for 4 turn(s).'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|24]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-55]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -23270,7 +24309,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 27,
             'turns': 4,
-            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|27]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-65]]% for 4 turn(s).'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|27]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-65]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -23278,7 +24318,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 30,
             'turns': 4,
-            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-65]]% for 4 turn(s).'
+            'text': 'Attack the enemy 7 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Reduce enemy ATK by [[1|-65]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_42.webp'
@@ -23287,7 +24328,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -23314,7 +24357,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'Terra Bacchus',
-          'desc': '',
+          'desc': 'Uses Absorption to absorb Finds on the map. If Search Finds are in an acquirable state, they can also be absorbed.\\n● Number of daily usage: 3 times',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_26_s.webp'
@@ -23465,7 +24508,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'The Ancient Curse',
-        'desc': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-35]]% for 4 turn(s).',
+        'desc': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-35]]% for [[1t|4]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -23474,7 +24517,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 25,
             'turns': 4,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-35]]% for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-35]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -23482,7 +24526,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 31,
             'turns': 4,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|31]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-45]]% for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|31]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-45]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -23490,7 +24535,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 37,
             'turns': 4,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|37]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-55]]% for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|37]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-55]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -23498,7 +24544,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 37,
             'turns': 4,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|37]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-55]]% for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|37]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-55]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -23506,7 +24553,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 43,
             'turns': 4,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|43]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-65]]% for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|43]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-65]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -23514,7 +24562,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 50,
             'turns': 4,
-            'text': 'Attack the enemy ~18~ times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-65]]% for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit. Reduce enemy Magic ATK by [[1|-65]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_43.webp'
@@ -23523,7 +24572,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +8%',
-        'v': 0.08
+        'vi': {
+          '0': 0.08
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -23551,7 +24602,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'Terra Bacchus',
-          'desc': '',
+          'desc': 'Uses Absorption to absorb Finds on the map. If Search Finds are in an acquirable state, they can also be absorbed.\\n● Number of daily usage: 3 times',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_26_s.webp'
@@ -23702,7 +24753,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Cheers for All',
-        'desc': 'Apply 1 Chain Reinforcement to yourself for 4 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|65]]% of your Magic ATK per hit.',
+        'desc': 'Apply 1 Chain Reinforcement to yourself for [[1t|4]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|65]]% of your Magic ATK per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -23711,7 +24762,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 65,
             'turns': 4,
-            'text': 'Apply 1 Chain Reinforcement to yourself for 4 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|65]]% of your Magic ATK per hit.'
+            'text': 'Apply 1 Chain Reinforcement to yourself for [[1t|4]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|65]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -23719,7 +24771,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 65,
             'turns': 4,
-            'text': 'Apply 1 Chain Reinforcement to yourself for 4 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|65]]% of your Magic ATK per hit.'
+            'text': 'Apply 1 Chain Reinforcement to yourself for [[1t|4]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|65]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -23727,7 +24780,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 85,
             'turns': 4,
-            'text': 'Apply 1 Chain Reinforcement to yourself for 4 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|85]]% of your Magic ATK per hit.'
+            'text': 'Apply 1 Chain Reinforcement to yourself for [[1t|4]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|85]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -23735,7 +24789,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 105,
             'turns': 4,
-            'text': 'Apply 1 Chain Reinforcement to yourself for 4 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|105]]% of your Magic ATK per hit.'
+            'text': 'Apply 1 Chain Reinforcement to yourself for [[1t|4]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|105]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -23743,7 +24798,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 105,
             'turns': 6,
-            'text': 'Apply 1 Chain Reinforcement to yourself for 6 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|105]]% of your Magic ATK per hit.'
+            'text': 'Apply 1 Chain Reinforcement to yourself for [[1t|6]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|105]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -23751,7 +24807,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 125,
             'turns': 6,
-            'text': 'Apply 1 Chain Reinforcement to yourself for 6 turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|125]]% of your Magic ATK per hit.'
+            'text': 'Apply 1 Chain Reinforcement to yourself for [[1t|6]] turn(s). Attack the enemy 3 times, dealing X Magic DMG equal to [[0|125]]% of your Magic ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_105.webp'
@@ -23760,15 +24817,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/60403/icon.webp',
@@ -23943,7 +25006,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Cluster Bombardment',
-        'desc': 'Your Crit DMG is increased by [[1|350]]% for 1 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.',
+        'desc': 'Your Crit DMG is increased by [[1|350]]% for [[1t|1]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|250]]% of your ATK instead.',
         'cooldown': 5,
         'tiers': [
           {
@@ -23952,7 +25015,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 110,
             'turns': 1,
-            'text': 'Your Crit DMG is increased by [[1|350]]% for 1 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Your Crit DMG is increased by [[1|350]]% for [[1t|1]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|250]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -23960,7 +25024,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 110,
             'turns': 1,
-            'text': 'Your Crit DMG is increased by [[1|450]]% for 1 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Your Crit DMG is increased by [[1|450]]% for [[1t|1]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|300]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -23968,7 +25033,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 160,
             'turns': 1,
-            'text': 'Your Crit DMG is increased by [[1|450]]% for 1 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|160]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Your Crit DMG is increased by [[1|450]]% for [[1t|1]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|160]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|350]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -23976,7 +25042,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 160,
             'turns': 1,
-            'text': 'Your Crit DMG is increased by [[1|450]]% for 1 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|160]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Your Crit DMG is increased by [[1|450]]% for [[1t|1]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|160]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|350]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -23984,7 +25051,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 210,
             'turns': 1,
-            'text': 'Your Crit DMG is increased by [[1|450]]% for 1 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|210]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Your Crit DMG is increased by [[1|450]]% for [[1t|1]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|210]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|400]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -23992,13 +25060,20 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 210,
             'turns': 1,
-            'text': 'Your Crit DMG is increased by [[1|600]]% for 1 turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|210]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Your Crit DMG is increased by [[1|600]]% for [[1t|1]] turn(s). Attack the enemy 3 times, dealing X Physical DMG equal to [[0|210]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|400]]% of your ATK instead.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_44.webp'
       }
     ],
     'bonding': [
+      {
+        'label': 'Conditional effect +100%',
+        'vi': {
+          '0c': 1.0
+        }
+      },
       {
         'label': 'Cooldown -2 turns',
         'c': 2
@@ -24174,7 +25249,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Burst, Burst, Burst!',
-        'desc': 'Your Crit DMG is increased by [[1|350]]% for 1 turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.',
+        'desc': 'Your Crit DMG is increased by [[1|350]]% for [[1t|1]] turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|55]]% of your ATK instead.',
         'cooldown': 3,
         'tiers': [
           {
@@ -24183,7 +25258,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 30,
             'turns': 1,
-            'text': 'Your Crit DMG is increased by [[1|350]]% for 1 turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Your Crit DMG is increased by [[1|350]]% for [[1t|1]] turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|55]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -24191,7 +25267,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 30,
             'turns': 1,
-            'text': 'Your Crit DMG is increased by [[1|450]]% for 1 turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Your Crit DMG is increased by [[1|450]]% for [[1t|1]] turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|60]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -24199,7 +25276,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 35,
             'turns': 1,
-            'text': 'Your Crit DMG is increased by [[1|450]]% for 1 turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Your Crit DMG is increased by [[1|450]]% for [[1t|1]] turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|70]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -24207,7 +25285,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 35,
             'turns': 1,
-            'text': 'Your Crit DMG is increased by [[1|450]]% for 1 turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Your Crit DMG is increased by [[1|450]]% for [[1t|1]] turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|70]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -24215,7 +25294,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 40,
             'turns': 1,
-            'text': 'Your Crit DMG is increased by [[1|450]]% for 1 turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Your Crit DMG is increased by [[1|450]]% for [[1t|1]] turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|80]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -24223,7 +25303,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 40,
             'turns': 1,
-            'text': 'Your Crit DMG is increased by [[1|600]]% for 1 turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Your Crit DMG is increased by [[1|600]]% for [[1t|1]] turn(s). Attack the enemy 10 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|80]]% of your ATK instead.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_45.webp'
@@ -24231,12 +25312,18 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +5%',
-        'v': 0.05
+        'label': 'Buff value +5%, Conditional effect +5%',
+        'vi': {
+          '0': 0.05,
+          '0c': 0.05
+        }
       },
       {
-        'label': 'Buff value +5%',
-        'v': 0.05
+        'label': 'Buff value +5%, Conditional effect +5%',
+        'vi': {
+          '0': 0.05,
+          '0c': 0.05
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/60502/icon.webp',
@@ -24259,35 +25346,35 @@ export const brownDust2Units = [
       'mark': '0',
       'skills': [
         {
-          'name': '',
+          'name': 'Act 2 begins',
           'desc': 'Fatigue is recovered to 1 HP',
           'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
         },
         {
-          'name': '',
+          'name': 'Act 2 begins',
           'desc': 'Fatigue is recovered to 1 HP',
           'value': null,
           'catalyst': 9,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
         },
         {
-          'name': '',
+          'name': 'Act 2 begins',
           'desc': 'Fatigue is recovered to 1 HP',
           'value': null,
           'catalyst': 8,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
         },
         {
-          'name': '',
+          'name': 'Act 2 begins',
           'desc': 'Fatigue is recovered to 1 HP',
           'value': null,
           'catalyst': 7,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
         },
         {
-          'name': '',
+          'name': 'Act 2 begins',
           'desc': 'Fatigue is recovered to 1 HP',
           'value': null,
           'catalyst': 5,
@@ -24411,7 +25498,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Curse Replica',
-        'desc': 'Apply a [[0|45]]% Barrier to yourself for 2 turn(s). Apply Taunt to yourself for 2 turn(s).',
+        'desc': 'Apply a [[0|45]]% Barrier to yourself for [[0t|2]] turn(s). Apply Taunt to yourself for [[1t|2]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -24420,7 +25507,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 0,
             'turns': 2,
-            'text': 'Apply a [[0|45]]% Barrier to yourself for 2 turn(s). Apply Taunt to yourself for 2 turn(s).'
+            'text': 'Apply a [[0|45]]% Barrier to yourself for [[0t|2]] turn(s). Apply Taunt to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -24428,7 +25516,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 1,
             'turns': 2,
-            'text': 'Apply a [[0|55]]% Barrier to yourself for 2 turn(s). Apply Taunt to yourself for 2 turn(s).'
+            'text': 'Apply a [[0|55]]% Barrier to yourself for [[0t|2]] turn(s). Apply Taunt to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -24436,7 +25525,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 1,
             'turns': 2,
-            'text': 'Apply a [[0|65]]% Barrier to yourself for 2 turn(s). Apply Taunt to yourself for 2 turn(s).'
+            'text': 'Apply a [[0|65]]% Barrier to yourself for [[0t|2]] turn(s). Apply Taunt to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -24444,7 +25534,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': 2,
-            'text': 'Apply a [[0|65]]% Barrier to yourself for 2 turn(s). Apply Taunt to yourself for 2 turn(s).'
+            'text': 'Apply a [[0|65]]% Barrier to yourself for [[0t|2]] turn(s). Apply Taunt to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -24452,7 +25543,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': 2,
-            'text': 'Apply a [[0|75]]% Barrier to yourself for 2 turn(s). Apply Taunt to yourself for 2 turn(s).'
+            'text': 'Apply a [[0|75]]% Barrier to yourself for [[0t|2]] turn(s). Apply Taunt to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -24460,7 +25552,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': 4,
-            'text': 'Apply a [[0|75]]% Barrier to yourself for 4 turn(s). Apply Taunt to yourself for 4 turn(s).'
+            'text': 'Apply a [[0|75]]% Barrier to yourself for [[0t|4]] turn(s). Apply Taunt to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_46.webp'
@@ -24469,7 +25562,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'SP cost -1',
@@ -24500,35 +25595,35 @@ export const brownDust2Units = [
       'mark': '0',
       'skills': [
         {
-          'name': '',
+          'name': 'Act 2 begins',
           'desc': 'Fatigue is recovered to 1 HP',
           'value': null,
           'catalyst': 10,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
         },
         {
-          'name': '',
+          'name': 'Act 2 begins',
           'desc': 'Fatigue is recovered to 1 HP',
           'value': null,
           'catalyst': 9,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
         },
         {
-          'name': '',
+          'name': 'Act 2 begins',
           'desc': 'Fatigue is recovered to 1 HP',
           'value': null,
           'catalyst': 8,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
         },
         {
-          'name': '',
+          'name': 'Act 2 begins',
           'desc': 'Fatigue is recovered to 1 HP',
           'value': null,
           'catalyst': 7,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
         },
         {
-          'name': '',
+          'name': 'Act 2 begins',
           'desc': 'Fatigue is recovered to 1 HP',
           'value': null,
           'catalyst': 5,
@@ -24656,7 +25751,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Auto Defense Mode',
-        'desc': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|15]]% of your Max HP. Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|65]]% of your Max HP.',
+        'desc': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|15]]% of your Max HP. Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|65]]% of your Max HP.',
         'cooldown': 5,
         'tiers': [
           {
@@ -24665,7 +25760,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 15,
             'turns': 4,
-            'text': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|15]]% of your Max HP. Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|65]]% of your Max HP.'
+            'text': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|15]]% of your Max HP. Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|65]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -24673,7 +25769,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 15,
             'turns': 4,
-            'text': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|15]]% of your Max HP. Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|100]]% of your Max HP.'
+            'text': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|15]]% of your Max HP. Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|100]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -24681,7 +25778,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 25,
             'turns': 4,
-            'text': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|25]]% of your Max HP. Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|100]]% of your Max HP.'
+            'text': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|25]]% of your Max HP. Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|100]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -24689,7 +25787,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 25,
             'turns': 4,
-            'text': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|25]]% of your Max HP. Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|100]]% of your Max HP.'
+            'text': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|25]]% of your Max HP. Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|100]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -24697,7 +25796,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 35,
             'turns': 4,
-            'text': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|35]]% of your Max HP. Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|100]]% of your Max HP.'
+            'text': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|35]]% of your Max HP. Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|100]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -24705,7 +25805,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 35,
             'turns': 4,
-            'text': 'For 4 turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|35]]% of your Max HP. Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|125]]% of your Max HP.'
+            'text': 'For [[0t|4]] turn(s), Counter whenever you receive an attack. Each Counter deals X Physical DMG to the enemy equal to [[0|35]]% of your Max HP. Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|125]]% of your Max HP.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_47.webp'
@@ -24714,7 +25815,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Buff value +15%',
@@ -25144,7 +26247,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Machina Call',
-        'desc': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).',
+        'desc': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -25153,7 +26256,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 90,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -25161,7 +26265,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 110,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -25169,7 +26274,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 130,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|130]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|130]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -25177,7 +26283,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 130,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|130]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|130]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -25185,7 +26292,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 150,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|150]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -25193,7 +26301,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 170,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|170]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Physical DMG equal to [[0|170]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_49.webp'
@@ -25202,11 +26311,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'SP cost -1',
@@ -25385,7 +26498,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Cyber Ninja, Deploy!',
-        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. Apply a [[1|50]]% Vulnerability (Physical) to the enemy for 4 turn(s).',
+        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. Apply a [[1|50]]% Vulnerability (Physical) to the enemy for [[1t|4]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -25394,7 +26507,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 70,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. Apply a [[1|50]]% Vulnerability (Physical) to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. Apply a [[1|50]]% Vulnerability (Physical) to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -25402,7 +26516,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 70,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. Apply a [[1|50]]% Vulnerability (Physical) to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. Apply a [[1|50]]% Vulnerability (Physical) to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -25410,7 +26525,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 70,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. Apply a [[1|75]]% Vulnerability (Physical) to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. Apply a [[1|75]]% Vulnerability (Physical) to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -25418,7 +26534,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 90,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. Apply a [[1|75]]% Vulnerability (Physical) to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. Apply a [[1|75]]% Vulnerability (Physical) to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -25426,7 +26543,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 90,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. Apply a [[1|100]]% Vulnerability (Physical) to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. Apply a [[1|100]]% Vulnerability (Physical) to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -25434,7 +26552,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 110,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. Apply a [[1|100]]% Vulnerability (Physical) to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. Apply a [[1|100]]% Vulnerability (Physical) to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_114.webp'
@@ -25443,11 +26562,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'SP cost -1',
@@ -25590,56 +26713,62 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Death Ending Love',
-        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for 4 turn(s).',
+        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|130]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for [[2t|4]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
             'rank': 0,
             'tier': 'Base',
             'sp': 5,
-            'value': 90,
+            'value': 130,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|90]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|130]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
             'tier': 'Base',
             'sp': 5,
-            'value': 115,
+            'value': 155,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|115]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|155]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
             'tier': 'Base',
             'sp': 5,
-            'value': 140,
+            'value': 180,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|140]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|180]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
             'tier': 'High',
             'sp': 4,
-            'value': 140,
+            'value': 180,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|140]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|180]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
             'tier': 'High',
             'sp': 4,
-            'value': 165,
+            'value': 205,
             'turns': 4,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|165]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|205]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
             'tier': 'Highest',
             'sp': 4,
-            'value': 185,
+            'value': 225,
             'turns': 6,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|185]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 6 turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for 6 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|225]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|6]] turn(s). Reduce enemy Magic Resistance by [[2|-50]]% for [[2t|6]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_50.webp'
@@ -25648,7 +26777,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +35%',
-        'v': 0.35
+        'vi': {
+          '0': 0.35
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -25849,7 +26980,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +100%',
-        'v': 1.0
+        'vi': {
+          '0': 1.0
+        }
       },
       {
         'label': 'Cooldown -4 turns',
@@ -25994,7 +27127,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'I Wanna Win!',
-        'desc': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|70]]%. Resonate with a target affected by Stat Weakening on the battlefield. For ]5]turn(s), apply ]13] stack(s) of ]6]% Augmentation to yourself for each target. Can stack up to ]15] times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
+        'desc': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|70]]%. Resonate with a target affected by Stat Weakening on the battlefield. For [[2at|6]] turn(s), apply 1 stack(s) of [[2a|4]]% Augmentation to yourself for each target. Can stack up to 30 times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
         'cooldown': 3,
         'tiers': [
           {
@@ -26003,7 +27136,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 100,
             'turns': 6,
-            'text': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|70]]%. Resonate with a target affected by Stat Weakening on the battlefield. For ]5]turn(s), apply ]13] stack(s) of ]6]% Augmentation to yourself for each target. Can stack up to ]15] times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|70]]%. Resonate with a target affected by Stat Weakening on the battlefield. For [[2at|6]] turn(s), apply 1 stack(s) of [[2a|4]]% Augmentation to yourself for each target. Can stack up to 30 times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -26011,7 +27145,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 100,
             'turns': 6,
-            'text': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|70]]%. Resonate with a target affected by Stat Weakening on the battlefield. For ]5]turn(s), apply ]13] stack(s) of ]6]% Augmentation to yourself for each target. Can stack up to ]15] times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|70]]%. Resonate with a target affected by Stat Weakening on the battlefield. For [[2at|6]] turn(s), apply 1 stack(s) of [[2a|4]]% Augmentation to yourself for each target. Can stack up to 30 times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -26019,7 +27154,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 100,
             'turns': 6,
-            'text': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|85]]%. Resonate with a target affected by Stat Weakening on the battlefield. For ]5]turn(s), apply ]13] stack(s) of ]6]% Augmentation to yourself for each target. Can stack up to ]15] times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|85]]%. Resonate with a target affected by Stat Weakening on the battlefield. For [[2at|6]] turn(s), apply 1 stack(s) of [[2a|6]]% Augmentation to yourself for each target. Can stack up to 30 times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -26027,7 +27163,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 120,
             'turns': 6,
-            'text': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|85]]%. Resonate with a target affected by Stat Weakening on the battlefield. For ]5]turn(s), apply ]13] stack(s) of ]6]% Augmentation to yourself for each target. Can stack up to ]15] times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|120]]% of your ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|85]]%. Resonate with a target affected by Stat Weakening on the battlefield. For [[2at|6]] turn(s), apply 1 stack(s) of [[2a|6]]% Augmentation to yourself for each target. Can stack up to 30 times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|120]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -26035,7 +27172,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 120,
             'turns': 6,
-            'text': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|100]]%. Resonate with a target affected by Stat Weakening on the battlefield. For ]5]turn(s), apply ]13] stack(s) of ]6]% Augmentation to yourself for each target. Can stack up to ]15] times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|120]]% of your ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|100]]%. Resonate with a target affected by Stat Weakening on the battlefield. For [[2at|6]] turn(s), apply 1 stack(s) of [[2a|8]]% Augmentation to yourself for each target. Can stack up to 30 times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|120]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -26043,7 +27181,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 140,
             'turns': 6,
-            'text': 'Apply an Augmentation effect to yourself for 6 turn(s), increasing your damage dealt by [[1|100]]%. Resonate with a target affected by Stat Weakening on the battlefield. For ]5]turn(s), apply ]13] stack(s) of ]6]% Augmentation to yourself for each target. Can stack up to ]15] times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|140]]% of your ATK per hit.'
+            'text': 'Apply an Augmentation effect to yourself for [[1t|6]] turn(s), increasing your damage dealt by [[1|100]]%. Resonate with a target affected by Stat Weakening on the battlefield. For [[2at|6]] turn(s), apply 1 stack(s) of [[2a|8]]% Augmentation to yourself for each target. Can stack up to 30 times. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|140]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_203.webp'
@@ -26052,7 +27191,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
+      },
+      {
+        'label': 'Extra effect +2%',
+        'vi': {
+          '2a': 0.02
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/60804/icon.webp',
@@ -26075,35 +27222,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff017_Mark',
       'skills': [
         {
-          'name': 'Voluntary Outsider',
+          'name': 'I\'m scared...!',
           'desc': 'Moves for 30 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
         },
         {
-          'name': 'Voluntary Outsider',
+          'name': 'I\'m scared...!',
           'desc': 'Moves for 36 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
         },
         {
-          'name': 'Voluntary Outsider',
-          'desc': '',
+          'name': 'I\'m scared...!',
+          'desc': 'Moves for 48 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
         },
         {
-          'name': 'Voluntary Outsider',
+          'name': 'I\'m scared...!',
           'desc': 'Moves for 54 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
         },
         {
-          'name': 'Voluntary Outsider',
+          'name': 'I\'m scared...!',
           'desc': 'Moves for 72 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
@@ -26227,7 +27374,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Protective Instinct',
-        'desc': 'For 4 turn(s), each time you receive an attack, Heal for X equal to X% of your Max HP. Apply a [[1|40]]% Barrier to yourself for 4 turn(s).',
+        'desc': 'For [[0t|4]] turn(s), each time you receive an attack, Heal for X equal to [[0a|15]]% of your Max HP. Apply a [[1|40]]% Barrier to yourself for [[1t|4]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -26236,7 +27383,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': 4,
-            'text': 'For 4 turn(s), each time you receive an attack, Heal for X equal to X% of your Max HP. Apply a [[1|40]]% Barrier to yourself for 4 turn(s).'
+            'text': 'For [[0t|4]] turn(s), each time you receive an attack, Heal for X equal to [[0a|15]]% of your Max HP. Apply a [[1|40]]% Barrier to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -26244,7 +27392,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': 4,
-            'text': 'For 4 turn(s), each time you receive an attack, Heal for X equal to X% of your Max HP. Apply a [[1|50]]% Barrier to yourself for 4 turn(s).'
+            'text': 'For [[0t|4]] turn(s), each time you receive an attack, Heal for X equal to [[0a|15]]% of your Max HP. Apply a [[1|50]]% Barrier to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -26252,7 +27401,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': 4,
-            'text': 'For 4 turn(s), each time you receive an attack, Heal for X equal to X% of your Max HP. Apply a [[1|60]]% Barrier to yourself for 4 turn(s).'
+            'text': 'For [[0t|4]] turn(s), each time you receive an attack, Heal for X equal to [[0a|15]]% of your Max HP. Apply a [[1|60]]% Barrier to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -26260,7 +27410,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 4,
-            'text': 'For 4 turn(s), each time you receive an attack, Heal for X equal to X% of your Max HP. Apply a [[1|60]]% Barrier to yourself for 4 turn(s).'
+            'text': 'For [[0t|4]] turn(s), each time you receive an attack, Heal for X equal to [[0a|15]]% of your Max HP. Apply a [[1|60]]% Barrier to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -26268,7 +27419,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 4,
-            'text': 'For 4 turn(s), each time you receive an attack, Heal for X equal to X% of your Max HP. Apply a [[1|70]]% Barrier to yourself for 4 turn(s).'
+            'text': 'For [[0t|4]] turn(s), each time you receive an attack, Heal for X equal to [[0a|15]]% of your Max HP. Apply a [[1|70]]% Barrier to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -26276,7 +27428,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'For 6 turn(s), each time you receive an attack, Heal for X equal to X% of your Max HP. Apply a [[1|70]]% Barrier to yourself for 6 turn(s).'
+            'text': 'For [[0t|6]] turn(s), each time you receive an attack, Heal for X equal to [[0a|30]]% of your Max HP. Apply a [[1|70]]% Barrier to yourself for [[1t|6]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_52.webp'
@@ -26313,35 +27466,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff017_Mark',
       'skills': [
         {
-          'name': 'Voluntary Outsider',
+          'name': 'I\'m scared...!',
           'desc': 'Moves for 30 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
         },
         {
-          'name': 'Voluntary Outsider',
+          'name': 'I\'m scared...!',
           'desc': 'Moves for 36 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
         },
         {
-          'name': 'Voluntary Outsider',
-          'desc': '',
+          'name': 'I\'m scared...!',
+          'desc': 'Moves for 48 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
         },
         {
-          'name': 'Voluntary Outsider',
+          'name': 'I\'m scared...!',
           'desc': 'Moves for 54 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
         },
         {
-          'name': 'Voluntary Outsider',
+          'name': 'I\'m scared...!',
           'desc': 'Moves for 72 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
@@ -26465,7 +27618,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'He is Bullying Me!',
-        'desc': 'For 2 turn(s), each time you receive an attack, your allies restore X SP. Apply a [[1|40]]% Barrier to yourself for 2 turn(s).',
+        'desc': 'For [[0t|2]] turn(s), each time you receive an attack, your allies restore 2 SP. Apply a [[1|40]]% Barrier to yourself for [[1t|2]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -26474,7 +27627,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 2,
-            'text': 'For 2 turn(s), each time you receive an attack, your allies restore X SP. Apply a [[1|40]]% Barrier to yourself for 2 turn(s).'
+            'text': 'For [[0t|2]] turn(s), each time you receive an attack, your allies restore 2 SP. Apply a [[1|40]]% Barrier to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -26482,7 +27636,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 2,
-            'text': 'For 2 turn(s), each time you receive an attack, your allies restore X SP. Apply a [[1|50]]% Barrier to yourself for 2 turn(s).'
+            'text': 'For [[0t|2]] turn(s), each time you receive an attack, your allies restore 2 SP. Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -26490,7 +27645,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 2,
-            'text': 'For 2 turn(s), each time you receive an attack, your allies restore X SP. Apply a [[1|50]]% Barrier to yourself for 2 turn(s).'
+            'text': 'For [[0t|2]] turn(s), each time you receive an attack, your allies restore 3 SP. Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -26498,7 +27654,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 2,
-            'text': 'For 2 turn(s), each time you receive an attack, your allies restore X SP. Apply a [[1|50]]% Barrier to yourself for 2 turn(s).'
+            'text': 'For [[0t|2]] turn(s), each time you receive an attack, your allies restore 3 SP. Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -26506,7 +27663,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 2,
-            'text': 'For 2 turn(s), each time you receive an attack, your allies restore X SP. Apply a [[1|60]]% Barrier to yourself for 2 turn(s).'
+            'text': 'For [[0t|2]] turn(s), each time you receive an attack, your allies restore 3 SP. Apply a [[1|60]]% Barrier to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -26514,7 +27672,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 2,
-            'text': 'For 2 turn(s), each time you receive an attack, your allies restore X SP. Apply a [[1|70]]% Barrier to yourself for 2 turn(s).'
+            'text': 'For [[0t|2]] turn(s), each time you receive an attack, your allies restore 3 SP. Apply a [[1|70]]% Barrier to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_53.webp'
@@ -26529,7 +27688,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '0t': 2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/60902/icon.webp',
@@ -26551,35 +27712,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff017_Mark',
       'skills': [
         {
-          'name': 'Voluntary Outsider',
+          'name': 'I\'m scared...!',
           'desc': 'Moves for 30 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
         },
         {
-          'name': 'Voluntary Outsider',
+          'name': 'I\'m scared...!',
           'desc': 'Moves for 36 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
         },
         {
-          'name': 'Voluntary Outsider',
-          'desc': '',
+          'name': 'I\'m scared...!',
+          'desc': 'Moves for 48 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
         },
         {
-          'name': 'Voluntary Outsider',
+          'name': 'I\'m scared...!',
           'desc': 'Moves for 54 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_17_s.webp'
         },
         {
-          'name': 'Voluntary Outsider',
+          'name': 'I\'m scared...!',
           'desc': 'Moves for 72 seconds while in Stealth mode.',
           'value': null,
           'catalyst': 15,
@@ -26703,7 +27864,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'P, please Sign the Contract!',
-        'desc': 'For 4 turn(s), apply a X% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for X turn(s), and stacks X time(s) with each hit received. This can increase to a maximum of X stacks.',
+        'desc': 'For [[0t|4]] turn(s), apply a [[0a|10]]% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for [[0at|6]] turn(s), and stacks 1 time(s) with each hit received. This can increase to a maximum of 99 stacks.',
         'cooldown': 7,
         'tiers': [
           {
@@ -26712,7 +27873,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'For 4 turn(s), apply a X% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for X turn(s), and stacks X time(s) with each hit received. This can increase to a maximum of X stacks.'
+            'text': 'For [[0t|4]] turn(s), apply a [[0a|10]]% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for [[0at|6]] turn(s), and stacks 1 time(s) with each hit received. This can increase to a maximum of 99 stacks.'
           },
           {
             'rank': 1,
@@ -26720,7 +27881,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'For 4 turn(s), apply a X% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for X turn(s), and stacks X time(s) with each hit received. This can increase to a maximum of X stacks.'
+            'text': 'For [[0t|4]] turn(s), apply a [[0a|12]]% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for [[0at|6]] turn(s), and stacks 1 time(s) with each hit received. This can increase to a maximum of 99 stacks.'
           },
           {
             'rank': 2,
@@ -26728,7 +27889,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'For 4 turn(s), apply a X% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for X turn(s), and stacks X time(s) with each hit received. This can increase to a maximum of X stacks.'
+            'text': 'For [[0t|4]] turn(s), apply a [[0a|15]]% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for [[0at|6]] turn(s), and stacks 1 time(s) with each hit received. This can increase to a maximum of 99 stacks.'
           },
           {
             'rank': 3,
@@ -26736,7 +27897,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'For 4 turn(s), apply a X% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for X turn(s), and stacks X time(s) with each hit received. This can increase to a maximum of X stacks.'
+            'text': 'For [[0t|4]] turn(s), apply a [[0a|17]]% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for [[0at|6]] turn(s), and stacks 1 time(s) with each hit received. This can increase to a maximum of 99 stacks.'
           },
           {
             'rank': 4,
@@ -26744,7 +27905,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'For 4 turn(s), apply a X% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for X turn(s), and stacks X time(s) with each hit received. This can increase to a maximum of X stacks.'
+            'text': 'For [[0t|4]] turn(s), apply a [[0a|20]]% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for [[0at|6]] turn(s), and stacks 1 time(s) with each hit received. This can increase to a maximum of 99 stacks.'
           },
           {
             'rank': 5,
@@ -26752,7 +27913,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'For 4 turn(s), apply a X% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for X turn(s), and stacks X time(s) with each hit received. This can increase to a maximum of X stacks.'
+            'text': 'For [[0t|4]] turn(s), apply a [[0a|22]]% Augmentation effect to allies whenever you receive an attack. The Augmentation effect lasts for [[0at|6]] turn(s), and stacks 1 time(s) with each hit received. This can increase to a maximum of 99 stacks.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_146.webp'
@@ -26762,6 +27923,12 @@ export const brownDust2Units = [
       {
         'label': 'Cooldown -2 turns',
         'c': 2
+      },
+      {
+        'label': 'Extra effect duration +2 turns',
+        'vi': {
+          '0at': 2
+        }
       },
       {
         'label': 'SP cost -1',
@@ -26785,7 +27952,43 @@ export const brownDust2Units = [
     'talent': {
       'name': 'Revival',
       'mark': '0',
-      'skills': []
+      'skills': [
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 25,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 22,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 20,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 17,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 12,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        }
+      ]
     },
     'stats': {
       'hp': 96.0,
@@ -26903,7 +28106,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Let\'s Sing Together!',
-        'desc': 'Restore 4 SP to allies. Apply a [[0|30]]% Barrier to allies for 4 turn(s).',
+        'desc': 'Restore 4 SP to allies. Apply a [[0|30]]% Barrier to allies for [[0t|4]] turn(s).',
         'cooldown': 5,
         'tiers': [
           {
@@ -26912,7 +28115,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 0,
             'turns': null,
-            'text': 'Restore 4 SP to allies. Apply a [[0|30]]% Barrier to allies for 4 turn(s).'
+            'text': 'Restore 4 SP to allies. Apply a [[0|30]]% Barrier to allies for [[0t|4]] turn(s).'
           },
           {
             'rank': 1,
@@ -26920,7 +28123,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 0,
             'turns': null,
-            'text': 'Restore 4 SP to allies. Apply a [[0|37]]% Barrier to allies for 4 turn(s).'
+            'text': 'Restore 4 SP to allies. Apply a [[0|37]]% Barrier to allies for [[0t|4]] turn(s).'
           },
           {
             'rank': 2,
@@ -26928,7 +28131,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 0,
             'turns': null,
-            'text': 'Restore 4 SP to allies. Apply a [[0|44]]% Barrier to allies for 4 turn(s).'
+            'text': 'Restore 4 SP to allies. Apply a [[0|44]]% Barrier to allies for [[0t|4]] turn(s).'
           },
           {
             'rank': 3,
@@ -26936,7 +28139,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 0,
             'turns': null,
-            'text': 'Restore 4 SP to allies. Apply a [[0|44]]% Barrier to allies for 4 turn(s).'
+            'text': 'Restore 4 SP to allies. Apply a [[0|44]]% Barrier to allies for [[0t|4]] turn(s).'
           },
           {
             'rank': 4,
@@ -26944,7 +28147,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 0,
             'turns': null,
-            'text': 'Restore 4 SP to allies. Apply a [[0|50]]% Barrier to allies for 4 turn(s).'
+            'text': 'Restore 4 SP to allies. Apply a [[0|50]]% Barrier to allies for [[0t|4]] turn(s).'
           },
           {
             'rank': 5,
@@ -26952,7 +28155,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 0,
             'turns': null,
-            'text': 'Restore 6 SP to allies. Apply a [[0|50]]% Barrier to allies for 4 turn(s).'
+            'text': 'Restore 6 SP to allies. Apply a [[0|50]]% Barrier to allies for [[0t|4]] turn(s).'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_54.webp'
@@ -26961,11 +28164,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -26990,7 +28197,43 @@ export const brownDust2Units = [
     'talent': {
       'name': 'Revival',
       'mark': '0',
-      'skills': []
+      'skills': [
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 25,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 22,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 20,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 17,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 12,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        }
+      ]
     },
     'stats': {
       'hp': 96.0,
@@ -27108,7 +28351,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'I\'m rooting for you!',
-        'desc': 'Ally Magic ATK is increased by [[0|35]]% for 4 turn(s). Heal allies for X at the end of each turn for 4 turn(s), equal to [[1|50]]% of your Magic ATK. Ally Crit Rate is increased by [[2|25]]% for 4 turn(s).',
+        'desc': 'Ally Magic ATK is increased by [[0|35]]% for [[0t|4]] turn(s). Heal allies for X at the end of each turn for [[1t|4]] turn(s), equal to [[1|50]]% of your Magic ATK. Ally Crit Rate is increased by [[2|25]]% for [[2t|4]] turn(s).',
         'cooldown': 3,
         'tiers': [
           {
@@ -27117,7 +28360,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 35,
             'turns': 4,
-            'text': 'Ally Magic ATK is increased by [[0|35]]% for 4 turn(s). Heal allies for X at the end of each turn for 4 turn(s), equal to [[1|50]]% of your Magic ATK. Ally Crit Rate is increased by [[2|25]]% for 4 turn(s).'
+            'text': 'Ally Magic ATK is increased by [[0|35]]% for [[0t|4]] turn(s). Heal allies for X at the end of each turn for [[1t|4]] turn(s), equal to [[1|50]]% of your Magic ATK. Ally Crit Rate is increased by [[2|25]]% for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -27125,7 +28369,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 45,
             'turns': 4,
-            'text': 'Ally Magic ATK is increased by [[0|45]]% for 4 turn(s). Heal allies for X at the end of each turn for 4 turn(s), equal to [[1|75]]% of your Magic ATK. Ally Crit Rate is increased by [[2|25]]% for 4 turn(s).'
+            'text': 'Ally Magic ATK is increased by [[0|45]]% for [[0t|4]] turn(s). Heal allies for X at the end of each turn for [[1t|4]] turn(s), equal to [[1|75]]% of your Magic ATK. Ally Crit Rate is increased by [[2|25]]% for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -27133,7 +28378,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 55,
             'turns': 4,
-            'text': 'Ally Magic ATK is increased by [[0|55]]% for 4 turn(s). Heal allies for X at the end of each turn for 4 turn(s), equal to [[1|100]]% of your Magic ATK. Ally Crit Rate is increased by [[2|25]]% for 4 turn(s).'
+            'text': 'Ally Magic ATK is increased by [[0|55]]% for [[0t|4]] turn(s). Heal allies for X at the end of each turn for [[1t|4]] turn(s), equal to [[1|100]]% of your Magic ATK. Ally Crit Rate is increased by [[2|25]]% for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -27141,7 +28387,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 55,
             'turns': 4,
-            'text': 'Ally Magic ATK is increased by [[0|55]]% for 4 turn(s). Heal allies for X at the end of each turn for 4 turn(s), equal to [[1|100]]% of your Magic ATK. Ally Crit Rate is increased by [[2|25]]% for 4 turn(s).'
+            'text': 'Ally Magic ATK is increased by [[0|55]]% for [[0t|4]] turn(s). Heal allies for X at the end of each turn for [[1t|4]] turn(s), equal to [[1|100]]% of your Magic ATK. Ally Crit Rate is increased by [[2|25]]% for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -27149,7 +28396,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 75,
             'turns': 4,
-            'text': 'Ally Magic ATK is increased by [[0|75]]% for 4 turn(s). Heal allies for X at the end of each turn for 4 turn(s), equal to [[1|100]]% of your Magic ATK. Ally Crit Rate is increased by [[2|25]]% for 4 turn(s).'
+            'text': 'Ally Magic ATK is increased by [[0|75]]% for [[0t|4]] turn(s). Heal allies for X at the end of each turn for [[1t|4]] turn(s), equal to [[1|100]]% of your Magic ATK. Ally Crit Rate is increased by [[2|25]]% for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -27157,7 +28405,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 75,
             'turns': 4,
-            'text': 'Ally Magic ATK is increased by [[0|75]]% for 4 turn(s). Heal allies for X at the end of each turn for 4 turn(s), equal to [[1|100]]% of your Magic ATK. Ally Crit Rate is increased by [[2|50]]% for 4 turn(s).'
+            'text': 'Ally Magic ATK is increased by [[0|75]]% for [[0t|4]] turn(s). Heal allies for X at the end of each turn for [[1t|4]] turn(s), equal to [[1|100]]% of your Magic ATK. Ally Crit Rate is increased by [[2|50]]% for [[2t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_55.webp'
@@ -27166,11 +28415,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'SP cost -1',
@@ -27195,7 +28448,43 @@ export const brownDust2Units = [
     'talent': {
       'name': 'Revival',
       'mark': '0',
-      'skills': []
+      'skills': [
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 25,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 22,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 20,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 17,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'The Song of Love!',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 12,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        }
+      ]
     },
     'stats': {
       'hp': 96.0,
@@ -27313,7 +28602,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'A Big, Warm Hug!',
-        'desc': 'Apply an Augmentation effect to the Next-Attacking Ally for 6 turn(s), increasing their damage dealt by [[0|75]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by -2.',
+        'desc': 'Apply an Augmentation effect to the Next-Attacking Ally for [[0t|6]] turn(s), increasing their damage dealt by [[0|75]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by 2.',
         'cooldown': 7,
         'tiers': [
           {
@@ -27322,7 +28611,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to the Next-Attacking Ally for 6 turn(s), increasing their damage dealt by [[0|75]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by -2.'
+            'text': 'Apply an Augmentation effect to the Next-Attacking Ally for [[0t|6]] turn(s), increasing their damage dealt by [[0|75]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by 2.'
           },
           {
             'rank': 1,
@@ -27330,7 +28619,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to the Next-Attacking Ally for 6 turn(s), increasing their damage dealt by [[0|75]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by -2.'
+            'text': 'Apply an Augmentation effect to the Next-Attacking Ally for [[0t|6]] turn(s), increasing their damage dealt by [[0|75]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by 2.'
           },
           {
             'rank': 2,
@@ -27338,7 +28627,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to the Next-Attacking Ally for 6 turn(s), increasing their damage dealt by [[0|100]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by -2.'
+            'text': 'Apply an Augmentation effect to the Next-Attacking Ally for [[0t|6]] turn(s), increasing their damage dealt by [[0|100]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by 2.'
           },
           {
             'rank': 3,
@@ -27346,7 +28635,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to the Next-Attacking Ally for 8 turn(s), increasing their damage dealt by [[0|100]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by -2.'
+            'text': 'Apply an Augmentation effect to the Next-Attacking Ally for [[0t|8]] turn(s), increasing their damage dealt by [[0|100]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by 2.'
           },
           {
             'rank': 4,
@@ -27354,7 +28643,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to the Next-Attacking Ally for 8 turn(s), increasing their damage dealt by [[0|125]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by -2.'
+            'text': 'Apply an Augmentation effect to the Next-Attacking Ally for [[0t|8]] turn(s), increasing their damage dealt by [[0|125]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by 2.'
           },
           {
             'rank': 5,
@@ -27362,7 +28651,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 2,
             'turns': null,
-            'text': 'Apply an Augmentation effect to the Next-Attacking Ally for 8 turn(s), increasing their damage dealt by [[0|150]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by -2.'
+            'text': 'Apply an Augmentation effect to the Next-Attacking Ally for [[0t|8]] turn(s), increasing their damage dealt by [[0|150]]%. Reduce the cooldown of all Costumes owned by the Next-Attacking Ally by 2.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_206.webp'
@@ -27371,11 +28660,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       },
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       },
       {
         'label': 'SP cost -1',
@@ -27514,7 +28807,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Triple Arrow',
-        'desc': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Remove Buffs from the enemy.',
+        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Remove Buffs from the enemy.',
         'cooldown': 5,
         'tiers': [
           {
@@ -27523,7 +28816,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 80,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Remove Buffs from the enemy.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Remove Buffs from the enemy.'
           },
           {
             'rank': 1,
@@ -27531,7 +28824,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 105,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|105]]% of your ATK per hit. Remove Buffs from the enemy.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|105]]% of your ATK per hit. Remove Buffs from the enemy.'
           },
           {
             'rank': 2,
@@ -27539,7 +28832,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 130,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|130]]% of your ATK per hit. Remove Buffs from the enemy.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|130]]% of your ATK per hit. Remove Buffs from the enemy.'
           },
           {
             'rank': 3,
@@ -27547,7 +28840,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 130,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|130]]% of your ATK per hit. Remove Buffs from the enemy.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|130]]% of your ATK per hit. Remove Buffs from the enemy.'
           },
           {
             'rank': 4,
@@ -27555,7 +28848,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 155,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|155]]% of your ATK per hit. Remove Buffs from the enemy.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|155]]% of your ATK per hit. Remove Buffs from the enemy.'
           },
           {
             'rank': 5,
@@ -27563,7 +28856,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 180,
             'turns': null,
-            'text': 'Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|180]]% of your ATK per hit. Remove Buffs from the enemy.'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|180]]% of your ATK per hit. Remove Buffs from the enemy.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_56.webp'
@@ -27572,7 +28865,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -27580,7 +28875,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/61101/icon.webp',
@@ -27715,7 +29012,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Sick and Tired of This!',
-        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|135]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).',
+        'desc': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|135]]% of your ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
         'cooldown': 3,
         'tiers': [
           {
@@ -27724,7 +29021,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 135,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|135]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|135]]% of your ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -27732,7 +29030,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 160,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|160]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|160]]% of your ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -27740,7 +29039,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 185,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|185]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|185]]% of your ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -27748,7 +29048,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 185,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|185]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|185]]% of your ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -27756,7 +29057,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 210,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|210]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|210]]% of your ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -27764,7 +29066,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 235,
             'turns': 2,
-            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|235]]% of your ATK per hit. Apply Silence to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 3 times, dealing X Physical DMG equal to [[0|235]]% of your ATK per hit. Apply Silence to the enemy for [[1t|2]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_57.webp'
@@ -27773,7 +29076,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +35%',
-        'v': 0.35
+        'vi': {
+          '0': 0.35
+        }
       },
       {
         'label': 'SP cost -1',
@@ -27910,7 +29215,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Ashen Storm',
-        'desc': 'Your ATK is increased by [[1|20]]% for 10 turn(s). Create a domain on the battlefield for =5= turn(s), increasing allies\' ATK or Magic ATK by [[2|20]]% based on their attack type. Apply =6=% Vulnerability to the enemy.',
+        'desc': 'Your ATK is increased by [[1|20]]% for [[1t|10]] turn(s). Create a domain on the battlefield for [[2ct|10]] turn(s), increasing allies\' ATK or Magic ATK by [[2|20]]% based on their attack type. Apply [[2c|30]]% Vulnerability to the enemy.',
         'cooldown': 15,
         'tiers': [
           {
@@ -27919,7 +29224,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 29,
             'turns': 10,
-            'text': 'Your ATK is increased by [[1|20]]% for 10 turn(s). Create a domain on the battlefield for =5= turn(s), increasing allies\' ATK or Magic ATK by [[2|20]]% based on their attack type. Apply =6=% Vulnerability to the enemy.'
+            'text': 'Your ATK is increased by [[1|20]]% for [[1t|10]] turn(s). Create a domain on the battlefield for [[2ct|10]] turn(s), increasing allies\' ATK or Magic ATK by [[2|20]]% based on their attack type. Apply [[2c|30]]% Vulnerability to the enemy.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -27927,7 +29233,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 29,
             'turns': 10,
-            'text': 'Your ATK is increased by [[1|20]]% for 10 turn(s). Create a domain on the battlefield for =5= turn(s), increasing allies\' ATK or Magic ATK by [[2|20]]% based on their attack type. Apply =6=% Vulnerability to the enemy.'
+            'text': 'Your ATK is increased by [[1|20]]% for [[1t|10]] turn(s). Create a domain on the battlefield for [[2ct|10]] turn(s), increasing allies\' ATK or Magic ATK by [[2|20]]% based on their attack type. Apply [[2c|30]]% Vulnerability to the enemy.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -27935,7 +29242,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 31,
             'turns': 10,
-            'text': 'Your ATK is increased by [[1|20]]% for 10 turn(s). Create a domain on the battlefield for =5= turn(s), increasing allies\' ATK or Magic ATK by [[2|40]]% based on their attack type. Apply =6=% Vulnerability to the enemy.'
+            'text': 'Your ATK is increased by [[1|20]]% for [[1t|10]] turn(s). Create a domain on the battlefield for [[2ct|10]] turn(s), increasing allies\' ATK or Magic ATK by [[2|40]]% based on their attack type. Apply [[2c|40]]% Vulnerability to the enemy.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -27943,7 +29251,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 31,
             'turns': 10,
-            'text': 'Your ATK is increased by [[1|28]]% for 10 turn(s). Create a domain on the battlefield for =5= turn(s), increasing allies\' ATK or Magic ATK by [[2|40]]% based on their attack type. Apply =6=% Vulnerability to the enemy.'
+            'text': 'Your ATK is increased by [[1|28]]% for [[1t|10]] turn(s). Create a domain on the battlefield for [[2ct|10]] turn(s), increasing allies\' ATK or Magic ATK by [[2|40]]% based on their attack type. Apply [[2c|40]]% Vulnerability to the enemy.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -27951,7 +29260,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 33,
             'turns': 10,
-            'text': 'Your ATK is increased by [[1|28]]% for 10 turn(s). Create a domain on the battlefield for =5= turn(s), increasing allies\' ATK or Magic ATK by [[2|60]]% based on their attack type. Apply =6=% Vulnerability to the enemy.'
+            'text': 'Your ATK is increased by [[1|28]]% for [[1t|10]] turn(s). Create a domain on the battlefield for [[2ct|10]] turn(s), increasing allies\' ATK or Magic ATK by [[2|60]]% based on their attack type. Apply [[2c|50]]% Vulnerability to the enemy.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -27959,7 +29269,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 33,
             'turns': 10,
-            'text': 'Your ATK is increased by [[1|36]]% for 10 turn(s). Create a domain on the battlefield for =5= turn(s), increasing allies\' ATK or Magic ATK by [[2|60]]% based on their attack type. Apply =6=% Vulnerability to the enemy.'
+            'text': 'Your ATK is increased by [[1|36]]% for [[1t|10]] turn(s). Create a domain on the battlefield for [[2ct|10]] turn(s), increasing allies\' ATK or Magic ATK by [[2|60]]% based on their attack type. Apply [[2c|50]]% Vulnerability to the enemy.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_183.webp'
@@ -28117,7 +29428,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Moonlit Fox\'s Tale',
-        'desc': 'For 6 turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|350]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[1|80]]% of your Magic ATK per stack. Can stack up to X times.',
+        'desc': 'For [[2t|6]] turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|350]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|4]] turn(s), dealing X Magic DMG equal to [[1|80]]% of your Magic ATK per stack. Can stack up to 99 times.',
         'cooldown': 7,
         'tiers': [
           {
@@ -28126,7 +29437,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 350,
             'turns': 4,
-            'text': 'For 6 turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|350]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[1|80]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'For [[2t|6]] turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|350]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|4]] turn(s), dealing X Magic DMG equal to [[1|80]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -28134,7 +29446,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 350,
             'turns': 4,
-            'text': 'For 6 turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|350]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[1|80]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'For [[2t|6]] turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|350]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|4]] turn(s), dealing X Magic DMG equal to [[1|80]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -28142,7 +29455,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 400,
             'turns': 4,
-            'text': 'For 6 turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|400]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[1|100]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'For [[2t|6]] turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|400]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|4]] turn(s), dealing X Magic DMG equal to [[1|100]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -28150,7 +29464,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 450,
             'turns': 4,
-            'text': 'For 6 turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|450]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[1|120]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'For [[2t|6]] turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|450]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|4]] turn(s), dealing X Magic DMG equal to [[1|120]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -28158,7 +29473,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 500,
             'turns': 4,
-            'text': 'For 6 turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|500]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[1|140]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'For [[2t|6]] turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|500]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|4]] turn(s), dealing X Magic DMG equal to [[1|140]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -28166,7 +29482,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 550,
             'turns': 4,
-            'text': 'For 6 turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|550]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[1|160]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'For [[2t|6]] turn(s), Transforms by releasing the power of the Nine-tailed fox. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|550]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|4]] turn(s), dealing X Magic DMG equal to [[1|160]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_100.webp'
@@ -28175,7 +29492,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +100%',
-        'v': 1.0
+        'vi': {
+          '0': 1.0
+        }
       },
       {
         'label': 'Buff value +40%',
@@ -28316,7 +29635,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Spirit Storm',
-        'desc': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|55]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 6 turn(s), dealing X Magic DMG equal to [[1|55]]% of your Magic ATK per stack. Can stack up to X times.',
+        'desc': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|55]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|6]] turn(s), dealing X Magic DMG equal to [[1|55]]% of your Magic ATK per stack. Can stack up to 99 times.',
         'cooldown': 5,
         'tiers': [
           {
@@ -28325,7 +29644,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 55,
             'turns': 6,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|55]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 6 turn(s), dealing X Magic DMG equal to [[1|55]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|55]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|6]] turn(s), dealing X Magic DMG equal to [[1|55]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -28333,7 +29653,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 55,
             'turns': 6,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|55]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 6 turn(s), dealing X Magic DMG equal to [[1|55]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|55]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|6]] turn(s), dealing X Magic DMG equal to [[1|55]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -28341,7 +29662,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 70,
             'turns': 6,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|70]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 6 turn(s), dealing X Magic DMG equal to [[1|55]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|70]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|6]] turn(s), dealing X Magic DMG equal to [[1|55]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -28349,7 +29671,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 70,
             'turns': 8,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|70]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 8 turn(s), dealing X Magic DMG equal to [[1|60]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|70]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|8]] turn(s), dealing X Magic DMG equal to [[1|60]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -28357,7 +29680,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 85,
             'turns': 8,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|85]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 8 turn(s), dealing X Magic DMG equal to [[1|60]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|85]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|8]] turn(s), dealing X Magic DMG equal to [[1|60]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -28365,7 +29689,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 85,
             'turns': 8,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|85]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for 8 turn(s), dealing X Magic DMG equal to [[1|70]]% of your Magic ATK per stack. Can stack up to X times.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|85]]% of your Magic ATK per hit. Apply a stacking Bleed to the enemy for [[1t|8]] turn(s), dealing X Magic DMG equal to [[1|70]]% of your Magic ATK per stack. Can stack up to 99 times.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_124.webp'
@@ -28380,7 +29705,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Buff value +15%',
@@ -28517,7 +29844,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Playtime is Over',
-        'desc': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to &6&% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.',
+        'desc': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to [[0c|100]]% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.',
         'cooldown': 9,
         'tiers': [
           {
@@ -28526,7 +29853,7 @@ export const brownDust2Units = [
             'sp': 7,
             'value': 100,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to &6&% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to [[0c|100]]% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.'
           },
           {
             'rank': 1,
@@ -28534,7 +29861,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 100,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to &6&% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to [[0c|100]]% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.'
           },
           {
             'rank': 2,
@@ -28542,7 +29869,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 100,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to &6&% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to [[0c|140]]% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.'
           },
           {
             'rank': 3,
@@ -28550,7 +29877,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 100,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to &6&% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to [[0c|180]]% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.'
           },
           {
             'rank': 4,
@@ -28558,7 +29885,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 100,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to &6&% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to [[0c|220]]% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.'
           },
           {
             'rank': 5,
@@ -28566,13 +29893,25 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 100,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to &6&% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|100]]% of your Magic ATK. If the enemy has Bleed, deal Magic DMG equal to [[0c|260]]% of your Magic ATK per Bleed stack making up the Total Bleed instead. Remove Bleed from the enemy.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_204.webp'
       }
     ],
     'bonding': [
+      {
+        'label': 'Conditional effect +20%',
+        'vi': {
+          '0c': 0.2
+        }
+      },
+      {
+        'label': 'Conditional effect +20%',
+        'vi': {
+          '0c': 0.2
+        }
+      },
       {
         'label': 'SP cost -1',
         's': 1
@@ -28600,35 +29939,35 @@ export const brownDust2Units = [
         {
           'name': 'Hunter\'s Intuition',
           'desc': 'Detects the location of hidden objects for 30 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Hunter\'s Intuition',
           'desc': 'Detects the location of hidden objects for 60 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Hunter\'s Intuition',
           'desc': 'Detects the location of hidden objects for 90 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Hunter\'s Intuition',
           'desc': 'Detects the location of hidden objects for 120 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Hunter\'s Intuition',
           'desc': 'Detects the location of hidden objects for 240 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         }
@@ -28750,7 +30089,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Aim the Apple',
-        'desc': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|20]]% Vulnerability to the enemy for 4 turn(s).',
+        'desc': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|20]]% Vulnerability to the enemy for [[2t|4]] turn(s).',
         'cooldown': 1,
         'tiers': [
           {
@@ -28759,7 +30098,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 25,
             'turns': 2,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|20]]% Vulnerability to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|20]]% Vulnerability to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -28767,7 +30107,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 25,
             'turns': 2,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|28]]% Vulnerability to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|28]]% Vulnerability to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -28775,7 +30116,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 25,
             'turns': 2,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|36]]% Vulnerability to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|36]]% Vulnerability to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -28783,7 +30125,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 25,
             'turns': 2,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|36]]% Vulnerability to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|36]]% Vulnerability to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -28791,7 +30134,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 25,
             'turns': 2,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|43]]% Vulnerability to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|43]]% Vulnerability to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -28799,7 +30143,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 25,
             'turns': 2,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|50]]% Vulnerability to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|25]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|50]]% Vulnerability to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_97.webp'
@@ -28845,35 +30190,35 @@ export const brownDust2Units = [
         {
           'name': 'Hunter\'s Intuition',
           'desc': 'Detects the location of hidden objects for 30 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Hunter\'s Intuition',
           'desc': 'Detects the location of hidden objects for 60 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Hunter\'s Intuition',
           'desc': 'Detects the location of hidden objects for 90 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Hunter\'s Intuition',
           'desc': 'Detects the location of hidden objects for 120 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
           'name': 'Hunter\'s Intuition',
           'desc': 'Detects the location of hidden objects for 240 seconds.',
-          'value': 60,
+          'value': null,
           'catalyst': 15,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         }
@@ -28995,7 +30340,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Foul Play!',
-        'desc': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|5]]% Chain DMG Increase (Taken) to the enemy for 2 turn(s).',
+        'desc': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|5]]% Chain DMG Increase (Taken) to the enemy for [[2t|2]] turn(s).',
         'cooldown': 3,
         'tiers': [
           {
@@ -29004,7 +30349,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 50,
             'turns': 2,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|5]]% Chain DMG Increase (Taken) to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|5]]% Chain DMG Increase (Taken) to the enemy for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -29012,7 +30358,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 50,
             'turns': 2,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|5]]% Chain DMG Increase (Taken) to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|5]]% Chain DMG Increase (Taken) to the enemy for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -29020,7 +30367,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 50,
             'turns': 2,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|6]]% Chain DMG Increase (Taken) to the enemy for 2 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|6]]% Chain DMG Increase (Taken) to the enemy for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -29028,7 +30376,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 50,
             'turns': 2,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|6]]% Chain DMG Increase (Taken) to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|6]]% Chain DMG Increase (Taken) to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -29036,7 +30385,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 50,
             'turns': 2,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|7]]% Chain DMG Increase (Taken) to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|7]]% Chain DMG Increase (Taken) to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -29044,7 +30394,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 50,
             'turns': 2,
-            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 2 turn(s). Apply a [[2|8]]% Chain DMG Increase (Taken) to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 6 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|2]] turn(s). Apply a [[2|8]]% Chain DMG Increase (Taken) to the enemy for [[2t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_168.webp'
@@ -29086,7 +30437,36 @@ export const brownDust2Units = [
     'talent': {
       'name': 'Revival',
       'mark': '0',
-      'skills': []
+      'skills': [
+        {
+          'name': 'Please Wake Up...',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 25,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'Please Wake Up...',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 22,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'Please Wake Up...',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 20,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'Please Wake Up...',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 17,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        }
+      ]
     },
     'stats': {
       'hp': 126.0,
@@ -29142,7 +30522,18 @@ export const brownDust2Units = [
         }
       }
     ],
-    'awakening': [],
+    'awakening': [
+      {
+        'stat': 'MAG',
+        'value': 10,
+        'pct': true
+      },
+      {
+        'stat': 'Dark dmg',
+        'value': 8,
+        'pct': true
+      }
+    ],
     'potential': {
       'permanent': [
         {
@@ -29189,7 +30580,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Blade of Hesitation',
-        'desc': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|80]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for 4 turn(s).',
+        'desc': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|80]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for [[1t|4]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -29198,7 +30589,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 80,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|80]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|80]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -29206,7 +30598,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 80,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|80]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|80]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -29214,7 +30607,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 100,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|100]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|100]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -29222,7 +30616,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 100,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|100]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|100]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -29230,7 +30625,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 140,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|140]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|140]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -29238,7 +30634,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 200,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|200]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|200]]% of your Magic ATK per hit. Reduce enemy Magic Resistance by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_58.webp'
@@ -29267,7 +30664,36 @@ export const brownDust2Units = [
     'talent': {
       'name': 'Revival',
       'mark': '0',
-      'skills': []
+      'skills': [
+        {
+          'name': 'Please Wake Up...',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 25,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'Please Wake Up...',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 22,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'Please Wake Up...',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 20,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        },
+        {
+          'name': 'Please Wake Up...',
+          'desc': 'Revives the character from fatigued state and restores 50% of their HP.',
+          'value': null,
+          'catalyst': 17,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_10_s.webp'
+        }
+      ]
     },
     'stats': {
       'hp': 126.0,
@@ -29323,7 +30749,18 @@ export const brownDust2Units = [
         }
       }
     ],
-    'awakening': [],
+    'awakening': [
+      {
+        'stat': 'MAG',
+        'value': 10,
+        'pct': true
+      },
+      {
+        'stat': 'Dark dmg',
+        'value': 8,
+        'pct': true
+      }
+    ],
     'potential': {
       'permanent': [
         {
@@ -29364,7 +30801,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'I\'m Trusting You!',
-        'desc': 'Ally ATK is increased by [[0|20]]% for 2 turn(s). Ally Magic ATK is increased by [[1|20]]% for 2 turn(s). Heal allies for X at the end of each turn for 2 turn(s), equal to [[2|25]]% of your Magic ATK.',
+        'desc': 'Ally ATK is increased by [[0|20]]% for [[0t|2]] turn(s). Ally Magic ATK is increased by [[1|20]]% for [[1t|2]] turn(s). Heal allies for X at the end of each turn for [[2t|2]] turn(s), equal to [[2|25]]% of your Magic ATK.',
         'cooldown': 5,
         'tiers': [
           {
@@ -29373,7 +30810,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 20,
             'turns': 2,
-            'text': 'Ally ATK is increased by [[0|20]]% for 2 turn(s). Ally Magic ATK is increased by [[1|20]]% for 2 turn(s). Heal allies for X at the end of each turn for 2 turn(s), equal to [[2|25]]% of your Magic ATK.'
+            'text': 'Ally ATK is increased by [[0|20]]% for [[0t|2]] turn(s). Ally Magic ATK is increased by [[1|20]]% for [[1t|2]] turn(s). Heal allies for X at the end of each turn for [[2t|2]] turn(s), equal to [[2|25]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -29381,7 +30819,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 20,
             'turns': 2,
-            'text': 'Ally ATK is increased by [[0|20]]% for 2 turn(s). Ally Magic ATK is increased by [[1|20]]% for 2 turn(s). Heal allies for X at the end of each turn for 2 turn(s), equal to [[2|25]]% of your Magic ATK.'
+            'text': 'Ally ATK is increased by [[0|20]]% for [[0t|2]] turn(s). Ally Magic ATK is increased by [[1|20]]% for [[1t|2]] turn(s). Heal allies for X at the end of each turn for [[2t|2]] turn(s), equal to [[2|25]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -29389,7 +30828,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 25,
             'turns': 2,
-            'text': 'Ally ATK is increased by [[0|25]]% for 2 turn(s). Ally Magic ATK is increased by [[1|25]]% for 2 turn(s). Heal allies for X at the end of each turn for 2 turn(s), equal to [[2|25]]% of your Magic ATK.'
+            'text': 'Ally ATK is increased by [[0|25]]% for [[0t|2]] turn(s). Ally Magic ATK is increased by [[1|25]]% for [[1t|2]] turn(s). Heal allies for X at the end of each turn for [[2t|2]] turn(s), equal to [[2|25]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -29397,7 +30837,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 25,
             'turns': 2,
-            'text': 'Ally ATK is increased by [[0|25]]% for 2 turn(s). Ally Magic ATK is increased by [[1|25]]% for 2 turn(s). Heal allies for X at the end of each turn for 2 turn(s), equal to [[2|25]]% of your Magic ATK.'
+            'text': 'Ally ATK is increased by [[0|25]]% for [[0t|2]] turn(s). Ally Magic ATK is increased by [[1|25]]% for [[1t|2]] turn(s). Heal allies for X at the end of each turn for [[2t|2]] turn(s), equal to [[2|25]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -29405,7 +30846,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 35,
             'turns': 2,
-            'text': 'Ally ATK is increased by [[0|35]]% for 2 turn(s). Ally Magic ATK is increased by [[1|35]]% for 2 turn(s). Heal allies for X at the end of each turn for 2 turn(s), equal to [[2|25]]% of your Magic ATK.'
+            'text': 'Ally ATK is increased by [[0|35]]% for [[0t|2]] turn(s). Ally Magic ATK is increased by [[1|35]]% for [[1t|2]] turn(s). Heal allies for X at the end of each turn for [[2t|2]] turn(s), equal to [[2|25]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -29413,7 +30855,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 50,
             'turns': 2,
-            'text': 'Ally ATK is increased by [[0|50]]% for 2 turn(s). Ally Magic ATK is increased by [[1|50]]% for 2 turn(s). Heal allies for X at the end of each turn for 2 turn(s), equal to [[2|25]]% of your Magic ATK.'
+            'text': 'Ally ATK is increased by [[0|50]]% for [[0t|2]] turn(s). Ally Magic ATK is increased by [[1|50]]% for [[1t|2]] turn(s). Heal allies for X at the end of each turn for [[2t|2]] turn(s), equal to [[2|25]]% of your Magic ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_59.webp'
@@ -29592,7 +31035,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Life Steal',
-        'desc': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|75]]% of your ATK per hit.',
+        'desc': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by 5 each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|75]]% of your ATK per hit.',
         'cooldown': 7,
         'tiers': [
           {
@@ -29601,7 +31044,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': null,
             'turns': null,
-            'text': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|75]]% of your ATK per hit.'
+            'text': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by 5 each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|75]]% of your ATK per hit.'
           },
           {
             'rank': 1,
@@ -29609,7 +31052,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': null,
             'turns': null,
-            'text': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|75]]% of your ATK per hit.'
+            'text': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by 5 each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|75]]% of your ATK per hit.'
           },
           {
             'rank': 2,
@@ -29617,7 +31060,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': null,
             'turns': null,
-            'text': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|100]]% of your ATK per hit.'
+            'text': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by 5 each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|100]]% of your ATK per hit.'
           },
           {
             'rank': 3,
@@ -29625,7 +31068,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': null,
             'turns': null,
-            'text': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|100]]% of your ATK per hit.'
+            'text': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by 5 each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|100]]% of your ATK per hit.'
           },
           {
             'rank': 4,
@@ -29633,7 +31076,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': null,
             'turns': null,
-            'text': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|150]]% of your ATK per hit.'
+            'text': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by 5 each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|150]]% of your ATK per hit.'
           },
           {
             'rank': 5,
@@ -29641,7 +31084,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': null,
             'turns': null,
-            'text': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by X each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|225]]% of your ATK per hit.'
+            'text': 'Heal yourself for X equal to [[2|12]]% of your Max HP. Reduce the enemy\'s SP by 5 each time an attack hits an enemy. Attack the enemy 2 times, dealing X Physical DMG equal to [[1|225]]% of your ATK per hit.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_64.webp'
@@ -29823,7 +31266,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'What Are You Looking At?',
-        'desc': 'For 2 turn(s), you have a [[0|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 35%. Apply Taunt to yourself for 2 turn(s).',
+        'desc': 'For [[0t|2]] turn(s), you have a [[0|35]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[0m|5]]%. Apply Taunt to yourself for [[1t|2]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -29832,7 +31275,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 0,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[0|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 35%. Apply Taunt to yourself for 2 turn(s).'
+            'text': 'For [[0t|2]] turn(s), you have a [[0|35]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[0m|5]]%. Apply Taunt to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -29840,7 +31284,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 0,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[0|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 35%. Apply Taunt to yourself for 2 turn(s).'
+            'text': 'For [[0t|2]] turn(s), you have a [[0|35]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[0m|5]]%. Apply Taunt to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -29848,7 +31293,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 0,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[0|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 40%. Apply Taunt to yourself for 2 turn(s).'
+            'text': 'For [[0t|2]] turn(s), you have a [[0|40]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[0m|5]]%. Apply Taunt to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -29856,7 +31302,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 0,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[0|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 40%. Apply Taunt to yourself for 2 turn(s).'
+            'text': 'For [[0t|2]] turn(s), you have a [[0|40]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[0m|5]]%. Apply Taunt to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -29864,7 +31311,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 0,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[0|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 50%. Apply Taunt to yourself for 2 turn(s).'
+            'text': 'For [[0t|2]] turn(s), you have a [[0|50]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[0m|5]]%. Apply Taunt to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -29872,7 +31320,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 1,
             'turns': 2,
-            'text': 'For 2 turn(s), you have a [[0|5]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by 65%. Apply Taunt to yourself for 2 turn(s).'
+            'text': 'For [[0t|2]] turn(s), you have a [[0|65]]% chance to evade enemy attacks. Each successful Evasion reduces the chance of evading future attacks by [[0m|5]]%. Apply Taunt to yourself for [[1t|2]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_65.webp'
@@ -30012,7 +31461,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Armor Attack',
-        'desc': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).',
+        'desc': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -30021,7 +31470,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 80,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -30029,7 +31479,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 80,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -30037,7 +31488,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 100,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -30045,7 +31497,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 100,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|100]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -30053,7 +31506,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 140,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|140]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|140]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -30061,7 +31515,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 200,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit. Reduce enemy DEF by [[1|-50]]% for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_60.webp'
@@ -30070,7 +31525,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/62101/icon.webp',
@@ -30194,7 +31651,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Leave It to Me!',
-        'desc': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+        'desc': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|100]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
         'cooldown': 7,
         'tiers': [
           {
@@ -30203,7 +31660,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|100]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 1,
@@ -30211,7 +31669,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|100]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 2,
@@ -30219,7 +31678,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|65]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|100]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|65]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 3,
@@ -30227,7 +31687,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|65]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|100]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|65]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 4,
@@ -30235,7 +31696,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|90]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|100]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|90]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 5,
@@ -30243,7 +31705,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|130]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles backward. Any enemies they collide with take Physical DMG equal to [[0m|100]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|130]]% of your ATK.',
+            'tk': '2'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_61.webp'
@@ -30435,7 +31898,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/62501/icon.webp',
@@ -30565,7 +32030,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Fair and Square',
-        'desc': 'Ally ATK is increased by [[0|25]]% for 6 turn(s). Ally Crit Rate is increased by [[1|30]]% for 6 turn(s).',
+        'desc': 'Ally ATK is increased by [[0|25]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|30]]% for [[1t|6]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -30574,7 +32039,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 25,
             'turns': 6,
-            'text': 'Ally ATK is increased by [[0|25]]% for 6 turn(s). Ally Crit Rate is increased by [[1|30]]% for 6 turn(s).'
+            'text': 'Ally ATK is increased by [[0|25]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|30]]% for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -30582,7 +32048,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 25,
             'turns': 6,
-            'text': 'Ally ATK is increased by [[0|25]]% for 6 turn(s). Ally Crit Rate is increased by [[1|30]]% for 6 turn(s).'
+            'text': 'Ally ATK is increased by [[0|25]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|30]]% for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -30590,7 +32057,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 35,
             'turns': 6,
-            'text': 'Ally ATK is increased by [[0|35]]% for 6 turn(s). Ally Crit Rate is increased by [[1|30]]% for 6 turn(s).'
+            'text': 'Ally ATK is increased by [[0|35]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|30]]% for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -30598,7 +32066,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 35,
             'turns': 6,
-            'text': 'Ally ATK is increased by [[0|35]]% for 6 turn(s). Ally Crit Rate is increased by [[1|30]]% for 6 turn(s).'
+            'text': 'Ally ATK is increased by [[0|35]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|30]]% for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -30606,7 +32075,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 50,
             'turns': 6,
-            'text': 'Ally ATK is increased by [[0|50]]% for 6 turn(s). Ally Crit Rate is increased by [[1|30]]% for 6 turn(s).'
+            'text': 'Ally ATK is increased by [[0|50]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|30]]% for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -30614,7 +32084,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 70,
             'turns': 6,
-            'text': 'Ally ATK is increased by [[0|70]]% for 6 turn(s). Ally Crit Rate is increased by [[1|30]]% for 6 turn(s).'
+            'text': 'Ally ATK is increased by [[0|70]]% for [[0t|6]] turn(s). Ally Crit Rate is increased by [[1|30]]% for [[1t|6]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_70.webp'
@@ -30623,7 +32094,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/62601/icon.webp',
@@ -30645,16 +32118,30 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff006_Mark',
       'skills': [
         {
-          'name': '',
-          'desc': 'Check the location of hidden objects for 12 seconds.',
-          'value': 60,
+          'name': 'The Scent of Magic...!',
+          'desc': 'Check the location of hidden objects for 6 seconds.',
+          'value': null,
           'catalyst': 2,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
-          'name': '',
+          'name': 'The Scent of Magic...!',
+          'desc': 'Check the location of hidden objects for 12 seconds.',
+          'value': null,
+          'catalyst': 2,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
+        },
+        {
+          'name': 'The Scent of Magic...!',
           'desc': 'Check the location of hidden objects for 18 seconds.',
-          'value': 60,
+          'value': null,
+          'catalyst': 2,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
+        },
+        {
+          'name': 'The Scent of Magic...!',
+          'desc': 'Check the location of hidden objects for 18 seconds.',
+          'value': null,
           'catalyst': 1,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         }
@@ -30714,7 +32201,18 @@ export const brownDust2Units = [
         }
       }
     ],
-    'awakening': [],
+    'awakening': [
+      {
+        'stat': 'MAG',
+        'value': 10,
+        'pct': true
+      },
+      {
+        'stat': 'Light dmg',
+        'value': 8,
+        'pct': true
+      }
+    ],
     'potential': {
       'permanent': [
         {
@@ -30761,7 +32259,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Power of Beauty',
-        'desc': 'Heal yourself for X at the end of each turn for 4 turn(s), equal to [[0|5]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for 4 turn(s).',
+        'desc': 'Heal yourself for X at the end of each turn for [[0t|4]] turn(s), equal to [[0|5]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|4]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -30770,7 +32268,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 5,
             'turns': 4,
-            'text': 'Heal yourself for X at the end of each turn for 4 turn(s), equal to [[0|5]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for 4 turn(s).'
+            'text': 'Heal yourself for X at the end of each turn for [[0t|4]] turn(s), equal to [[0|5]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -30778,7 +32277,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 5,
             'turns': 4,
-            'text': 'Heal yourself for X at the end of each turn for 4 turn(s), equal to [[0|5]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for 4 turn(s).'
+            'text': 'Heal yourself for X at the end of each turn for [[0t|4]] turn(s), equal to [[0|5]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -30786,7 +32286,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 9,
             'turns': 4,
-            'text': 'Heal yourself for X at the end of each turn for 4 turn(s), equal to [[0|9]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for 4 turn(s).'
+            'text': 'Heal yourself for X at the end of each turn for [[0t|4]] turn(s), equal to [[0|9]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -30794,7 +32295,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 9,
             'turns': 4,
-            'text': 'Heal yourself for X at the end of each turn for 4 turn(s), equal to [[0|9]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for 4 turn(s).'
+            'text': 'Heal yourself for X at the end of each turn for [[0t|4]] turn(s), equal to [[0|9]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -30802,7 +32304,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 17,
             'turns': 4,
-            'text': 'Heal yourself for X at the end of each turn for 4 turn(s), equal to [[0|17]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for 4 turn(s).'
+            'text': 'Heal yourself for X at the end of each turn for [[0t|4]] turn(s), equal to [[0|17]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -30810,7 +32313,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 17,
             'turns': 6,
-            'text': 'Heal yourself for X at the end of each turn for 6 turn(s), equal to [[0|17]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for 6 turn(s).'
+            'text': 'Heal yourself for X at the end of each turn for [[0t|6]] turn(s), equal to [[0|17]]% of your Max HP. Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|6]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_71.webp'
@@ -30843,16 +32347,30 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff006_Mark',
       'skills': [
         {
-          'name': '',
-          'desc': 'Check the location of hidden objects for 12 seconds.',
-          'value': 60,
+          'name': 'The Scent of Magic...!',
+          'desc': 'Check the location of hidden objects for 6 seconds.',
+          'value': null,
           'catalyst': 2,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         },
         {
-          'name': '',
+          'name': 'The Scent of Magic...!',
+          'desc': 'Check the location of hidden objects for 12 seconds.',
+          'value': null,
+          'catalyst': 2,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
+        },
+        {
+          'name': 'The Scent of Magic...!',
           'desc': 'Check the location of hidden objects for 18 seconds.',
-          'value': 60,
+          'value': null,
+          'catalyst': 2,
+          'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
+        },
+        {
+          'name': 'The Scent of Magic...!',
+          'desc': 'Check the location of hidden objects for 18 seconds.',
+          'value': null,
           'catalyst': 1,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_6_s.webp'
         }
@@ -30912,7 +32430,18 @@ export const brownDust2Units = [
         }
       }
     ],
-    'awakening': [],
+    'awakening': [
+      {
+        'stat': 'MAG',
+        'value': 10,
+        'pct': true
+      },
+      {
+        'stat': 'Light dmg',
+        'value': 8,
+        'pct': true
+      }
+    ],
     'potential': {
       'permanent': [
         {
@@ -31137,7 +32666,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'I\'m the best!',
-        'desc': 'Your ATK is increased by [[0|200]]% for 6 turn(s).',
+        'desc': 'Your ATK is increased by [[0|200]]% for [[0t|6]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -31146,7 +32675,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 200,
             'turns': null,
-            'text': 'Your ATK is increased by [[0|200]]% for 6 turn(s).'
+            'text': 'Your ATK is increased by [[0|200]]% for [[0t|6]] turn(s).'
           },
           {
             'rank': 1,
@@ -31154,7 +32683,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 200,
             'turns': null,
-            'text': 'Your ATK is increased by [[0|200]]% for 6 turn(s).'
+            'text': 'Your ATK is increased by [[0|200]]% for [[0t|6]] turn(s).'
           },
           {
             'rank': 2,
@@ -31162,7 +32691,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 250,
             'turns': null,
-            'text': 'Your ATK is increased by [[0|250]]% for 6 turn(s).'
+            'text': 'Your ATK is increased by [[0|250]]% for [[0t|6]] turn(s).'
           },
           {
             'rank': 3,
@@ -31170,7 +32699,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 250,
             'turns': null,
-            'text': 'Your ATK is increased by [[0|250]]% for 6 turn(s).'
+            'text': 'Your ATK is increased by [[0|250]]% for [[0t|6]] turn(s).'
           },
           {
             'rank': 4,
@@ -31178,7 +32707,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 350,
             'turns': null,
-            'text': 'Your ATK is increased by [[0|350]]% for 6 turn(s).'
+            'text': 'Your ATK is increased by [[0|350]]% for [[0t|6]] turn(s).'
           },
           {
             'rank': 5,
@@ -31186,7 +32715,7 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 500,
             'turns': null,
-            'text': 'Your ATK is increased by [[0|500]]% for 6 turn(s).'
+            'text': 'Your ATK is increased by [[0|500]]% for [[0t|6]] turn(s).'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_73.webp'
@@ -31320,7 +32849,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Get Lost, I\'m Busy!',
-        'desc': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+        'desc': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to [[0m|50]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
         'cooldown': 7,
         'tiers': [
           {
@@ -31329,7 +32858,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to [[0m|50]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 1,
@@ -31337,7 +32867,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to [[0m|50]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 2,
@@ -31345,7 +32876,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to [[0m|75]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 3,
@@ -31353,7 +32885,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to [[0m|75]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 4,
@@ -31361,7 +32894,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to [[0m|125]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|50]]% of your ATK.',
+            'tk': '2'
           },
           {
             'rank': 5,
@@ -31369,7 +32903,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to X% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for 6 turn(s), dealing X Physical DMG equal to [[2|100]]% of your ATK.'
+            'text': 'Restore 3 SP to allies. Deal 1 Physical DMG to the enemy and knock them back 2 tiles to the left. Any enemies they collide with take Physical DMG equal to [[0m|125]]% of the knocked-back enemy\'s Max HP. Apply Bleed to the enemy for [[2t|6]] turn(s), dealing X Physical DMG equal to [[2|100]]% of your ATK.',
+            'tk': '2'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_74.webp'
@@ -31566,7 +33101,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/63001/icon.webp',
@@ -31697,7 +33234,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Blizzard',
-        'desc': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|75]]% of your Magic ATK. This effect wears off after being hit 8 times, including this attack.',
+        'desc': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|75]]% of your Magic ATK. This effect wears off after being hit [[1t|8]] times, including this attack.',
         'cooldown': 7,
         'tiers': [
           {
@@ -31706,7 +33243,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 25,
             'turns': 8,
-            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|75]]% of your Magic ATK. This effect wears off after being hit 8 times, including this attack.'
+            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|75]]% of your Magic ATK. This effect wears off after being hit [[1t|8]] times, including this attack.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -31714,7 +33252,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 25,
             'turns': 8,
-            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|75]]% of your Magic ATK. This effect wears off after being hit 8 times, including this attack.'
+            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|75]]% of your Magic ATK. This effect wears off after being hit [[1t|8]] times, including this attack.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -31722,7 +33261,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 25,
             'turns': 8,
-            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|100]]% of your Magic ATK. This effect wears off after being hit 8 times, including this attack.'
+            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|100]]% of your Magic ATK. This effect wears off after being hit [[1t|8]] times, including this attack.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -31730,7 +33270,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 25,
             'turns': 8,
-            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|100]]% of your Magic ATK. This effect wears off after being hit 8 times, including this attack.'
+            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|100]]% of your Magic ATK. This effect wears off after being hit [[1t|8]] times, including this attack.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -31738,7 +33279,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 25,
             'turns': 8,
-            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|150]]% of your Magic ATK. This effect wears off after being hit 8 times, including this attack.'
+            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|150]]% of your Magic ATK. This effect wears off after being hit [[1t|8]] times, including this attack.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -31746,7 +33288,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 25,
             'turns': 8,
-            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|225]]% of your Magic ATK. This effect wears off after being hit 8 times, including this attack.'
+            'text': 'Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit. Apply Frostbite to the enemy, dealing X Magic DMG equal to [[1|225]]% of your Magic ATK. This effect wears off after being hit [[1t|8]] times, including this attack.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_77.webp'
@@ -31880,7 +33423,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Regeneration Bestowal',
-        'desc': 'Heal allies for X at the end of each turn for 6 turn(s), equal to [[0|25]]% of your Magic ATK.',
+        'desc': 'Heal allies for X at the end of each turn for [[0t|6]] turn(s), equal to [[0|25]]% of your Magic ATK.',
         'cooldown': 7,
         'tiers': [
           {
@@ -31889,7 +33432,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 25,
             'turns': null,
-            'text': 'Heal allies for X at the end of each turn for 6 turn(s), equal to [[0|25]]% of your Magic ATK.'
+            'text': 'Heal allies for X at the end of each turn for [[0t|6]] turn(s), equal to [[0|25]]% of your Magic ATK.'
           },
           {
             'rank': 1,
@@ -31897,7 +33440,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 25,
             'turns': null,
-            'text': 'Heal allies for X at the end of each turn for 6 turn(s), equal to [[0|25]]% of your Magic ATK.'
+            'text': 'Heal allies for X at the end of each turn for [[0t|6]] turn(s), equal to [[0|25]]% of your Magic ATK.'
           },
           {
             'rank': 2,
@@ -31905,7 +33448,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 30,
             'turns': null,
-            'text': 'Heal allies for X at the end of each turn for 6 turn(s), equal to [[0|30]]% of your Magic ATK.'
+            'text': 'Heal allies for X at the end of each turn for [[0t|6]] turn(s), equal to [[0|30]]% of your Magic ATK.'
           },
           {
             'rank': 3,
@@ -31913,7 +33456,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 30,
             'turns': null,
-            'text': 'Heal allies for X at the end of each turn for 6 turn(s), equal to [[0|30]]% of your Magic ATK.'
+            'text': 'Heal allies for X at the end of each turn for [[0t|6]] turn(s), equal to [[0|30]]% of your Magic ATK.'
           },
           {
             'rank': 4,
@@ -31921,7 +33464,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 40,
             'turns': null,
-            'text': 'Heal allies for X at the end of each turn for 6 turn(s), equal to [[0|40]]% of your Magic ATK.'
+            'text': 'Heal allies for X at the end of each turn for [[0t|6]] turn(s), equal to [[0|40]]% of your Magic ATK.'
           },
           {
             'rank': 5,
@@ -31929,7 +33472,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 55,
             'turns': null,
-            'text': 'Heal allies for X at the end of each turn for 6 turn(s), equal to [[0|55]]% of your Magic ATK.'
+            'text': 'Heal allies for X at the end of each turn for [[0t|6]] turn(s), equal to [[0|55]]% of your Magic ATK.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_78.webp'
@@ -31938,7 +33481,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +100%',
-        'v': 1.0
+        'vi': {
+          '0': 1.0
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/63401/icon.webp',
@@ -32069,7 +33614,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Unbreakable Will',
-        'desc': 'Apply a [[0|35]]% Barrier (Physical) to yourself for 2 turn(s).',
+        'desc': 'Apply a [[0|35]]% Barrier (Physical) to yourself for [[0t|2]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -32078,7 +33623,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 0,
             'turns': null,
-            'text': 'Apply a [[0|35]]% Barrier (Physical) to yourself for 2 turn(s).'
+            'text': 'Apply a [[0|35]]% Barrier (Physical) to yourself for [[0t|2]] turn(s).'
           },
           {
             'rank': 1,
@@ -32086,7 +33631,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 0,
             'turns': null,
-            'text': 'Apply a [[0|35]]% Barrier (Physical) to yourself for 2 turn(s).'
+            'text': 'Apply a [[0|35]]% Barrier (Physical) to yourself for [[0t|2]] turn(s).'
           },
           {
             'rank': 2,
@@ -32094,7 +33639,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 0,
             'turns': null,
-            'text': 'Apply a [[0|45]]% Barrier (Physical) to yourself for 2 turn(s).'
+            'text': 'Apply a [[0|45]]% Barrier (Physical) to yourself for [[0t|2]] turn(s).'
           },
           {
             'rank': 3,
@@ -32102,7 +33647,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 0,
             'turns': null,
-            'text': 'Apply a [[0|45]]% Barrier (Physical) to yourself for 2 turn(s).'
+            'text': 'Apply a [[0|45]]% Barrier (Physical) to yourself for [[0t|2]] turn(s).'
           },
           {
             'rank': 4,
@@ -32110,7 +33655,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|65]]% Barrier (Physical) to yourself for 2 turn(s).'
+            'text': 'Apply a [[0|65]]% Barrier (Physical) to yourself for [[0t|2]] turn(s).'
           },
           {
             'rank': 5,
@@ -32118,7 +33663,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|65]]% Barrier (Physical) to yourself for 4 turn(s).'
+            'text': 'Apply a [[0|65]]% Barrier (Physical) to yourself for [[0t|4]] turn(s).'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_81.webp'
@@ -32315,7 +33860,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +180%',
-        'v': 1.8
+        'vi': {
+          '0': 1.8
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/64801/icon.webp',
@@ -32472,7 +34019,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'The next target is you!',
-        'desc': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 4 turn(s).',
+        'desc': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|4]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -32481,7 +34028,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 35,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -32489,7 +34037,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 35,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|35]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -32497,7 +34046,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 60,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -32505,7 +34055,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 60,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -32513,7 +34064,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 110,
             'turns': 4,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -32521,7 +34073,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 110,
             'turns': 6,
-            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. Apply Concentrated Fire to the enemy for 6 turn(s).'
+            'text': 'Attack the enemy 2 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. Apply Concentrated Fire to the enemy for [[1t|6]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_83.webp'
@@ -32530,7 +34083,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/64901/icon.webp',
@@ -32718,7 +34273,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +75%',
-        'v': 0.75
+        'vi': {
+          '0': 0.75
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/65001/icon.webp',
@@ -32850,7 +34407,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Becoming Lightning',
-        'desc': 'Apply X stacks of an effect that increases your ATK by [[2|150]]% for 6 turn(s). This can increase to a maximum of X stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Remove Buffs from the enemy.',
+        'desc': 'Apply 1 stacks of an effect that increases your ATK by [[2|150]]% for [[2t|6]] turn(s). This can increase to a maximum of 2 stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Remove Buffs from the enemy.',
         'cooldown': 5,
         'tiers': [
           {
@@ -32859,7 +34416,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 80,
             'turns': 6,
-            'text': 'Apply X stacks of an effect that increases your ATK by [[2|150]]% for 6 turn(s). This can increase to a maximum of X stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Remove Buffs from the enemy.'
+            'text': 'Apply 1 stacks of an effect that increases your ATK by [[2|150]]% for [[2t|6]] turn(s). This can increase to a maximum of 2 stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Remove Buffs from the enemy.',
+            'tk': '2'
           },
           {
             'rank': 1,
@@ -32867,7 +34425,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 80,
             'turns': 6,
-            'text': 'Apply X stacks of an effect that increases your ATK by [[2|150]]% for 6 turn(s). This can increase to a maximum of X stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Remove Buffs from the enemy.'
+            'text': 'Apply 1 stacks of an effect that increases your ATK by [[2|150]]% for [[2t|6]] turn(s). This can increase to a maximum of 2 stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. Remove Buffs from the enemy.',
+            'tk': '2'
           },
           {
             'rank': 2,
@@ -32875,7 +34434,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 95,
             'turns': 6,
-            'text': 'Apply X stacks of an effect that increases your ATK by [[2|150]]% for 6 turn(s). This can increase to a maximum of X stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|95]]% of your ATK per hit. Remove Buffs from the enemy.'
+            'text': 'Apply 1 stacks of an effect that increases your ATK by [[2|150]]% for [[2t|6]] turn(s). This can increase to a maximum of 2 stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|95]]% of your ATK per hit. Remove Buffs from the enemy.',
+            'tk': '2'
           },
           {
             'rank': 3,
@@ -32883,7 +34443,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 110,
             'turns': 6,
-            'text': 'Apply X stacks of an effect that increases your ATK by [[2|150]]% for 6 turn(s). This can increase to a maximum of X stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. Remove Buffs from the enemy.'
+            'text': 'Apply 1 stacks of an effect that increases your ATK by [[2|150]]% for [[2t|6]] turn(s). This can increase to a maximum of 2 stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit. Remove Buffs from the enemy.',
+            'tk': '2'
           },
           {
             'rank': 4,
@@ -32891,7 +34452,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 125,
             'turns': 6,
-            'text': 'Apply X stacks of an effect that increases your ATK by [[2|150]]% for 6 turn(s). This can increase to a maximum of X stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit. Remove Buffs from the enemy.'
+            'text': 'Apply 1 stacks of an effect that increases your ATK by [[2|150]]% for [[2t|6]] turn(s). This can increase to a maximum of 2 stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|125]]% of your ATK per hit. Remove Buffs from the enemy.',
+            'tk': '2'
           },
           {
             'rank': 5,
@@ -32899,7 +34461,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 140,
             'turns': 6,
-            'text': 'Apply X stacks of an effect that increases your ATK by [[2|150]]% for 6 turn(s). This can increase to a maximum of X stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|140]]% of your ATK per hit. Remove Buffs from the enemy.'
+            'text': 'Apply 1 stacks of an effect that increases your ATK by [[2|150]]% for [[2t|6]] turn(s). This can increase to a maximum of 2 stacks. Attack the enemy 4 times, dealing X Physical DMG equal to [[0|140]]% of your ATK per hit. Remove Buffs from the enemy.',
+            'tk': '2'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_101.webp'
@@ -32908,7 +34471,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -33053,7 +34618,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Fluttering Heart... Bang!',
-        'desc': 'Apply X stacks of an effect that increases your Crit DMG by [[1|150]]% for 6 turn(s). Can stack up to X times. Apply Target Avoidance to yourself for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|495]]% of your ATK.',
+        'desc': 'Apply 1 stacks of an effect that increases your Crit DMG by [[1|150]]% for [[1t|6]] turn(s). Can stack up to 3 times. Apply Target Avoidance to yourself for [[2t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|495]]% of your ATK.',
         'cooldown': 5,
         'tiers': [
           {
@@ -33062,7 +34627,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 495,
             'turns': 6,
-            'text': 'Apply X stacks of an effect that increases your Crit DMG by [[1|150]]% for 6 turn(s). Can stack up to X times. Apply Target Avoidance to yourself for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|495]]% of your ATK.'
+            'text': 'Apply 1 stacks of an effect that increases your Crit DMG by [[1|150]]% for [[1t|6]] turn(s). Can stack up to 3 times. Apply Target Avoidance to yourself for [[2t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|495]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -33070,7 +34636,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 495,
             'turns': 6,
-            'text': 'Apply X stacks of an effect that increases your Crit DMG by [[1|150]]% for 6 turn(s). Can stack up to X times. Apply Target Avoidance to yourself for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|495]]% of your ATK.'
+            'text': 'Apply 1 stacks of an effect that increases your Crit DMG by [[1|150]]% for [[1t|6]] turn(s). Can stack up to 3 times. Apply Target Avoidance to yourself for [[2t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|495]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -33078,7 +34645,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 575,
             'turns': 6,
-            'text': 'Apply X stacks of an effect that increases your Crit DMG by [[1|150]]% for 6 turn(s). Can stack up to X times. Apply Target Avoidance to yourself for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|575]]% of your ATK.'
+            'text': 'Apply 1 stacks of an effect that increases your Crit DMG by [[1|150]]% for [[1t|6]] turn(s). Can stack up to 3 times. Apply Target Avoidance to yourself for [[2t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|575]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -33086,7 +34654,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 655,
             'turns': 6,
-            'text': 'Apply X stacks of an effect that increases your Crit DMG by [[1|150]]% for 6 turn(s). Can stack up to X times. Apply Target Avoidance to yourself for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|655]]% of your ATK.'
+            'text': 'Apply 1 stacks of an effect that increases your Crit DMG by [[1|150]]% for [[1t|6]] turn(s). Can stack up to 3 times. Apply Target Avoidance to yourself for [[2t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|655]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -33094,7 +34663,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 735,
             'turns': 6,
-            'text': 'Apply X stacks of an effect that increases your Crit DMG by [[1|150]]% for 6 turn(s). Can stack up to X times. Apply Target Avoidance to yourself for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|735]]% of your ATK.'
+            'text': 'Apply 1 stacks of an effect that increases your Crit DMG by [[1|150]]% for [[1t|6]] turn(s). Can stack up to 3 times. Apply Target Avoidance to yourself for [[2t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|735]]% of your ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -33102,7 +34672,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 820,
             'turns': 6,
-            'text': 'Apply X stacks of an effect that increases your Crit DMG by [[1|150]]% for 6 turn(s). Can stack up to X times. Apply Target Avoidance to yourself for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|820]]% of your ATK.'
+            'text': 'Apply 1 stacks of an effect that increases your Crit DMG by [[1|150]]% for [[1t|6]] turn(s). Can stack up to 3 times. Apply Target Avoidance to yourself for [[2t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|820]]% of your ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_106.webp'
@@ -33111,7 +34682,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +40%',
-        'v': 0.4
+        'vi': {
+          '0': 0.4
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -33119,7 +34692,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +40%',
-        'v': 0.4
+        'vi': {
+          '0': 0.4
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/65103/icon.webp',
@@ -33250,7 +34825,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Half-Demon Divine Palm',
-        'desc': 'Apply a [[1|75]]% Barrier (Magic) to yourself for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK. If the enemy is a Physical Type, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.',
+        'desc': 'Apply a [[1|75]]% Barrier (Magic) to yourself for [[1t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK. If the enemy is a Physical Type, deal X Magic DMG equal to [[0c|400]]% of your Magic ATK instead.',
         'cooldown': 1,
         'tiers': [
           {
@@ -33259,7 +34834,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 300,
             'turns': 4,
-            'text': 'Apply a [[1|75]]% Barrier (Magic) to yourself for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK. If the enemy is a Physical Type, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Apply a [[1|75]]% Barrier (Magic) to yourself for [[1t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK. If the enemy is a Physical Type, deal X Magic DMG equal to [[0c|400]]% of your Magic ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -33267,7 +34843,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 350,
             'turns': 4,
-            'text': 'Apply a [[1|75]]% Barrier (Magic) to yourself for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK. If the enemy is a Physical Type, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Apply a [[1|75]]% Barrier (Magic) to yourself for [[1t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK. If the enemy is a Physical Type, deal X Magic DMG equal to [[0c|450]]% of your Magic ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -33275,7 +34852,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 350,
             'turns': 4,
-            'text': 'Apply a [[1|75]]% Barrier (Magic) to yourself for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK. If the enemy is a Physical Type, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Apply a [[1|75]]% Barrier (Magic) to yourself for [[1t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK. If the enemy is a Physical Type, deal X Magic DMG equal to [[0c|600]]% of your Magic ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -33283,7 +34861,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 400,
             'turns': 4,
-            'text': 'Apply a [[1|75]]% Barrier (Magic) to yourself for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK. If the enemy is a Physical Type, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Apply a [[1|75]]% Barrier (Magic) to yourself for [[1t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK. If the enemy is a Physical Type, deal X Magic DMG equal to [[0c|650]]% of your Magic ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -33291,7 +34870,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 400,
             'turns': 4,
-            'text': 'Apply a [[1|75]]% Barrier (Magic) to yourself for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK. If the enemy is a Physical Type, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Apply a [[1|75]]% Barrier (Magic) to yourself for [[1t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK. If the enemy is a Physical Type, deal X Magic DMG equal to [[0c|800]]% of your Magic ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -33299,13 +34879,26 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 450,
             'turns': 4,
-            'text': 'Apply a [[1|75]]% Barrier (Magic) to yourself for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|450]]% of your Magic ATK. If the enemy is a Physical Type, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Apply a [[1|75]]% Barrier (Magic) to yourself for [[1t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|450]]% of your Magic ATK. If the enemy is a Physical Type, deal X Magic DMG equal to [[0c|850]]% of your Magic ATK instead.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_99.webp'
       }
     ],
     'bonding': [
+      {
+        'label': 'Conditional effect +100%',
+        'vi': {
+          '0c': 1.0
+        }
+      },
+      {
+        'label': 'Conditional effect +100%',
+        'vi': {
+          '0c': 1.0
+        }
+      },
       {
         'label': 'SP cost -1',
         's': 1
@@ -33443,7 +35036,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Corrupted Divine Retribution',
-        'desc': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Attack the enemy ~18~ times, dealing Magic DMG equal to [[0|45]]% of the enemy\'s Max HP per hit.',
+        'desc': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 1 times, dealing Magic DMG equal to [[0|45]]% of the enemy\'s Max HP per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -33452,7 +35045,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 45,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Attack the enemy ~18~ times, dealing Magic DMG equal to [[0|45]]% of the enemy\'s Max HP per hit.'
+            'text': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 1 times, dealing Magic DMG equal to [[0|45]]% of the enemy\'s Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -33460,7 +35054,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 55,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Attack the enemy ~18~ times, dealing Magic DMG equal to [[0|55]]% of the enemy\'s Max HP per hit.'
+            'text': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 1 times, dealing Magic DMG equal to [[0|55]]% of the enemy\'s Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -33468,7 +35063,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 64,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Attack the enemy ~18~ times, dealing Magic DMG equal to [[0|64]]% of the enemy\'s Max HP per hit.'
+            'text': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 1 times, dealing Magic DMG equal to [[0|64]]% of the enemy\'s Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -33476,7 +35072,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 64,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Attack the enemy ~18~ times, dealing Magic DMG equal to [[0|64]]% of the enemy\'s Max HP per hit.'
+            'text': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 1 times, dealing Magic DMG equal to [[0|64]]% of the enemy\'s Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -33484,7 +35081,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 72,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Attack the enemy ~18~ times, dealing Magic DMG equal to [[0|72]]% of the enemy\'s Max HP per hit.'
+            'text': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 1 times, dealing Magic DMG equal to [[0|72]]% of the enemy\'s Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -33492,7 +35090,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 80,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier to yourself for 2 turn(s). Attack the enemy ~18~ times, dealing Magic DMG equal to [[0|80]]% of the enemy\'s Max HP per hit.'
+            'text': 'Apply a [[1|50]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 1 times, dealing Magic DMG equal to [[0|80]]% of the enemy\'s Max HP per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_90.webp'
@@ -33505,11 +35104,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/66401/icon.webp',
@@ -33644,7 +35247,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Sacred Swing',
-        'desc': 'Apply a [[1|75]]% Barrier to yourself for 2 turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|15]]% of their Max HP per hit.',
+        'desc': 'Apply a [[1|75]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|15]]% of their Max HP per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -33653,7 +35256,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 15,
             'turns': 2,
-            'text': 'Apply a [[1|75]]% Barrier to yourself for 2 turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|15]]% of their Max HP per hit.'
+            'text': 'Apply a [[1|75]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|15]]% of their Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -33661,7 +35265,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 18,
             'turns': 2,
-            'text': 'Apply a [[1|75]]% Barrier to yourself for 2 turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|18]]% of their Max HP per hit.'
+            'text': 'Apply a [[1|75]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|18]]% of their Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -33669,7 +35274,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 21,
             'turns': 2,
-            'text': 'Apply a [[1|75]]% Barrier to yourself for 2 turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|21]]% of their Max HP per hit.'
+            'text': 'Apply a [[1|75]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|21]]% of their Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -33677,7 +35283,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 21,
             'turns': 2,
-            'text': 'Apply a [[1|75]]% Barrier to yourself for 2 turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|21]]% of their Max HP per hit.'
+            'text': 'Apply a [[1|75]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|21]]% of their Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -33685,7 +35292,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 23,
             'turns': 2,
-            'text': 'Apply a [[1|75]]% Barrier to yourself for 2 turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|23]]% of their Max HP per hit.'
+            'text': 'Apply a [[1|75]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|23]]% of their Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -33693,7 +35301,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 25,
             'turns': 2,
-            'text': 'Apply a [[1|75]]% Barrier to yourself for 2 turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|25]]% of their Max HP per hit.'
+            'text': 'Apply a [[1|75]]% Barrier to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing Magic DMG equal to [[0|25]]% of their Max HP per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_91.webp'
@@ -33702,7 +35311,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +2%',
-        'v': 0.02
+        'vi': {
+          '0': 0.02
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -33710,7 +35321,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +2%',
-        'v': 0.02
+        'vi': {
+          '0': 0.02
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/66402/icon.webp',
@@ -33845,7 +35458,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Jormun Reverse Mode',
-        'desc': 'Apply a [[2|75]]% Barrier to yourself for 2 turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for 8 turn(s), dealing Magic DMG equal to [[1|14]]% of their MAX HP. This can increase to a maximum of X stacks.',
+        'desc': 'Apply a [[2|75]]% Barrier to yourself for [[2t|2]] turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for [[1t|8]] turn(s), dealing Magic DMG equal to [[1|14]]% of their MAX HP. This can increase to a maximum of 3 stacks.',
         'cooldown': 5,
         'tiers': [
           {
@@ -33854,7 +35467,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 5,
             'turns': 8,
-            'text': 'Apply a [[2|75]]% Barrier to yourself for 2 turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for 8 turn(s), dealing Magic DMG equal to [[1|14]]% of their MAX HP. This can increase to a maximum of X stacks.'
+            'text': 'Apply a [[2|75]]% Barrier to yourself for [[2t|2]] turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for [[1t|8]] turn(s), dealing Magic DMG equal to [[1|14]]% of their MAX HP. This can increase to a maximum of 3 stacks.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -33862,7 +35476,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 5,
             'turns': 8,
-            'text': 'Apply a [[2|75]]% Barrier to yourself for 2 turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for 8 turn(s), dealing Magic DMG equal to [[1|18]]% of their MAX HP. This can increase to a maximum of X stacks.'
+            'text': 'Apply a [[2|75]]% Barrier to yourself for [[2t|2]] turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for [[1t|8]] turn(s), dealing Magic DMG equal to [[1|18]]% of their MAX HP. This can increase to a maximum of 3 stacks.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -33870,7 +35485,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 5,
             'turns': 8,
-            'text': 'Apply a [[2|75]]% Barrier to yourself for 2 turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for 8 turn(s), dealing Magic DMG equal to [[1|21]]% of their MAX HP. This can increase to a maximum of X stacks.'
+            'text': 'Apply a [[2|75]]% Barrier to yourself for [[2t|2]] turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for [[1t|8]] turn(s), dealing Magic DMG equal to [[1|21]]% of their MAX HP. This can increase to a maximum of 3 stacks.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -33878,7 +35494,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 5,
             'turns': 8,
-            'text': 'Apply a [[2|75]]% Barrier to yourself for 2 turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for 8 turn(s), dealing Magic DMG equal to [[1|21]]% of their MAX HP. This can increase to a maximum of X stacks.'
+            'text': 'Apply a [[2|75]]% Barrier to yourself for [[2t|2]] turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for [[1t|8]] turn(s), dealing Magic DMG equal to [[1|21]]% of their MAX HP. This can increase to a maximum of 3 stacks.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -33886,7 +35503,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 5,
             'turns': 8,
-            'text': 'Apply a [[2|75]]% Barrier to yourself for 2 turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for 8 turn(s), dealing Magic DMG equal to [[1|23]]% of their MAX HP. This can increase to a maximum of X stacks.'
+            'text': 'Apply a [[2|75]]% Barrier to yourself for [[2t|2]] turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for [[1t|8]] turn(s), dealing Magic DMG equal to [[1|23]]% of their MAX HP. This can increase to a maximum of 3 stacks.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -33894,7 +35512,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 5,
             'turns': 8,
-            'text': 'Apply a [[2|75]]% Barrier to yourself for 2 turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for 8 turn(s), dealing Magic DMG equal to [[1|25]]% of their MAX HP. This can increase to a maximum of X stacks.'
+            'text': 'Apply a [[2|75]]% Barrier to yourself for [[2t|2]] turn(s). Deal Magic DMG to the enemy equal to [[0|5]]% of their Max HP. Apply Rot to the enemy for [[1t|8]] turn(s), dealing Magic DMG equal to [[1|25]]% of their MAX HP. This can increase to a maximum of 3 stacks.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_92.webp'
@@ -34092,7 +35711,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Glutti Showtime!',
-        'desc': 'Ally Crit DMG is increased by [[0|50]]% for 6 turn(s). Apply an Aura to yourself for 6 turn(s). Allies within the Aura gain a ]6]% Barrier. Restore 3 SP to allies.',
+        'desc': 'Ally Crit DMG is increased by [[0|50]]% for [[0t|6]] turn(s). Apply an Aura to yourself for [[2t|6]] turn(s). Allies within the Aura gain a [[2a|25]]% Barrier. Restore 3 SP to allies.',
         'cooldown': 7,
         'tiers': [
           {
@@ -34101,7 +35720,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 50,
             'turns': 6,
-            'text': 'Ally Crit DMG is increased by [[0|50]]% for 6 turn(s). Apply an Aura to yourself for 6 turn(s). Allies within the Aura gain a ]6]% Barrier. Restore 3 SP to allies.'
+            'text': 'Ally Crit DMG is increased by [[0|50]]% for [[0t|6]] turn(s). Apply an Aura to yourself for [[2t|6]] turn(s). Allies within the Aura gain a [[2a|25]]% Barrier. Restore 3 SP to allies.',
+            'tk': '2'
           },
           {
             'rank': 1,
@@ -34109,7 +35729,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 50,
             'turns': 6,
-            'text': 'Ally Crit DMG is increased by [[0|50]]% for 6 turn(s). Apply an Aura to yourself for 6 turn(s). Allies within the Aura gain a ]6]% Barrier. Restore 3 SP to allies.'
+            'text': 'Ally Crit DMG is increased by [[0|50]]% for [[0t|6]] turn(s). Apply an Aura to yourself for [[2t|6]] turn(s). Allies within the Aura gain a [[2a|25]]% Barrier. Restore 3 SP to allies.',
+            'tk': '2'
           },
           {
             'rank': 2,
@@ -34117,7 +35738,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 75,
             'turns': 6,
-            'text': 'Ally Crit DMG is increased by [[0|75]]% for 6 turn(s). Apply an Aura to yourself for 6 turn(s). Allies within the Aura gain a ]6]% Barrier. Restore 3 SP to allies.'
+            'text': 'Ally Crit DMG is increased by [[0|75]]% for [[0t|6]] turn(s). Apply an Aura to yourself for [[2t|6]] turn(s). Allies within the Aura gain a [[2a|25]]% Barrier. Restore 3 SP to allies.',
+            'tk': '2'
           },
           {
             'rank': 3,
@@ -34125,7 +35747,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 100,
             'turns': 6,
-            'text': 'Ally Crit DMG is increased by [[0|100]]% for 6 turn(s). Apply an Aura to yourself for 6 turn(s). Allies within the Aura gain a ]6]% Barrier. Restore 3 SP to allies.'
+            'text': 'Ally Crit DMG is increased by [[0|100]]% for [[0t|6]] turn(s). Apply an Aura to yourself for [[2t|6]] turn(s). Allies within the Aura gain a [[2a|25]]% Barrier. Restore 3 SP to allies.',
+            'tk': '2'
           },
           {
             'rank': 4,
@@ -34133,7 +35756,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 100,
             'turns': 6,
-            'text': 'Ally Crit DMG is increased by [[0|100]]% for 6 turn(s). Apply an Aura to yourself for 6 turn(s). Allies within the Aura gain a ]6]% Barrier. Restore 5 SP to allies.'
+            'text': 'Ally Crit DMG is increased by [[0|100]]% for [[0t|6]] turn(s). Apply an Aura to yourself for [[2t|6]] turn(s). Allies within the Aura gain a [[2a|25]]% Barrier. Restore 5 SP to allies.',
+            'tk': '2'
           },
           {
             'rank': 5,
@@ -34141,7 +35765,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 100,
             'turns': 6,
-            'text': 'Ally Crit DMG is increased by [[0|100]]% for 6 turn(s). Apply an Aura to yourself for 6 turn(s). Allies within the Aura gain a ]6]% Barrier. Restore 5 SP to allies.'
+            'text': 'Ally Crit DMG is increased by [[0|100]]% for [[0t|6]] turn(s). Apply an Aura to yourself for [[2t|6]] turn(s). Allies within the Aura gain a [[2a|50]]% Barrier. Restore 5 SP to allies.',
+            'tk': '2'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_116.webp'
@@ -34150,7 +35775,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -34158,7 +35785,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/66801/icon.webp',
@@ -34333,7 +35962,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Let\'s Be Happy Together!',
-        'desc': 'Ally Property DMG increases by [[0|40]]% for 2 turn(s). Apply 1 Chain Reinforcement to allies for 2 turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for 2 turn(s).',
+        'desc': 'Ally Property DMG increases by [[0|40]]% for [[0t|2]] turn(s). Apply 1 Chain Reinforcement to allies for [[1t|2]] turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for [[2t|2]] turn(s).',
         'cooldown': 1,
         'tiers': [
           {
@@ -34342,7 +35971,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 40,
             'turns': 2,
-            'text': 'Ally Property DMG increases by [[0|40]]% for 2 turn(s). Apply 1 Chain Reinforcement to allies for 2 turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for 2 turn(s).'
+            'text': 'Ally Property DMG increases by [[0|40]]% for [[0t|2]] turn(s). Apply 1 Chain Reinforcement to allies for [[1t|2]] turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -34350,7 +35980,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 40,
             'turns': 2,
-            'text': 'Ally Property DMG increases by [[0|40]]% for 2 turn(s). Apply 1 Chain Reinforcement to allies for 2 turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for 2 turn(s).'
+            'text': 'Ally Property DMG increases by [[0|40]]% for [[0t|2]] turn(s). Apply 1 Chain Reinforcement to allies for [[1t|2]] turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -34358,7 +35989,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 55,
             'turns': 2,
-            'text': 'Ally Property DMG increases by [[0|55]]% for 2 turn(s). Apply 1 Chain Reinforcement to allies for 2 turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for 2 turn(s).'
+            'text': 'Ally Property DMG increases by [[0|55]]% for [[0t|2]] turn(s). Apply 1 Chain Reinforcement to allies for [[1t|2]] turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -34366,7 +35998,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 70,
             'turns': 2,
-            'text': 'Ally Property DMG increases by [[0|70]]% for 2 turn(s). Apply 1 Chain Reinforcement to allies for 2 turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for 2 turn(s).'
+            'text': 'Ally Property DMG increases by [[0|70]]% for [[0t|2]] turn(s). Apply 1 Chain Reinforcement to allies for [[1t|2]] turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -34374,7 +36007,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 85,
             'turns': 2,
-            'text': 'Ally Property DMG increases by [[0|85]]% for 2 turn(s). Apply 1 Chain Reinforcement to allies for 2 turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for 2 turn(s).'
+            'text': 'Ally Property DMG increases by [[0|85]]% for [[0t|2]] turn(s). Apply 1 Chain Reinforcement to allies for [[1t|2]] turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for [[2t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -34382,7 +36016,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 100,
             'turns': 2,
-            'text': 'Ally Property DMG increases by [[0|100]]% for 2 turn(s). Apply 1 Chain Reinforcement to allies for 2 turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for 2 turn(s).'
+            'text': 'Ally Property DMG increases by [[0|100]]% for [[0t|2]] turn(s). Apply 1 Chain Reinforcement to allies for [[1t|2]] turn(s). Apply an Energy Guard (X) to allies equal to [[2|20]]% of their own Max HP for [[2t|2]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_117.webp'
@@ -34574,7 +36209,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Water Fight!',
-        'desc': 'Ally Property DMG is increased by [[0|25]]% for 6 turn(s). If the target has the Light Property, increase their Property DMG by &6&% for &5& turn(s) instead. Apply -1 SP Cost Reduction to allies for 6 turn(s).',
+        'desc': 'Ally Property DMG is increased by [[0|25]]% for [[0t|6]] turn(s). If the target has the Light Property, increase their Property DMG by [[0c|50]]% for [[0ct|6]] turn(s) instead. Apply 1 SP Cost Reduction to allies for [[1t|6]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -34583,7 +36218,8 @@ export const brownDust2Units = [
             'sp': 7,
             'value': 25,
             'turns': 6,
-            'text': 'Ally Property DMG is increased by [[0|25]]% for 6 turn(s). If the target has the Light Property, increase their Property DMG by &6&% for &5& turn(s) instead. Apply -1 SP Cost Reduction to allies for 6 turn(s).'
+            'text': 'Ally Property DMG is increased by [[0|25]]% for [[0t|6]] turn(s). If the target has the Light Property, increase their Property DMG by [[0c|50]]% for [[0ct|6]] turn(s) instead. Apply 1 SP Cost Reduction to allies for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -34591,7 +36227,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 25,
             'turns': 6,
-            'text': 'Ally Property DMG is increased by [[0|25]]% for 6 turn(s). If the target has the Light Property, increase their Property DMG by &6&% for &5& turn(s) instead. Apply -1 SP Cost Reduction to allies for 6 turn(s).'
+            'text': 'Ally Property DMG is increased by [[0|25]]% for [[0t|6]] turn(s). If the target has the Light Property, increase their Property DMG by [[0c|50]]% for [[0ct|6]] turn(s) instead. Apply 1 SP Cost Reduction to allies for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -34599,7 +36236,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 30,
             'turns': 6,
-            'text': 'Ally Property DMG is increased by [[0|30]]% for 6 turn(s). If the target has the Light Property, increase their Property DMG by &6&% for &5& turn(s) instead. Apply -1 SP Cost Reduction to allies for 6 turn(s).'
+            'text': 'Ally Property DMG is increased by [[0|30]]% for [[0t|6]] turn(s). If the target has the Light Property, increase their Property DMG by [[0c|60]]% for [[0ct|6]] turn(s) instead. Apply 1 SP Cost Reduction to allies for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -34607,7 +36245,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 30,
             'turns': 8,
-            'text': 'Ally Property DMG is increased by [[0|30]]% for 8 turn(s). If the target has the Light Property, increase their Property DMG by &6&% for &5& turn(s) instead. Apply -1 SP Cost Reduction to allies for 8 turn(s).'
+            'text': 'Ally Property DMG is increased by [[0|30]]% for [[0t|8]] turn(s). If the target has the Light Property, increase their Property DMG by [[0c|60]]% for [[0ct|8]] turn(s) instead. Apply 1 SP Cost Reduction to allies for [[1t|8]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -34615,7 +36254,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 35,
             'turns': 8,
-            'text': 'Ally Property DMG is increased by [[0|35]]% for 8 turn(s). If the target has the Light Property, increase their Property DMG by &6&% for &5& turn(s) instead. Apply -1 SP Cost Reduction to allies for 8 turn(s).'
+            'text': 'Ally Property DMG is increased by [[0|35]]% for [[0t|8]] turn(s). If the target has the Light Property, increase their Property DMG by [[0c|70]]% for [[0ct|8]] turn(s) instead. Apply 1 SP Cost Reduction to allies for [[1t|8]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -34623,7 +36263,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 40,
             'turns': 8,
-            'text': 'Ally Property DMG is increased by [[0|40]]% for 8 turn(s). If the target has the Light Property, increase their Property DMG by &6&% for &5& turn(s) instead. Apply -1 SP Cost Reduction to allies for 8 turn(s).'
+            'text': 'Ally Property DMG is increased by [[0|40]]% for [[0t|8]] turn(s). If the target has the Light Property, increase their Property DMG by [[0c|80]]% for [[0ct|8]] turn(s) instead. Apply 1 SP Cost Reduction to allies for [[1t|8]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_169.webp'
@@ -34631,12 +36272,18 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +5%',
-        'v': 0.05
+        'label': 'Buff value +5%, Conditional effect +10%',
+        'vi': {
+          '0': 0.05,
+          '0c': 0.1
+        }
       },
       {
-        'label': 'Buff value +5%',
-        'v': 0.05
+        'label': 'Buff value +5%, Conditional effect +10%',
+        'vi': {
+          '0': 0.05,
+          '0c': 0.1
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/66803/icon.webp',
@@ -34771,7 +36418,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Eternal Tea Party',
-        'desc': 'Apply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 2 turn(s), equal to [[1|200]]% of your Magic ATK. Apply Revive to yourself for 4 turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for ]5]turn(s).',
+        'desc': 'Apply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|2]] turn(s), equal to [[1|200]]% of your Magic ATK. Apply Revive to yourself for [[2t|4]] turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for [[2at|2]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -34780,7 +36427,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': null,
             'turns': 2,
-            'text': 'Apply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 2 turn(s), equal to [[1|200]]% of your Magic ATK. Apply Revive to yourself for 4 turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for ]5]turn(s).'
+            'text': 'Apply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|2]] turn(s), equal to [[1|200]]% of your Magic ATK. Apply Revive to yourself for [[2t|4]] turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for [[2at|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -34788,7 +36436,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': null,
             'turns': 2,
-            'text': 'Apply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 2 turn(s), equal to [[1|400]]% of your Magic ATK. Apply Revive to yourself for 4 turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for ]5]turn(s).'
+            'text': 'Apply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|2]] turn(s), equal to [[1|400]]% of your Magic ATK. Apply Revive to yourself for [[2t|4]] turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for [[2at|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -34796,7 +36445,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': null,
             'turns': 2,
-            'text': 'Apply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 2 turn(s), equal to [[1|600]]% of your Magic ATK. Apply Revive to yourself for 4 turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for ]5]turn(s).'
+            'text': 'Apply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|2]] turn(s), equal to [[1|600]]% of your Magic ATK. Apply Revive to yourself for [[2t|4]] turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for [[2at|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -34804,7 +36454,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': 2,
-            'text': 'Apply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 2 turn(s), equal to [[1|600]]% of your Magic ATK. Apply Revive to yourself for 4 turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for ]5]turn(s).'
+            'text': 'Apply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|2]] turn(s), equal to [[1|600]]% of your Magic ATK. Apply Revive to yourself for [[2t|4]] turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for [[2at|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -34812,7 +36463,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': 2,
-            'text': 'Apply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 2 turn(s), equal to [[1|800]]% of your Magic ATK. Apply Revive to yourself for 4 turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for ]5]turn(s).'
+            'text': 'Apply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|2]] turn(s), equal to [[1|800]]% of your Magic ATK. Apply Revive to yourself for [[2t|4]] turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for [[2at|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -34820,7 +36472,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': 2,
-            'text': 'Apply Taunt to yourself for 4 turn(s). Apply an Energy Guard (X) to yourself for 2 turn(s), equal to [[1|1000]]% of your Magic ATK. Apply Revive to yourself for 4 turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for ]5]turn(s).'
+            'text': 'Apply Taunt to yourself for [[0t|4]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|2]] turn(s), equal to [[1|1000]]% of your Magic ATK. Apply Revive to yourself for [[2t|4]] turn(s). Revive with [[2|100]]% HP upon Death and apply Taunt to yourself for [[2at|2]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_94.webp'
@@ -34976,7 +36629,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Rules Are Non-Negotiable!',
-        'desc': 'Apply a [[1|50]]% Barrier (Magic) to yourself for 2 turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|200]]% of your Magic ATK per hit.',
+        'desc': 'Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|200]]% of your Magic ATK per hit.',
         'cooldown': 3,
         'tiers': [
           {
@@ -34985,7 +36638,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 200,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier (Magic) to yourself for 2 turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|200]]% of your Magic ATK per hit.'
+            'text': 'Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|200]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -34993,7 +36647,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 200,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier (Magic) to yourself for 2 turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|200]]% of your Magic ATK per hit.'
+            'text': 'Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|200]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -35001,7 +36656,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 230,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier (Magic) to yourself for 2 turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|230]]% of your Magic ATK per hit.'
+            'text': 'Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|230]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -35009,7 +36665,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 260,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier (Magic) to yourself for 2 turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|260]]% of your Magic ATK per hit.'
+            'text': 'Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|260]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -35017,7 +36674,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 290,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier (Magic) to yourself for 2 turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|290]]% of your Magic ATK per hit.'
+            'text': 'Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|290]]% of your Magic ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -35025,7 +36683,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 320,
             'turns': 2,
-            'text': 'Apply a [[1|50]]% Barrier (Magic) to yourself for 2 turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|320]]% of your Magic ATK per hit.'
+            'text': 'Apply a [[1|50]]% Barrier (Magic) to yourself for [[1t|2]] turn(s). Attack the enemy 3 times, dealing X Fixed DMG (Magic) equal to [[0|320]]% of your Magic ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_115.webp'
@@ -35038,11 +36697,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/66906/icon.webp',
@@ -35181,7 +36844,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'True Dragon Manifest',
-        'desc': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|100]]% of your Magic ATK per hit. Apply 6 Chain Retention to the enemy for 4 turn(s).',
+        'desc': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|100]]% of your Magic ATK per hit. Apply 6 Chain Retention to the enemy for [[1t|4]] turn(s).',
         'cooldown': 3,
         'tiers': [
           {
@@ -35190,7 +36853,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 100,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|100]]% of your Magic ATK per hit. Apply 6 Chain Retention to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|100]]% of your Magic ATK per hit. Apply 6 Chain Retention to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -35198,7 +36862,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 100,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|100]]% of your Magic ATK per hit. Apply 6 Chain Retention to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|100]]% of your Magic ATK per hit. Apply 6 Chain Retention to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -35206,7 +36871,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 100,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|100]]% of your Magic ATK per hit. Apply 9 Chain Retention to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|100]]% of your Magic ATK per hit. Apply 9 Chain Retention to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -35214,7 +36880,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 120,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|120]]% of your Magic ATK per hit. Apply 9 Chain Retention to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|120]]% of your Magic ATK per hit. Apply 9 Chain Retention to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -35222,7 +36889,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 120,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|120]]% of your Magic ATK per hit. Apply 12 Chain Retention to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|120]]% of your Magic ATK per hit. Apply 12 Chain Retention to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -35230,7 +36898,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 140,
             'turns': 4,
-            'text': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|140]]% of your Magic ATK per hit. Apply 12 Chain Retention to the enemy for 4 turn(s).'
+            'text': 'Attack the enemy 5 times, dealing X Fixed DMG (Magic) equal to [[0|140]]% of your Magic ATK per hit. Apply 12 Chain Retention to the enemy for [[1t|4]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_205.webp'
@@ -35243,7 +36912,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +20%',
-        'v': 0.2
+        'vi': {
+          '0': 0.2
+        }
       },
       {
         'label': 'Buff value +300%',
@@ -35384,7 +37055,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'End of Fairytale',
-        'desc': 'Deal X Physical DMG to the enemy equal to [[0|200]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Physical DMG equal to &6&% of your ATK instead.',
+        'desc': 'Deal X Physical DMG to the enemy equal to [[0|200]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Physical DMG equal to [[0c|800]]% of your ATK instead.',
         'cooldown': 3,
         'tiers': [
           {
@@ -35393,7 +37064,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 200,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|200]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|200]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Physical DMG equal to [[0c|800]]% of your ATK instead.'
           },
           {
             'rank': 1,
@@ -35401,7 +37072,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 245,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|245]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|245]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Physical DMG equal to [[0c|980]]% of your ATK instead.'
           },
           {
             'rank': 2,
@@ -35409,7 +37080,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 285,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|285]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|285]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Physical DMG equal to [[0c|1160]]% of your ATK instead.'
           },
           {
             'rank': 3,
@@ -35417,7 +37088,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 285,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|285]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|285]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Physical DMG equal to [[0c|1160]]% of your ATK instead.'
           },
           {
             'rank': 4,
@@ -35425,7 +37096,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 320,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|320]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|320]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Physical DMG equal to [[0c|1340]]% of your ATK instead.'
           },
           {
             'rank': 5,
@@ -35433,7 +37104,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 350,
             'turns': null,
-            'text': 'Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Deal X Physical DMG to the enemy equal to [[0|350]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Physical DMG equal to [[0c|1520]]% of your ATK instead.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_96.webp'
@@ -35441,12 +37112,18 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +50%',
-        'v': 0.5
+        'label': 'Buff value +50%, Conditional effect +140%',
+        'vi': {
+          '0': 0.5,
+          '0c': 1.4
+        }
       },
       {
-        'label': 'Buff value +50%',
-        'v': 0.5
+        'label': 'Buff value +50%, Conditional effect +140%',
+        'vi': {
+          '0': 0.5,
+          '0c': 1.4
+        }
       },
       {
         'label': 'SP cost -1',
@@ -35589,7 +37266,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Idol Drive!',
-        'desc': 'Your ATK is increased by [[1|50]]% for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Pure DMG (Physical) equal to &6&% of your ATK instead.',
+        'desc': 'Your ATK is increased by [[1|50]]% for [[1t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Pure DMG (Physical) equal to [[0c|400]]% of your ATK instead.',
         'cooldown': 3,
         'tiers': [
           {
@@ -35598,7 +37275,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 400,
             'turns': 4,
-            'text': 'Your ATK is increased by [[1|50]]% for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Pure DMG (Physical) equal to &6&% of your ATK instead.'
+            'text': 'Your ATK is increased by [[1|50]]% for [[1t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Pure DMG (Physical) equal to [[0c|400]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -35606,7 +37284,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 400,
             'turns': 4,
-            'text': 'Your ATK is increased by [[1|75]]% for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Pure DMG (Physical) equal to &6&% of your ATK instead.'
+            'text': 'Your ATK is increased by [[1|75]]% for [[1t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|400]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Pure DMG (Physical) equal to [[0c|400]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -35614,7 +37293,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 500,
             'turns': 4,
-            'text': 'Your ATK is increased by [[1|75]]% for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Pure DMG (Physical) equal to &6&% of your ATK instead.'
+            'text': 'Your ATK is increased by [[1|75]]% for [[1t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Pure DMG (Physical) equal to [[0c|500]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -35622,7 +37302,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 500,
             'turns': 4,
-            'text': 'Your ATK is increased by [[1|100]]% for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Pure DMG (Physical) equal to &6&% of your ATK instead.'
+            'text': 'Your ATK is increased by [[1|100]]% for [[1t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|500]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Pure DMG (Physical) equal to [[0c|500]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -35630,7 +37311,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 600,
             'turns': 4,
-            'text': 'Your ATK is increased by [[1|100]]% for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|600]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Pure DMG (Physical) equal to &6&% of your ATK instead.'
+            'text': 'Your ATK is increased by [[1|100]]% for [[1t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|600]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Pure DMG (Physical) equal to [[0c|600]]% of your ATK instead.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -35638,7 +37320,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 700,
             'turns': 4,
-            'text': 'Your ATK is increased by [[1|100]]% for 4 turn(s). Deal X Physical DMG to the enemy equal to [[0|700]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal &1& Pure DMG (Physical) equal to &6&% of your ATK instead.'
+            'text': 'Your ATK is increased by [[1|100]]% for [[1t|4]] turn(s). Deal X Physical DMG to the enemy equal to [[0|700]]% of your ATK. If the enemy is in a Taunt or Concentrated Fire state, deal X Pure DMG (Physical) equal to [[0c|700]]% of your ATK instead.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_107.webp'
@@ -35646,8 +37329,11 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +100%',
-        'v': 1.0
+        'label': 'Buff value +100%, Conditional effect +100%',
+        'vi': {
+          '0': 1.0,
+          '0c': 1.0
+        }
       },
       {
         'label': 'Buff value +25%',
@@ -35792,7 +37478,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Towel Blade Style: Point Breakthrough',
-        'desc': 'If the enemy is in a Taunt or Concentrated Fire state, apply a &6&% Light Vulnerability to the enemy for &5& turn(s). Deal X Physical DMG to the enemy equal to [[1|300]]% of your ATK.',
+        'desc': 'If the enemy is in a Taunt or Concentrated Fire state, apply a [[0c|100]]% Light Vulnerability to the enemy for [[0ct|6]] turn(s). Deal X Physical DMG to the enemy equal to [[1|300]]% of your ATK.',
         'cooldown': 7,
         'tiers': [
           {
@@ -35801,7 +37487,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': null,
-            'text': 'If the enemy is in a Taunt or Concentrated Fire state, apply a &6&% Light Vulnerability to the enemy for &5& turn(s). Deal X Physical DMG to the enemy equal to [[1|300]]% of your ATK.'
+            'text': 'If the enemy is in a Taunt or Concentrated Fire state, apply a [[0c|100]]% Light Vulnerability to the enemy for [[0ct|6]] turn(s). Deal X Physical DMG to the enemy equal to [[1|300]]% of your ATK.'
           },
           {
             'rank': 1,
@@ -35809,7 +37495,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': null,
-            'text': 'If the enemy is in a Taunt or Concentrated Fire state, apply a &6&% Light Vulnerability to the enemy for &5& turn(s). Deal X Physical DMG to the enemy equal to [[1|300]]% of your ATK.'
+            'text': 'If the enemy is in a Taunt or Concentrated Fire state, apply a [[0c|100]]% Light Vulnerability to the enemy for [[0ct|6]] turn(s). Deal X Physical DMG to the enemy equal to [[1|300]]% of your ATK.'
           },
           {
             'rank': 2,
@@ -35817,7 +37503,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': null,
-            'text': 'If the enemy is in a Taunt or Concentrated Fire state, apply a &6&% Light Vulnerability to the enemy for &5& turn(s). Deal X Physical DMG to the enemy equal to [[1|390]]% of your ATK.'
+            'text': 'If the enemy is in a Taunt or Concentrated Fire state, apply a [[0c|100]]% Light Vulnerability to the enemy for [[0ct|6]] turn(s). Deal X Physical DMG to the enemy equal to [[1|390]]% of your ATK.'
           },
           {
             'rank': 3,
@@ -35825,7 +37511,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': null,
-            'text': 'If the enemy is in a Taunt or Concentrated Fire state, apply a &6&% Light Vulnerability to the enemy for &5& turn(s). Deal X Physical DMG to the enemy equal to [[1|390]]% of your ATK.'
+            'text': 'If the enemy is in a Taunt or Concentrated Fire state, apply a [[0c|200]]% Light Vulnerability to the enemy for [[0ct|6]] turn(s). Deal X Physical DMG to the enemy equal to [[1|390]]% of your ATK.'
           },
           {
             'rank': 4,
@@ -35833,7 +37519,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': null,
-            'text': 'If the enemy is in a Taunt or Concentrated Fire state, apply a &6&% Light Vulnerability to the enemy for &5& turn(s). Deal X Physical DMG to the enemy equal to [[1|480]]% of your ATK.'
+            'text': 'If the enemy is in a Taunt or Concentrated Fire state, apply a [[0c|200]]% Light Vulnerability to the enemy for [[0ct|6]] turn(s). Deal X Physical DMG to the enemy equal to [[1|480]]% of your ATK.'
           },
           {
             'rank': 5,
@@ -35841,7 +37527,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': null,
-            'text': 'If the enemy is in a Taunt or Concentrated Fire state, apply a &6&% Light Vulnerability to the enemy for &5& turn(s). Deal X Physical DMG to the enemy equal to [[1|570]]% of your ATK.'
+            'text': 'If the enemy is in a Taunt or Concentrated Fire state, apply a [[0c|200]]% Light Vulnerability to the enemy for [[0ct|6]] turn(s). Deal X Physical DMG to the enemy equal to [[1|570]]% of your ATK.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_153.webp'
@@ -35861,8 +37547,11 @@ export const brownDust2Units = [
         }
       },
       {
-        'label': 'Duration +4 turns',
-        't': 4
+        'label': 'Duration +4 turns, Conditional effect duration +4 turns',
+        'vi': {
+          '0t': 4,
+          '0ct': 4
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67004/icon.webp',
@@ -36001,7 +37690,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Goddess\' Protection',
-        'desc': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|200]]% of the damage you received. This effect wears off after being hit 3 times.',
+        'desc': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|200]]% of the damage you received. This effect wears off after being hit [[0t|3]] times.',
         'cooldown': 5,
         'tiers': [
           {
@@ -36010,7 +37699,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 200,
             'turns': null,
-            'text': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|200]]% of the damage you received. This effect wears off after being hit 3 times.'
+            'text': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|200]]% of the damage you received. This effect wears off after being hit [[0t|3]] times.'
           },
           {
             'rank': 1,
@@ -36018,7 +37707,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 250,
             'turns': null,
-            'text': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|250]]% of the damage you received. This effect wears off after being hit 3 times.'
+            'text': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|250]]% of the damage you received. This effect wears off after being hit [[0t|3]] times.'
           },
           {
             'rank': 2,
@@ -36026,7 +37715,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 250,
             'turns': null,
-            'text': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|250]]% of the damage you received. This effect wears off after being hit 5 times.'
+            'text': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|250]]% of the damage you received. This effect wears off after being hit [[0t|5]] times.'
           },
           {
             'rank': 3,
@@ -36034,7 +37723,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 300,
             'turns': null,
-            'text': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|300]]% of the damage you received. This effect wears off after being hit 5 times.'
+            'text': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|300]]% of the damage you received. This effect wears off after being hit [[0t|5]] times.'
           },
           {
             'rank': 4,
@@ -36042,7 +37731,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 350,
             'turns': null,
-            'text': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|350]]% of the damage you received. This effect wears off after being hit 5 times.'
+            'text': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|350]]% of the damage you received. This effect wears off after being hit [[0t|5]] times.'
           },
           {
             'rank': 5,
@@ -36050,7 +37739,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 400,
             'turns': null,
-            'text': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|400]]% of the damage you received. This effect wears off after being hit 5 times.'
+            'text': 'Preemptive ActionCounter whenever you receive an attack. Each Counter deals Physical DMG to the enemy, equal to [[0|400]]% of the damage you received. This effect wears off after being hit [[0t|5]] times.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_109.webp'
@@ -36059,11 +37748,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +15%',
-        'v': 0.15
+        'vi': {
+          '0': 0.15
+        }
       },
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '0t': 2
+        }
       },
       {
         'label': 'SP cost -1',
@@ -36202,7 +37895,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Comeback Spotlight',
-        'desc': 'Preemptive ActionApply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|100]]% of your Max HP.',
+        'desc': 'Preemptive ActionApply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|100]]% of your Max HP.',
         'cooldown': 7,
         'tiers': [
           {
@@ -36211,7 +37904,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': null,
             'turns': 4,
-            'text': 'Preemptive ActionApply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|100]]% of your Max HP.'
+            'text': 'Preemptive ActionApply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|100]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -36219,7 +37913,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': null,
             'turns': 4,
-            'text': 'Preemptive ActionApply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|150]]% of your Max HP.'
+            'text': 'Preemptive ActionApply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|150]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -36227,7 +37922,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': null,
             'turns': 4,
-            'text': 'Preemptive ActionApply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|150]]% of your Max HP.'
+            'text': 'Preemptive ActionApply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|150]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -36235,7 +37931,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': null,
             'turns': 4,
-            'text': 'Preemptive ActionApply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|200]]% of your Max HP.'
+            'text': 'Preemptive ActionApply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|200]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -36243,7 +37940,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': null,
             'turns': 4,
-            'text': 'Preemptive ActionApply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|250]]% of your Max HP.'
+            'text': 'Preemptive ActionApply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|250]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -36251,7 +37949,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': null,
             'turns': 4,
-            'text': 'Preemptive ActionApply Taunt to yourself for 2 turn(s). Apply an Energy Guard (X) to yourself for 4 turn(s), equal to [[1|300]]% of your Max HP.'
+            'text': 'Preemptive ActionApply Taunt to yourself for [[0t|2]] turn(s). Apply an Energy Guard (X) to yourself for [[1t|4]] turn(s), equal to [[1|300]]% of your Max HP.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_108.webp'
@@ -36411,7 +38110,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Boo! I Scared You!',
-        'desc': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|7]]% of your Max HP per hit. Deal an additional X Physical DMG equal to 6% of your current Energy Guard.',
+        'desc': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|6]]% of your Max HP per hit. Deal an additional X Physical DMG equal to [[0m|7]]% of your current Energy Guard.',
         'cooldown': 3,
         'tiers': [
           {
@@ -36420,7 +38119,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 6,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|7]]% of your Max HP per hit. Deal an additional X Physical DMG equal to 6% of your current Energy Guard.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|6]]% of your Max HP per hit. Deal an additional X Physical DMG equal to [[0m|7]]% of your current Energy Guard.'
           },
           {
             'rank': 1,
@@ -36428,7 +38127,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 6,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|7]]% of your Max HP per hit. Deal an additional X Physical DMG equal to 6% of your current Energy Guard.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|6]]% of your Max HP per hit. Deal an additional X Physical DMG equal to [[0m|7]]% of your current Energy Guard.'
           },
           {
             'rank': 2,
@@ -36436,7 +38135,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 6,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|8]]% of your Max HP per hit. Deal an additional X Physical DMG equal to 6% of your current Energy Guard.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|6]]% of your Max HP per hit. Deal an additional X Physical DMG equal to [[0m|8]]% of your current Energy Guard.'
           },
           {
             'rank': 3,
@@ -36444,7 +38143,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 6,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|9]]% of your Max HP per hit. Deal an additional X Physical DMG equal to 6% of your current Energy Guard.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|6]]% of your Max HP per hit. Deal an additional X Physical DMG equal to [[0m|9]]% of your current Energy Guard.'
           },
           {
             'rank': 4,
@@ -36452,7 +38151,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 6,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|10]]% of your Max HP per hit. Deal an additional X Physical DMG equal to 6% of your current Energy Guard.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|6]]% of your Max HP per hit. Deal an additional X Physical DMG equal to [[0m|10]]% of your current Energy Guard.'
           },
           {
             'rank': 5,
@@ -36460,7 +38159,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 6,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|11]]% of your Max HP per hit. Deal an additional X Physical DMG equal to 6% of your current Energy Guard.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|6]]% of your Max HP per hit. Deal an additional X Physical DMG equal to [[0m|11]]% of your current Energy Guard.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_179.webp'
@@ -36473,11 +38172,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +2%',
-        'v': 0.02
+        'vi': {
+          '0': 0.02
+        }
       },
       {
-        'label': 'Buff value +1%',
-        'v': 0.01
+        'label': 'Buff value, second number +1%',
+        'vi': {
+          '0m': 0.01
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67103/icon.webp',
@@ -36616,7 +38319,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Drastic Measures',
-        'desc': 'Your Crit DMG is increased by [[1|100]]% for 2 turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by =3= turn(s). Deal X Physical DMG to the enemy equal to [[0|50]]% of your Max HP.',
+        'desc': 'Your Crit DMG is increased by [[1|100]]% for [[1t|2]] turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|50]]% of your Max HP.',
         'cooldown': 5,
         'tiers': [
           {
@@ -36625,7 +38328,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 50,
             'turns': 2,
-            'text': 'Your Crit DMG is increased by [[1|100]]% for 2 turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by =3= turn(s). Deal X Physical DMG to the enemy equal to [[0|50]]% of your Max HP.'
+            'text': 'Your Crit DMG is increased by [[1|100]]% for [[1t|2]] turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|50]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -36633,7 +38337,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 50,
             'turns': 2,
-            'text': 'Your Crit DMG is increased by [[1|100]]% for 2 turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by =3= turn(s). Deal X Physical DMG to the enemy equal to [[0|50]]% of your Max HP.'
+            'text': 'Your Crit DMG is increased by [[1|100]]% for [[1t|2]] turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|50]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -36641,7 +38346,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 60,
             'turns': 2,
-            'text': 'Your Crit DMG is increased by [[1|100]]% for 2 turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by =3= turn(s). Deal X Physical DMG to the enemy equal to [[0|60]]% of your Max HP.'
+            'text': 'Your Crit DMG is increased by [[1|100]]% for [[1t|2]] turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|60]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -36649,7 +38355,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 60,
             'turns': 2,
-            'text': 'Your Crit DMG is increased by [[1|150]]% for 2 turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by =3= turn(s). Deal X Physical DMG to the enemy equal to [[0|60]]% of your Max HP.'
+            'text': 'Your Crit DMG is increased by [[1|150]]% for [[1t|2]] turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|60]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -36657,7 +38364,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 70,
             'turns': 2,
-            'text': 'Your Crit DMG is increased by [[1|150]]% for 2 turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by =3= turn(s). Deal X Physical DMG to the enemy equal to [[0|70]]% of your Max HP.'
+            'text': 'Your Crit DMG is increased by [[1|150]]% for [[1t|2]] turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|70]]% of your Max HP.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -36665,7 +38373,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 80,
             'turns': 2,
-            'text': 'Your Crit DMG is increased by [[1|150]]% for 2 turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by =3= turn(s). Deal X Physical DMG to the enemy equal to [[0|80]]% of your Max HP.'
+            'text': 'Your Crit DMG is increased by [[1|150]]% for [[1t|2]] turn(s). If your Number of Buffs is 5 or more, Extend the duration of each Buff by 2 turn(s). Deal X Physical DMG to the enemy equal to [[0|80]]% of your Max HP.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_202.webp'
@@ -36674,7 +38383,9 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Buff value +50%',
@@ -36823,7 +38534,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Stand Up, Music On!',
-        'desc': 'Reduce enemy Magic Resistance by [[0|-50]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|500]]% of your Magic ATK.',
+        'desc': 'Reduce enemy Magic Resistance by [[0|-50]]% for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|500]]% of your Magic ATK.',
         'cooldown': 5,
         'tiers': [
           {
@@ -36832,7 +38543,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': -50,
             'turns': null,
-            'text': 'Reduce enemy Magic Resistance by [[0|-50]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|500]]% of your Magic ATK.'
+            'text': 'Reduce enemy Magic Resistance by [[0|-50]]% for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|500]]% of your Magic ATK.'
           },
           {
             'rank': 1,
@@ -36840,7 +38551,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': -50,
             'turns': null,
-            'text': 'Reduce enemy Magic Resistance by [[0|-50]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|500]]% of your Magic ATK.'
+            'text': 'Reduce enemy Magic Resistance by [[0|-50]]% for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|500]]% of your Magic ATK.'
           },
           {
             'rank': 2,
@@ -36848,7 +38559,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': -50,
             'turns': null,
-            'text': 'Reduce enemy Magic Resistance by [[0|-50]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|600]]% of your Magic ATK.'
+            'text': 'Reduce enemy Magic Resistance by [[0|-50]]% for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|600]]% of your Magic ATK.'
           },
           {
             'rank': 3,
@@ -36856,7 +38567,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': -50,
             'turns': null,
-            'text': 'Reduce enemy Magic Resistance by [[0|-50]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|700]]% of your Magic ATK.'
+            'text': 'Reduce enemy Magic Resistance by [[0|-50]]% for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|700]]% of your Magic ATK.'
           },
           {
             'rank': 4,
@@ -36864,7 +38575,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': -50,
             'turns': null,
-            'text': 'Reduce enemy Magic Resistance by [[0|-50]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|800]]% of your Magic ATK.'
+            'text': 'Reduce enemy Magic Resistance by [[0|-50]]% for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|800]]% of your Magic ATK.'
           },
           {
             'rank': 5,
@@ -36872,7 +38583,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': -50,
             'turns': null,
-            'text': 'Reduce enemy Magic Resistance by [[0|-50]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|900]]% of your Magic ATK.'
+            'text': 'Reduce enemy Magic Resistance by [[0|-50]]% for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|900]]% of your Magic ATK.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_125.webp'
@@ -37018,7 +38729,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Zephyr\'s Waltz',
-        'desc': 'Apply a [[0|75]]% Wind Vulnerability to the enemy for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|200]]% of your Magic ATK.',
+        'desc': 'Apply a [[0|75]]% Wind Vulnerability to the enemy for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|200]]% of your Magic ATK.',
         'cooldown': 3,
         'tiers': [
           {
@@ -37027,7 +38738,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|75]]% Wind Vulnerability to the enemy for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|200]]% of your Magic ATK.'
+            'text': 'Apply a [[0|75]]% Wind Vulnerability to the enemy for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|200]]% of your Magic ATK.'
           },
           {
             'rank': 1,
@@ -37035,7 +38746,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|75]]% Wind Vulnerability to the enemy for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|200]]% of your Magic ATK.'
+            'text': 'Apply a [[0|75]]% Wind Vulnerability to the enemy for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|200]]% of your Magic ATK.'
           },
           {
             'rank': 2,
@@ -37043,7 +38754,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|75]]% Wind Vulnerability to the enemy for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|250]]% of your Magic ATK.'
+            'text': 'Apply a [[0|75]]% Wind Vulnerability to the enemy for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|250]]% of your Magic ATK.'
           },
           {
             'rank': 3,
@@ -37051,7 +38762,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|125]]% Wind Vulnerability to the enemy for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|250]]% of your Magic ATK.'
+            'text': 'Apply a [[0|125]]% Wind Vulnerability to the enemy for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|250]]% of your Magic ATK.'
           },
           {
             'rank': 4,
@@ -37059,7 +38770,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|125]]% Wind Vulnerability to the enemy for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.'
+            'text': 'Apply a [[0|125]]% Wind Vulnerability to the enemy for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|300]]% of your Magic ATK.'
           },
           {
             'rank': 5,
@@ -37067,7 +38778,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply a [[0|125]]% Wind Vulnerability to the enemy for 4 turn(s). Deal X Magic DMG to the enemy equal to [[1|350]]% of your Magic ATK.'
+            'text': 'Apply a [[0|125]]% Wind Vulnerability to the enemy for [[0t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[1|350]]% of your Magic ATK.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_143.webp'
@@ -37088,12 +38799,225 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67202/icon.webp',
     'body': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67202/body.webp',
     'skillCard': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillart/067202.webp'
+  },
+  {
+    'id': 67203,
+    'slug': 'cheers-to-victory-venaka',
+    'name': 'Cheers to Victory',
+    'nameJp': '勝利の主役',
+    'nameKr': '승리의 주역',
+    'charSlug': 'venaka',
+    'charName': 'Venaka',
+    'element': 2,
+    'grade': 5,
+    'vaJp': 'Fumi Morisawa',
+    'talent': null,
+    'stats': {
+      'hp': 85.0,
+      'physAtk': null,
+      'physDef': null,
+      'critChance': 0.1,
+      'critDmg': 0.75
+    },
+    'growth': [
+      {
+        'grade': 1,
+        'cap': 20,
+        'gains': {
+          'Health': 42.0,
+          'PhysicalPower': 21.0,
+          'MagicPower': 21.0
+        }
+      },
+      {
+        'grade': 2,
+        'cap': 40,
+        'gains': {
+          'Health': 164.0,
+          'PhysicalPower': 82.0,
+          'MagicPower': 82.0
+        }
+      },
+      {
+        'grade': 3,
+        'cap': 60,
+        'gains': {
+          'Health': 366.0,
+          'PhysicalPower': 183.0,
+          'MagicPower': 183.0
+        }
+      },
+      {
+        'grade': 4,
+        'cap': 80,
+        'gains': {
+          'Health': 648.0,
+          'PhysicalPower': 324.0,
+          'MagicPower': 324.0
+        }
+      },
+      {
+        'grade': 5,
+        'cap': 100,
+        'gains': {
+          'Health': 1010.0,
+          'PhysicalPower': 505.0,
+          'MagicPower': 505.0
+        }
+      }
+    ],
+    'awakening': [
+      {
+        'stat': 'MAG',
+        'value': 12,
+        'pct': true
+      },
+      {
+        'stat': 'Wind dmg',
+        'value': 10,
+        'pct': true
+      }
+    ],
+    'potential': {
+      'permanent': [
+        {
+          'stat': 'HP',
+          'value': 8.5,
+          'pct': true,
+          'count': 4
+        },
+        {
+          'stat': 'HP',
+          'value': 1.6,
+          'pct': true,
+          'count': 4
+        },
+        {
+          'stat': 'Crit damage',
+          'value': 14.2,
+          'pct': true,
+          'count': 2
+        },
+        {
+          'stat': 'HP',
+          'value': 14.2,
+          'pct': true,
+          'count': 2
+        },
+        {
+          'stat': 'Crit damage',
+          'value': 23.6,
+          'pct': true,
+          'count': 2
+        }
+      ],
+      'skill': [],
+      'bonding': [
+        {
+          'effect': 'Skill buff value +25%',
+          'count': 2
+        },
+        {
+          'effect': 'SP cost -1',
+          'count': 1
+        }
+      ]
+    },
+    'vaKr': 'Kim Sae-hae',
+    'maxLevel': 5,
+    'skills': [
+      {
+        'name': 'Nonstop Cheer',
+        'desc': 'Your Crit DMG is increased by [[0|100]]% for [[0t|6]] turn(s). For [[1t|6]] turn(s), apply 1 SP Cost Reduction to yourself. For [[2t|6]] turn(s), your allies restore 1 SP at the end of each turn.',
+        'cooldown': 7,
+        'tiers': [
+          {
+            'rank': 0,
+            'tier': 'Base',
+            'sp': 5,
+            'value': 100,
+            'turns': 6,
+            'text': 'Your Crit DMG is increased by [[0|100]]% for [[0t|6]] turn(s). For [[1t|6]] turn(s), apply 1 SP Cost Reduction to yourself. For [[2t|6]] turn(s), your allies restore 1 SP at the end of each turn.',
+            'tk': '1'
+          },
+          {
+            'rank': 1,
+            'tier': 'Base',
+            'sp': 4,
+            'value': 100,
+            'turns': 6,
+            'text': 'Your Crit DMG is increased by [[0|100]]% for [[0t|6]] turn(s). For [[1t|6]] turn(s), apply 1 SP Cost Reduction to yourself. For [[2t|6]] turn(s), your allies restore 1 SP at the end of each turn.',
+            'tk': '1'
+          },
+          {
+            'rank': 2,
+            'tier': 'Base',
+            'sp': 4,
+            'value': 100,
+            'turns': 8,
+            'text': 'Your Crit DMG is increased by [[0|100]]% for [[0t|8]] turn(s). For [[1t|8]] turn(s), apply 1 SP Cost Reduction to yourself. For [[2t|8]] turn(s), your allies restore 1 SP at the end of each turn.',
+            'tk': '1'
+          },
+          {
+            'rank': 3,
+            'tier': 'High',
+            'sp': 4,
+            'value': 150,
+            'turns': 8,
+            'text': 'Your Crit DMG is increased by [[0|150]]% for [[0t|8]] turn(s). For [[1t|8]] turn(s), apply 1 SP Cost Reduction to yourself. For [[2t|8]] turn(s), your allies restore 1 SP at the end of each turn.',
+            'tk': '1'
+          },
+          {
+            'rank': 4,
+            'tier': 'High',
+            'sp': 4,
+            'value': 150,
+            'turns': 8,
+            'text': 'Your Crit DMG is increased by [[0|150]]% for [[0t|8]] turn(s). For [[1t|8]] turn(s), apply 2 SP Cost Reduction to yourself. For [[2t|8]] turn(s), your allies restore 1 SP at the end of each turn.',
+            'tk': '1'
+          },
+          {
+            'rank': 5,
+            'tier': 'Highest',
+            'sp': 4,
+            'value': 200,
+            'turns': 8,
+            'text': 'Your Crit DMG is increased by [[0|200]]% for [[0t|8]] turn(s). For [[1t|8]] turn(s), apply 2 SP Cost Reduction to yourself. For [[2t|8]] turn(s), your allies restore 1 SP at the end of each turn.',
+            'tk': '1'
+          }
+        ],
+        'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_225.webp'
+      }
+    ],
+    'bonding': [
+      {
+        'label': 'Buff value +25%',
+        'vi': {
+          '0': 0.25
+        }
+      },
+      {
+        'label': 'Buff value +25%',
+        'vi': {
+          '0': 0.25
+        }
+      },
+      {
+        'label': 'SP cost -1',
+        's': 1
+      }
+    ],
+    'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67203/icon.webp',
+    'body': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67203/body.webp',
+    'skillCard': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillart/067203.webp'
   },
   {
     'id': 67301,
@@ -37217,7 +39141,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Explosive Rush!',
-        'desc': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply a [[1|40]]% Vulnerability (Magic) to the enemy for 4 turn(s). For the Main Target enemy, apply a :6:% Vulnerability (Magic) for :5: turn(s) instead.',
+        'desc': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply a [[1|40]]% Vulnerability (Magic) to the enemy for [[1t|4]] turn(s). For the Main Target enemy, apply a [[1c|60]]% Vulnerability (Magic) for [[1ct|4]] turn(s) instead.',
         'cooldown': 5,
         'tiers': [
           {
@@ -37226,7 +39150,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 30,
             'turns': 4,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply a [[1|40]]% Vulnerability (Magic) to the enemy for 4 turn(s). For the Main Target enemy, apply a :6:% Vulnerability (Magic) for :5: turn(s) instead.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply a [[1|40]]% Vulnerability (Magic) to the enemy for [[1t|4]] turn(s). For the Main Target enemy, apply a [[1c|60]]% Vulnerability (Magic) for [[1ct|4]] turn(s) instead.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -37234,7 +39159,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 30,
             'turns': 4,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply a [[1|40]]% Vulnerability (Magic) to the enemy for 4 turn(s). For the Main Target enemy, apply a :6:% Vulnerability (Magic) for :5: turn(s) instead.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply a [[1|40]]% Vulnerability (Magic) to the enemy for [[1t|4]] turn(s). For the Main Target enemy, apply a [[1c|60]]% Vulnerability (Magic) for [[1ct|4]] turn(s) instead.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -37242,7 +39168,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 30,
             'turns': 4,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply a [[1|60]]% Vulnerability (Magic) to the enemy for 4 turn(s). For the Main Target enemy, apply a :6:% Vulnerability (Magic) for :5: turn(s) instead.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|30]]% of your Magic ATK per hit. Apply a [[1|60]]% Vulnerability (Magic) to the enemy for [[1t|4]] turn(s). For the Main Target enemy, apply a [[1c|80]]% Vulnerability (Magic) for [[1ct|4]] turn(s) instead.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -37250,7 +39177,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 50,
             'turns': 4,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit. Apply a [[1|60]]% Vulnerability (Magic) to the enemy for 4 turn(s). For the Main Target enemy, apply a :6:% Vulnerability (Magic) for :5: turn(s) instead.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit. Apply a [[1|60]]% Vulnerability (Magic) to the enemy for [[1t|4]] turn(s). For the Main Target enemy, apply a [[1c|80]]% Vulnerability (Magic) for [[1ct|4]] turn(s) instead.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -37258,7 +39186,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 50,
             'turns': 4,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit. Apply a [[1|80]]% Vulnerability (Magic) to the enemy for 4 turn(s). For the Main Target enemy, apply a :6:% Vulnerability (Magic) for :5: turn(s) instead.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|50]]% of your Magic ATK per hit. Apply a [[1|80]]% Vulnerability (Magic) to the enemy for [[1t|4]] turn(s). For the Main Target enemy, apply a [[1c|100]]% Vulnerability (Magic) for [[1ct|4]] turn(s) instead.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -37266,7 +39195,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 70,
             'turns': 4,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|70]]% of your Magic ATK per hit. Apply a [[1|80]]% Vulnerability (Magic) to the enemy for 4 turn(s). For the Main Target enemy, apply a :6:% Vulnerability (Magic) for :5: turn(s) instead.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|70]]% of your Magic ATK per hit. Apply a [[1|80]]% Vulnerability (Magic) to the enemy for [[1t|4]] turn(s). For the Main Target enemy, apply a [[1c|100]]% Vulnerability (Magic) for [[1ct|4]] turn(s) instead.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_128.webp'
@@ -37275,16 +39205,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
-        'label': 'Buff value +20%',
+        'label': 'Buff value +20%, Conditional effect +20%',
         'vi': {
-          '1': 0.2
+          '1': 0.2,
+          '1c': 0.2
         }
       }
     ],
@@ -37420,7 +39355,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Gates of Tartarus',
-        'desc': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|100]]% of your Magic ATK per hit. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.',
+        'desc': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|100]]% of your Magic ATK per hit. For the Main Target enemy, deal X Magic DMG equal to [[0c|200]]% of your Magic ATK instead.',
         'cooldown': 5,
         'tiers': [
           {
@@ -37429,7 +39364,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 100,
             'turns': null,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|100]]% of your Magic ATK per hit. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|100]]% of your Magic ATK per hit. For the Main Target enemy, deal X Magic DMG equal to [[0c|200]]% of your Magic ATK instead.'
           },
           {
             'rank': 1,
@@ -37437,7 +39372,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 100,
             'turns': null,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|100]]% of your Magic ATK per hit. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|100]]% of your Magic ATK per hit. For the Main Target enemy, deal X Magic DMG equal to [[0c|200]]% of your Magic ATK instead.'
           },
           {
             'rank': 2,
@@ -37445,7 +39380,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 100,
             'turns': null,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|100]]% of your Magic ATK per hit. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|100]]% of your Magic ATK per hit. For the Main Target enemy, deal X Magic DMG equal to [[0c|240]]% of your Magic ATK instead.'
           },
           {
             'rank': 3,
@@ -37453,7 +39388,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 120,
             'turns': null,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|120]]% of your Magic ATK per hit. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|120]]% of your Magic ATK per hit. For the Main Target enemy, deal X Magic DMG equal to [[0c|280]]% of your Magic ATK instead.'
           },
           {
             'rank': 4,
@@ -37461,7 +39396,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 120,
             'turns': null,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|120]]% of your Magic ATK per hit. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|120]]% of your Magic ATK per hit. For the Main Target enemy, deal X Magic DMG equal to [[0c|320]]% of your Magic ATK instead.'
           },
           {
             'rank': 5,
@@ -37469,7 +39404,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 140,
             'turns': null,
-            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|140]]% of your Magic ATK per hit. For the Main Target enemy, deal &1& Magic DMG equal to &6&% of your Magic ATK instead.'
+            'text': 'Attack the enemy 4 times, dealing X Magic DMG equal to [[0|140]]% of your Magic ATK per hit. For the Main Target enemy, deal X Magic DMG equal to [[0c|360]]% of your Magic ATK instead.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_135.webp'
@@ -37477,8 +39412,17 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +40%',
-        'v': 0.4
+        'label': 'Buff value +40%, Conditional effect +20%',
+        'vi': {
+          '0': 0.4,
+          '0c': 0.2
+        }
+      },
+      {
+        'label': 'Conditional effect +40%',
+        'vi': {
+          '0c': 0.4
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67302/icon.webp',
@@ -37603,56 +39547,56 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Beast Overdrive',
-        'desc': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.',
+        'desc': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal X Magic DMG equal to [[0c|550]]% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.',
         'cooldown': 3,
         'tiers': [
           {
             'rank': 0,
             'tier': 'Base',
-            'sp': 5,
+            'sp': 4,
             'value': 200,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal X Magic DMG equal to [[0c|550]]% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.'
           },
           {
             'rank': 1,
             'tier': 'Base',
-            'sp': 4,
+            'sp': 3,
             'value': 200,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|200]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal X Magic DMG equal to [[0c|550]]% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.'
           },
           {
             'rank': 2,
             'tier': 'Base',
-            'sp': 4,
+            'sp': 3,
             'value': 275,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|275]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|275]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal X Magic DMG equal to [[0c|650]]% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.'
           },
           {
             'rank': 3,
             'tier': 'High',
-            'sp': 4,
+            'sp': 3,
             'value': 275,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|275]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|275]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal X Magic DMG equal to [[0c|825]]% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.'
           },
           {
             'rank': 4,
             'tier': 'High',
-            'sp': 4,
+            'sp': 3,
             'value': 350,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal X Magic DMG equal to [[0c|925]]% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.'
           },
           {
             'rank': 5,
             'tier': 'Highest',
-            'sp': 4,
+            'sp': 3,
             'value': 350,
             'turns': null,
-            'text': 'Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal &1& Magic DMG equal to &6&% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.'
+            'text': 'Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK. If the enemy is in a Vulnerability state, deal X Magic DMG equal to [[0c|1100]]% of your Magic ATK instead. Remove the Vulnerability effect from the enemy.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_150.webp'
@@ -37662,6 +39606,18 @@ export const brownDust2Units = [
       {
         'label': 'Cooldown -2 turns',
         'c': 2
+      },
+      {
+        'label': 'Conditional effect +50%',
+        'vi': {
+          '0c': 0.5
+        }
+      },
+      {
+        'label': 'Conditional effect +50%',
+        'vi': {
+          '0c': 0.5
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67303/icon.webp',
@@ -37796,7 +39752,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Justice Reveals',
-        'desc': 'Use 200% of your Current HP to increase your Magic ATK by [[1|80]]% for 2 turn(s). Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK.',
+        'desc': 'Use [[1m|80]]% of your Current HP to increase your Magic ATK by [[1|200]]% for [[1t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK.',
         'cooldown': 1,
         'tiers': [
           {
@@ -37805,7 +39761,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 350,
             'turns': 2,
-            'text': 'Use 200% of your Current HP to increase your Magic ATK by [[1|80]]% for 2 turn(s). Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK.'
+            'text': 'Use [[1m|80]]% of your Current HP to increase your Magic ATK by [[1|200]]% for [[1t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -37813,7 +39770,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 350,
             'turns': 2,
-            'text': 'Use 200% of your Current HP to increase your Magic ATK by [[1|80]]% for 2 turn(s). Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK.'
+            'text': 'Use [[1m|80]]% of your Current HP to increase your Magic ATK by [[1|200]]% for [[1t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -37821,7 +39779,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 400,
             'turns': 2,
-            'text': 'Use 200% of your Current HP to increase your Magic ATK by [[1|80]]% for 2 turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK.'
+            'text': 'Use [[1m|80]]% of your Current HP to increase your Magic ATK by [[1|200]]% for [[1t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -37829,7 +39788,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 450,
             'turns': 2,
-            'text': 'Use 200% of your Current HP to increase your Magic ATK by [[1|80]]% for 2 turn(s). Deal X Magic DMG to the enemy equal to [[0|450]]% of your Magic ATK.'
+            'text': 'Use [[1m|80]]% of your Current HP to increase your Magic ATK by [[1|200]]% for [[1t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[0|450]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -37837,7 +39797,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 500,
             'turns': 2,
-            'text': 'Use 200% of your Current HP to increase your Magic ATK by [[1|80]]% for 2 turn(s). Deal X Magic DMG to the enemy equal to [[0|500]]% of your Magic ATK.'
+            'text': 'Use [[1m|80]]% of your Current HP to increase your Magic ATK by [[1|200]]% for [[1t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[0|500]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -37845,7 +39806,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 550,
             'turns': 2,
-            'text': 'Use 200% of your Current HP to increase your Magic ATK by [[1|80]]% for 2 turn(s). Deal X Magic DMG to the enemy equal to [[0|550]]% of your Magic ATK.'
+            'text': 'Use [[1m|80]]% of your Current HP to increase your Magic ATK by [[1|200]]% for [[1t|2]] turn(s). Deal X Magic DMG to the enemy equal to [[0|550]]% of your Magic ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_133.webp'
@@ -37854,11 +39816,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       },
       {
         'label': 'Buff value +50%',
-        'v': 0.5
+        'vi': {
+          '0': 0.5
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67401/icon.webp',
@@ -37993,7 +39959,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Praise the Fire',
-        'desc': 'Ally SP decreases by -6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|210]]% of your Magic ATK per hit.',
+        'desc': 'Ally SP decreases by 6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|210]]% of your Magic ATK per hit.',
         'cooldown': 7,
         'tiers': [
           {
@@ -38002,7 +39968,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 210,
             'turns': null,
-            'text': 'Ally SP decreases by -6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|210]]% of your Magic ATK per hit.'
+            'text': 'Ally SP decreases by 6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|210]]% of your Magic ATK per hit.'
           },
           {
             'rank': 1,
@@ -38010,7 +39976,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 210,
             'turns': null,
-            'text': 'Ally SP decreases by -6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|210]]% of your Magic ATK per hit.'
+            'text': 'Ally SP decreases by 6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|210]]% of your Magic ATK per hit.'
           },
           {
             'rank': 2,
@@ -38018,7 +39984,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 250,
             'turns': null,
-            'text': 'Ally SP decreases by -6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|250]]% of your Magic ATK per hit.'
+            'text': 'Ally SP decreases by 6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|250]]% of your Magic ATK per hit.'
           },
           {
             'rank': 3,
@@ -38026,7 +39992,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 290,
             'turns': null,
-            'text': 'Ally SP decreases by -6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|290]]% of your Magic ATK per hit.'
+            'text': 'Ally SP decreases by 6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|290]]% of your Magic ATK per hit.'
           },
           {
             'rank': 4,
@@ -38034,7 +40000,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 330,
             'turns': null,
-            'text': 'Ally SP decreases by -6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|330]]% of your Magic ATK per hit.'
+            'text': 'Ally SP decreases by 6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|330]]% of your Magic ATK per hit.'
           },
           {
             'rank': 5,
@@ -38042,7 +40008,7 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 370,
             'turns': null,
-            'text': 'Ally SP decreases by -6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|370]]% of your Magic ATK per hit.'
+            'text': 'Ally SP decreases by 6 points. Attack the enemy 3 times, dealing X Magic DMG equal to [[0|370]]% of your Magic ATK per hit.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_147.webp'
@@ -38051,11 +40017,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       },
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       },
       {
         'label': 'Cooldown -4 turns',
@@ -38180,7 +40150,7 @@ export const brownDust2Units = [
       'skill': [],
       'bonding': [
         {
-          'effect': 'Skill buff value +40%',
+          'effect': 'Skill buff value +50%',
           'count': 1
         },
         {
@@ -38198,56 +40168,62 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Bleeding Stigmata',
-        'desc': 'Your Crit DMG is increased by [[1|300]]% for 4 turn(s). Your DEF and Magic Resistance is reduced by [[2|-90]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|80]]% of your Magic ATK.',
+        'desc': 'Your Crit DMG is increased by [[1|300]]% for [[1t|6]] turn(s). Apply a [[2|100]]% Vulnerability to yourself for [[2t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK.',
         'cooldown': 5,
         'tiers': [
           {
             'rank': 0,
             'tier': 'Base',
             'sp': 4,
-            'value': 80,
-            'turns': 4,
-            'text': 'Your Crit DMG is increased by [[1|300]]% for 4 turn(s). Your DEF and Magic Resistance is reduced by [[2|-90]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|80]]% of your Magic ATK.'
+            'value': 300,
+            'turns': 6,
+            'text': 'Your Crit DMG is increased by [[1|300]]% for [[1t|6]] turn(s). Apply a [[2|100]]% Vulnerability to yourself for [[2t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
             'tier': 'Base',
             'sp': 3,
-            'value': 80,
-            'turns': 4,
-            'text': 'Your Crit DMG is increased by [[1|300]]% for 4 turn(s). Your DEF and Magic Resistance is reduced by [[2|-90]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|80]]% of your Magic ATK.'
+            'value': 300,
+            'turns': 6,
+            'text': 'Your Crit DMG is increased by [[1|300]]% for [[1t|6]] turn(s). Apply a [[2|100]]% Vulnerability to yourself for [[2t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|300]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
             'tier': 'Base',
             'sp': 3,
-            'value': 120,
-            'turns': 4,
-            'text': 'Your Crit DMG is increased by [[1|300]]% for 4 turn(s). Your DEF and Magic Resistance is reduced by [[2|-90]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|120]]% of your Magic ATK.'
+            'value': 350,
+            'turns': 6,
+            'text': 'Your Crit DMG is increased by [[1|300]]% for [[1t|6]] turn(s). Apply a [[2|100]]% Vulnerability to yourself for [[2t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|350]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
             'tier': 'High',
             'sp': 3,
-            'value': 120,
+            'value': 400,
             'turns': 6,
-            'text': 'Your Crit DMG is increased by [[1|300]]% for 6 turn(s). Your DEF and Magic Resistance is reduced by [[2|-90]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|120]]% of your Magic ATK.'
+            'text': 'Your Crit DMG is increased by [[1|300]]% for [[1t|6]] turn(s). Apply a [[2|100]]% Vulnerability to yourself for [[2t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
             'tier': 'High',
             'sp': 3,
-            'value': 120,
+            'value': 400,
             'turns': 6,
-            'text': 'Your Crit DMG is increased by [[1|400]]% for 6 turn(s). Your DEF and Magic Resistance is reduced by [[2|-90]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|120]]% of your Magic ATK.'
+            'text': 'Your Crit DMG is increased by [[1|400]]% for [[1t|6]] turn(s). Apply a [[2|100]]% Vulnerability to yourself for [[2t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|400]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
             'tier': 'Highest',
             'sp': 3,
-            'value': 160,
+            'value': 450,
             'turns': 6,
-            'text': 'Your Crit DMG is increased by [[1|400]]% for 6 turn(s). Your DEF and Magic Resistance is reduced by [[2|-90]]% for 4 turn(s). Deal X Magic DMG to the enemy equal to [[0|160]]% of your Magic ATK.'
+            'text': 'Your Crit DMG is increased by [[1|400]]% for [[1t|6]] turn(s). Apply a [[2|100]]% Vulnerability to yourself for [[2t|4]] turn(s). Deal X Magic DMG to the enemy equal to [[0|450]]% of your Magic ATK.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_164.webp'
@@ -38255,8 +40231,10 @@ export const brownDust2Units = [
     ],
     'bonding': [
       {
-        'label': 'Buff value +40%',
-        'v': 0.4
+        'label': 'Buff value +50%',
+        'vi': {
+          '0': 0.5
+        }
       },
       {
         'label': 'Buff value +100%',
@@ -38289,35 +40267,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff013_Mark',
       'skills': [
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 15 seconds.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
         },
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 20 seconds.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
         },
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 25 seconds.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
         },
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 30 seconds.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
         },
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 40 seconds.',
           'value': null,
           'catalyst': 30,
@@ -38437,7 +40415,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Finish Blaster',
-        'desc': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|-5]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead. Damage is reduced by 60% per target. The damage is set according to the first hit.',
+        'desc': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|80]]% of your ATK instead. Damage is reduced by [[0m|-5]]% per target. The damage is set according to the first hit.',
         'cooldown': 3,
         'tiers': [
           {
@@ -38446,7 +40424,7 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 60,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|-5]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead. Damage is reduced by 60% per target. The damage is set according to the first hit.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|80]]% of your ATK instead. Damage is reduced by [[0m|-5]]% per target. The damage is set according to the first hit.'
           },
           {
             'rank': 1,
@@ -38454,7 +40432,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 60,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|-5]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead. Damage is reduced by 60% per target. The damage is set according to the first hit.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|80]]% of your ATK instead. Damage is reduced by [[0m|-5]]% per target. The damage is set according to the first hit.'
           },
           {
             'rank': 2,
@@ -38462,7 +40440,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 60,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|-5]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead. Damage is reduced by 60% per target. The damage is set according to the first hit.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|100]]% of your ATK instead. Damage is reduced by [[0m|-5]]% per target. The damage is set according to the first hit.'
           },
           {
             'rank': 3,
@@ -38470,7 +40448,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 70,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|-5]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead. Damage is reduced by 70% per target. The damage is set according to the first hit.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|110]]% of your ATK instead. Damage is reduced by [[0m|-5]]% per target. The damage is set according to the first hit.'
           },
           {
             'rank': 4,
@@ -38478,7 +40456,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 70,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|-5]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead. Damage is reduced by 70% per target. The damage is set according to the first hit.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|130]]% of your ATK instead. Damage is reduced by [[0m|-5]]% per target. The damage is set according to the first hit.'
           },
           {
             'rank': 5,
@@ -38486,7 +40464,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 80,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|-5]]% of your ATK per hit. For the Main Target enemy, deal &1& Physical DMG equal to &6&% of your ATK instead. Damage is reduced by 80% per target. The damage is set according to the first hit.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|80]]% of your ATK per hit. For the Main Target enemy, deal X Physical DMG equal to [[0c|140]]% of your ATK instead. Damage is reduced by [[0m|-5]]% per target. The damage is set according to the first hit.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_144.webp'
@@ -38496,6 +40474,18 @@ export const brownDust2Units = [
       {
         'label': 'SP cost -1',
         's': 1
+      },
+      {
+        'label': 'Conditional effect +10%',
+        'vi': {
+          '0c': 0.1
+        }
+      },
+      {
+        'label': 'Conditional effect +10%',
+        'vi': {
+          '0c': 0.1
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67502/icon.webp',
@@ -38518,35 +40508,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff013_Mark',
       'skills': [
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 15 seconds.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
         },
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 20 seconds.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
         },
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 25 seconds.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
         },
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 30 seconds.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
         },
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 40 seconds.',
           'value': null,
           'catalyst': 30,
@@ -38670,7 +40660,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Wildbyte R-3',
-        'desc': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal &1& Physical DMG equal to &6&% of your ATK instead.',
+        'desc': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal X Physical DMG equal to [[0c|40]]% of your ATK instead.',
         'cooldown': 5,
         'tiers': [
           {
@@ -38679,7 +40669,7 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 30,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal X Physical DMG equal to [[0c|40]]% of your ATK instead.'
           },
           {
             'rank': 1,
@@ -38687,7 +40677,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 30,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|30]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal X Physical DMG equal to [[0c|40]]% of your ATK instead.'
           },
           {
             'rank': 2,
@@ -38695,7 +40685,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 40,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal X Physical DMG equal to [[0c|65]]% of your ATK instead.'
           },
           {
             'rank': 3,
@@ -38703,7 +40693,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 50,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|50]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal X Physical DMG equal to [[0c|90]]% of your ATK instead.'
           },
           {
             'rank': 4,
@@ -38711,7 +40701,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 60,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal X Physical DMG equal to [[0c|115]]% of your ATK instead.'
           },
           {
             'rank': 5,
@@ -38719,7 +40709,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 70,
             'turns': null,
-            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal &1& Physical DMG equal to &6&% of your ATK instead.'
+            'text': 'Attack the enemy 8 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit. If the enemy has a Chain count that is a multiple of 3, deal X Physical DMG equal to [[0c|140]]% of your ATK instead.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_151.webp'
@@ -38728,7 +40718,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
+      },
+      {
+        'label': 'Conditional effect +20%',
+        'vi': {
+          '0c': 0.2
+        }
       },
       {
         'label': 'Cooldown -2 turns',
@@ -38755,35 +40753,35 @@ export const brownDust2Units = [
       'mark': 'Talent_Buff013_Mark',
       'skills': [
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 15 seconds.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
         },
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 20 seconds.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
         },
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 25 seconds.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
         },
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 30 seconds.',
           'value': null,
           'catalyst': 30,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_13_s.webp'
         },
         {
-          'name': '',
+          'name': 'Let\'s tear it up!',
           'desc': 'Boosts the movement speed by 75% for 40 seconds.',
           'value': null,
           'catalyst': 30,
@@ -38903,7 +40901,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Overclocked Run N\' Gun',
-        'desc': 'For 6 turn(s), accelerate (Acceleration), applying }13} stacks of an effect that increases your ATK by }6}% whenever you stack a Chain with an attack. Can stack up to }15} times. If you have more than 24 ATK Boost stacks, apply a =6=% Chain DMG Increase (Dealt) to yourself for =5= turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.',
+        'desc': 'For [[1t|6]] turn(s), accelerate (Acceleration), applying 1 stacks of an effect that increases your ATK by [[1a|1]]% whenever you stack a Chain with an attack. Can stack up to 60 times. If you have more than 24 ATK Boost stacks, apply a [[2c|6]]% Chain DMG Increase (Dealt) to yourself for [[2ct|2]] turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -38912,7 +40910,8 @@ export const brownDust2Units = [
             'sp': 6,
             'value': 40,
             'turns': 6,
-            'text': 'For 6 turn(s), accelerate (Acceleration), applying }13} stacks of an effect that increases your ATK by }6}% whenever you stack a Chain with an attack. Can stack up to }15} times. If you have more than 24 ATK Boost stacks, apply a =6=% Chain DMG Increase (Dealt) to yourself for =5= turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.'
+            'text': 'For [[1t|6]] turn(s), accelerate (Acceleration), applying 1 stacks of an effect that increases your ATK by [[1a|1]]% whenever you stack a Chain with an attack. Can stack up to 60 times. If you have more than 24 ATK Boost stacks, apply a [[2c|6]]% Chain DMG Increase (Dealt) to yourself for [[2ct|2]] turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -38920,7 +40919,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 40,
             'turns': 6,
-            'text': 'For 6 turn(s), accelerate (Acceleration), applying }13} stacks of an effect that increases your ATK by }6}% whenever you stack a Chain with an attack. Can stack up to }15} times. If you have more than 24 ATK Boost stacks, apply a =6=% Chain DMG Increase (Dealt) to yourself for =5= turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.'
+            'text': 'For [[1t|6]] turn(s), accelerate (Acceleration), applying 1 stacks of an effect that increases your ATK by [[1a|1]]% whenever you stack a Chain with an attack. Can stack up to 60 times. If you have more than 24 ATK Boost stacks, apply a [[2c|6]]% Chain DMG Increase (Dealt) to yourself for [[2ct|2]] turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -38928,7 +40928,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 40,
             'turns': 6,
-            'text': 'For 6 turn(s), accelerate (Acceleration), applying }13} stacks of an effect that increases your ATK by }6}% whenever you stack a Chain with an attack. Can stack up to }15} times. If you have more than 24 ATK Boost stacks, apply a =6=% Chain DMG Increase (Dealt) to yourself for =5= turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.'
+            'text': 'For [[1t|6]] turn(s), accelerate (Acceleration), applying 1 stacks of an effect that increases your ATK by [[1a|2]]% whenever you stack a Chain with an attack. Can stack up to 60 times. If you have more than 24 ATK Boost stacks, apply a [[2c|6]]% Chain DMG Increase (Dealt) to yourself for [[2ct|2]] turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|40]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -38936,7 +40937,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 55,
             'turns': 6,
-            'text': 'For 6 turn(s), accelerate (Acceleration), applying }13} stacks of an effect that increases your ATK by }6}% whenever you stack a Chain with an attack. Can stack up to }15} times. If you have more than 24 ATK Boost stacks, apply a =6=% Chain DMG Increase (Dealt) to yourself for =5= turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|55]]% of your ATK per hit.'
+            'text': 'For [[1t|6]] turn(s), accelerate (Acceleration), applying 1 stacks of an effect that increases your ATK by [[1a|2]]% whenever you stack a Chain with an attack. Can stack up to 60 times. If you have more than 24 ATK Boost stacks, apply a [[2c|6]]% Chain DMG Increase (Dealt) to yourself for [[2ct|2]] turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|55]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -38944,7 +40946,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 55,
             'turns': 6,
-            'text': 'For 6 turn(s), accelerate (Acceleration), applying }13} stacks of an effect that increases your ATK by }6}% whenever you stack a Chain with an attack. Can stack up to }15} times. If you have more than 24 ATK Boost stacks, apply a =6=% Chain DMG Increase (Dealt) to yourself for =5= turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|55]]% of your ATK per hit.'
+            'text': 'For [[1t|6]] turn(s), accelerate (Acceleration), applying 1 stacks of an effect that increases your ATK by [[1a|2]]% whenever you stack a Chain with an attack. Can stack up to 60 times. If you have more than 24 ATK Boost stacks, apply a [[2c|8]]% Chain DMG Increase (Dealt) to yourself for [[2ct|2]] turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|55]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -38952,7 +40955,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 70,
             'turns': 6,
-            'text': 'For 6 turn(s), accelerate (Acceleration), applying }13} stacks of an effect that increases your ATK by }6}% whenever you stack a Chain with an attack. Can stack up to }15} times. If you have more than 24 ATK Boost stacks, apply a =6=% Chain DMG Increase (Dealt) to yourself for =5= turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit.'
+            'text': 'For [[1t|6]] turn(s), accelerate (Acceleration), applying 1 stacks of an effect that increases your ATK by [[1a|2]]% whenever you stack a Chain with an attack. Can stack up to 60 times. If you have more than 24 ATK Boost stacks, apply a [[2c|8]]% Chain DMG Increase (Dealt) to yourself for [[2ct|2]] turn(s). Attack the enemy 8 times, dealing X Physical DMG equal to [[0|70]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_201.webp'
@@ -38961,7 +40965,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
+      },
+      {
+        'label': 'Extra effect +1%',
+        'vi': {
+          '1a': 0.01
+        }
+      },
+      {
+        'label': 'Conditional effect +2%',
+        'vi': {
+          '2c': 0.02
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67504/icon.webp',
@@ -39154,11 +41172,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +7%',
-        'v': 0.07
+        'vi': {
+          '0': 0.07
+        }
       },
       {
         'label': 'Buff value +7%',
-        'v': 0.07
+        'vi': {
+          '0': 0.07
+        }
       },
       {
         'label': 'SP cost -1',
@@ -39293,7 +41315,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Wave Breaker',
-        'desc': 'Apply 1 Chain Reinforcement to yourself for 4 turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit.',
+        'desc': 'Apply 1 Chain Reinforcement to yourself for [[1t|4]] turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit.',
         'cooldown': 3,
         'tiers': [
           {
@@ -39302,7 +41324,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 45,
             'turns': 4,
-            'text': 'Apply 1 Chain Reinforcement to yourself for 4 turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit.'
+            'text': 'Apply 1 Chain Reinforcement to yourself for [[1t|4]] turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -39310,7 +41333,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 45,
             'turns': 4,
-            'text': 'Apply 1 Chain Reinforcement to yourself for 4 turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit.'
+            'text': 'Apply 1 Chain Reinforcement to yourself for [[1t|4]] turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|45]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -39318,7 +41342,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 55,
             'turns': 4,
-            'text': 'Apply 1 Chain Reinforcement to yourself for 4 turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|55]]% of your ATK per hit.'
+            'text': 'Apply 1 Chain Reinforcement to yourself for [[1t|4]] turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|55]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -39326,7 +41351,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 65,
             'turns': 4,
-            'text': 'Apply 1 Chain Reinforcement to yourself for 4 turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit.'
+            'text': 'Apply 1 Chain Reinforcement to yourself for [[1t|4]] turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -39334,7 +41360,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 65,
             'turns': 6,
-            'text': 'Apply 1 Chain Reinforcement to yourself for 6 turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit.'
+            'text': 'Apply 1 Chain Reinforcement to yourself for [[1t|6]] turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|65]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -39342,7 +41369,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 75,
             'turns': 6,
-            'text': 'Apply 1 Chain Reinforcement to yourself for 6 turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit.'
+            'text': 'Apply 1 Chain Reinforcement to yourself for [[1t|6]] turn(s). Attack the enemy 9 times, dealing X Physical DMG equal to [[0|75]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_167.webp'
@@ -39351,15 +41379,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67603/icon.webp',
@@ -39498,7 +41532,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Frozen Resolve',
-        'desc': 'Your Property DMG increases by [[1|30]]% for 4 turn(s). Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit.',
+        'desc': 'Your Property DMG increases by [[1|30]]% for [[1t|4]] turn(s). Attack the enemy 6 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -39507,7 +41541,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 60,
             'turns': 4,
-            'text': 'Your Property DMG increases by [[1|30]]% for 4 turn(s). Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit.'
+            'text': 'Your Property DMG increases by [[1|30]]% for [[1t|4]] turn(s). Attack the enemy 6 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -39515,7 +41550,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 60,
             'turns': 4,
-            'text': 'Your Property DMG increases by [[1|30]]% for 4 turn(s). Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit.'
+            'text': 'Your Property DMG increases by [[1|30]]% for [[1t|4]] turn(s). Attack the enemy 6 times, dealing X Physical DMG equal to [[0|60]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -39523,7 +41559,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 85,
             'turns': 4,
-            'text': 'Your Property DMG increases by [[1|30]]% for 4 turn(s). Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|85]]% of your ATK per hit.'
+            'text': 'Your Property DMG increases by [[1|30]]% for [[1t|4]] turn(s). Attack the enemy 6 times, dealing X Physical DMG equal to [[0|85]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -39531,7 +41568,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 85,
             'turns': 4,
-            'text': 'Your Property DMG increases by [[1|45]]% for 4 turn(s). Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|85]]% of your ATK per hit.'
+            'text': 'Your Property DMG increases by [[1|45]]% for [[1t|4]] turn(s). Attack the enemy 6 times, dealing X Physical DMG equal to [[0|85]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -39539,7 +41577,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 110,
             'turns': 4,
-            'text': 'Your Property DMG increases by [[1|45]]% for 4 turn(s). Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit.'
+            'text': 'Your Property DMG increases by [[1|45]]% for [[1t|4]] turn(s). Attack the enemy 6 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -39547,7 +41586,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 110,
             'turns': 4,
-            'text': 'Your Property DMG increases by [[1|60]]% for 4 turn(s). Attack the enemy ~18~ times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit.'
+            'text': 'Your Property DMG increases by [[1|60]]% for [[1t|4]] turn(s). Attack the enemy 6 times, dealing X Physical DMG equal to [[0|110]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_185.webp'
@@ -39560,11 +41600,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +10%',
-        'v': 0.1
+        'vi': {
+          '0': 0.1
+        }
       },
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '1t': 2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67604/icon.webp',
@@ -39609,7 +41653,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Spell of Attraction',
-          'desc': '',
+          'desc': 'Assembles all field fiends located on the current map that give rewards.\\n● Daily limit: 6 times',
           'value': null,
           'catalyst': 1,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_28_s.webp'
@@ -39739,7 +41783,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Blessing of Purification',
-        'desc': 'Apply an Augmentation effect to allies for 4 turn(s), increasing their damage dealt by [[0|75]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally }13} stacks of }6}% Augmentation for }5} turn(s). Can stack up to }15} times.',
+        'desc': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing their damage dealt by [[0|75]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally 1 stacks of [[1a|10]]% Augmentation for [[1at|4]] turn(s). Can stack up to 15 times.',
         'cooldown': 5,
         'tiers': [
           {
@@ -39748,7 +41792,7 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing their damage dealt by [[0|75]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally }13} stacks of }6}% Augmentation for }5} turn(s). Can stack up to }15} times.'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing their damage dealt by [[0|75]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally 1 stacks of [[1a|10]]% Augmentation for [[1at|4]] turn(s). Can stack up to 15 times.'
           },
           {
             'rank': 1,
@@ -39756,7 +41800,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing their damage dealt by [[0|75]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally }13} stacks of }6}% Augmentation for }5} turn(s). Can stack up to }15} times.'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing their damage dealt by [[0|75]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally 1 stacks of [[1a|10]]% Augmentation for [[1at|4]] turn(s). Can stack up to 15 times.'
           },
           {
             'rank': 2,
@@ -39764,7 +41808,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing their damage dealt by [[0|85]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally }13} stacks of }6}% Augmentation for }5} turn(s). Can stack up to }15} times.'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing their damage dealt by [[0|85]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally 1 stacks of [[1a|10]]% Augmentation for [[1at|4]] turn(s). Can stack up to 15 times.'
           },
           {
             'rank': 3,
@@ -39772,7 +41816,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing their damage dealt by [[0|95]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally }13} stacks of }6}% Augmentation for }5} turn(s). Can stack up to }15} times.'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing their damage dealt by [[0|95]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally 1 stacks of [[1a|10]]% Augmentation for [[1at|4]] turn(s). Can stack up to 15 times.'
           },
           {
             'rank': 4,
@@ -39780,7 +41824,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing their damage dealt by [[0|105]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally }13} stacks of }6}% Augmentation for }5} turn(s). Can stack up to }15} times.'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing their damage dealt by [[0|105]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally 1 stacks of [[1a|10]]% Augmentation for [[1at|4]] turn(s). Can stack up to 15 times.'
           },
           {
             'rank': 5,
@@ -39788,7 +41832,7 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 1,
             'turns': null,
-            'text': 'Apply an Augmentation effect to allies for 4 turn(s), increasing their damage dealt by [[0|115]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally }13} stacks of }6}% Augmentation for }5} turn(s). Can stack up to }15} times.'
+            'text': 'Apply an Augmentation effect to allies for [[0t|4]] turn(s), increasing their damage dealt by [[0|115]]%. Absorb Debuffs from allies. For each debuff absorbed, grant that ally 1 stacks of [[1a|10]]% Augmentation for [[1at|4]] turn(s). Can stack up to 15 times.'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_189.webp'
@@ -39797,11 +41841,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '0t': 2
+        }
+      },
+      {
+        'label': 'Extra effect duration +2 turns',
+        'vi': {
+          '1at': 2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67701/icon.webp',
@@ -39846,7 +41900,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Spell of Attraction',
-          'desc': '',
+          'desc': 'Assembles all field fiends located on the current map that give rewards.\\n● Daily limit: 6 times',
           'value': null,
           'catalyst': 1,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_28_s.webp'
@@ -39972,7 +42026,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Mana Convergence',
-        'desc': 'For 4 turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|50]]% for 4 turn(s). Ally Magic ATK is increased by [[1|45]]% for 2 turn(s).',
+        'desc': 'For [[2t|4]] turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|50]]% for [[0t|4]] turn(s). Ally Magic ATK is increased by [[1|45]]% for [[1t|2]] turn(s).',
         'cooldown': 3,
         'tiers': [
           {
@@ -39981,7 +42035,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': 50,
             'turns': 2,
-            'text': 'For 4 turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|50]]% for 4 turn(s). Ally Magic ATK is increased by [[1|45]]% for 2 turn(s).'
+            'text': 'For [[2t|4]] turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|50]]% for [[0t|4]] turn(s). Ally Magic ATK is increased by [[1|45]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -39989,7 +42044,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 50,
             'turns': 2,
-            'text': 'For 4 turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|50]]% for 4 turn(s). Ally Magic ATK is increased by [[1|45]]% for 2 turn(s).'
+            'text': 'For [[2t|4]] turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|50]]% for [[0t|4]] turn(s). Ally Magic ATK is increased by [[1|45]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -39997,7 +42053,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 60,
             'turns': 2,
-            'text': 'For 4 turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|60]]% for 4 turn(s). Ally Magic ATK is increased by [[1|45]]% for 2 turn(s).'
+            'text': 'For [[2t|4]] turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|60]]% for [[0t|4]] turn(s). Ally Magic ATK is increased by [[1|45]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -40005,7 +42062,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 60,
             'turns': 2,
-            'text': 'For 4 turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|60]]% for 4 turn(s). Ally Magic ATK is increased by [[1|55]]% for 2 turn(s).'
+            'text': 'For [[2t|4]] turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|60]]% for [[0t|4]] turn(s). Ally Magic ATK is increased by [[1|55]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -40013,7 +42071,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 70,
             'turns': 2,
-            'text': 'For 4 turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|70]]% for 4 turn(s). Ally Magic ATK is increased by [[1|55]]% for 2 turn(s).'
+            'text': 'For [[2t|4]] turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|70]]% for [[0t|4]] turn(s). Ally Magic ATK is increased by [[1|55]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -40021,7 +42080,8 @@ export const brownDust2Units = [
             'sp': 1,
             'value': 70,
             'turns': 2,
-            'text': 'For 4 turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|70]]% for 4 turn(s). Ally Magic ATK is increased by [[1|65]]% for 2 turn(s).'
+            'text': 'For [[2t|4]] turn(s), your allies restore 1 SP at the end of each turn. Ally Magic ATK is increased by [[0|70]]% for [[0t|4]] turn(s). Ally Magic ATK is increased by [[1|65]]% for [[1t|2]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_190.webp'
@@ -40030,11 +42090,15 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Buff value +5%',
@@ -40179,7 +42243,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Go, Octovius!',
-        'desc': 'For 6 turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|200]]% for 6 turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|9]]% of your Max HP per hit.',
+        'desc': 'For [[1t|6]] turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|200]]% for [[2t|6]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|9]]% of your Max HP per hit.',
         'cooldown': 7,
         'tiers': [
           {
@@ -40188,7 +42252,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 9,
             'turns': 6,
-            'text': 'For 6 turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|200]]% for 6 turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|9]]% of your Max HP per hit.'
+            'text': 'For [[1t|6]] turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|200]]% for [[2t|6]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|9]]% of your Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -40196,7 +42261,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 9,
             'turns': 6,
-            'text': 'For 6 turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|200]]% for 6 turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|9]]% of your Max HP per hit.'
+            'text': 'For [[1t|6]] turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|200]]% for [[2t|6]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|9]]% of your Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -40204,7 +42270,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 10,
             'turns': 6,
-            'text': 'For 6 turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|220]]% for 6 turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|10]]% of your Max HP per hit.'
+            'text': 'For [[1t|6]] turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|220]]% for [[2t|6]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|10]]% of your Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -40212,7 +42279,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 11,
             'turns': 6,
-            'text': 'For 6 turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|240]]% for 6 turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|11]]% of your Max HP per hit.'
+            'text': 'For [[1t|6]] turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|240]]% for [[2t|6]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|11]]% of your Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -40220,7 +42288,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 12,
             'turns': 6,
-            'text': 'For 6 turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|260]]% for 6 turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|12]]% of your Max HP per hit.'
+            'text': 'For [[1t|6]] turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|260]]% for [[2t|6]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|12]]% of your Max HP per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -40228,7 +42297,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': 13,
             'turns': 6,
-            'text': 'For 6 turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|280]]% for 6 turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|13]]% of your Max HP per hit.'
+            'text': 'For [[1t|6]] turn(s), Transforms by releasing the power of Octovius. Your Crit DMG is increased by [[2|280]]% for [[2t|6]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|13]]% of your Max HP per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_188.webp'
@@ -40243,7 +42313,9 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +1%',
-        'v': 0.01
+        'vi': {
+          '0': 0.01
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67801/icon.webp',
@@ -40374,7 +42446,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Marine☆Deep Endure',
-        'desc': 'Whenever you receive an attack, apply X% Vulnerability to the enemy. This effect disappears after 8 hit(s) received. Vulnerability lasts for X turn(s) and applies X stacks per hit, up to a maximum of X stack(s). Apply a [[1|50]]% Barrier to yourself for 6 turn(s).',
+        'desc': 'Whenever you receive an attack, apply [[0a|30]]% Vulnerability to the enemy. This effect disappears after [[0t|8]] hit(s) received. Vulnerability lasts for [[0at|2]] turn(s) and applies 1 stacks per hit, up to a maximum of 8 stack(s). Apply a [[1|50]]% Barrier to yourself for [[1t|6]] turn(s).',
         'cooldown': 7,
         'tiers': [
           {
@@ -40383,7 +42455,8 @@ export const brownDust2Units = [
             'sp': 3,
             'value': null,
             'turns': 6,
-            'text': 'Whenever you receive an attack, apply X% Vulnerability to the enemy. This effect disappears after 8 hit(s) received. Vulnerability lasts for X turn(s) and applies X stacks per hit, up to a maximum of X stack(s). Apply a [[1|50]]% Barrier to yourself for 6 turn(s).'
+            'text': 'Whenever you receive an attack, apply [[0a|30]]% Vulnerability to the enemy. This effect disappears after [[0t|8]] hit(s) received. Vulnerability lasts for [[0at|2]] turn(s) and applies 1 stacks per hit, up to a maximum of 8 stack(s). Apply a [[1|50]]% Barrier to yourself for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -40391,7 +42464,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Whenever you receive an attack, apply X% Vulnerability to the enemy. This effect disappears after 8 hit(s) received. Vulnerability lasts for X turn(s) and applies X stacks per hit, up to a maximum of X stack(s). Apply a [[1|50]]% Barrier to yourself for 6 turn(s).'
+            'text': 'Whenever you receive an attack, apply [[0a|30]]% Vulnerability to the enemy. This effect disappears after [[0t|8]] hit(s) received. Vulnerability lasts for [[0at|2]] turn(s) and applies 1 stacks per hit, up to a maximum of 8 stack(s). Apply a [[1|50]]% Barrier to yourself for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -40399,7 +42473,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Whenever you receive an attack, apply X% Vulnerability to the enemy. This effect disappears after 8 hit(s) received. Vulnerability lasts for X turn(s) and applies X stacks per hit, up to a maximum of X stack(s). Apply a [[1|50]]% Barrier to yourself for 6 turn(s).'
+            'text': 'Whenever you receive an attack, apply [[0a|35]]% Vulnerability to the enemy. This effect disappears after [[0t|8]] hit(s) received. Vulnerability lasts for [[0at|2]] turn(s) and applies 1 stacks per hit, up to a maximum of 8 stack(s). Apply a [[1|50]]% Barrier to yourself for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -40407,7 +42482,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Whenever you receive an attack, apply X% Vulnerability to the enemy. This effect disappears after 8 hit(s) received. Vulnerability lasts for X turn(s) and applies X stacks per hit, up to a maximum of X stack(s). Apply a [[1|50]]% Barrier to yourself for 6 turn(s).'
+            'text': 'Whenever you receive an attack, apply [[0a|40]]% Vulnerability to the enemy. This effect disappears after [[0t|8]] hit(s) received. Vulnerability lasts for [[0at|2]] turn(s) and applies 1 stacks per hit, up to a maximum of 8 stack(s). Apply a [[1|50]]% Barrier to yourself for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -40415,7 +42491,8 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Whenever you receive an attack, apply X% Vulnerability to the enemy. This effect disappears after 8 hit(s) received. Vulnerability lasts for X turn(s) and applies X stacks per hit, up to a maximum of X stack(s). Apply a [[1|50]]% Barrier to yourself for 6 turn(s).'
+            'text': 'Whenever you receive an attack, apply [[0a|45]]% Vulnerability to the enemy. This effect disappears after [[0t|8]] hit(s) received. Vulnerability lasts for [[0at|2]] turn(s) and applies 1 stacks per hit, up to a maximum of 8 stack(s). Apply a [[1|50]]% Barrier to yourself for [[1t|6]] turn(s).',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -40423,13 +42500,20 @@ export const brownDust2Units = [
             'sp': 2,
             'value': null,
             'turns': 6,
-            'text': 'Whenever you receive an attack, apply X% Vulnerability to the enemy. This effect disappears after 8 hit(s) received. Vulnerability lasts for X turn(s) and applies X stacks per hit, up to a maximum of X stack(s). Apply a [[1|50]]% Barrier to yourself for 6 turn(s).'
+            'text': 'Whenever you receive an attack, apply [[0a|50]]% Vulnerability to the enemy. This effect disappears after [[0t|8]] hit(s) received. Vulnerability lasts for [[0at|2]] turn(s) and applies 1 stacks per hit, up to a maximum of 8 stack(s). Apply a [[1|50]]% Barrier to yourself for [[1t|6]] turn(s).',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_195.webp'
       }
     ],
     'bonding': [
+      {
+        'label': 'Extra effect duration +2 turns',
+        'vi': {
+          '0at': 2
+        }
+      },
       {
         'label': 'Buff value +10%',
         'vi': {
@@ -40448,6 +42532,217 @@ export const brownDust2Units = [
     'skillCard': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillart/067803.webp'
   },
   {
+    'id': 67804,
+    'slug': 'miracle-santa-mamonir',
+    'name': 'Miracle Santa',
+    'nameJp': 'ミラクル・サンタ',
+    'nameKr': '미라클 산타',
+    'charSlug': 'mamonir',
+    'charName': 'Mamonir',
+    'element': 0,
+    'grade': 5,
+    'vaJp': 'Yurie Igoma',
+    'talent': null,
+    'stats': {
+      'hp': 245.0,
+      'physAtk': null,
+      'physDef': null,
+      'critChance': 0.1,
+      'critDmg': 0.5
+    },
+    'growth': [
+      {
+        'grade': 1,
+        'cap': 20,
+        'gains': {
+          'Health': 42.0,
+          'PhysicalPower': 21.0,
+          'MagicPower': 21.0
+        }
+      },
+      {
+        'grade': 2,
+        'cap': 40,
+        'gains': {
+          'Health': 164.0,
+          'PhysicalPower': 82.0,
+          'MagicPower': 82.0
+        }
+      },
+      {
+        'grade': 3,
+        'cap': 60,
+        'gains': {
+          'Health': 366.0,
+          'PhysicalPower': 183.0,
+          'MagicPower': 183.0
+        }
+      },
+      {
+        'grade': 4,
+        'cap': 80,
+        'gains': {
+          'Health': 648.0,
+          'PhysicalPower': 324.0,
+          'MagicPower': 324.0
+        }
+      },
+      {
+        'grade': 5,
+        'cap': 100,
+        'gains': {
+          'Health': 1010.0,
+          'PhysicalPower': 505.0,
+          'MagicPower': 505.0
+        }
+      }
+    ],
+    'awakening': [
+      {
+        'stat': 'Magic RES',
+        'value': 4,
+        'pct': true
+      },
+      {
+        'stat': 'HP',
+        'value': 14,
+        'pct': true
+      }
+    ],
+    'potential': {
+      'permanent': [
+        {
+          'stat': 'HP',
+          'value': 77.0,
+          'pct': false,
+          'count': 4
+        },
+        {
+          'stat': 'HP',
+          'value': 1.6,
+          'pct': true,
+          'count': 4
+        },
+        {
+          'stat': 'DEF',
+          'value': 2.5,
+          'pct': true,
+          'count': 2
+        },
+        {
+          'stat': 'HP',
+          'value': 128.0,
+          'pct': false,
+          'count': 2
+        },
+        {
+          'stat': 'DEF',
+          'value': 4.2,
+          'pct': true,
+          'count': 2
+        }
+      ],
+      'skill': [],
+      'bonding': [
+        {
+          'effect': 'Skill buff value +1%',
+          'count': 2
+        },
+        {
+          'effect': 'SP cost -1',
+          'count': 1
+        }
+      ]
+    },
+    'vaKr': 'Jeong Hae-eun',
+    'maxLevel': 5,
+    'skills': [
+      {
+        'name': 'Christmas Isn\'t Over!',
+        'desc': 'Apply Revive to yourself for [[1t|4]] turn(s). Upon death, revive with [[1|30]]% HP and gain a [[1a|30]]% Barrier for [[1at|2]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|10]]% of your Max HP per hit.',
+        'cooldown': 7,
+        'tiers': [
+          {
+            'rank': 0,
+            'tier': 'Base',
+            'sp': 6,
+            'value': 10,
+            'turns': 4,
+            'text': 'Apply Revive to yourself for [[1t|4]] turn(s). Upon death, revive with [[1|30]]% HP and gain a [[1a|30]]% Barrier for [[1at|2]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|10]]% of your Max HP per hit.',
+            'tk': '1'
+          },
+          {
+            'rank': 1,
+            'tier': 'Base',
+            'sp': 5,
+            'value': 10,
+            'turns': 4,
+            'text': 'Apply Revive to yourself for [[1t|4]] turn(s). Upon death, revive with [[1|30]]% HP and gain a [[1a|30]]% Barrier for [[1at|2]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|10]]% of your Max HP per hit.',
+            'tk': '1'
+          },
+          {
+            'rank': 2,
+            'tier': 'Base',
+            'sp': 5,
+            'value': 12,
+            'turns': 4,
+            'text': 'Apply Revive to yourself for [[1t|4]] turn(s). Upon death, revive with [[1|30]]% HP and gain a [[1a|30]]% Barrier for [[1at|2]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|12]]% of your Max HP per hit.',
+            'tk': '1'
+          },
+          {
+            'rank': 3,
+            'tier': 'High',
+            'sp': 5,
+            'value': 12,
+            'turns': 4,
+            'text': 'Apply Revive to yourself for [[1t|4]] turn(s). Upon death, revive with [[1|40]]% HP and gain a [[1a|40]]% Barrier for [[1at|2]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|12]]% of your Max HP per hit.',
+            'tk': '1'
+          },
+          {
+            'rank': 4,
+            'tier': 'High',
+            'sp': 5,
+            'value': 14,
+            'turns': 4,
+            'text': 'Apply Revive to yourself for [[1t|4]] turn(s). Upon death, revive with [[1|40]]% HP and gain a [[1a|40]]% Barrier for [[1at|2]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|14]]% of your Max HP per hit.',
+            'tk': '1'
+          },
+          {
+            'rank': 5,
+            'tier': 'Highest',
+            'sp': 5,
+            'value': 14,
+            'turns': 4,
+            'text': 'Apply Revive to yourself for [[1t|4]] turn(s). Upon death, revive with [[1|50]]% HP and gain a [[1a|50]]% Barrier for [[1at|2]] turn(s). Attack the enemy 8 times, dealing X Magic DMG equal to [[0|14]]% of your Max HP per hit.',
+            'tk': '1'
+          }
+        ],
+        'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_227.webp'
+      }
+    ],
+    'bonding': [
+      {
+        'label': 'Buff value +1%',
+        'vi': {
+          '0': 0.01
+        }
+      },
+      {
+        'label': 'Buff value +1%',
+        'vi': {
+          '0': 0.01
+        }
+      },
+      {
+        'label': 'SP cost -1',
+        's': 1
+      }
+    ],
+    'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67804/icon.webp',
+    'body': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67804/body.webp',
+    'skillCard': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillart/067804.webp'
+  },
+  {
     'id': 67901,
     'slug': 'savage-warrior-aquila',
     'name': 'Savage Warrior',
@@ -40464,7 +42759,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'Out of my way!',
-          'desc': '',
+          'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 10',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
@@ -40478,7 +42773,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Out of my way!',
-          'desc': '',
+          'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 20',
           'value': null,
           'catalyst': 35,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
@@ -40611,7 +42906,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Thrill of Battle',
-        'desc': 'For 4 turn(s), whenever you receive an attack, apply }13} stacks of an effect that increases your ATK by }6}% for }5} turn(s). This can increase to a maximum of }15} stacks. For 2 turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by ]3]. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit.',
+        'desc': 'For [[1t|4]] turn(s), whenever you receive an attack, apply 1 stacks of an effect that increases your ATK by [[1a|15]]% for [[1at|4]] turn(s). This can increase to a maximum of 99 stacks. For [[2t|2]] turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by 2. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit.',
         'cooldown': 9,
         'tiers': [
           {
@@ -40620,7 +42915,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 200,
             'turns': 4,
-            'text': 'For 4 turn(s), whenever you receive an attack, apply }13} stacks of an effect that increases your ATK by }6}% for }5} turn(s). This can increase to a maximum of }15} stacks. For 2 turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by ]3]. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit.'
+            'text': 'For [[1t|4]] turn(s), whenever you receive an attack, apply 1 stacks of an effect that increases your ATK by [[1a|15]]% for [[1at|4]] turn(s). This can increase to a maximum of 99 stacks. For [[2t|2]] turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by 2. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -40628,7 +42924,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 200,
             'turns': 4,
-            'text': 'For 4 turn(s), whenever you receive an attack, apply }13} stacks of an effect that increases your ATK by }6}% for }5} turn(s). This can increase to a maximum of }15} stacks. For 2 turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by ]3]. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit.'
+            'text': 'For [[1t|4]] turn(s), whenever you receive an attack, apply 1 stacks of an effect that increases your ATK by [[1a|15]]% for [[1at|4]] turn(s). This can increase to a maximum of 99 stacks. For [[2t|2]] turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by 2. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|200]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -40636,7 +42933,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 250,
             'turns': 4,
-            'text': 'For 4 turn(s), whenever you receive an attack, apply }13} stacks of an effect that increases your ATK by }6}% for }5} turn(s). This can increase to a maximum of }15} stacks. For 2 turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by ]3]. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|250]]% of your ATK per hit.'
+            'text': 'For [[1t|4]] turn(s), whenever you receive an attack, apply 1 stacks of an effect that increases your ATK by [[1a|15]]% for [[1at|4]] turn(s). This can increase to a maximum of 99 stacks. For [[2t|2]] turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by 2. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|250]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -40644,7 +42942,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 250,
             'turns': 4,
-            'text': 'For 4 turn(s), whenever you receive an attack, apply }13} stacks of an effect that increases your ATK by }6}% for }5} turn(s). This can increase to a maximum of }15} stacks. For 2 turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by ]3]. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|250]]% of your ATK per hit.'
+            'text': 'For [[1t|4]] turn(s), whenever you receive an attack, apply 1 stacks of an effect that increases your ATK by [[1a|21]]% for [[1at|4]] turn(s). This can increase to a maximum of 99 stacks. For [[2t|2]] turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by 2. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|250]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -40652,7 +42951,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 300,
             'turns': 4,
-            'text': 'For 4 turn(s), whenever you receive an attack, apply }13} stacks of an effect that increases your ATK by }6}% for }5} turn(s). This can increase to a maximum of }15} stacks. For 2 turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by ]3]. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|300]]% of your ATK per hit.'
+            'text': 'For [[1t|4]] turn(s), whenever you receive an attack, apply 1 stacks of an effect that increases your ATK by [[1a|21]]% for [[1at|4]] turn(s). This can increase to a maximum of 99 stacks. For [[2t|2]] turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by 2. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|300]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -40660,7 +42960,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 300,
             'turns': 4,
-            'text': 'For 4 turn(s), whenever you receive an attack, apply }13} stacks of an effect that increases your ATK by }6}% for }5} turn(s). This can increase to a maximum of }15} stacks. For 2 turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by ]3]. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|300]]% of your ATK per hit.'
+            'text': 'For [[1t|4]] turn(s), whenever you receive an attack, apply 1 stacks of an effect that increases your ATK by [[1a|27]]% for [[1at|4]] turn(s). This can increase to a maximum of 99 stacks. For [[2t|2]] turn(s), whenever you receive an attack, reduce the cooldown of the current Costume by 2. Attack the enemy 3 times, dealing X Physical DMG equal to [[0|300]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_217.webp'
@@ -40669,11 +42970,21 @@ export const brownDust2Units = [
     'bonding': [
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
       },
       {
         'label': 'Buff value +25%',
-        'v': 0.25
+        'vi': {
+          '0': 0.25
+        }
+      },
+      {
+        'label': 'Extra effect +3%',
+        'vi': {
+          '1a': 0.03
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67901/icon.webp',
@@ -40697,7 +43008,7 @@ export const brownDust2Units = [
       'skills': [
         {
           'name': 'Out of my way!',
-          'desc': '',
+          'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 10',
           'value': null,
           'catalyst': 50,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
@@ -40711,7 +43022,7 @@ export const brownDust2Units = [
         },
         {
           'name': 'Out of my way!',
-          'desc': '',
+          'desc': 'Using this ability instantly overpowers certain spawned monsters on the map.\\n● Daily Uses: 20',
           'value': null,
           'catalyst': 35,
           'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/talent/talent_bufficon_27_s.webp'
@@ -40846,7 +43157,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Time to Hunt!',
-        'desc': 'Use 100% of your Current HP to increase your Property DMG by [[1|95]]% for 2 turn(s). For 2 turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|350]]% of your ATK per hit.',
+        'desc': 'Use [[1m|95]]% of your Current HP to increase your Property DMG by [[1|100]]% for [[1t|2]] turn(s). For [[2t|2]] turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|350]]% of your ATK per hit.',
         'cooldown': 5,
         'tiers': [
           {
@@ -40855,7 +43166,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 350,
             'turns': 2,
-            'text': 'Use 100% of your Current HP to increase your Property DMG by [[1|95]]% for 2 turn(s). For 2 turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|350]]% of your ATK per hit.'
+            'text': 'Use [[1m|95]]% of your Current HP to increase your Property DMG by [[1|100]]% for [[1t|2]] turn(s). For [[2t|2]] turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|350]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -40863,7 +43175,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 350,
             'turns': 2,
-            'text': 'Use 100% of your Current HP to increase your Property DMG by [[1|95]]% for 2 turn(s). For 2 turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|350]]% of your ATK per hit.'
+            'text': 'Use [[1m|95]]% of your Current HP to increase your Property DMG by [[1|100]]% for [[1t|2]] turn(s). For [[2t|2]] turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|350]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -40871,7 +43184,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 380,
             'turns': 2,
-            'text': 'Use 100% of your Current HP to increase your Property DMG by [[1|95]]% for 2 turn(s). For 2 turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|380]]% of your ATK per hit.'
+            'text': 'Use [[1m|95]]% of your Current HP to increase your Property DMG by [[1|100]]% for [[1t|2]] turn(s). For [[2t|2]] turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|380]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -40879,7 +43193,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 410,
             'turns': 2,
-            'text': 'Use 100% of your Current HP to increase your Property DMG by [[1|95]]% for 2 turn(s). For 2 turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|410]]% of your ATK per hit.'
+            'text': 'Use [[1m|95]]% of your Current HP to increase your Property DMG by [[1|100]]% for [[1t|2]] turn(s). For [[2t|2]] turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|410]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -40887,7 +43202,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 440,
             'turns': 2,
-            'text': 'Use 100% of your Current HP to increase your Property DMG by [[1|95]]% for 2 turn(s). For 2 turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|440]]% of your ATK per hit.'
+            'text': 'Use [[1m|95]]% of your Current HP to increase your Property DMG by [[1|100]]% for [[1t|2]] turn(s). For [[2t|2]] turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|440]]% of your ATK per hit.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -40895,7 +43211,8 @@ export const brownDust2Units = [
             'sp': 4,
             'value': 470,
             'turns': 2,
-            'text': 'Use 100% of your Current HP to increase your Property DMG by [[1|95]]% for 2 turn(s). For 2 turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|470]]% of your ATK per hit.'
+            'text': 'Use [[1m|95]]% of your Current HP to increase your Property DMG by [[1|100]]% for [[1t|2]] turn(s). For [[2t|2]] turn(s), apply Heal Immunity to yourself. This effect cannot be removed by removal effects. Attack the enemy 2 times, dealing X Physical DMG equal to [[0|470]]% of your ATK per hit.',
+            'tk': '1'
           }
         ],
         'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_221.webp'
@@ -40908,11 +43225,15 @@ export const brownDust2Units = [
       },
       {
         'label': 'Buff value +30%',
-        'v': 0.3
+        'vi': {
+          '0': 0.3
+        }
       },
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '1t': 2
+        }
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/67902/icon.webp',
@@ -41051,7 +43372,7 @@ export const brownDust2Units = [
     'skills': [
       {
         'name': 'Blade of Betrayal',
-        'desc': 'Apply X stacks of Bloodfever to yourself for 6 turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to X times. Attack the enemy ~18~ times, dealing X Magic DMG equal to X% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[2|300]]% of your Magic ATK.',
+        'desc': 'Apply 3 stacks of Bloodfever to yourself for [[1t|6]] turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to 20 times. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|15]]% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for [[2t|4]] turn(s), dealing X Magic DMG equal to [[2|300]]% of your Magic ATK.',
         'cooldown': 3,
         'tiers': [
           {
@@ -41060,7 +43381,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 15,
             'turns': 6,
-            'text': 'Apply X stacks of Bloodfever to yourself for 6 turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to X times. Attack the enemy ~18~ times, dealing X Magic DMG equal to X% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[2|300]]% of your Magic ATK.'
+            'text': 'Apply 3 stacks of Bloodfever to yourself for [[1t|6]] turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to 20 times. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|15]]% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for [[2t|4]] turn(s), dealing X Magic DMG equal to [[2|300]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 1,
@@ -41068,7 +43390,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 15,
             'turns': 6,
-            'text': 'Apply X stacks of Bloodfever to yourself for 6 turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to X times. Attack the enemy ~18~ times, dealing X Magic DMG equal to X% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[2|325]]% of your Magic ATK.'
+            'text': 'Apply 3 stacks of Bloodfever to yourself for [[1t|6]] turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to 20 times. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|15]]% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for [[2t|4]] turn(s), dealing X Magic DMG equal to [[2|325]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 2,
@@ -41076,7 +43399,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 20,
             'turns': 6,
-            'text': 'Apply X stacks of Bloodfever to yourself for 6 turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to X times. Attack the enemy ~18~ times, dealing X Magic DMG equal to X% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[2|325]]% of your Magic ATK.'
+            'text': 'Apply 4 stacks of Bloodfever to yourself for [[1t|6]] turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to 20 times. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|20]]% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for [[2t|4]] turn(s), dealing X Magic DMG equal to [[2|325]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 3,
@@ -41084,7 +43408,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 20,
             'turns': 6,
-            'text': 'Apply X stacks of Bloodfever to yourself for 6 turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to X times. Attack the enemy ~18~ times, dealing X Magic DMG equal to X% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[2|350]]% of your Magic ATK.'
+            'text': 'Apply 4 stacks of Bloodfever to yourself for [[1t|6]] turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to 20 times. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|20]]% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for [[2t|4]] turn(s), dealing X Magic DMG equal to [[2|350]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 4,
@@ -41092,7 +43417,8 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 25,
             'turns': 6,
-            'text': 'Apply X stacks of Bloodfever to yourself for 6 turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to X times. Attack the enemy ~18~ times, dealing X Magic DMG equal to X% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[2|350]]% of your Magic ATK.'
+            'text': 'Apply 5 stacks of Bloodfever to yourself for [[1t|6]] turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to 20 times. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for [[2t|4]] turn(s), dealing X Magic DMG equal to [[2|350]]% of your Magic ATK.',
+            'tk': '1'
           },
           {
             'rank': 5,
@@ -41100,19 +43426,25 @@ export const brownDust2Units = [
             'sp': 5,
             'value': 25,
             'turns': 6,
-            'text': 'Apply X stacks of Bloodfever to yourself for 6 turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to X times. Attack the enemy ~18~ times, dealing X Magic DMG equal to X% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for 4 turn(s), dealing X Magic DMG equal to [[2|375]]% of your Magic ATK.'
+            'text': 'Apply 5 stacks of Bloodfever to yourself for [[1t|6]] turn(s), increasing damage dealt from your DoTs by [[1|5]]%. Can stack up to 20 times. Attack the enemy 2 times, dealing X Magic DMG equal to [[0|25]]% of your Magic ATK per hit for every Bloodfever stack making up the Total Bloodfever. Apply Bleed to the enemy for [[2t|4]] turn(s), dealing X Magic DMG equal to [[2|375]]% of your Magic ATK.',
+            'tk': '1'
           }
-        ]
+        ],
+        'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillicons/v2/skillicon_223.webp'
       }
     ],
     'bonding': [
       {
         'label': 'Buff value +5%',
-        'v': 0.05
+        'vi': {
+          '0': 0.05
+        }
       },
       {
         'label': 'Duration +2 turns',
-        't': 2
+        'vi': {
+          '2t': 2
+        }
       },
       {
         'label': 'Buff value +25%',
@@ -41122,7 +43454,8 @@ export const brownDust2Units = [
       }
     ],
     'icon': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/68001/icon.webp',
-    'body': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/68001/body.webp'
+    'body': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/units/68001/body.webp',
+    'skillCard': 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/skillart/068001.webp'
   }
 ];
 
@@ -41394,7 +43727,8 @@ export const brownDust2Characters = [
     'grade': 5,
     'defaultUnit': 'reclaimed-destiny-sacred-justia',
     'units': [
-      'reclaimed-destiny-sacred-justia'
+      'reclaimed-destiny-sacred-justia',
+      'pure-santa-sacred-justia'
     ]
   },
   {
@@ -42015,7 +44349,8 @@ export const brownDust2Characters = [
     'defaultUnit': 'dj-venaka',
     'units': [
       'dj-venaka',
-      'wind-dancer-venaka'
+      'wind-dancer-venaka',
+      'cheers-to-victory-venaka'
     ]
   },
   {
@@ -42085,7 +44420,8 @@ export const brownDust2Characters = [
     'defaultUnit': 'night-of-death-mamonir',
     'units': [
       'night-of-death-mamonir',
-      'miracle-marine-mamonir'
+      'miracle-marine-mamonir',
+      'miracle-santa-mamonir'
     ]
   },
   {

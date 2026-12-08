@@ -1,14 +1,14 @@
 // Brown Dust 2 community tier list, in the site's standard tier-row layout,
 // covering the full roster. SS/S/A follow the GameWith character ranking
-// (October 26, 2026); the B row holds the characters GameWith does not rate,
+// (December 3, 2026); the B row holds the characters GameWith does not rate,
 // placed per DotGG's PvE table (October 3, 2026); NR = not rated by any
-// current source. Cross-checked against Kamigame (October 22), the Korean
-// Arca.live dealer table (October 30) and the Bahamut guide (October 24).
-// JP and EN character names differ for two entries: JP Jenis is EN Zenith,
-// JP Ruvia is EN Rubia. Kyubi has no EN wiki coverage yet and renders as an
+// current source. Cross-checked against Kamigame, the Korean Arca.live dealer
+// table and the Bahamut guide in October 2026. JP and EN character names
+// differ for two entries: JP Jenis is EN Zenith, JP Ruvia is EN Rubia (JP
+// Baruze is EN Valze). Kyubi has no EN wiki coverage yet and renders as an
 // unlinked tile.
 export const BD2_TIER_LIST = {
-  lastUpdated: 'October 30, 2026',
+  lastUpdated: 'December 3, 2026',
   tiers: [
     {
       tier: 'SS',
@@ -24,6 +24,7 @@ export const BD2_TIER_LIST = {
     {
       tier: 'A',
       chars: [
+        'valze',
         'ren-yamashiro', 'tenka-izumo', 'aquila', 'nekyndalia', 'ikaruga', 'arines', 'elpis',
         'priestess', 'hikage', 'yumi', 'michaela', 'morpeah', 'loen', 'granhildr', 'Kyubi',
         'yuri', 'ventana', 'angelica', 'elise', 'rafina', 'anastasia', 'liatris', 'eclipse',

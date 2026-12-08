@@ -23,7 +23,7 @@ const R2 = 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/updates';
     <div class="bd2-update-list">
       {BD2_UPDATES.map((u) => (
         <a class="bd2-update-card" href={`/guides/brown-dust-2/updates/${u.slug}/`}>
-          {u.firstImage ? (
+          {u.firstImage && (
             <div class="bd2-update-thumb">
               <img
                 src={u.firstImage.src}
@@ -33,8 +33,6 @@ const R2 = 'https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/updates';
                 loading="lazy"
               />
             </div>
-          ) : (
-            <div class="bd2-update-thumb"></div>
           )}
           <div class="bd2-update-card-body">
             <h2 class="bd2-update-card-title">{u.title}</h2>

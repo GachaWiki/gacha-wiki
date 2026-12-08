@@ -3,17 +3,21 @@
 // A new monthly code lands at the end of each month: rerun the harvester,
 // move the old monthly code into expired, and swap the coupon image.
 export const BD2_CODES = {
-  "lastUpdated": "November 1, 2026",
+  "lastUpdated": "December 7, 2026",
   "redeemPage": "https://redeem.bd2.pmang.cloud/bd2/index.html?lang=en-EN",
   "active": [
     {
-      "code": "2026BD2NOV",
-      "period": "October 31, 2026, 15:00 to November 30, 2026, 14:59 (UTC)",
-      "image": "https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/codes/2026-11-coupon.webp",
-      "source": "https://www.browndust2.com/en-us/news/view?id=01M65M0M8VX5GY5GQ1JG92VB0G"
+      "code": "2026BD2DEC",
+      "period": "November 30, 2026, 15:00 to December 31, 2026, 14:59 (UTC)",
+      "image": "https://k2b1c5ab57ed98e51.gachawiki.info/brown-dust-2/codes/2026-12-coupon.webp",
+      "source": "https://www.browndust2.com/en-us/news/view?id=01M8N1CFNC82QD9RYMXPVMPDN5"
     }
   ],
   "expired": [
+    {
+      "code": "2026BD2NOV",
+      "period": "October 31, 2026, 15:00 to November 30, 2026, 14:59 (UTC)"
+    },
     {
       "code": "2026BD2OCT",
       "period": "September 30, 2026, 15:00 to October 31, 2026, 14:59 (UTC)"

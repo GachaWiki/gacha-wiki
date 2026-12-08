@@ -1344,6 +1344,55 @@ a.bd2-card:active {
   border: 1px solid var(--bd2-border);
 }
 
+/* tables of the official posts (kept as real tables by the news pipeline);
+   the wrapper scrolls sideways on narrow phones because html hides overflow-x */
+.bd2-update-table {
+  margin: 0 0 0.9rem;
+  overflow-x: auto;
+}
+
+.bd2-update-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.bd2-update-table th,
+.bd2-update-table td {
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--bd2-border);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.bd2-update-table th {
+  color: var(--bd2-text-dim);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.bd2-update-table .is-center {
+  text-align: center;
+}
+
+.bd2-update-table img {
+  display: inline-block;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  vertical-align: middle;
+}
+
+@media (max-width: 640px) {
+  .bd2-update-table th,
+  .bd2-update-table td {
+    padding: 6px 6px;
+    font-size: var(--text-xs);
+  }
+}
+
 .bd2-update-nav {
   display: flex;
   justify-content: space-between;

@@ -307,8 +307,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -346,8 +372,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -385,8 +437,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -507,7 +585,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -696,8 +807,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -735,8 +872,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -774,8 +937,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -868,8 +1057,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -907,8 +1122,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -946,8 +1187,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1040,14 +1307,99 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
-        "subs": []
+        "main1": [
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            90.0
+          ],
+          [
+            "HP %",
+            10.0
+          ],
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            157.0
+          ],
+          [
+            "HP %",
+            17.5
+          ],
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1085,8 +1437,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            270.0
+          ],
+          [
+            "HP %",
+            30.0
+          ],
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1215,7 +1593,48 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "ATK",
+            5.0
+          ],
+          [
+            "ATK %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -1420,8 +1839,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1459,8 +1904,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1498,8 +1969,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1592,8 +2089,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1631,8 +2154,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1670,8 +2219,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1764,8 +2339,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1803,8 +2404,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1842,8 +2469,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1936,8 +2589,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -1975,8 +2654,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -2014,8 +2719,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -2108,8 +2839,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -2147,8 +2904,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -2186,8 +2969,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -2816,7 +3625,48 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "ATK",
+            5.0
+          ],
+          [
+            "ATK %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -3271,14 +4121,99 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
-        "subs": []
+        "main1": [
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            90.0
+          ],
+          [
+            "HP %",
+            10.0
+          ],
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            157.0
+          ],
+          [
+            "HP %",
+            17.5
+          ],
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -3316,8 +4251,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            270.0
+          ],
+          [
+            "HP %",
+            30.0
+          ],
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -3410,8 +4371,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -3449,8 +4436,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -3488,8 +4501,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -3618,7 +4657,48 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "ATK",
+            5.0
+          ],
+          [
+            "ATK %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -3851,7 +4931,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -4040,8 +5153,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -4079,8 +5218,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -4118,8 +5283,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -4248,7 +5439,48 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "ATK",
+            5.0
+          ],
+          [
+            "ATK %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -4453,8 +5685,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -4492,8 +5750,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -4531,8 +5815,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -4653,7 +5963,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -4842,8 +6185,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -4881,8 +6250,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -4920,8 +6315,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -5022,8 +6443,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            90.0
+          ],
+          [
+            "HP %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -5069,8 +6516,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            157.0
+          ],
+          [
+            "HP %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -5116,8 +6589,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            270.0
+          ],
+          [
+            "HP %",
+            30.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -5254,7 +6753,48 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "ATK",
+            5.0
+          ],
+          [
+            "ATK %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -5459,8 +6999,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -5498,8 +7064,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -5537,8 +7129,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -5631,8 +7249,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -5670,8 +7314,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -5709,8 +7379,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -5831,7 +7527,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -6048,7 +7777,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -6237,8 +7999,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -6276,8 +8064,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -6315,8 +8129,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -6437,7 +8277,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -6626,8 +8499,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -6665,8 +8564,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -6704,8 +8629,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -6826,7 +8777,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -7043,7 +9027,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -7232,8 +9249,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -7271,8 +9314,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -7310,8 +9379,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -7404,8 +9499,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -7443,8 +9564,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -7482,8 +9629,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -7604,7 +9777,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -7793,8 +9999,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -7832,8 +10064,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -7871,8 +10129,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -7993,7 +10277,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -8182,8 +10499,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -8221,8 +10564,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -8260,8 +10629,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -8354,8 +10749,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -8393,8 +10814,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -8432,8 +10879,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -8562,7 +11035,48 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "ATK",
+            5.0
+          ],
+          [
+            "ATK %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -8767,14 +11281,99 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
-        "subs": []
+        "main1": [
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            90.0
+          ],
+          [
+            "HP %",
+            10.0
+          ],
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            157.0
+          ],
+          [
+            "HP %",
+            17.5
+          ],
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -8812,8 +11411,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            270.0
+          ],
+          [
+            "HP %",
+            30.0
+          ],
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -8906,8 +11531,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -8945,8 +11596,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -8984,8 +11661,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -9114,7 +11817,48 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "ATK",
+            5.0
+          ],
+          [
+            "ATK %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -9319,8 +12063,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -9358,8 +12128,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -9397,8 +12193,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -9527,7 +12349,48 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "ATK",
+            5.0
+          ],
+          [
+            "ATK %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -9732,8 +12595,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -9771,8 +12660,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -9810,8 +12725,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -10690,7 +13631,48 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "ATK",
+            5.0
+          ],
+          [
+            "ATK %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -10895,14 +13877,99 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
-        "subs": []
+        "main1": [
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            90.0
+          ],
+          [
+            "HP %",
+            10.0
+          ],
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            157.0
+          ],
+          [
+            "HP %",
+            17.5
+          ],
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -10940,8 +14007,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            270.0
+          ],
+          [
+            "HP %",
+            30.0
+          ],
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11034,8 +14127,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11073,8 +14192,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11112,8 +14257,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11206,14 +14377,99 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
-        "subs": []
+        "main1": [
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            90.0
+          ],
+          [
+            "HP %",
+            10.0
+          ],
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            157.0
+          ],
+          [
+            "HP %",
+            17.5
+          ],
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11251,8 +14507,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            270.0
+          ],
+          [
+            "HP %",
+            30.0
+          ],
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11345,8 +14627,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11384,8 +14692,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11423,8 +14757,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11517,8 +14877,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "MAG",
+            15.0
+          ],
+          [
+            "MAG %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "MAG",
+            15.0
+          ],
+          [
+            "MAG %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11556,8 +14942,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "MAG",
+            26.0
+          ],
+          [
+            "MAG %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "MAG",
+            26.0
+          ],
+          [
+            "MAG %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11595,8 +15007,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "MAG",
+            37.0
+          ],
+          [
+            "MAG %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "MAG",
+            37.0
+          ],
+          [
+            "MAG %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11939,8 +15377,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -11978,8 +15442,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -12017,8 +15507,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -12139,7 +15655,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -12328,14 +15877,99 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
-        "subs": []
+        "main1": [
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            90.0
+          ],
+          [
+            "HP %",
+            10.0
+          ],
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            157.0
+          ],
+          [
+            "HP %",
+            17.5
+          ],
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -12373,8 +16007,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            270.0
+          ],
+          [
+            "HP %",
+            30.0
+          ],
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -12503,7 +16163,48 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "ATK",
+            5.0
+          ],
+          [
+            "ATK %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -12716,8 +16417,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            90.0
+          ],
+          [
+            "HP %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -12763,8 +16490,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            157.0
+          ],
+          [
+            "HP %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -12810,8 +16563,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            270.0
+          ],
+          [
+            "HP %",
+            30.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -12912,8 +16691,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -12951,8 +16756,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -12990,8 +16821,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -13120,7 +16977,48 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "ATK",
+            5.0
+          ],
+          [
+            "ATK %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -13325,14 +17223,99 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
-        "subs": []
+        "main1": [
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            90.0
+          ],
+          [
+            "HP %",
+            10.0
+          ],
+          [
+            "DEF %",
+            3.0
+          ],
+          [
+            "M.RES %",
+            3.0
+          ]
+        ],
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            157.0
+          ],
+          [
+            "HP %",
+            17.5
+          ],
+          [
+            "DEF %",
+            5.2
+          ],
+          [
+            "M.RES %",
+            5.2
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -13370,8 +17353,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
+        "main2": [
+          [
+            "HP",
+            270.0
+          ],
+          [
+            "HP %",
+            30.0
+          ],
+          [
+            "DEF %",
+            9.0
+          ],
+          [
+            "M.RES %",
+            9.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -13714,8 +17723,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -13753,8 +17788,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -13792,8 +17853,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -13886,8 +17973,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -13925,8 +18038,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -13964,8 +18103,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -14058,8 +18223,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -14097,8 +18288,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -14136,8 +18353,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -14230,8 +18473,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -14269,8 +18538,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -14308,8 +18603,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -14402,8 +18723,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "MAG",
+            15.0
+          ],
+          [
+            "MAG %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "MAG",
+            15.0
+          ],
+          [
+            "MAG %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -14441,8 +18788,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "MAG",
+            26.0
+          ],
+          [
+            "MAG %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "MAG",
+            26.0
+          ],
+          [
+            "MAG %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -14480,8 +18853,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "MAG",
+            37.0
+          ],
+          [
+            "MAG %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "MAG",
+            37.0
+          ],
+          [
+            "MAG %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -14602,7 +19001,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -14819,7 +19251,40 @@ export const BD2_WEAPONS = {
             3.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -14916,7 +19381,40 @@ export const BD2_WEAPONS = {
             9.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            96.0
+          ],
+          [
+            "HP %",
+            10.8
+          ],
+          [
+            "MAG",
+            12.0
+          ],
+          [
+            "MAG %",
+            9.0
+          ],
+          [
+            "DEF %",
+            4.3
+          ],
+          [
+            "M.RES %",
+            4.3
+          ],
+          [
+            "Crit Chance",
+            3.0
+          ],
+          [
+            "Crit Damage",
+            18.0
+          ]
+        ]
       }
     ]
   },
@@ -15003,7 +19501,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -15192,8 +19723,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -15231,8 +19788,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -15270,8 +19853,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -15364,8 +19973,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -15403,8 +20038,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -15442,8 +20103,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -15564,7 +20251,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -15781,7 +20501,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -15998,7 +20751,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -16187,8 +20973,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -16226,8 +21038,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -16265,8 +21103,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -16359,8 +21223,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -16398,8 +21288,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -16437,8 +21353,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -16559,7 +21501,40 @@ export const BD2_WEAPONS = {
             3.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -16656,7 +21631,40 @@ export const BD2_WEAPONS = {
             9.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            96.0
+          ],
+          [
+            "HP %",
+            10.8
+          ],
+          [
+            "MAG",
+            12.0
+          ],
+          [
+            "MAG %",
+            9.0
+          ],
+          [
+            "DEF %",
+            4.3
+          ],
+          [
+            "M.RES %",
+            4.3
+          ],
+          [
+            "Crit Chance",
+            3.0
+          ],
+          [
+            "Crit Damage",
+            18.0
+          ]
+        ]
       }
     ]
   },
@@ -16743,7 +21751,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
@@ -16932,8 +21973,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 2,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            15.0
+          ],
+          [
+            "ATK %",
+            10.0
+          ],
+          [
+            "Crit Chance",
+            3.3
+          ],
+          [
+            "Crit Damage",
+            20.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -16971,8 +22038,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 3,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            26.0
+          ],
+          [
+            "ATK %",
+            17.5
+          ],
+          [
+            "Crit Chance",
+            5.8
+          ],
+          [
+            "Crit Damage",
+            35.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -17010,8 +22103,34 @@ export const BD2_WEAPONS = {
       },
       {
         "grade": 4,
-        "main1": [],
-        "main2": null,
+        "main1": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ]
+        ],
+        "main2": [
+          [
+            "ATK",
+            37.0
+          ],
+          [
+            "ATK %",
+            25.0
+          ],
+          [
+            "Crit Chance",
+            8.3
+          ],
+          [
+            "Crit Damage",
+            50.0
+          ]
+        ],
         "subs": [
           [
             "HP",
@@ -17132,7 +22251,40 @@ export const BD2_WEAPONS = {
             20.0
           ]
         ],
-        "subs": []
+        "subs": [
+          [
+            "HP",
+            32.0
+          ],
+          [
+            "HP %",
+            3.6
+          ],
+          [
+            "MAG",
+            5.0
+          ],
+          [
+            "MAG %",
+            3.6
+          ],
+          [
+            "DEF %",
+            1.4
+          ],
+          [
+            "M.RES %",
+            1.4
+          ],
+          [
+            "Crit Chance",
+            1.2
+          ],
+          [
+            "Crit Damage",
+            7.2
+          ]
+        ]
       },
       {
         "grade": 3,
