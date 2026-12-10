@@ -352,6 +352,12 @@ export const CHAR_GALLERIES = {
     { label: 'Event 11 Banner', title: '[Arrogant Stars and Loving Mother: Chaos in a Holiday Town] Part 2', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/gallery/campaign/campaign-22.webp', w: 433, h: 212 },
     { label: 'Gacha Banner', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/gallery/gacha/wrath-samael.webp', w: 433, h: 212 },
   ],
+  'yua': [
+    { label: 'Awakened', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/gallery/awaken/yua.webp', w: 256, h: 256 },
+    { label: 'Event 22', title: '[Black vs. White: The Out-of-Control Border War] Part 1', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/events/event-22-a.webp', w: 1024, h: 512 },
+    { label: 'Event 22 Banner', title: '[Black vs. White: The Out-of-Control Border War] Part 1', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/gallery/campaign/campaign-43.webp', w: 433, h: 212 },
+    { label: 'Gacha Banner', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/gallery/gacha/yua.webp', w: 433, h: 212 },
+  ],
   'yuis': [
     { label: 'Awakened', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/gallery/awaken/yuis.webp', w: 256, h: 256 },
     { label: 'Event 2', title: '[Thunderflame Symphony: Judgment and Dominion] Part 2', image: 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/events/event-02.webp', w: 1024, h: 512 },

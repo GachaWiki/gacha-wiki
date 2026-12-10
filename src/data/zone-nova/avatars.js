@@ -44,4 +44,5 @@ export const CUTE_AVATARS = {
   'veronica': 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/avatars/4051-cute.png',
   'wrath-samael': 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/avatars/4035-cute.png',
   'yuis': 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/avatars/4013-cute.png',
+  'yua': 'https://k2b1c5ab57ed98e51.gachawiki.info/zone-nova/avatars/4064-cute.png',
 };

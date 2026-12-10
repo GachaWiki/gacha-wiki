@@ -61,7 +61,7 @@ export const ZONE_NOVA_FACTIONS = {
   'Monochrome Realm': {
     name: 'Monochrome Realm',
     chineseName: '黑白国度',
-    characters: ['Rose', 'Nini', 'Hiyori', 'Sharin', 'Jill', 'Keller'],
+    characters: ['Rose', 'Nini', 'Hiyori', 'Sharin', 'Jill', 'Keller', 'Yua'],
     color: '#607d8b',
     description: 'The Monochrome Realm faction',
   },
