@@ -1,6 +1,14 @@
 // Zone Nova Updates Data
 export const zoneNovaUpdates = [
   {
+    id: 'maintenance-december-8-2026',
+    title: 'December 8, 2026 Maintenance Update',
+    date: 'December 8, 2026',
+    type: 'maintenance',
+    summary: "Maintenance on December 8, 2026 (14:00 UTC+8, ~2 hours). Yua (Disruptor, Holy) limited recruitment December 8, 2026 14:15 - December 22, 2026 03:59 (UTC+8). Rift Surge XLIII open December 8, 2026 - January 5, 2027 (a 28-day window, 13 stages). New Holy Disruptor built around Skill and Ultimate locks: her Skill [Hey, Wait a Sec!] deals 260% ATK around the enemy with the highest ATK and prevents Character Skills for 1.5 seconds, and her Ultimate [No False Starts!] deals 424.4% ATK to all enemies and prevents Ultimate Skills for 4 seconds; enemies hit by her Skill get [False Start Warning] (-29.4% damage dealt for 4 seconds). Her passive [Now You Can't Cheat!] punishes enemies that hold a death prevention effect (-35.3% Skill and -88.3% Ultimate damage multipliers at or below 30% HP, and [Ultimate Disruption] when they cast an Ultimate). Her combo skill [Curiosity Club] grants 30% Max HP and reduces the Ultimate damage multiplier of all enemies by 7% per 9000 Max HP at battle start, up to 35%. New signature Remembrance: The secret in summer (SSR, Disruptor, Max HP +47%; hitting an enemy with a death prevention effect increases all its skill cooldowns by 37% for 4 seconds), on the limited Remembrance banner alongside her recruitment banner. Black vs. White: The Out-of-Control Border War Part 1 (Yua's event) runs December 8 - December 22, 2026. Brynhild and Gluttony - Beelzebub limited recruitment reruns December 15 - December 22, 2026, each with a limited Remembrance banner. Quest EXP 2x December 15 - December 22, and the [Emerald Prison and the Observer of Lust: The Castle in the Forest] Part 1 event rerun December 15 - December 29 with its exchange shop. New login events from December 9 and December 15 (both until January 5, 2027). New paid packs (Bonding, Stamina, Ancestral Ether Gift, Limited-Time Recommended and Mirage Cube Bundle), Selectable Limited Character VII and Selectable Limited Remembrance VII boxes, and the Yua (S) avatar item. New battle pass season until January 5, 2027. Trial of Bravery season 32 (December 8 - December 22): Otis, Asa, Monochrome Realm, and Bikta factions; damage received and dealt by our side rises 1% every 3 seconds, and a Holy DISRUPTOR's damage lowers the target's all elemental resistances by 20% and defense by 30% for 10 seconds.",
+    url: '/guides/zone-nova/updates/maintenance-december-8-2026/',
+  },
+  {
     id: 'maintenance-november-24-2026',
     title: 'November 24, 2026 Maintenance Update',
     date: 'November 24, 2026',
