@@ -87,7 +87,7 @@ export const CLASS_ORDER = [
 // Overall PvE Tier List - General content performance
 export const PVE_TIER_LIST = {
   name: 'PvE Rankings by Class & Role',
-  lastUpdated: '2026-12-06',
+  lastUpdated: '2026-12-10',
   description:
     'Class-based PvE rankings with role highlights for story, events, and general progression.',
   tiers: {
@@ -137,6 +137,7 @@ export const PVE_TIER_LIST = {
       { name: 'Nahema' },
       { name: 'Thor' },
       { name: 'Wrath-Samael' },
+      { name: 'Yua' },
     ],
     S: [
       { name: 'Zashiki-warashi' },
@@ -175,11 +176,11 @@ export const PVE_TIER_LIST = {
 // PvP Arena Tier List
 export const PVP_TIER_LIST = {
   name: 'PvP Rankings by Class & Role',
-  lastUpdated: '2026-12-06',
+  lastUpdated: '2026-12-10',
   description: 'Class-based Arena PvP rankings with role highlights for competitive play.',
   tiers: {
     UR: [{ name: 'Pride-Lucifer' }, { name: 'Bors' }, { name: 'Medusa' }, { name: 'Mila' }, { name: 'Suzuka Gozen' }, { name: 'Paimon' }],
-    SSS: [{ name: 'Sharin' }, { name: 'Gluttony - Beelzebub' }, { name: 'Keller' }, { name: 'Nina' }, { name: 'Morgan Le Fay' }, { name: 'Odin' }, { name: 'Tamamo-no-Mae' }, { name: 'Jill' }, { name: 'Jorogumo' }, { name: 'Apep' }, { name: 'Artemis' }, { name: 'Freya' }, { name: 'Hiyori' }, { name: 'Veronica' }, { name: 'Set' }, { name: 'Brynhild' }, { name: 'Fenrir' }, { name: 'Ootakemaru' }],
+    SSS: [{ name: 'Sharin' }, { name: 'Gluttony - Beelzebub' }, { name: 'Keller' }, { name: 'Nina' }, { name: 'Morgan Le Fay' }, { name: 'Odin' }, { name: 'Tamamo-no-Mae' }, { name: 'Jill' }, { name: 'Jorogumo' }, { name: 'Apep' }, { name: 'Artemis' }, { name: 'Freya' }, { name: 'Hiyori' }, { name: 'Veronica' }, { name: 'Set' }, { name: 'Brynhild' }, { name: 'Fenrir' }, { name: 'Ootakemaru' }, { name: 'Yua' }],
     SS: [
       { name: 'Gaia' },
       { name: 'Frigga' },
@@ -403,6 +404,16 @@ export function getCharactersByTier(tierLevel, listType = 'pve') {
 
 // Tier list changelog
 export const TIER_LIST_CHANGELOG = [
+  {
+    date: '2026-12-10',
+    changes: [
+      'New character added: Yua (SS PvE, SSS PvP). Not listed for New Players: she is a limited recruitment character and cannot be obtained on a new account',
+      "Yua is a Holy Disruptor built around Skill and Ultimate locks: her Skill [Hey, Wait a Sec!] deals 260% ATK to all enemies around the enemy with the highest ATK and prevents Character Skills for 1.5 seconds (3 seconds after Awakening 4), and her Ultimate [No False Starts!] deals 424.4% ATK to all enemies and prevents Ultimate Skills for 4 seconds. Enemies hit by her Skill get [False Start Warning] (-29.4% damage dealt for 4 seconds)",
+      "Her passive [Now You Can't Cheat!] targets enemies that hold a death prevention effect: -35.3% Skill and -88.3% Ultimate damage multipliers at or below 30% HP, and [Ultimate Disruption] (-147.2% damage, healing and shield multipliers for 5 seconds) when they cast an Ultimate. Her combo skill [Curiosity Club] grants +30% Max HP and lowers the Ultimate damage multiplier of all enemies by 7% for every 9000 Max HP she has at battle start (up to 35%)",
+      "Season synergy: Trial of Bravery season 32 (December 8 - December 22) lowers the target's all elemental resistances by 20% and defense by 30% for 10 seconds when a Holy DISRUPTOR deals damage",
+      'Memory card added: The secret in summer (S for Disruptors)',
+    ],
+  },
   {
     date: '2026-12-06',
     changes: [

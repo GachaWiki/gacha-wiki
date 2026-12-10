@@ -50,7 +50,7 @@ export const MEMORY_CLASS_ORDER = [
 
 export const MEMORY_TIER_LIST = {
   name: 'Memory Card Rankings by Class',
-  lastUpdated: '2026-12-04',
+  lastUpdated: '2026-12-10',
   description:
     'Memory card rankings by class. Each character can only equip memories matching their class.',
   tiers: {
@@ -140,6 +140,7 @@ export const MEMORY_TIER_LIST = {
         { name: "Flower of the Battlefield" },
         { name: "The Reason for Slumber" },
         { name: "Ultimate Temptation of Deception" },
+        { name: "The secret in summer" },
       ],
       A: [{ name: "DISRUPTOR REMEM." }],
       Situational: [],
