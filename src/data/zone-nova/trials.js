@@ -192,6 +192,14 @@ export const BRAVERY_SEASONS = [
     factionsRaw: [2, 3, 4, 8],
     rule: "[Blood-Eroding Mist] Crimson mist eats away at protection, turning fading vitality into bloodlust. Every 10 seconds, all allies gain 1 stack of [Blood Erosion]. Stacks continue to accumulate and last indefinitely. Each stack reduces outgoing healing and shield effectiveness by 10%, increases damage dealt by 3%, and deals damage over time every 3 seconds with a base value of 2% of the holder's current HP. This base damage scales with stack count; actual damage follows normal damage rules.",
   },
+  {
+    id: 32,
+    start: '2026-12-08',
+    end: '2026-12-22',
+    factions: factionsOf([4, 5, 7, 8]),
+    factionsRaw: [4, 5, 7, 8],
+    rule: "Every 3 seconds, the damage received and the damage dealt by our side increases by 1%. When Holy element DISRUPTOR deals damage, the target's all elemental resistances decrease by 20% and defense decreases by 30% for 10 seconds.",
+  },
 ];
 
 // Current season stages (tower_setting_info): 180s time limit each

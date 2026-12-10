@@ -27,6 +27,7 @@ import { riftSurge39Data } from './rifts/rift-surge-39.js';
 import { riftSurge40Data } from './rifts/rift-surge-40.js';
 import { riftSurge41Data } from './rifts/rift-surge-41.js';
 import { riftSurge42Data } from './rifts/rift-surge-42.js';
+import { riftSurge43Data } from './rifts/rift-surge-43.js';
 import { riftSurge35Data } from './rifts/rift-surge-35.js';
 import { riftSurge34Data } from './rifts/rift-surge-34.js';
 import { riftSurge33Data } from './rifts/rift-surge-33.js';
@@ -52,6 +53,7 @@ export const RIFT_STATUS = {
 
 // Main rifts data array - imported from individual files
 export const zoneNovaRifts = [
+  riftSurge43Data,
   riftSurge42Data,
   riftSurge41Data,
   riftSurge40Data,

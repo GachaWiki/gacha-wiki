@@ -1,5 +1,5 @@
 // Zone Nova item database - generated from decrypted stack_item_info master data
-// 521 items. Source: D:\ZoneNova\output\masterdata (AES crack 2026-09-03).
+// 530 items. Source: D:\ZoneNova\output\masterdata (AES crack 2026-09-03).
 // Regen: python D:\ZoneNova\gen_items_js.py
 
 export const items = [
@@ -684,6 +684,22 @@ export const items = [
     icon: 'Campaign_Token_42.png',
   },
   {
+    id: 8043,
+    name: 'Event Currency',
+    description: 'The Out-of-Control Border War (I) Token',
+    rarity: 'SSR',
+    type: 'Campaign Token',
+    icon: 'Campaign_Token_43.png',
+  },
+  {
+    id: 8044,
+    name: 'Event Currency',
+    description: 'The Out-of-Control Border War (II) Token',
+    rarity: 'SSR',
+    type: 'Campaign Token',
+    icon: 'Campaign_Token_44.png',
+  },
+  {
     id: 8801,
     name: 'Event Currency',
     description: 'Phantom Night Festival: The Chase Beneath the Mask Token',
@@ -908,7 +924,39 @@ export const items = [
     icon: 'Icon_Remem_Pickbox.png',
   },
   {
+    id: 9027,
+    name: 'Selectable Limited Character VII',
+    description: 'You can choose one of the specified limited-time characters or permanent characters.',
+    rarity: 'SSR',
+    type: 'Selection Box',
+    icon: 'Icon_Char_Pickbox.png',
+  },
+  {
+    id: 9028,
+    name: 'Selectable Limited Remembrance VII',
+    description: 'You can choose to obtain one of the specified limited memories or permanent Remembrance.',
+    rarity: 'SSR',
+    type: 'Selection Box',
+    icon: 'Icon_Remem_Pickbox.png',
+  },
+  {
     id: 9101,
+    name: 'Selectable Limited Character Avatar I',
+    description: 'You can choose one of the specified limited-edition character avatars.',
+    rarity: 'SSR',
+    type: 'Selection Box',
+    icon: 'Icon_Player_Icon_Q_Pickbox.png',
+  },
+  {
+    id: 9102,
+    name: 'Selectable Limited Character Avatar II',
+    description: 'You can choose one of the specified limited-edition character avatars.',
+    rarity: 'SSR',
+    type: 'Selection Box',
+    icon: 'Icon_Player_Icon_Q_Pickbox.png',
+  },
+  {
+    id: 9103,
     name: 'Selectable Limited Character Avatar I',
     description: 'You can choose one of the specified limited-edition character avatars.',
     rarity: 'SSR',
@@ -2058,6 +2106,22 @@ export const items = [
     rarity: 'SSR',
     type: 'Avatar',
     icon: 'Icon_Player_Icon_4063_Cute.png',
+  },
+  {
+    id: 91045,
+    name: 'Yua (S)',
+    description: '',
+    rarity: 'SSR',
+    type: 'Avatar',
+    icon: 'Icon_Player_Icon_4064_Cute.png',
+  },
+  {
+    id: 91046,
+    name: 'Jenny (S)',
+    description: '',
+    rarity: 'SSR',
+    type: 'Avatar',
+    icon: 'Icon_Player_Icon_4065_Cute.png',
   },
   {
     id: 92002,
@@ -4156,6 +4220,14 @@ export const items = [
     icon: 'Icon_Character_Awaken_4063.png',
   },
   {
+    id: 1104064,
+    name: 'Yua\'s Soul Stone',
+    description: 'Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart.',
+    rarity: 'SSR',
+    type: 'Awakening',
+    icon: 'Icon_Character_Awaken_4064.png',
+  },
+  {
     id: 1108001,
     name: 'Sigurd Soul Stone',
     description: 'Inside, there seems to be a ball of everlasting flame slowly rotating, occasionally flashing bright spots like stars. Its surface is engraved with tiny cracks, but it exudes an indestructible aura, as if it has experienced the baptism of countless years. When you hold it in your hand, a warm and heavy feeling will spread along the palm of your hand and reach the bottom of your heart.',
@@ -4174,9 +4246,9 @@ export const items = [
 ];
 
 export const itemTypes = [
-  { name: 'Avatar', count: 186 },
-  { name: 'Awakening', count: 71 },
-  { name: 'Campaign Token', count: 43 },
+  { name: 'Avatar', count: 188 },
+  { name: 'Awakening', count: 72 },
+  { name: 'Campaign Token', count: 45 },
   { name: 'Character EXP', count: 3 },
   { name: 'Character Rank-Up', count: 21 },
   { name: 'Character Special', count: 11 },
@@ -4188,7 +4260,7 @@ export const itemTypes = [
   { name: 'Rune Craft', count: 1 },
   { name: 'Rune EXP', count: 3 },
   { name: 'Rune Shard', count: 3 },
-  { name: 'Selection Box', count: 40 },
+  { name: 'Selection Box', count: 44 },
   { name: 'Story Unlock', count: 1 },
   { name: 'Talent', count: 15 },
   { name: 'Training Material', count: 22 },
