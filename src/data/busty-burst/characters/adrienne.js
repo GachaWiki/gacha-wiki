@@ -40,8 +40,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "banner",
-    "source": "The Sun and the Moon Event Summon"
+    "type": "limited",
+    "source": "\"The Sun and the Moon\" Event Summon",
+    "bannerId": "the-sun-and-the-moon-2026"
   },
   "characterId": 2154
 };

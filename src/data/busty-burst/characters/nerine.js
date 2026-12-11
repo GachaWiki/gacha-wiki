@@ -42,8 +42,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "unreleased",
+    "source": "Not released on EN yet",
+    "detail": "JP server: \"The Three Sisters on the Brink\" event missions"
   },
   "characterId": 2195
 };

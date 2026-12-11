@@ -42,8 +42,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "unreleased",
+    "source": "Not released on EN yet",
+    "detail": "JP server: \"My Little Sister Is a Sailor\" Event Summon"
   },
   "characterId": 2175
 };

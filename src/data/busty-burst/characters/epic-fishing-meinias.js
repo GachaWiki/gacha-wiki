@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "limited",
-    "source": "Summer 2025 Banner"
+    "type": "event",
+    "source": "Octo-Octo Beach Panic!! Event (Free)",
+    "bannerId": "octo-octo-beach-panic-2026"
   }
 };
 

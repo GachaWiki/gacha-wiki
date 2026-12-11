@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "permanent",
-    "source": "Standard Banner"
+    "type": "event",
+    "source": "Bloodstained Blade Event (Free)",
+    "bannerId": "bloodstained-blade-2026"
   }
 };
 

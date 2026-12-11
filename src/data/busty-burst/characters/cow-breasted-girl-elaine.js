@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "unreleased",
+    "source": "Not released on EN yet",
+    "detail": "JP server: 400-Day Anniversary Part 2 pickup summon"
   },
   "characterId": 2176
 };

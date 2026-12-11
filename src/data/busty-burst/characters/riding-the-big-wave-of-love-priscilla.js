@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Octopus Empire's Counterattack\" Event Summon",
+    "bannerId": "octopus-empire-counterattack-2026"
   },
   "characterId": 2150
 };

@@ -40,8 +40,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "shop",
+    "source": "Guild Coin Shop",
+    "detail": "10,000 Guild Coins, limit 1"
   },
   "characterId": 2039
 };

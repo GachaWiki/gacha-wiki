@@ -40,8 +40,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "permanent",
+    "source": "Standard Banner"
   },
   "characterId": 2016
 };

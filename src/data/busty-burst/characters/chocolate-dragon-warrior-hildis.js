@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "Valentine Event Summon",
+    "bannerId": "valentine-event13-2026"
   },
   "characterId": 2110
 };

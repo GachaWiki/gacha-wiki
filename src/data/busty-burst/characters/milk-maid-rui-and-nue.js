@@ -40,8 +40,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "unreleased",
+    "source": "Not released on EN yet",
+    "detail": "JP server: \"Oppai Month\" pickup summon"
   },
   "characterId": 2239
 };

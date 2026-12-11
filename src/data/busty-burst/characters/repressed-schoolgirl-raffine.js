@@ -43,8 +43,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "unreleased",
+    "source": "Not released on EN yet",
+    "detail": "JP server: \"An Angelic Girl Who Loves Naughty Things\" Event Summon"
   },
   "characterId": 2187
 };

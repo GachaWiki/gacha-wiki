@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "banner",
-    "source": "Midsummer Sky Festival Event Summon"
+    "type": "limited",
+    "source": "\"Midsummer Sky Festival\" Event Summon",
+    "bannerId": "midsummer-sky-festival-2026"
   },
   "characterId": 2158
 };

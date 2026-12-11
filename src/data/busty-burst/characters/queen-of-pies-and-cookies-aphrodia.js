@@ -43,7 +43,8 @@ export const info = {
   },
   "obtain": {
     "type": "limited",
-    "source": "Offering Cookies for the Holy Night (Dec 16 - Dec 30)"
+    "source": "Offering Cookies for the Holy Night",
+    "bannerId": "offering-cookies-holy-night"
   }
 };
 

@@ -43,8 +43,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Burst FES\" Special Event Summon",
+    "bannerId": "burst-fes-2026"
   },
   "characterId": 2126
 };

@@ -42,7 +42,8 @@ export const info = {
   },
   "obtain": {
     "type": "limited",
-    "source": "February 2025 Update"
+    "source": "Tower of Trials Limited-timed Paladin - Rate Up!",
+    "bannerId": "tower-of-trials-rosa-2026"
   }
 };
 

@@ -43,8 +43,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "permanent",
-    "source": "Standard Banner"
+    "type": "limited",
+    "source": "\"Beat them down with fiery passion\" Event Summon",
+    "bannerId": "infinite-subjugation-battle-pastel-2026"
   }
 };
 

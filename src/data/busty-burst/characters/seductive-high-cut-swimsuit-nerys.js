@@ -42,7 +42,8 @@ export const info = {
   },
   "obtain": {
     "type": "limited",
-    "source": "Summer 2025 Banner"
+    "source": "\"Octo-Octo Beach Panic!!\" Event Summon",
+    "bannerId": "octo-octo-beach-panic-2026"
   }
 };
 

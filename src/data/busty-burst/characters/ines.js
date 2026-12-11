@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Beast Huntress\" Event Summon",
+    "bannerId": "beast-huntress-2026"
   },
   "characterId": 2132
 };

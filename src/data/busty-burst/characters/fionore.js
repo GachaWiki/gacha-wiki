@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Half Anniversary\" Event Summon",
+    "bannerId": "half-anniversary-fionore-2026"
   },
   "characterId": 2123
 };

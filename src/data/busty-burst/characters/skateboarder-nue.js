@@ -42,8 +42,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "banner",
-    "source": "FANZINE 4th Event Summon"
+    "type": "limited",
+    "source": "\"FANZINE\" 4th Event Summon",
+    "bannerId": "fanzine-4th-2026"
   },
   "characterId": 2152
 };

@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "Underboob Cheerleader Event (Free)",
+    "bannerId": "underboob-cheerleader-2026"
   },
   "characterId": 2129
 };

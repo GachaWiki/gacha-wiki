@@ -42,7 +42,7 @@ export const info = {
   },
   "obtain": {
     "type": "limited",
-    "source": "Limited Banner"
+    "source": "\"Aldorana of Desire\" Event Summon"
   }
 };
 

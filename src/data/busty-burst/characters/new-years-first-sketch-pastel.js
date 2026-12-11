@@ -43,8 +43,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "New Year's Evil Dragons Event Summon",
+    "bannerId": "new-year-evil-dragons-2025"
   },
   "characterId": 2100
 };

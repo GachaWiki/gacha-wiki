@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "Smile to the Goddess of Dance Event (Free)",
+    "bannerId": "smile-dance-2026"
   },
   "characterId": 2091
 };

@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Paladin Introduction\" Event Summon",
+    "bannerId": "paladin-introduction-viatrice-2026"
   },
   "characterId": 2104
 };

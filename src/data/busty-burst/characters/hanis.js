@@ -40,8 +40,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "unreleased",
+    "source": "Not released on EN yet",
+    "detail": "JP server: \"The Giant Bird That Flew In\" Event Summon"
   },
   "characterId": 2229
 };

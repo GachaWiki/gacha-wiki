@@ -249,12 +249,12 @@ export const bannerTimelineData = [
     bannerType: 'event',
     featuredPaladins: [
       {
-        name: 'Viatrice',
+        name: '[Fireworks Master of the Sky Festival] Viatrice',
         rarity: 'SSR',
         type: 'Attacker',
       },
       {
-        name: 'Raguen',
+        name: '[Swordsman of the Sky Festival] Raguen',
         rarity: 'SSR',
         type: 'Attacker',
       },

@@ -42,7 +42,8 @@ export const info = {
   },
   "obtain": {
     "type": "limited",
-    "source": "2024 New Year Banner"
+    "source": "New Year's Evil Dragons Event Summon",
+    "bannerId": "new-year-evil-dragons-2025"
   }
 };
 

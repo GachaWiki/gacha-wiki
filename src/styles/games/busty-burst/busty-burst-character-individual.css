@@ -296,6 +296,7 @@
 .bb-char-profile-row {
   display: flex;
   justify-content: space-between;
+  gap: 0.75rem;
   padding: 0.25rem 0;
   border-bottom: 1px solid var(--bb-border);
 }
@@ -305,44 +306,13 @@
 }
 
 .bb-char-profile-label {
+  font-size: var(--text-sm);
   color: var(--bb-text-tertiary);
 }
 
 .bb-char-profile-value {
   color: var(--bb-text-primary);
-  font-weight: 500;
-}
-
-/* Three sizes (B/W/H) tiles */
-.bb-char-profile-sizes {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.5rem;
-  margin-top: 0.6rem;
-}
-
-.bb-char-profile-size {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.15rem;
-  padding: 0.55rem 0.25rem;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 8px;
-}
-
-.bb-char-profile-size-value {
-  font-size: var(--text-body);
-  font-weight: 700;
-  color: var(--bbc-accent-strong);
-}
-
-.bb-char-profile-size-label {
-  font-size: var(--text-3xs);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--bb-text-tertiary);
+  font-weight: 600;
 }
 
 /* ============================================
@@ -788,49 +758,43 @@
 }
 
 /* ============================================
-   OBTAIN INFO
+   OBTAIN INFO (plain text roles: qualifier label, source body, detail caption)
    ============================================ */
 
-.bb-char-obtain-card {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding: 1rem;
-  background: var(--bb-bg-tertiary);
-  border: 1px solid var(--bb-border);
-  border-radius: 8px;
-}
-
 .bb-char-obtain-type {
-  padding: 0.4rem 0.9rem;
-  border-radius: 999px;
-  font-size: var(--text-2xs);
-  font-weight: 700;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--bbc-accent);
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.bb-char-obtain-type.limited {
-  background: rgba(198, 40, 40, 0.2);
-  border: 1px solid var(--bb-error);
-  color: #ff6b6b;
-}
-
-.bb-char-obtain-type.permanent {
-  background: rgba(46, 125, 50, 0.2);
-  border: 1px solid var(--bb-success);
-  color: #81c784;
-}
-
-.bb-char-obtain-type.seasonal {
-  background: rgba(245, 124, 0, 0.2);
-  border: 1px solid var(--bb-warning);
-  color: #ffb74d;
+  letter-spacing: 0.06em;
 }
 
 .bb-char-obtain-source {
   font-size: var(--text-md);
+  font-weight: 600;
   color: var(--bb-text-primary);
+}
+
+.bb-char-obtain-detail {
+  margin-top: 0.35rem;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: var(--bb-text-tertiary);
+}
+
+/* ============================================
+   BACKGROUND STORY
+   ============================================ */
+
+.bb-char-story-paragraph {
+  margin: 0 0 0.9rem;
+  font-size: var(--text-md);
+  line-height: 1.75;
+  color: var(--bb-text-primary);
+}
+
+.bb-char-story-paragraph:last-child {
+  margin-bottom: 0;
 }
 
 /* ============================================
@@ -1145,12 +1109,6 @@
   /* Credits mobile */
   .bb-char-credits-grid {
     grid-template-columns: 1fr;
-  }
-
-  /* Obtain info mobile */
-  .bb-char-obtain-card {
-    flex-direction: column;
-    text-align: center;
   }
 }
 

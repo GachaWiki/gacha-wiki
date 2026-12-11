@@ -22,9 +22,11 @@ import {
 import { SPEED_LABELS } from '../../../../data/busty-burst/characters/index.js';
 import { BB_X_CARDS, BB_X_VIDEO_ART } from '../../../../data/busty-burst/x-art.js';
 import { BB_X_GAME_ART_BY_SLUG } from '../../../../data/busty-burst/x-game-art-by-slug.js';
-import { R2 } from '../../../../data/busty-burst/image-manifest.js';
+import { R2, BODY_FORMS } from '../../../../data/busty-burst/image-manifest.js';
 import { BUSTY_BURST_TIER_LISTS, TIER_NOTES } from '../../../../data/busty-burst/tier-lists.js';
 import { BUSTY_BURST_PALADINS } from '../../../../data/busty-burst/paladins.js';
+import { BB_CHARACTER_STORIES } from '../../../../data/busty-burst/character-stories.js';
+import { BB_OBTAIN_QUALIFIERS } from '../../../../data/busty-burst/character-obtain.js';
 
 // Import CSS
 import '../../../../styles/games/busty-burst/busty-burst-character-individual.css';
@@ -65,6 +67,24 @@ const positionNameMap = {
 const xCards = (BB_X_CARDS[slug] || []).slice().sort((a, b) => (a.lang === b.lang ? a.date.localeCompare(b.date) : a.lang === 'en' ? -1 : 1));
 const xVideos = BB_X_VIDEO_ART[slug] || [];
 const xGameArt = BB_X_GAME_ART_BY_SLUG[slug] || [];
+
+// In-game body art forms (base NSFW, all-ages Normal, Awakening variants);
+// only forms whose art exists on R2 are listed
+const BODY_FORM_LABELS: Record<string, string> = {
+  base: 'NSFW',
+  normal: 'Normal',
+  awakening: 'Awakening (NSFW)',
+  awakeningNormal: 'Awakening (Normal)',
+  second: 'Second Awakening',
+};
+const formOrder = Object.keys(BODY_FORM_LABELS);
+const bodyForms = Object.entries(BODY_FORMS[character.characterId] || {})
+  .map(([form, pic]) => ({ form, pic, label: BODY_FORM_LABELS[form] || form }))
+  .sort((a, b) => formOrder.indexOf(a.form) - formOrder.indexOf(b.form));
+
+// In-game "Character Background" entries (unlocked at Bond Lv 1-4), English server text only
+const storyParagraphs = (BB_CHARACTER_STORIES[slug] || []).flatMap((entry) => entry.paragraphs);
+const obtainQualifier = character?.obtain ? BB_OBTAIN_QUALIFIERS[character.obtain.type] : undefined;
 
 // Tier placement + note for this character from the tier lists
 const tierPlacement = (() => {
@@ -328,24 +348,17 @@ const description = `${character.displayName || character.name} - ${character.ra
           <div class="bb-char-info-card">
             <div class="bb-char-info-card-title">Profile</div>
             <div class="bb-char-info-card-content">
-              <div class="bb-char-profile-row">
-                <span class="bb-char-profile-label">Height</span>
-                <span class="bb-char-profile-value">{character.profile.height}</span>
-              </div>
-              <div class="bb-char-profile-sizes">
-                <div class="bb-char-profile-size">
-                  <span class="bb-char-profile-size-value">{character.profile.bust}</span>
-                  <span class="bb-char-profile-size-label">Bust</span>
+              {[
+                ['Height', character.profile.height],
+                ['Bust', character.profile.bust],
+                ['Waist', character.profile.waist],
+                ['Hips', character.profile.hips],
+              ].map(([label, value]) => value && (
+                <div class="bb-char-profile-row">
+                  <span class="bb-char-profile-label">{label}</span>
+                  <span class="bb-char-profile-value">{value}</span>
                 </div>
-                <div class="bb-char-profile-size">
-                  <span class="bb-char-profile-size-value">{character.profile.waist}</span>
-                  <span class="bb-char-profile-size-label">Waist</span>
-                </div>
-                <div class="bb-char-profile-size">
-                  <span class="bb-char-profile-size-value">{character.profile.hips}</span>
-                  <span class="bb-char-profile-size-label">Hips</span>
-                </div>
-              </div>
+              ))}
             </div>
           </div>
         )}
@@ -371,22 +384,33 @@ const description = `${character.displayName || character.name} - ${character.ra
           </div>
         )}
 
-        {character.obtain && (
+        {character.obtain && character.obtain.source && (
           <div class="bb-char-info-card">
             <div class="bb-char-info-card-title">How to Obtain</div>
             <div class="bb-char-info-card-content">
-              <div class="bb-char-obtain-card">
-                <span class={`bb-char-obtain-type ${character.obtain.type}`}>
-                  {character.obtain.type}
-                </span>
-                <span class="bb-char-obtain-source">{character.obtain.source}</span>
-              </div>
+              {obtainQualifier && <div class="bb-char-obtain-type">{obtainQualifier}</div>}
+              <div class="bb-char-obtain-source">{character.obtain.source}</div>
+              {character.obtain.detail && <div class="bb-char-obtain-detail">{character.obtain.detail}</div>}
             </div>
           </div>
         )}
       </div>
     </div>
   </section>
+
+  {/* Background Story: the game's Character Background entries, unlocked at Bond Lv 1-4 */}
+  {storyParagraphs.length > 0 && (
+    <section class="bb-char-section">
+      <h2 class="bb-char-section-title">Background Story</h2>
+      <div class="bb-char-section-content">
+        <div class="bb-char-story">
+          {storyParagraphs.map((paragraph) => (
+            <p class="bb-char-story-paragraph">{paragraph}</p>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
 
   <!-- Stats Section -->
   {stats && stats.baseStats && (
@@ -1073,6 +1097,35 @@ const description = `${character.displayName || character.name} - ${character.ra
               </div>
             </div>
           )}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- Full Body Art Section (every art form the game data ships).
+       Only rendered when there is more than the base form: the header
+       portrait already shows the base art on its own. -->
+  {bodyForms.length > 1 && (
+    <section class="bb-char-section">
+      <h2 class="bb-char-section-title">Full Body Art</h2>
+      <p class="bb-char-xart-note">All art forms from the game data. Not every Paladin has a Normal or Awakening version.</p>
+      <div class="bb-char-section-content">
+        <div class="bb-char-xart-grid">
+          {bodyForms.map((f) => (
+            <figure class="bb-char-xart-item">
+              <img
+                src={`${R2}/character/full_body/No_${f.pic}_${f.pic}_body.webp?v=f1`}
+                alt={`${character.displayName || character.name} ${f.label} full body art`}
+                loading="lazy"
+                decoding="async"
+                width={300}
+                height={522}
+              />
+              <figcaption class="bb-char-xart-caption">
+                <span class="bb-char-xart-date">{f.label}</span>
+              </figcaption>
+            </figure>
+          ))}
         </div>
       </div>
     </section>

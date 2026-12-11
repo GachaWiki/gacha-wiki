@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "event",
-    "source": "Villain Halloween"
+    "type": "limited",
+    "source": "\"Villain Halloween\" Event Summon",
+    "bannerId": "villain-halloween-2026"
   },
   "characterId": 2081
 };

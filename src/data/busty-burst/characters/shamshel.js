@@ -40,8 +40,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "Beginner Missions",
+    "detail": "Day 1 to Day 7 mission rewards"
   },
   "characterId": 2001
 };

@@ -40,8 +40,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Underboob Cheerleader\" Event Summon",
+    "bannerId": "underboob-cheerleader-2026"
   },
   "characterId": 2127
 };

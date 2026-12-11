@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "banner",
-    "source": "Lewd Fiend Halloween Event Summon"
+    "type": "limited",
+    "source": "\"Lewd Fiend Halloween\" Event Summon",
+    "bannerId": "lewd-fiend-halloween-2026"
   },
   "characterId": 2172
 };

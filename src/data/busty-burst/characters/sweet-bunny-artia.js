@@ -43,8 +43,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Project: Bunny\" Anniversary Limited Event Summon",
+    "bannerId": "project-bunny-2026"
   },
   "characterId": 2119
 };

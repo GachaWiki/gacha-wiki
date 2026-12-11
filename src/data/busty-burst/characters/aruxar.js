@@ -42,8 +42,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "unreleased",
+    "source": "Not released on EN yet",
+    "detail": "JP server: \"Kyonyuu Fantasy 5 Collab: Zamas's Revenge\" Event Summon"
   },
   "characterId": 2216
 };

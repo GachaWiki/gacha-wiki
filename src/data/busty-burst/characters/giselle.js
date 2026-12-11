@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "banner",
-    "source": "Swift Wind Unicorn Event Summon"
+    "type": "limited",
+    "source": "\"Swift Wind Unicorn\" Event Summon",
+    "bannerId": "swift-wind-unicorn-giselle-2026"
   },
   "characterId": 2088
 };

@@ -42,8 +42,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Heaven and Hentai\" Event Summon",
+    "bannerId": "heaven-and-hentai-2026"
   },
   "characterId": 2147
 };

@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"No more bet\" Event Summon",
+    "bannerId": "no-more-bet-2026"
   },
   "characterId": 2135
 };

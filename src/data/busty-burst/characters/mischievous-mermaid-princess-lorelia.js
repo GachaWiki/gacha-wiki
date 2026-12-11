@@ -41,8 +41,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "seasonal",
-    "source": "Season 1 (Dec 4 - Mar 3)"
+    "type": "battlepass",
+    "source": "Battle Pass Season 1"
   }
 };
 

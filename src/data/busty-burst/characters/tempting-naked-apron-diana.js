@@ -43,8 +43,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"FANZINE\" 2nd Event Summon",
+    "bannerId": "fanzine-2nd-2026"
   },
   "characterId": 2134
 };

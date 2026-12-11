@@ -42,8 +42,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "banner",
-    "source": "Giant Beast Invasion Event Summon"
+    "type": "limited",
+    "source": "\"Giant Beast Invasion\" Event Summon",
+    "bannerId": "giant-beast-invasion-2026"
   },
   "characterId": 2164
 };

@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "permanent",
-    "source": "Standard Banner"
+    "type": "limited",
+    "source": "\"Beauty Witch Party People\" Event Summon",
+    "bannerId": "beauty-witch-party-people-2026"
   }
 };
 

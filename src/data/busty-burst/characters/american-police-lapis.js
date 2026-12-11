@@ -41,8 +41,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "battlepass",
+    "source": "Battle Pass Season 3"
   },
   "characterId": 2117
 };

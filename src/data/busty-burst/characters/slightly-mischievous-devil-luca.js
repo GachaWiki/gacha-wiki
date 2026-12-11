@@ -42,7 +42,8 @@ export const info = {
   },
   "obtain": {
     "type": "event",
-    "source": "Villain Halloween"
+    "source": "Villain Halloween Event (Free)",
+    "bannerId": "villain-halloween-2026"
   },
   "characterId": 2083
 };

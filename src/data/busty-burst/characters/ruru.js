@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "event",
-    "source": "Infinite Subjugation Battle"
+    "type": "limited",
+    "source": "\"Infinite Subjugation Battle\" Event Summon",
+    "bannerId": "infinite-subjugation-battle-ruru-2026"
   },
   "characterId": 2098
 };

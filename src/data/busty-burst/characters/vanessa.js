@@ -40,8 +40,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "Paladin Introduction Event (Free)",
+    "bannerId": "paladin-introduction-inrine-2026"
   },
   "characterId": 2103
 };

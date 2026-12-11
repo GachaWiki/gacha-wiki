@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "banner",
-    "source": "Entwined with the Wind Event Summon"
+    "type": "limited",
+    "source": "\"Entwined with the Wind\" Event Summon",
+    "bannerId": "entwined-with-the-wind-2026"
   },
   "characterId": 2156
 };

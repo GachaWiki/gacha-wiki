@@ -44,8 +44,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "unreleased",
+    "source": "Not released on EN yet",
+    "detail": "JP server: \"Rush Battle: Kyonyuu Fantasy 5 Collab\" Event Summon"
   },
   "characterId": 2218
 };

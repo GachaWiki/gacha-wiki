@@ -40,8 +40,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "Beast Huntress Event (Free)",
+    "bannerId": "beast-huntress-2026"
   },
   "characterId": 2133
 };

@@ -40,8 +40,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Fat is Justice, No, the Devil\" Event Summon",
+    "bannerId": "fat-is-justice-2026"
   },
   "characterId": 2121
 };

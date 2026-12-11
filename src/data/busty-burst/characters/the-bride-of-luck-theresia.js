@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Bridal Blessing\" Event Summon",
+    "bannerId": "bridal-festival-2026"
   },
   "characterId": 2140
 };

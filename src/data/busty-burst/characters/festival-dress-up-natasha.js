@@ -41,8 +41,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "limited",
-    "source": "Vern Founding Festival (Dec 4 - Dec 18)"
+    "type": "event",
+    "source": "Vern Founding Festival Event (Free)"
   }
 };
 

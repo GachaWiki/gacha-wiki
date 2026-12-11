@@ -40,8 +40,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "Valentine Event (Free)",
+    "bannerId": "valentine-event13-2026"
   },
   "characterId": 2111
 };

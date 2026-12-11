@@ -42,8 +42,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Octo-Octo Beach Panic!!\" Event Summon",
+    "bannerId": "octo-octo-beach-panic-2026"
   },
   "characterId": 2078
 };

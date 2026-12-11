@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "unreleased",
+    "source": "Not released on EN yet",
+    "detail": "JP server: \"Me, Who Loves Boobs, and the Earnest Nurse\" Event Summon"
   },
   "characterId": 2205
 };

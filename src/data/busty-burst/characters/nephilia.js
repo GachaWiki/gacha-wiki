@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "unreleased",
+    "source": "Not released on EN yet",
+    "detail": "JP server: \"Tower of Trials: Kyonyuu Fantasy 5 Collab\" Event Summon"
   },
   "characterId": 2217
 };

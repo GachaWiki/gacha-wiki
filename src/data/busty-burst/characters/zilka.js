@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "banner",
-    "source": "Paladin Introduction Banner"
+    "type": "limited",
+    "source": "\"Paladin Introduction\" Event Summon",
+    "bannerId": "paladin-introduction-diana-2026"
   },
   "characterId": 2115
 };

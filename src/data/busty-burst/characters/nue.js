@@ -41,8 +41,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "Blade of Judgment Event (Free)"
   },
   "characterId": 2075
 };

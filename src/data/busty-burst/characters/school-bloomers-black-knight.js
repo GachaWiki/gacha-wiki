@@ -41,8 +41,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "event",
-    "source": "Battle Pass"
+    "type": "battlepass",
+    "source": "Battle Pass Season 4"
   },
   "characterId": 2138
 };

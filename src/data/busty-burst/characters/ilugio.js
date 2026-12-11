@@ -42,8 +42,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"The Cave Lurker\" Event Summon",
+    "bannerId": "cave-lurker-2026"
   },
   "characterId": 2144
 };

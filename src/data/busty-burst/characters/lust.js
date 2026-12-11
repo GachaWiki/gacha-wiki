@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Lust & Raguen\" Event Summon",
+    "bannerId": "lust-raguen-2026"
   },
   "characterId": 2092
 };

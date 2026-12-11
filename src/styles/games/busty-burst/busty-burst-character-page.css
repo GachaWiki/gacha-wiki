@@ -845,16 +845,6 @@
   margin-left: 0.25rem;
 }
 
-/* Obtain Badge in Credits - smaller inline style */
-.bb-character-info-credit-value .bb-badge-obtain {
-  padding: 0.15rem 0.4rem;
-  font-size: var(--text-3xs);
-  font-weight: 600;
-  border-radius: 3px;
-  margin-right: 0.4rem;
-  vertical-align: middle;
-}
-
 /* No Results */
 .bb-character-info-no-results {
   text-align: center;

@@ -40,8 +40,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "banner",
-    "source": "Paladin Introduction Banner"
+    "type": "limited",
+    "source": "Lilirara Rate Up Summon",
+    "bannerId": "lilirara-2026"
   },
   "characterId": 2118
 };

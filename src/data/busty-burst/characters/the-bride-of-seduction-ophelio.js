@@ -41,8 +41,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "Bridal Blessing Event (Free)"
   },
   "characterId": 2142
 };

@@ -43,8 +43,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "limited",
+    "source": "\"Smile to the Goddess of Dance\" Event Summon",
+    "bannerId": "smile-dance-2026"
   },
   "characterId": 2090
 };

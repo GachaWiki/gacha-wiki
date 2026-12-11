@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "Fat is Justice, No, the Devil Event (Free)",
+    "bannerId": "fat-is-justice-2026"
   },
   "characterId": 2122
 };

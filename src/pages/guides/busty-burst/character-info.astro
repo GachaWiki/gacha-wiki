@@ -10,6 +10,7 @@ import RarityImage from '../../../components/busty-burst/RarityImage.astro';
 import WeaponIcon from '../../../components/busty-burst/WeaponIcon.astro';
 import { getAllCharacters, BUSTY_BURST_CHARACTER_STATS } from '../../../data/busty-burst/characters/index.js';
 import { BUSTY_BURST_PALADINS } from '../../../data/busty-burst/paladins.js';
+import { formatObtain } from '../../../data/busty-burst/character-obtain.js';
 
 // Get all characters with characterId from stats if not in info
 const characters = getAllCharacters().map(char => {
@@ -272,14 +273,11 @@ const getPositionName = (roman: string) => {
                     )}
                   </span>
                 </div>
-                {char.obtain && (
+                {formatObtain(char.obtain) && (
                 <div class="bb-character-info-credit-item">
                   <span class="bb-character-info-credit-label">Obtain</span>
                   <span class="bb-character-info-credit-value">
-                    <span class="bb-badge bb-badge-obtain" data-obtain={char.obtain.type}>
-                      {char.obtain.type}
-                    </span>
-                    {char.obtain.source}
+                    {formatObtain(char.obtain)}
                   </span>
                 </div>
                 )}

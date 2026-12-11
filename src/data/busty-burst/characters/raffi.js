@@ -41,8 +41,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "The Cave Lurker Event (Free)"
   },
   "characterId": 2146
 };

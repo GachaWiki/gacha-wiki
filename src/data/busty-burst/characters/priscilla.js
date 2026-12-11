@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "banner",
-    "source": "Paladin Introduction Banner"
+    "type": "limited",
+    "source": "Priscilla Rate Up Summon",
+    "bannerId": "priscilla-2026"
   },
   "characterId": 2112
 };

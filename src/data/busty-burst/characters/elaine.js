@@ -41,8 +41,9 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "banner",
-    "source": "Burst FES Summon"
+    "type": "limited",
+    "source": "\"Burst FES\" Special Event Summon",
+    "bannerId": "burst-fes-elaine-2026"
   },
   "characterId": 2148
 };
