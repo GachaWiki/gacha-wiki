@@ -6,7 +6,7 @@ export const BUSTY_BURST_TIER_LISTS = {
     name: 'SSR Tier List',
     description:
       'Tier list for SSR characters. Covers general performance across all game modes.',
-    lastUpdated: '2026-12-07',
+    lastUpdated: '2026-12-11',
     tiers: [
       {
         tier: 'SSS',
@@ -19,7 +19,9 @@ export const BUSTY_BURST_TIER_LISTS = {
           // October 2026 Burst FES release (user correction: SSS DPS)
           'elaine',
           // October 2026 The Sun and the Moon release (user: SSS support duo, both work on physical and magic teams)
-          'bernadette', 'adrienne',],
+          'bernadette', 'adrienne',
+          // December 2026 Giant Beast Invasion release (user verdict: SSS; attacks always crit, stack physical damage on her, slow but MP recovery after each ultimate keeps the ult cycling)
+          'captain-of-the-vern-holy-knights-order-frigis',],
       },
       {
         tier: 'SS',
@@ -41,6 +43,8 @@ export const BUSTY_BURST_TIER_LISTS = {
           'swordsman-of-the-sky-festival-raguen',
           // December 2026 Lewd Fiend Halloween release (user verdict: SS)
           'plump-succubus-katisha',
+          // December 2026 Giant Beast Invasion release (user verdict: SS; mid Fire tank)
+          'invincible-empress-gladys',
         ],
       },
       {
@@ -134,7 +138,7 @@ export const BUSTY_BURST_TIER_LISTS = {
     name: 'SR Tier List',
     description:
       'Tier list for SR characters in SR Raid mode.',
-    lastUpdated: '2026-12-07',
+    lastUpdated: '2026-12-11',
     tiers: [
       {
         tier: 'SSS',
@@ -214,6 +218,8 @@ export const BUSTY_BURST_TIER_LISTS = {
           // November 2026 list split: SR units moved out of the SSR list, tier letters kept
           'want_some_beer_stenrina',
           'katisha',
+          // December 2026 Giant Beast Invasion SR, free event unit (kit-based placement: Very Fast crit attacker, strong personal damage, no team utility)
+          'festive-china-dress-diana',
         ],
       },
       {
@@ -235,6 +241,16 @@ export const BUSTY_BURST_TIER_LISTS = {
 // Shape follows the Horizon Walker tier notes: type info/warning,
 // optional variant + shortTitle for the on-card highlight chip.
 export const TIER_NOTES = {
+  'captain-of-the-vern-holy-knights-order-frigis': {
+    type: 'info',
+    title: 'Always-crit attacker with fast ultimates',
+    text: 'Her attacks always crit and never miss, so focus on raising her physical damage. She is slow, but her passive restores MP after every ultimate, so her ultimate still comes around fast.',
+  },
+  'invincible-empress-gladys': {
+    type: 'info',
+    title: 'Mid Fire tank',
+    text: 'Taunt, self-heal and 50% damage taken reduction after her ultimate. A solid tank, but her own damage is low.',
+  },
   'riding-the-big-wave-of-love-priscilla': {
     type: 'info',
     title: 'Best def down and Wind damage taken up',

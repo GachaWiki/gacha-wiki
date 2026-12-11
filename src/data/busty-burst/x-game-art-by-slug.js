@@ -26,6 +26,7 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1816669774153167193-1.webp", kind: "banner", lang: "jp", date: "2024-07-26", caption: "【召喚】 イベント「タコ帝国の逆襲」イベント召喚開催！ 新SSR聖騎士「【キミのハートを狙い撃ち♪】シャティ」、「【恋のビッグウェーブライド】プリシラ」の出現率UP！" },
   ],
   "alluring-naked-apron-zilka": [
+    { src: "Banner_Img/banner-fanzine-3rd.webp", kind: "banner", lang: "en", date: "2026-09-08", caption: "\"FANZINE\" 3rd Event Summon (2026-09-08 to 2026-09-15)" },
     { src: "x/1806522913056800918-1.webp", kind: "banner", lang: "jp", date: "2024-06-28", caption: "【召喚】 イベント「Fanzine」イベント召喚開催！ 新SSR聖騎士「【魅惑の裸エプロン】ジールカ」の出現率UP！" },
   ],
   "ange": [
@@ -87,11 +88,15 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1907991518356386116-1.webp", kind: "banner", lang: "jp", date: "2025-04-04", caption: "【召喚】 イベント「プエリアに、微笑みを」イベント召喚開催！ 新SSR聖騎士「【乳揺れチアガール】ノーラ」、「【乳揺れチアガール】アシュレイ  」の出現率UP！" },
   ],
   "captain-of-the-vern-holy-knights-order-frigis": [
+    { src: "Banner_Img/banner-giant-beast-invasion.webp", kind: "banner", lang: "en", date: "2026-12-08", caption: "\"Giant Beast Invasion\" Event Summon (2026-12-08 to 2026-12-22)" },
     { src: "x/1834426780058517567-1.webp", kind: "banner", lang: "jp", date: "2024-09-13", caption: "【召喚】 イベント「巨大魔獣、襲来」イベント召喚開催！ 新SSR聖騎士「【無敵の皇妃】グラディス」、「【ヴェルン神聖騎士団団長】フリギス」の出現率UP！" },
   ],
   "celestia": [
     { src: "Banner_Img/banner-competitive-battle-water-nov.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "Competitive Battle・WATER Pick Up Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-competitive-battle-water.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "Competitive Battle・WATER Pick Up Summon (2026-09-01 to 2026-09-08)" },
+  ],
+  "chocolate-dragon-warrior-hildis": [
+    { src: "Banner_Img/banner-valentine.webp", kind: "banner", lang: "en", date: "2026-02-10", caption: "Valentine Event Summon (2026-02-10 to 2026-02-24)" },
   ],
   "chocolate-is-mine-ange": [
     { src: "x/1887788405834100787-1.webp", kind: "banner", lang: "jp", date: "2025-02-07", caption: "【召喚】 イベント「聖菓のために、我ゆかん」イベント召喚開催！ 新SSR聖騎士「【初めてのチョコづくり】カグヤ」、「【チョコレートはわたし♪】アンジェ」の出現率UP！" },
@@ -156,10 +161,14 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "Banner_Img/banner-competitive-battle-magic-dec.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-12-01 to 2026-12-15)" },
     { src: "Banner_Img/banner-competitive-battle-magic.webp", kind: "banner", lang: "en", date: "2026-09-22", caption: "Competitive Battle・MAGIC Pick Up Summon (2026-09-22 to 2026-10-06)" },
   ],
+  "fruit-basket-bianca": [
+    { src: "Banner_Img/banner-smile-dance.webp", kind: "banner", lang: "en", date: "2026-03-10", caption: "\"Smile to the Goddess of Dance\" Event Summon (2026-03-10 to 2026-03-24)" },
+  ],
   "geldin": [
     { src: "x/1928375839688982904-1.webp", kind: "banner", lang: "jp", date: "2025-05-30", caption: "【召喚】 イベント「ラシンはラシンにあらず」イベント召喚開催！ 新SSR聖騎士「ゲルディン」、「スーラ」の出現率UP！" },
   ],
   "getting-out-of-the-pool-artia": [
+    { src: "Banner_Img/banner-fanzine-1st.webp", kind: "banner", lang: "en", date: "2026-07-28", caption: "\"FANZINE\" 1st Event Summon (2026-07-28 to 2026-08-04)" },
     { src: "x/1788765914495934543-1.webp", kind: "banner", lang: "jp", date: "2024-05-10", caption: "【召喚】 イベント「Fanzine」イベント召喚開催！ 新SSR聖騎士「【プールあがり】アーティア」の出現率UP！" },
   ],
   "gil": [
@@ -227,6 +236,7 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1824279917279805620-1.webp", kind: "banner", lang: "jp", date: "2024-08-16", caption: "【召喚】 試練の塔「風、纏いて」イベント召喚開催！ 新限定SSR聖騎士「リン」の出現率UP！" },
   ],
   "invincible-empress-gladys": [
+    { src: "Banner_Img/banner-giant-beast-invasion.webp", kind: "banner", lang: "en", date: "2026-12-08", caption: "\"Giant Beast Invasion\" Event Summon (2026-12-08 to 2026-12-22)" },
     { src: "x/1834426780058517567-1.webp", kind: "banner", lang: "jp", date: "2024-09-13", caption: "【召喚】 イベント「巨大魔獣、襲来」イベント召喚開催！ 新SSR聖騎士「【無敵の皇妃】グラディス」、「【ヴェルン神聖騎士団団長】フリギス」の出現率UP！" },
   ],
   "irina": [
@@ -241,6 +251,10 @@ export const BB_X_GAME_ART_BY_SLUG = {
   ],
   "katisha": [
     { src: "Banner_Img/banner-paladin-introduction-trish.webp", kind: "banner", lang: "en", date: "2026-04-21", caption: "\"Paladin Introduction\" Event Summon (2026-04-21 to 2026-05-05)" },
+  ],
+  "killerbikini-theresia": [
+    { src: "Banner_Img/banner-octo-octo-beach-panic-rerun.webp", kind: "banner", lang: "en", date: "2026-10-13", caption: "\"Octo-Octo Beach Panic!!\" Event Summon (Rerun) (2026-10-13 to 2026-10-20)" },
+    { src: "Banner_Img/banner-octo-octo-beach-panic.webp", kind: "banner", lang: "en", date: "2026-01-13", caption: "\"Octo-Octo Beach Panic!!\" Event Summon (2026-01-13 to 2026-01-27)" },
   ],
   "lapis": [
     { src: "Banner_Img/banner-competitive-battle-fire.webp?v=keigeki20", kind: "banner", lang: "en", date: "2026-10-06", caption: "Competitive Battle・FIRE Pick Up Summon (2026-10-06 to 2026-10-20)" },
@@ -369,6 +383,9 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
     { src: "Banner_Img/banner-priscilla.webp", kind: "banner", lang: "en", date: "2026-05-12", caption: "Priscilla Rate Up Summon (2026-05-12 to 2026-05-19)" },
   ],
+  "purehearted-pâtissière-frey": [
+    { src: "Banner_Img/banner-valentine.webp", kind: "banner", lang: "en", date: "2026-02-10", caption: "Valentine Event Summon (2026-02-10 to 2026-02-24)" },
+  ],
   "queen-of-pies-and-cookies-aphrodia": [
     { src: "Banner_Img/banner-holy-night-cookies.webp", kind: "banner", lang: "en", date: "2025-12-16", caption: "Offering Cookies for the Holy Night (2025-12-16 to 2025-12-30)" },
   ],
@@ -415,6 +432,9 @@ export const BB_X_GAME_ART_BY_SLUG = {
   "school-bloomers-black-knight": [
     { src: "x/1799637543224582605-1.webp", kind: "banner", lang: "jp", date: "2024-06-09", caption: "【シーズンパス】 シーズンパス開催！ パスLvを上げて、新限定SSR聖騎士「【学園ブルマー】黒騎士」をGET！" },
   ],
+  "seductive-vampire-soltina": [
+    { src: "Banner_Img/banner-villain-halloween.webp", kind: "banner", lang: "en", date: "2026-03-24", caption: "\"Villain Halloween\" Event Summon (2026-03-24 to 2026-04-07)" },
+  ],
   "setsuka": [
     { src: "Banner_Img/banner-bloodstained-blade.webp", kind: "banner", lang: "en", date: "2026-02-24", caption: "\"Bloodstained Blade\" Event Summon (2026-02-24 to 2026-03-10)" },
   ],
@@ -435,7 +455,11 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1801449490550833215-1.webp", kind: "banner", lang: "jp", date: "2024-06-14", caption: "【召喚】 メインストーリー第12章解放記念ピックアップ召喚開催！ 新SSR聖騎士「シリウス」の出現率UP！" },
   ],
   "skateboarder-nue": [
+    { src: "Banner_Img/banner-fanzine-4th.webp", kind: "banner", lang: "en", date: "2026-10-13", caption: "\"FANZINE\" 4th Event Summon (2026-10-13 to 2026-10-20)" },
     { src: "x/1819206494811734098-1.webp", kind: "banner", lang: "jp", date: "2024-08-02", caption: "【召喚】 「Fanzine」イベント召喚開催！ 新SSR聖騎士「【スケートボーダー】鵺」の出現率UP！" },
+  ],
+  "slightly-mischievous-devil-luca": [
+    { src: "Banner_Img/banner-villain-halloween.webp", kind: "banner", lang: "en", date: "2026-03-24", caption: "\"Villain Halloween\" Event Summon (2026-03-24 to 2026-04-07)" },
   ],
   "sobrina": [
     { src: "Banner_Img/banner-competitive-battle-holy.webp", kind: "banner", lang: "en", date: "2026-09-15", caption: "Competitive Battle・HOLY Pick Up Summon (2026-09-15 to 2026-09-22)" },
@@ -454,6 +478,7 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1917051226694553740-1.webp", kind: "campaign", lang: "jp", date: "2025-04-29", caption: "【パス】 【巨乳ファンタジー5コラボ】スペシャルパス開催！ ミッションをクリアして、新限定SSR聖騎士「ソニア」をGET！" },
   ],
   "steaming-dim-sum-lilirara": [
+    { src: "Banner_Img/banner-fanzine-5th.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "\"FANZINE\" 5th Event Summon (2026-11-03 to 2026-11-17)" },
     { src: "x/1829353350808387730-1.webp", kind: "banner", lang: "jp", date: "2024-08-30", caption: "【召喚】 イベント「Fanzine」イベント召喚開催！ 新SSR聖騎士「【ホカホカ点心】リリララ」の出現率UP！" },
   ],
   "stenlina": [
@@ -469,6 +494,9 @@ export const BB_X_GAME_ART_BY_SLUG = {
   "sura": [
     { src: "x/1928375839688982904-1.webp", kind: "banner", lang: "jp", date: "2025-05-30", caption: "【召喚】 イベント「ラシンはラシンにあらず」イベント召喚開催！ 新SSR聖騎士「ゲルディン」、「スーラ」の出現率UP！" },
   ],
+  "sweet-bunny-artia": [
+    { src: "Banner_Img/banner-project-bunny.webp", kind: "banner", lang: "en", date: "2026-06-09", caption: "\"Project: Bunny\" Anniversary Limited Event Summon (2026-06-09 to 2026-06-23)" },
+  ],
   "swift-blessing-hand-lin": [
     { src: "x/1867117434559402398-1.webp", kind: "event", lang: "jp", date: "2024-12-12", caption: "【イベント】 イベント「誰ぞ　聖夜の恵み手よ」開催！ イベントを進めて、限定SR聖騎士「【疾風の恵み手】リン」をGET！" },
   ],
@@ -480,14 +508,17 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "x/1826816638278086903-1.webp", kind: "banner", lang: "jp", date: "2024-08-23", caption: "【召喚】 イベント「真夏の大空祭」イベント召喚開催！ 新SSR聖騎士「【大空祭の花火師】ヴィアトリーチェ」、「【大空祭の剣士】ラーグエン」の出現率UP！" },
   ],
   "tempting-naked-apron-diana": [
+    { src: "Banner_Img/banner-fanzine-2nd.webp", kind: "banner", lang: "en", date: "2026-08-11", caption: "\"FANZINE\" 2nd Event Summon (2026-08-11 to 2026-08-18)" },
     { src: "x/1793839336674201757-1.webp", kind: "banner", lang: "jp", date: "2024-05-24", caption: "【召喚】 「Fanzine」イベント召喚開催！ 新SSR聖騎士「【誘惑の裸エプロン】ディアナ」の出現率UP！" },
   ],
   "the-bride-of-luck-theresia": [
+    { src: "Banner_Img/banner-bridal-festival.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "\"Bridal Blessing\" Event Summon (2026-09-01 to 2026-09-15)" },
     { src: "x/2065992629113032756-1.webp", kind: "banner", lang: "jp", date: "2026-06-14", caption: "【召喚】 復刻イベント「花嫁の恵み」イベント召喚開催！ SSR聖騎士「【幸運の花嫁】テレシア」、「【純真の花嫁】ジゼル」の出現率UP！" },
     { src: "x/1936257772573659190-1.webp", kind: "banner", lang: "jp", date: "2025-06-21", caption: "【召喚】 復刻イベント「花嫁の恵み」イベント召喚開催中！ SSR聖騎士「【幸運の花嫁】テレシア」、「【純真の花嫁】ジゼル」の出現率UP！" },
     { src: "x/1803986196454084904-1.webp", kind: "banner", lang: "jp", date: "2024-06-21", caption: "【召喚】 イベント「花嫁の恵み」イベント召喚開催！ 新SSR聖騎士「【幸運の花嫁】テレシア」、「【純真の花嫁】ジゼル」の出現率UP！" },
   ],
   "the-bride-of-purity-giselle": [
+    { src: "Banner_Img/banner-bridal-festival.webp", kind: "banner", lang: "en", date: "2026-09-01", caption: "\"Bridal Blessing\" Event Summon (2026-09-01 to 2026-09-15)" },
     { src: "x/2065992629113032756-1.webp", kind: "banner", lang: "jp", date: "2026-06-14", caption: "【召喚】 復刻イベント「花嫁の恵み」イベント召喚開催！ SSR聖騎士「【幸運の花嫁】テレシア」、「【純真の花嫁】ジゼル」の出現率UP！" },
     { src: "x/1936257772573659190-1.webp", kind: "banner", lang: "jp", date: "2025-06-21", caption: "【召喚】 復刻イベント「花嫁の恵み」イベント召喚開催中！ SSR聖騎士「【幸運の花嫁】テレシア」、「【純真の花嫁】ジゼル」の出現率UP！" },
     { src: "x/1803986196454084904-1.webp", kind: "banner", lang: "jp", date: "2024-06-21", caption: "【召喚】 イベント「花嫁の恵み」イベント召喚開催！ 新SSR聖騎士「【幸運の花嫁】テレシア」、「【純真の花嫁】ジゼル」の出現率UP！" },
@@ -498,8 +529,12 @@ export const BB_X_GAME_ART_BY_SLUG = {
   "the-dark-knight": [
     { src: "Banner_Img/banner-competitive-battle-mind-pickup.webp", kind: "banner", lang: "en", date: "2026-10-20", caption: "Competitive Battle・MIND Pick Up Summon (2026-10-20 to 2026-11-03)" },
   ],
+  "the-noble-succubus-empress-shamshel": [
+    { src: "Banner_Img/banner-competitive-battle-mind-pickup.webp", kind: "banner", lang: "en", date: "2026-10-20", caption: "Competitive Battle・MIND Pick Up Summon (2026-10-20 to 2026-11-03)" },
+  ],
   "the-strongest-witch-shaharl": [
     { src: "x/2108754390798516328-1.webp", kind: "banner", lang: "jp", date: "2026-10-10", caption: "【召喚】 復刻イベント「悪玉ハロウィン」イベント召喚開催！ SSR聖騎士「【最強魔女】シャハル」、「【誘惑の吸血鬼】ソルティナ」の出現率UP！" },
+    { src: "Banner_Img/banner-villain-halloween.webp", kind: "banner", lang: "en", date: "2026-03-24", caption: "\"Villain Halloween\" Event Summon (2026-03-24 to 2026-04-07)" },
     { src: "x/1984455353476792821-1.webp", kind: "banner", lang: "jp", date: "2025-11-01", caption: "【召喚】 復刻ハロウィンイベント「悪玉ハロウィン」イベント召喚開催！ SSR聖騎士「【最強魔女】シャハル」、「【誘惑の吸血鬼】ソルティナ」の出現率UP！" },
     { src: "x/1852183797426516482-1.webp", kind: "banner", lang: "jp", date: "2024-11-01", caption: "【召喚】 復刻ハロウィンイベント「悪玉ハロウィン」イベント召喚開催！ SSR聖騎士「【最強魔女】シャハル」、「【誘惑の吸血鬼】ソルティナ」の出現率UP！" },
   ],
@@ -508,6 +543,9 @@ export const BB_X_GAME_ART_BY_SLUG = {
   ],
   "tomboy-bride-meinias": [
     { src: "x/1933072026417443217-1.webp", kind: "event", lang: "jp", date: "2025-06-12", caption: "【イベント】 イベント「恵みの雨は、降り注ぎ」開催！ イベントを進めて、限定SR聖騎士「【ボクっ娘の花嫁】メイニアス」をGET！" },
+  ],
+  "top-dancer-messeria": [
+    { src: "Banner_Img/banner-smile-dance.webp", kind: "banner", lang: "en", date: "2026-03-10", caption: "\"Smile to the Goddess of Dance\" Event Summon (2026-03-10 to 2026-03-24)" },
   ],
   "trish": [
     { src: "Banner_Img/banner-paladin-introduction-trish.webp", kind: "banner", lang: "en", date: "2026-04-21", caption: "\"Paladin Introduction\" Event Summon (2026-04-21 to 2026-05-05)" },
@@ -520,6 +558,15 @@ export const BB_X_GAME_ART_BY_SLUG = {
   ],
   "twin-shrine-maiden-raoul": [
     { src: "x/1875014221588558165-1.webp", kind: "banner", lang: "jp", date: "2025-01-03", caption: "【召喚】 イベント「Fanzine」イベント召喚開催！ 新SSR聖騎士「【双子巫女】ラウール」の出現率UP！" },
+  ],
+  "underboob-cheerleader-gemini": [
+    { src: "Banner_Img/banner-underboob-cheerleader.webp", kind: "banner", lang: "en", date: "2026-07-14", caption: "\"Underboob Cheerleader\" Event Summon (2026-07-14 to 2026-07-28)" },
+  ],
+  "underboob-cheerleader-henrietti": [
+    { src: "Banner_Img/banner-underboob-cheerleader.webp", kind: "banner", lang: "en", date: "2026-07-14", caption: "\"Underboob Cheerleader\" Event Summon (2026-07-14 to 2026-07-28)" },
+  ],
+  "underboob-cheerleader-vanessa": [
+    { src: "Banner_Img/banner-underboob-cheerleader.webp", kind: "banner", lang: "en", date: "2026-07-14", caption: "\"Underboob Cheerleader\" Event Summon (2026-07-14 to 2026-07-28)" },
   ],
   "vanessa": [
     { src: "Banner_Img/banner-paladin-introduction-inrine.webp", kind: "banner", lang: "en", date: "2026-04-07", caption: "\"Paladin Introduction\" Event Summon (2026-04-07 to 2026-04-21)" },
@@ -534,6 +581,9 @@ export const BB_X_GAME_ART_BY_SLUG = {
     { src: "Banner_Img/banner-1st-anniversary-special.webp", kind: "banner", lang: "en", date: "2026-12-01", caption: "\"1st Anniversary\" Special Summon (2026-12-01 to 2026-12-08)" },
     { src: "Banner_Img/banner-midsummer-sky-festival.webp", kind: "banner", lang: "en", date: "2026-11-03", caption: "\"Midsummer Sky Festival\" Event Summon (2026-11-03 to 2026-11-17)" },
     { src: "Banner_Img/banner-paladin-introduction-viatrice.webp", kind: "banner", lang: "en", date: "2026-04-14", caption: "\"Paladin Introduction\" Event Summon (2026-04-14 to 2026-04-21)" },
+  ],
+  "warrior-of-love-and-chocolate-shaty": [
+    { src: "Banner_Img/banner-valentine.webp", kind: "banner", lang: "en", date: "2026-02-10", caption: "Valentine Event Summon (2026-02-10 to 2026-02-24)" },
   ],
   "wisdom-and-courage-athena": [
     { src: "x/1902918091031347596-1.webp", kind: "banner", lang: "jp", date: "2025-03-21", caption: "【召喚】 イベント「我が名はアテナ」イベント召喚開催！ 新SSR聖騎士「【知恵と勇気の女神】アテナ」の出現率UP！" },

@@ -77,6 +77,7 @@ export const BB_X_CARDS = {
   ],
   "captain-of-the-vern-holy-knights-order-frigis": [
     { src: "x/1833807705208766831-1.webp", lang: "jp", date: "2024-09-11", name: "【ヴェルン神聖騎士団団長】フリギス" },
+    { src: "x/2129867259048788370-1.webp", lang: "en", date: "2026-12-07", name: "【Captain of the Vern Holy Knights Order】Frigis" },
   ],
   "chocolate-dragon-warrior-hildis": [
     { src: "x/2020787253438829032-1.webp", lang: "en", date: "2026-02-09", name: "【Chocolate Dragon Knight】Hildis" },
@@ -121,6 +122,7 @@ export const BB_X_CARDS = {
   ],
   "festive-china-dress-diana": [
     { src: "x/1833800155122037059-1.webp", lang: "jp", date: "2024-09-11", name: "【祝祭のチャイナドレス】ディアナ" },
+    { src: "x/2129866027442065421-1.webp", lang: "en", date: "2026-12-07", name: "【Festive China Dress】Diana" },
   ],
   "fionore": [
     { src: "x/2061373436556169452-1.webp", lang: "en", date: "2026-06-01", name: "Fionore" },
@@ -187,6 +189,7 @@ export const BB_X_CARDS = {
   ],
   "invincible-empress-gladys": [
     { src: "x/1833815247192207698-1.webp", lang: "jp", date: "2024-09-11", name: "【無敵の皇妃】グラディス" },
+    { src: "x/2129868517784825956-1.webp", lang: "en", date: "2026-12-07", name: "【Invincible Empress】Gladys" },
   ],
   "kaguya": [
     { src: "x/2003028990047776874-1.webp", lang: "en", date: "2025-12-22", name: "Kaguya" },
@@ -245,6 +248,7 @@ export const BB_X_CARDS = {
   ],
   "maid-erotic-enchanter-ilugio": [
     { src: "x/1831263496916623673-1.webp", lang: "jp", date: "2024-09-04", name: "【メイドエロチャンター】イルーギオ" },
+    { src: "x/2127328311076700165-1.webp", lang: "en", date: "2026-11-30", name: "【Maid Erotic Enchanter】Ilugio" },
   ],
   "moran": [
     { src: "x/1940349684981309719-1.webp", lang: "jp", date: "2025-07-02", name: "モーラン" },

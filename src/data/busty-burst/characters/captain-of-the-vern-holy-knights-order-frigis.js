@@ -42,8 +42,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "banner",
+    "source": "Giant Beast Invasion Event Summon"
   },
   "characterId": 2164
 };
@@ -53,11 +53,11 @@ export const skills = {
   "skills": [
     {
       "slot": 2,
-      "name": "Should I be gentler?",
+      "name": "Should I hit lighter?",
       "icon": "skill001/skill0002",
-      "description": "Deals physical damage to the nearest enemy, guaranteed hit, guaranteed crit",
-      "descriptionLv1": "Deals physical damage to the nearest enemy, guaranteed hit, guaranteed crit",
-      "descriptionLv90": "Deals physical damage to the nearest enemy, guaranteed hit, guaranteed crit",
+      "description": "Deals physical damage to the nearest enemy, guaranteed to hit and guaranteed to crit",
+      "descriptionLv1": "Deals physical damage to the nearest enemy, guaranteed to hit and guaranteed to crit",
+      "descriptionLv90": "Deals physical damage to the nearest enemy, guaranteed to hit and guaranteed to crit",
       "target": "Nearest Enemy",
       "castTime": 1.35,
       "damageScaling": "300% ATK",
@@ -70,11 +70,11 @@ export const skills = {
     },
     {
       "slot": 3,
-      "name": "Are we continuing?",
+      "name": "Does it have to keep going?",
       "icon": "skill001/skill0011",
-      "description": "1 enemies 15s [Intimidation](treated asBlind, Block-20%, -20%), 15s Physical Critical Damage-15%-40 DOWN, 15s Magic Critical Damage-15%-40 DOWN",
-      "descriptionLv1": "1 enemies 15s [Intimidation](treated asBlind, Block-20%, -20%), 15s Physical Critical Damage-15%-40 DOWN, 15s Magic Critical Damage-15%-40 DOWN",
-      "descriptionLv90": "1 enemies 15s [Intimidation](treated asBlind, Block-20%, -20%), 15s Physical Critical Damage-15%-310 DOWN, 15s Magic Critical Damage-15%-310 DOWN",
+      "description": "Inflict the nearest enemy for 15 seconds with Intimidation(Same as Blind, Block -20%, Hit rate -20%). Also Physical Critical Damage-15%-40 DOWN to all enemies for 15 seconds and Magic Critical Damage-15%-40 DOWN for 15 seconds",
+      "descriptionLv1": "Inflict the nearest enemy for 15 seconds with Intimidation(Same as Blind, Block -20%, Hit rate -20%). Also Physical Critical Damage-15%-40 DOWN to all enemies for 15 seconds and Magic Critical Damage-15%-40 DOWN for 15 seconds",
+      "descriptionLv90": "Inflict the nearest enemy for 15 seconds with Intimidation(Same as Blind, Block -20%, Hit rate -20%). Also Physical Critical Damage-15%-310 DOWN to all enemies for 15 seconds and Magic Critical Damage-15%-310 DOWN for 15 seconds",
       "target": "Nearest Enemy",
       "castTime": 1.5,
       "damageScaling": null,
@@ -116,9 +116,9 @@ export const skills = {
   "ultimate": [
     {
       "rank": 1,
-      "name": "Bern Sacred Spear Art - Phantom Godspeed",
+      "name": "Vern Holy Spear Art: Phantom Axel",
       "icon": "skill001/skill0003_1",
-      "description": "Deals physical damage to the nearest enemy, guaranteed hit, applies 5s, applies to self 10s [Haste](action speed 10%UP), enemies haveIntimidation status, before casting an ultimate, self gains 10s Damage UP(LV 1)",
+      "description": "Deals physical damage to the nearest enemy(guaranteed to hit) and inflicts Silence for 5 seconds. Applies Haste(movement speed 10% UP) to self for 10 seconds. When the enemy inflicted by Intimidation, applies damage UP(LV 1) to self for 10 seconds before casting ultimate",
       "effect": "1000% + 1000",
       "buffEffects": [
         {
@@ -137,9 +137,9 @@ export const skills = {
     },
     {
       "rank": 2,
-      "name": "Bern Sacred Spear Art - Phantom Godspeed",
+      "name": "Vern Holy Spear Art: Phantom Axel",
       "icon": "skill001/skill0003_2",
-      "description": "Deals physical damage to the nearest enemy, guaranteed hit, applies 6s, applies to self 10s [Haste](action speed 13%UP), enemies haveIntimidation status, before casting an ultimate, self gains 10s Damage UP(LV 2)",
+      "description": "Deals physical damage to the nearest enemy(guaranteed to hit) and inflicts Silence for 6 seconds. Applies Haste(movement speed 13% UP) to self for 10 seconds. When the enemy inflicted by Intimidation, applies damage UP(LV 2) to self for 10 seconds before casting ultimate",
       "effect": "1200% + 1200",
       "buffEffects": [
         {
@@ -158,9 +158,9 @@ export const skills = {
     },
     {
       "rank": 3,
-      "name": "Bern Sacred Spear Art - Phantom Godspeed",
+      "name": "Vern Holy Spear Art: Phantom Axel",
       "icon": "skill001/skill0003_3",
-      "description": "Deals physical damage to the nearest enemy, guaranteed hit, applies 6s, applies to self 10s [Haste](action speed 16%UP), enemies haveIntimidation status, before casting an ultimate, self gains 10s Damage UP(LV 3)",
+      "description": "Deals physical damage to the nearest enemy(guaranteed to hit) and inflicts Silence for 6 seconds. Applies Haste(movement speed 16% UP) to self for 10 seconds. When the enemy inflicted by Intimidation, applies damage UP(LV 3) to self for 10 seconds before casting ultimate",
       "effect": "1350% + 1380",
       "buffEffects": [
         {
@@ -179,9 +179,9 @@ export const skills = {
     },
     {
       "rank": 4,
-      "name": "Bern Sacred Spear Art - Phantom Godspeed",
+      "name": "Vern Holy Spear Art: Phantom Axel",
       "icon": "skill001/skill0003_4",
-      "description": "Deals physical damage to the nearest enemy, guaranteed hit, applies 7s, applies to self 10s [Haste](action speed 18%UP), enemies haveIntimidation status, before casting an ultimate, self gains 10s Damage UP(LV 4)",
+      "description": "Deals physical damage to the nearest enemy(guaranteed to hit) and inflicts Silence for 7 seconds. Applies Haste(movement speed 18% UP) to self for 10 seconds. When the enemy inflicted by Intimidation, applies damage UP(LV 4) to self for 10 seconds before casting ultimate",
       "effect": "1450% + 1500",
       "buffEffects": [
         {
@@ -200,9 +200,9 @@ export const skills = {
     },
     {
       "rank": 5,
-      "name": "Bern Sacred Spear Art - Phantom Godspeed",
+      "name": "Vern Holy Spear Art: Phantom Axel",
       "icon": "skill001/skill0003_5",
-      "description": "Deals physical damage to the nearest enemy, guaranteed hit, applies 7s, applies to self 10s [Haste](action speed 20%UP), enemies haveIntimidation status, before casting an ultimate, self gains 10s Damage UP(LV 5)",
+      "description": "Deals physical damage to the nearest enemy(guaranteed to hit) and inflicts Silence for 7 seconds. Applies Haste(movement speed 20% UP) to self for 10 seconds. When the enemy inflicted by Intimidation, applies damage UP(LV 5) to self for 10 seconds before casting ultimate",
       "effect": "1500% + 1600",
       "buffEffects": [
         {
@@ -225,7 +225,7 @@ export const skills = {
       "slot": 1,
       "name": "Skill Damage +, Skill Enhancement",
       "icon": "skill001/skill1001",
-      "description": "Gain Skill Damage UP(Medium), \"Should I go a bit lighter?\" additional Physical Defense DOWN",
+      "description": "Gain Skill Damage UP(Medium). The skill \"Should I hit lighter?\" inflicts physical defense down in addition",
       "effect": "Skill Damage + (+20%)",
       "effectValues": [
         {
@@ -240,7 +240,7 @@ export const skills = {
       "slot": 2,
       "name": "Ultimate Damage +, MP Recovery",
       "icon": "skill001/skill1001",
-      "description": "Gain Ultimate Damage UP(Medium), after casting an ultimate, self gains MP Recovery 200",
+      "description": "Gain Ultimate Damage UP(Medium). Applies MP Recovery 200 to self after casting ultimate",
       "effect": "Ultimate Damage + (+10%), MP Recovery (+200%)",
       "effectValues": [
         {

@@ -41,8 +41,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "banner",
+    "source": "Giant Beast Invasion Event Summon"
   },
   "characterId": 2163
 };
@@ -52,11 +52,11 @@ export const skills = {
   "skills": [
     {
       "slot": 2,
-      "name": "Great Serpent Slash",
+      "name": "Serpent Cleave",
       "icon": "skill001/skill0002",
-      "description": "Deals physical damage to the nearest enemy and inflicts Physical Defense -21%-40 DOWN for 6 seconds, applies to self Recovers HP by 10%+300",
-      "descriptionLv1": "Deals physical damage to the nearest enemy and inflicts Physical Defense -21%-40 DOWN for 6 seconds, applies to self Recovers HP by 10%+300",
-      "descriptionLv90": "Deals physical damage to the nearest enemy and inflicts Physical Defense -21%-220 DOWN for 6 seconds, applies to self Recovers HP by 10%+3000",
+      "description": "Deals physical damage to the nearest enemy and inflicts Physical Defense -21%-40 DOWN for 6 seconds. Apply Recovers HP by 10%+300 to self",
+      "descriptionLv1": "Deals physical damage to the nearest enemy and inflicts Physical Defense -21%-40 DOWN for 6 seconds. Apply Recovers HP by 10%+300 to self",
+      "descriptionLv90": "Deals physical damage to the nearest enemy and inflicts Physical Defense -21%-220 DOWN for 6 seconds. Apply Recovers HP by 10%+3000 to self",
       "target": "Nearest Enemy",
       "castTime": 0.9,
       "damageScaling": "350% ATK",
@@ -89,11 +89,11 @@ export const skills = {
     },
     {
       "slot": 3,
-      "name": "You think you can beat me?",
+      "name": "Do you believe you can defeat me?",
       "icon": "skill001/skill0019",
-      "description": "Applies Taunt to self for 12 seconds and Physical Attack 20%+40 UP for 12 seconds, 12s Debuff Resistance 50%UP",
-      "descriptionLv1": "Applies Taunt to self for 12 seconds and Physical Attack 20%+40 UP for 12 seconds, 12s Debuff Resistance 50%UP",
-      "descriptionLv90": "Applies Taunt to self for 12 seconds and Physical Attack 20%+850 UP for 12 seconds, 12s Debuff Resistance 50%UP",
+      "description": "Applies Taunt to self for 12 seconds, Physical Attack 20%+40 UP for 12 seconds and Debuff Resistance 50%UP for 12 seconds",
+      "descriptionLv1": "Applies Taunt to self for 12 seconds, Physical Attack 20%+40 UP for 12 seconds and Debuff Resistance 50%UP for 12 seconds",
+      "descriptionLv90": "Applies Taunt to self for 12 seconds, Physical Attack 20%+850 UP for 12 seconds and Debuff Resistance 50%UP for 12 seconds",
       "target": "Self",
       "castTime": 1.1,
       "damageScaling": null,
@@ -133,9 +133,9 @@ export const skills = {
   "ultimate": [
     {
       "rank": 1,
-      "name": "Varkenheim Style Ultimate - Demon Blade Extermination",
+      "name": "Wackenheim-Style Ult: Demon Blade Annihilation",
       "icon": "skill001/skill0003_1",
-      "description": "Deals physical damage to the nearest enemyApplies Physical Critical DamageUP(LV 1) to self for 10 seconds and Hit-Based Shield(LV 1) for 10 seconds",
+      "description": "Deals physical damage to the nearest enemy, Applies Physical Critical DamageUP(LV 1) to self for 10 seconds and Hit-Based Shield(LV 1) for 10 seconds",
       "effect": "1200% + 1000",
       "buffEffects": [
         {
@@ -154,9 +154,9 @@ export const skills = {
     },
     {
       "rank": 2,
-      "name": "Varkenheim Style Ultimate - Demon Blade Extermination",
+      "name": "Wackenheim-Style Ult: Demon Blade Annihilation",
       "icon": "skill001/skill0003_2",
-      "description": "Deals physical damage to the nearest enemyApplies Physical Critical DamageUP(LV 2) to self for 10 seconds and Hit-Based Shield(LV 2) for 10 seconds",
+      "description": "Deals physical damage to the nearest enemy, Applies Physical Critical DamageUP(LV 2) to self for 10 seconds and Hit-Based Shield(LV 2) for 10 seconds",
       "effect": "1440% + 1200",
       "buffEffects": [
         {
@@ -175,9 +175,9 @@ export const skills = {
     },
     {
       "rank": 3,
-      "name": "Varkenheim Style Ultimate - Demon Blade Extermination",
+      "name": "Wackenheim-Style Ult: Demon Blade Annihilation",
       "icon": "skill001/skill0003_3",
-      "description": "Deals physical damage to the nearest enemyApplies Physical Critical DamageUP(LV 3) to self for 10 seconds and Hit-Based Shield(LV 3) for 10 seconds",
+      "description": "Deals physical damage to the nearest enemy, Applies Physical Critical DamageUP(LV 3) to self for 10 seconds and Hit-Based Shield(LV 3) for 10 seconds",
       "effect": "1620% + 1380",
       "buffEffects": [
         {
@@ -196,9 +196,9 @@ export const skills = {
     },
     {
       "rank": 4,
-      "name": "Varkenheim Style Ultimate - Demon Blade Extermination",
+      "name": "Wackenheim-Style Ult: Demon Blade Annihilation",
       "icon": "skill001/skill0003_4",
-      "description": "Deals physical damage to the nearest enemyApplies Physical Critical DamageUP(LV 4) to self for 10 seconds and Hit-Based Shield(LV 4) for 10 seconds",
+      "description": "Deals physical damage to the nearest enemy, Applies Physical Critical DamageUP(LV 4) to self for 10 seconds and Hit-Based Shield(LV 4) for 10 seconds",
       "effect": "1739% + 1500",
       "buffEffects": [
         {
@@ -217,9 +217,9 @@ export const skills = {
     },
     {
       "rank": 5,
-      "name": "Varkenheim Style Ultimate - Demon Blade Extermination",
+      "name": "Wackenheim-Style Ult: Demon Blade Annihilation",
       "icon": "skill001/skill0003_5",
-      "description": "Deals physical damage to the nearest enemyApplies Physical Critical DamageUP(LV 5) to self for 10 seconds and Hit-Based Shield(LV 5) for 10 seconds",
+      "description": "Deals physical damage to the nearest enemy, Applies Physical Critical DamageUP(LV 5) to self for 10 seconds and Hit-Based Shield(LV 5) for 10 seconds",
       "effect": "1800% + 1600",
       "buffEffects": [
         {
@@ -242,7 +242,7 @@ export const skills = {
       "slot": 1,
       "name": "Ultimate Damage +, Shield",
       "icon": "skill001/skill1002",
-      "description": "Gain Ultimate Damage UP(Medium), after casting an ultimate, self gains 50% damage taken reduction(3)",
+      "description": "Gain Ultimate Damage UP(Medium). Applies self 50% damage taken decrease(3 times) after casting ultimate",
       "effect": "Ultimate Damage + (+10%), Shield (+50%)",
       "effectValues": [
         {

@@ -1635,6 +1635,36 @@ export const BUSTY_BURST_PALADINS = [
     role: 'Attacker',
     tier: 'S',
   },
+  {
+    id: 'invincible-empress-gladys',
+    characterId: 2163,
+    name: 'Invincible Empress: Gladys',
+    fileName: 'Gladys',
+    rarity: 'SSR',
+    element: 'Fire',
+    role: 'Tank',
+    tier: 'SS',
+  },
+  {
+    id: 'captain-of-the-vern-holy-knights-order-frigis',
+    characterId: 2164,
+    name: 'Captain of the Vern Holy Knights Order: Frigis',
+    fileName: 'Frigis',
+    rarity: 'SSR',
+    element: 'Light',
+    role: 'Attacker',
+    tier: 'SSS',
+  },
+  {
+    id: 'festive-china-dress-diana',
+    characterId: 2165,
+    name: 'Festive China Dress: Diana',
+    fileName: 'Diana',
+    rarity: 'SR',
+    element: 'Light',
+    role: 'Attacker',
+    tier: 'A',
+  },
 ];
 
 export const getPaladinById = id => {

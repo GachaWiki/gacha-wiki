@@ -40,8 +40,8 @@ export const info = {
     }
   },
   "obtain": {
-    "type": "unknown",
-    "source": ""
+    "type": "event",
+    "source": "Giant Beast Invasion Event (Free)"
   },
   "characterId": 2165
 };
@@ -51,11 +51,11 @@ export const skills = {
   "skills": [
     {
       "slot": 2,
-      "name": "Rathbrink Style - Circle",
+      "name": "Lasbling Sword Art Ult: Circle",
       "icon": "skill001/skill0002",
-      "description": "Deals physical damage to the nearest enemy, activation beforeApplies Physical Attack 15%+30 UP to self for 6 seconds",
-      "descriptionLv1": "Deals physical damage to the nearest enemy, activation beforeApplies Physical Attack 15%+30 UP to self for 6 seconds",
-      "descriptionLv90": "Deals physical damage to the nearest enemy, activation beforeApplies Physical Attack 15%+480 UP to self for 6 seconds",
+      "description": "Deals physical damage to the nearest enemy. Applies Physical Attack 15%+30 UP to self for 6 seconds before casting the skill",
+      "descriptionLv1": "Deals physical damage to the nearest enemy. Applies Physical Attack 15%+30 UP to self for 6 seconds before casting the skill",
+      "descriptionLv90": "Deals physical damage to the nearest enemy. Applies Physical Attack 15%+480 UP to self for 6 seconds before casting the skill",
       "target": "Nearest Enemy",
       "castTime": 0.66,
       "damageScaling": "350% ATK",
@@ -79,7 +79,7 @@ export const skills = {
     },
     {
       "slot": 3,
-      "name": "Rathbrink Style Body Art - Inverted Scale",
+      "name": "Lasbling Sword Art Hand-to-Hand: Dragon's reverse scale",
       "icon": "skill001/skill0009",
       "description": "Deals physical damage to the nearest enemy and inflicts Physical Defense -18%-30 DOWN for 12 seconds",
       "descriptionLv1": "Deals physical damage to the nearest enemy and inflicts Physical Defense -18%-30 DOWN for 12 seconds",
@@ -109,7 +109,7 @@ export const skills = {
   "ultimate": [
     {
       "rank": 1,
-      "name": "Rathbrink Style Ultimate - Flying Hawk Cyclone Blade",
+      "name": "Lasbling Sword Art Ult: Flying Hawk Cyclone Slash",
       "icon": "skill001/skill0003_1",
       "description": "Deals physical damage to the nearest enemy and inflicts BlockDOWN(LV 1) for 10 seconds",
       "effect": "1200% + 700",
@@ -124,7 +124,7 @@ export const skills = {
     },
     {
       "rank": 2,
-      "name": "Rathbrink Style Ultimate - Flying Hawk Cyclone Blade",
+      "name": "Lasbling Sword Art Ult: Flying Hawk Cyclone Slash",
       "icon": "skill001/skill0003_2",
       "description": "Deals physical damage to the nearest enemy and inflicts BlockDOWN(LV 2) for 10 seconds",
       "effect": "1440% + 900",
@@ -139,7 +139,7 @@ export const skills = {
     },
     {
       "rank": 3,
-      "name": "Rathbrink Style Ultimate - Flying Hawk Cyclone Blade",
+      "name": "Lasbling Sword Art Ult: Flying Hawk Cyclone Slash",
       "icon": "skill001/skill0003_3",
       "description": "Deals physical damage to the nearest enemy and inflicts BlockDOWN(LV 3) for 10 seconds",
       "effect": "1620% + 1050",
@@ -154,7 +154,7 @@ export const skills = {
     },
     {
       "rank": 4,
-      "name": "Rathbrink Style Ultimate - Flying Hawk Cyclone Blade",
+      "name": "Lasbling Sword Art Ult: Flying Hawk Cyclone Slash",
       "icon": "skill001/skill0003_4",
       "description": "Deals physical damage to the nearest enemy and inflicts BlockDOWN(LV 4) for 10 seconds",
       "effect": "1739% + 1200",
@@ -169,7 +169,7 @@ export const skills = {
     },
     {
       "rank": 5,
-      "name": "Rathbrink Style Ultimate - Flying Hawk Cyclone Blade",
+      "name": "Lasbling Sword Art Ult: Flying Hawk Cyclone Slash",
       "icon": "skill001/skill0003_5",
       "description": "Deals physical damage to the nearest enemy and inflicts BlockDOWN(LV 5) for 10 seconds",
       "effect": "1800% + 1300",

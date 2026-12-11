@@ -5,6 +5,45 @@
  */
 
 export const bannerTimelineData = [
+  // #60 - "Giant Beast Invasion" / Invincible Empress Gladys & Captain of the Vern Holy Knights Order Frigis (Dec 8 - Dec 22) - CURRENT
+  {
+    id: 'giant-beast-invasion-2026',
+    title: '"Giant Beast Invasion" Event Summon',
+    bannerType: 'event',
+    featuredPaladins: [
+      {
+        name: '[Invincible Empress] Gladys',
+        rarity: 'SSR',
+        type: 'Tank',
+      },
+      {
+        name: '[Captain of the Vern Holy Knights Order] Frigis',
+        rarity: 'SSR',
+        type: 'Attacker',
+      },
+    ],
+    startDate: '2026-12-08T03:00:00Z',
+    endDate: '2026-12-22T03:00:00Z',
+    description:
+      '"Giant Beast Invasion" Event Summon! Limited-Time Paladin Rate Up! [Invincible Empress] Gladys and [Captain of the Vern Holy Knights Order] Frigis (SSR). Get 50 extra memories for the corresponding Paladin when you summon a featured Paladin!',
+    note: 'Both units got their official EN kit text with the Dec 8 update (v1.0.31). Pickup heroes from game data (2163, 2164; DrawSetting 119). End time from game data (2026/12/22 03:00 UTC); start from the rotation switch on Dec 8.',
+    status: 'current',
+    image: 'banner-giant-beast-invasion',
+  },
+  // #59 - "1st Anniversary" Lucky Summon (Dec 8 - Dec 22) - CURRENT
+  {
+    id: '1st-anniversary-lucky-summon-2026',
+    title: '"1st Anniversary" Lucky Summon',
+    bannerType: 'event',
+    featuredPaladins: [],
+    startDate: '2026-12-08T03:00:00Z',
+    endDate: '2026-12-22T03:00:00Z',
+    description:
+      '"1st Anniversary" Lucky Summon! Anniversary lucky draw summon. Guaranteed SR Paladin when performing a 10-pull!',
+    note: 'Anniversary lucky summon (DrawSetting 121). Runs with the 1st Anniversary Roulette summon. End time from game data (2026/12/22 03:00 UTC); start from the rotation switch on Dec 8.',
+    status: 'current',
+    image: 'banner-1st-anniversary-lucky-summon',
+  },
   // #58 - "Vern Founding Festival" rerun / Shamshel & Estiriel (Dec 1 - Dec 8) - CURRENT
   {
     id: 'vern-founding-festival-rerun-2026',
@@ -1360,9 +1399,9 @@ export const seasonalCharactersData = [
   {
     id: 'battle-pass-season-5',
     name: 'Battle Pass Season 5',
-    // End date follows the quarterly pass schedule (Season 4 ran Sep 1 to Dec 1); not in the v1.0.30 tables
+    // From the v1.0.31 battle_pass table (600005: 2026/12/01 to 2027/03/02)
     startDate: '2026-12-01T03:00:00Z',
-    endDate: '2027-03-01T03:00:00Z',
+    endDate: '2027-03-02T03:00:00Z',
     characters: [
       {
         name: '[Maid Erotic Enchanter] Ilugio',

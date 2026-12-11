@@ -3,6 +3,20 @@
 
 export const summonRecommendations = [
   {
+    bannerId: 'banner-giant-beast-invasion',
+    character: 'Gladys & Frigis',
+    characterSlug: 'invincible-empress-gladys',
+    bannerType: 'Event Summon',
+    startDate: '2026-12-08',
+    endDate: '2026-12-22',
+    verdict: 'consider',
+    reasons: [
+      'Consider only for Frigis: her attacks always crit and never miss, so stacking physical damage on her is pure gain.',
+      'She is slow, but her passive restores MP after every ultimate, so her ultimate still comes around fast.',
+      'Gladys is a mid Fire tank: taunt, self-heal and damage taken reduction after her ultimate. Pull her only if you need a tank.',
+    ],
+  },
+  {
     bannerId: 'banner-1st-anniversary-special',
     character: '1st Anniversary Special',
     bannerType: 'Event Summon',
