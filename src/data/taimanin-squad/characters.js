@@ -10661,9 +10661,9 @@ export const TAIMANIN_SQUAD_CHARACTERS =
       "spanish": "Taimanin. Profesora sustituta de la Academia Gosha. Imparte clases de entrenamiento de campo cuando no está en misiones y prepara a sus estudiantes para combates reales durante las prácticas. Respeta a cada estudiante como Taimanin, incluso si aún son aprendices, y los entrena a fondo día y noche.\n\nEs una poderosa Artista del Rayo, incluso más que Mizuki Yukikaze. Es conocida como “Taimanin Voltio” porque parece brillar con electricidad cuando el Arte del Rayo fluye por su cuerpo.\n\nSu Arte del Rayo puede aplicarse en muchas situaciones, como conjurar una espada de electricidad o formar un escudo hecho de electrones en el aire para protegerse de los ataques enemigos. Generalmente es asignada a misiones de aniquilación o incursión, y ha ganado la confianza absoluta de sus superiores, incluida Asagi, gracias a sus logros en esas operaciones."
     },
     "stats": {
-      "HP": 40206,
-      "ATK": 2481,
-      "DEF": 1998,
+      "HP": 38915,
+      "ATK": 2739,
+      "DEF": 1806,
       "SPD": 90,
       "CRATE": 75,
       "CDMG": 650,
@@ -10672,9 +10672,9 @@ export const TAIMANIN_SQUAD_CHARACTERS =
       "EVD": 0
     },
     "base_stats": {
-      "HP": 22196,
-      "ATK": 1360,
-      "DEF": 1109,
+      "HP": 21480,
+      "ATK": 1503,
+      "DEF": 1002,
       "SPD": 90,
       "CRATE": 50,
       "CDMG": 575,
@@ -10823,9 +10823,9 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         "grade": 1,
         "max_level": 10,
         "stats": {
-          "HP": 24912,
-          "ATK": 1526,
-          "DEF": 1244,
+          "HP": 24109,
+          "ATK": 1686,
+          "DEF": 1124,
           "SPD": 90,
           "CRATE": 50,
           "CDMG": 575,
@@ -10849,9 +10849,9 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         "grade": 2,
         "max_level": 20,
         "stats": {
-          "HP": 27931,
-          "ATK": 1711,
-          "DEF": 1395,
+          "HP": 27030,
+          "ATK": 1891,
+          "DEF": 1260,
           "SPD": 90,
           "CRATE": 50,
           "CDMG": 575,
@@ -10875,9 +10875,9 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         "grade": 3,
         "max_level": 30,
         "stats": {
-          "HP": 30950,
-          "ATK": 1896,
-          "DEF": 1546,
+          "HP": 29951,
+          "ATK": 2095,
+          "DEF": 1397,
           "SPD": 90,
           "CRATE": 50,
           "CDMG": 575,
@@ -10901,9 +10901,9 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         "grade": 4,
         "max_level": 40,
         "stats": {
-          "HP": 33968,
-          "ATK": 2081,
-          "DEF": 1697,
+          "HP": 32872,
+          "ATK": 2300,
+          "DEF": 1533,
           "SPD": 90,
           "CRATE": 50,
           "CDMG": 575,
@@ -10927,9 +10927,9 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         "grade": 5,
         "max_level": 50,
         "stats": {
-          "HP": 36987,
-          "ATK": 2266,
-          "DEF": 1848,
+          "HP": 35794,
+          "ATK": 2504,
+          "DEF": 1669,
           "SPD": 90,
           "CRATE": 50,
           "CDMG": 575,
@@ -10953,9 +10953,9 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         "grade": 6,
         "max_level": 60,
         "stats": {
-          "HP": 40006,
-          "ATK": 2451,
-          "DEF": 1998,
+          "HP": 38715,
+          "ATK": 2709,
+          "DEF": 1806,
           "SPD": 90,
           "CRATE": 50,
           "CDMG": 575,
@@ -33637,8 +33637,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
       "english": "Demon, Revenant Knight.\nA high-ranking demon known as a 'Wraith' who possesses the ability to temporarily grant life to the deceased and control them.\n\nShe serves one of the Revenant Knights under the Wraith Lord—the self-proclaimed Corpse Lord—and is called the Silver Yaksha for her command over silver miasma. She also commands a golem instantiated through her powers.\n\nIt is said that her silver miasma acts primarily as a force that empowers her allies, transforming the undead monsters like zombies and skeletons under her command into formidable warriors.",
       "japanese": "魔族、死霊騎士＜レヴァナント＞。\n死者に一時的に生命を与え操る力を持つ、レイスと呼ばれる高位魔族。\n\n“屍の王”と謂われるレイスロードに仕える死霊騎士＜レヴァナント＞の一角で、銀の瘴気を操るため銀夜叉とも呼ばれている。\n自分の能力を具現化したゴーレムを従えている。\n\n彼女の銀の瘴気は主に味方を強化する力で、彼女の操るアンデッドモンスターであるゾンビやスケルトンを強力な戦士に変えてしまうという。",
       "korean": "마족, 사령기사<레버넌트>\n죽은 자에게 일시적으로 생명을 부여해 조종하는 능력을 지닌 '레이스'라 불리는 고위 마족.\n\n시체의 왕이라 자칭하는 사령경 레이스 로드를 시중드는 사령기사<레버넌트>의 일각으로, 은색 독기를 조종하여 은야차라 불린다.\n자신의 능력을 구현화시킨 골렘을 사역한다.\n\n그녀의 은빛 독기는 주로 아군을 강화하는 힘으로 그녀가 조종하는 언데드 몬스터인 좀비나 스켈레톤을 강력한 전사로 변모시킨다고 한다.",
-      "chinese_simplified": "高级魔族——死灵骑士。\n来自能够暂时赋予死者生命，并操控死者的「死灵族」。\n\n侍奉自称为「尸王」——死灵卿「死灵王」的强大战士，因操纵银色瘴气而被称为「银夜叉」。\n可驱使具现化自身能力的傀儡。\n\n其银色瘴气主要用于强化我方，能使自身驱使的僵尸、骷髅等不死怪物变身为强大的战士。",
-      "chinese_traditional": "高級魔族——死靈騎士。\n來自能夠暫時賦予死者生命，並操控死者的「死靈族」。\n\n侍奉自稱為「屍王」——死靈卿「死靈王」的強大戰士，因操縱銀色瘴氣而被稱為「銀夜叉」。\n可驅使具現化自身能力的傀儡。\n\n其銀色瘴氣主要用於強化我方，能使自身驅使的殭屍、骷髏等不死怪物變身為強大的戰士。",
+      "chinese_simplified": "高级魔族——死灵骑士。来自能够暂时赋予死者生命，并操控死者的「死灵族」。\n\n侍奉着自称为「尸王」——死灵卿「死灵王」的强大战士，因操纵银色瘴气而被称为「银夜叉」。可驱使具现化自身能力的傀儡。\n\n其银色瘴气主要用于强化我方，能使自身驱使的僵尸、骷髅等不死怪物变身为强大的战士。",
+      "chinese_traditional": "高級魔族——死靈騎士。來自能夠暫時賦予死者生命，並操控死者的「死靈族」。\n\n侍奉著自稱為「屍王」——死靈卿「死靈王」的強大戰士，因操縱銀色瘴氣而被稱為「銀夜叉」。可驅使具現化自身能力的傀儡。\n\n其銀色瘴氣主要用於強化我方，能使自身驅使的殭屍、骷髏等不死怪物變身為強大的戰士。",
       "spanish": "Demonio, <La Vengadora>\nUn demonio de alto rango conocido como \"Espectro\", que posee la capacidad de otorgar vida temporal a los muertos y controlarlos.\n\nEs una de las caballeras espectrales de <La Vengadora> que sirven al Rey de los Espectros, quien se hace llamar el rey de los cadáveres. Es conocida como Yasha Plateado por su habilidad para controlar un miasma plateado.\nTambién controla un Golem que materializa su propio poder.\n\nSe dice que su miasma plateado se utiliza principalmente para fortalecer a sus aliados, convirtiendo a los monstruos no muertos bajo su control, como zombis y esqueletos, en poderosos guerreros."
     },
     "stats": {
@@ -42557,7 +42557,7 @@ export const TAIMANIN_SQUAD_CHARACTERS =
       "korean": "마족. 뇨고노시마 출신의 상급 오니족 전사로, 도쿄 킹덤의 유수한 범죄 조직 중 하나인 \"귀무중\"의 보스. 도쿄 킹덤에서 세력권 다툼을 벌이는 노마드와는 첨예하게 대립하고 있으며, 프란시스 패밀리의 우두머리 프란시스와는 술친구 사이.\n\n광속의 검술을 구사하며, 그 스피드는 최강의 대마인 이가와 아사기에 필적한다고 한다. 또한 강력한 재생 능력을 지니고 있어, 뇨고노시마에서는 \"불사신 라바나\"라 불리며 두려움의 대상이 되었다.",
       "chinese_simplified": "魔族。出身于女护岛的上级鬼族战士，也是东京王国知名犯罪组织「鬼武众」的首领。她与在东京王国争夺地盘的诺玛德激烈对立，却与芙兰西丝家族的老大是酒友。\n\n使用光速剑术，据说速度可与最强对魔忍井河阿莎姬匹敌。此外，她拥有强大的再生能力，在女护岛被尊称为「不死身罗刹」。",
       "chinese_traditional": "魔族。出身於女護島的上級鬼族戰士，也是東京王國知名犯罪組織「鬼武眾」的首領。她與在東京王國爭奪地盤的諾瑪德激烈對立，卻與芙蘭西絲家族的老大是酒友。\n\n使用光速劍術，其速度據說可與最強對魔忍井河淺蔥匹敵。此外，她擁有強大的再生能力，在女護島被尊稱為「不死身羅剎」。",
-      "spanish": "Taimanin. Estudiante de la Academia Gosha. Un talento prometedor con un futuro brillante y líder del “Equipo de Seguridad Pública” de Gosha.\n\nManipula “luz condensada”, un tipo de Arte del Rayo. Gracias a un riguroso entrenamiento, ha desarrollado la capacidad de concentrar energía lumínica suficiente como para fundir acero. Esta energía se almacena y se dispara mediante un rifle especial llamado Baldur, que brilla como el día incluso en completa oscuridad.\n\nA primera vista parece una chica, pero no lo es. Entre los estudiantes de primer año, todavía hay quienes lo confunden con una."
+      "spanish": "Demonio. Una guerrera oni de alto rango originaria de Nyogonoshima y jefa de \"Kibushu\", una de las principales organizaciones criminales del Reino de Tokio. Mantiene un feroz enfrentamiento con Nomad por el control del territorio y es compañera de copas de Francis, líder de la familia Francis.\n\nDomina un estilo de esgrima a la velocidad de la luz, y se dice que su rapidez rivaliza con la de Igawa Asagi, la Taimanin más poderosa. Además, posee una extraordinaria capacidad de regeneración, por lo que es temida en Nyogonoshima como \"Ravana la Inmortal\"."
     },
     "stats": {
       "HP": 26010,
@@ -72396,8 +72396,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
       "english": "Demon, Revenant Knight.\nA high-ranking demon known as a 'Wraith', who possesses the ability to temporarily grant life to the deceased and control them.\n\nShe serves as one of the Revenant Knights under the Wraith Lord—the self-proclaimed Corpse Lord—and is called the Black Yaksha for her command over black miasma. She also commands a golem instantiated through her powers.\n\nIt is said that her black miasma corrodes the flesh of the living, turning them into living statues.",
       "japanese": "魔族、死霊騎士＜レヴァナント＞\n死者に一時的に生命を与え操る能力を持つ『レイス』と呼ばれる高位魔族。\n\n『屍の王』と呼ばれる死霊卿、レイスロードに仕える死霊騎士＜レヴァナント＞の一角であり、黒い瘴気を操ることで黒夜叉と呼ばれている。\n自分の能力を具現化したゴーレムを使役する。\n\n彼女の黒い瘴気は、生者の肉体を蝕み、生きた石像に変えてしまうという。",
       "korean": "마족, 사령기사<레버넌트>\n죽은 자에게 일시적으로 생명을 부여해 조종하는 능력을 지닌 '레이스'라 불리는 고위 마족.\n\n시체의 왕이라 자칭하는 사령경 레이스 로드를 시중드는 사령기사<레버넌트>의 일각으로, 검은색 독기를 조종하여 흑야차라 불린다.\n자신의 능력을 구현화시킨 골렘을 사역한다.\n\n그녀의 검은 독기는 살아있는 자의 육체를 좀먹어 살아있는 석상으로 바꾸어 버린다고 한다.",
-      "chinese_simplified": "高级魔族——死灵骑士。\n来自能够暂时赋予死者生命，并操控死者的「死灵族」。\n\n侍奉自称为「尸王」——死灵卿「死灵王」的强大战士，因操纵黑色瘴气而被称为「黑夜叉」。\n可驱使具现化自身能力的傀儡。\n\n其黑色瘴气可侵蚀生者肉体，将其变为活石像。",
-      "chinese_traditional": "高級魔族——死靈騎士。\n來自能夠暫時賦予死者生命，並操控死者的「死靈族」。\n\n侍奉自稱為「屍王」——死靈卿「死靈王」的強大戰士，因操縱黑色瘴氣而被稱為「黑夜叉」。\n可驅使具現化自身能力的傀儡。\n\n其黑色瘴氣可侵蝕生者肉體，將其變為活石像。",
+      "chinese_simplified": "高级魔族——死灵骑士。来自能够暂时赋予死者生命，并操控死者的「死灵族」。\n\n侍奉着自称为「尸王」——死灵卿「死灵王」的强大战士，因操纵黑色瘴气而被称为「黑夜叉」。可驱使具现化自身能力的傀儡。\n\n其黑色瘴气可侵蚀生者肉体，并将其变为活石像。",
+      "chinese_traditional": "高級魔族——死靈騎士。來自能夠暫時賦予死者生命，並操控死者的「死靈族」。\n\n侍奉著自稱為「屍王」——死靈卿「死靈王」的強大戰士，因操縱黑色瘴氣而被稱為「黑夜叉」。可驅使具現化自身能力的傀儡。\n\n其黑色瘴氣可侵蝕生者肉體，並將其變為活石像。",
       "spanish": "Demonio, Caballero Vengador.\nUn demonio de alto rango conocido como un Espectro, capaz de otorgar temporalmente vida a los muertos y controlarlos.\n\nForma parte de los Caballeros Vengadores al servicio del Señor de los Cadáveres y es conocida como la Yasha Negra por su dominio sobre la energía maligna de color negro. También controla un gólem materializado a partir de sus propios poderes.\n\nSe dice que su energía maligna negra corroe el cuerpo de los seres vivos hasta convertirlos en estatuas vivientes."
     },
     "stats": {
@@ -72739,8 +72739,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
       "english": "A grotesque, otherworldly entity whose veiled face cannot be discerned, floating serenely in midair with no legs beneath the hem of its long coat.\n\nThough possessing the power to command the dead, it takes a spiritual form devoid of physical substance.\n\nOnly the censer-shaped cursed tool in its hand emits an eerie glow, pulsing like a living heart, through which it unleashes powerful Demon Realm magic.",
       "japanese": "ヴェールで顔を隠し、長いコートの下には足もなく浮遊する異形の存在。\n\n死者を操る権能を持つが、物理的な実体は存在しない、霊的な形を取っている。\n\n手に持った香炉型の呪具だけが、まるで生きた心臓が鳴るように奇怪な光を放ち、それを触媒として強力な魔界の魔法を振り回せる。",
       "korean": "베일에 가려진 얼굴은 형체를 분간할 수 없으며, 긴 코트 자락 아래로는 다리도 없이 허공을 유유히 부유하는 이형의 존재.\n\n망자를 조종하는 권능을 지녔으나, 물리적인 실체는 존재하지 않는 영적인 형태를 띠고 있다. \n\n오직 손에 든 향로 형태의 주구만이 살아있는 심장이 고동치듯 기괴한 빛을 내뿜으며, 이 개체는 향로를 촉매 삼아 강력한 마계의 마법을 휘두른다",
-      "chinese_simplified": "异形，脸部被面具遮住，完全无法辨认其形体，长袍下摆处也空空如也，在半空中悠然漂浮。\n\n拥有操控亡者的能力，但无物理层面的实体，形态类似于魂魄。\n\n全身唯有手中拿着的香炉状咒具，如鲜活的心脏般跳动，并散发出诡异光芒。其以香炉为触媒，施展强力的魔界法术。",
-      "chinese_traditional": "異形，臉部被面具遮住，完全無法辨認其形體，長袍下擺處也空空如也，在半空中悠然漂浮。\n\n擁有操控亡者的能力，但無物理層面的實體，形態類似魂魄。\n\n全身唯有手中拿著的香爐狀咒具，如鮮活的心臟般跳動，並散發出詭異光芒。其以香爐為觸媒，施展強力的魔界法術。",
+      "chinese_simplified": "异形，脸被面具遮住，完全无法辨认其形体，长袍下摆处也空空如也，在半空中悠然漂浮。\n\n拥有操控亡者的能力，但无物理层面的实体，形态类似于魂魄。\n\n全身唯有手中拿着的香炉状咒具，如鲜活的心脏般跳动，并散发出诡异光芒。其以香炉为触媒，施展强力的魔界法术。",
+      "chinese_traditional": "異形，臉被面具遮住，完全無法辨認其形體，長袍下擺處也空空如也，在半空中悠然漂浮。\n\n擁有操控亡者的能力，但無物理層面的實體，形態類似魂魄。\n\n全身唯有手中拿著的香爐狀咒具，如鮮活的心臟般跳動，並散發出詭異光芒。其以香爐為觸媒，施展強力的魔界法術。",
       "spanish": "Su rostro, oculto tras un velo, es imposible de distinguir, y bajo el largo abrigo no se ven piernas, como si esta extraña criatura flotara tranquilamente en el aire.\n\nPosee el poder de controlar a los muertos, pero carece de un cuerpo físico y existe en una forma puramente espiritual.\n\nEl único objeto tangible es el artefacto con forma de incensario que sostiene en la mano, el cual emite una luz siniestra que palpita como un corazón vivo. Esta criatura utiliza el incensario como catalizador para desatar poderosos hechizos del Reino Demoníaco."
     },
     "stats": {
@@ -73059,7 +73059,7 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         }
       }
     },
-    "skills_count": 3
+    "skills_count": 4
   },
   {
     "id": 214,
@@ -78551,12 +78551,12 @@ export const TAIMANIN_SQUAD_CHARACTERS =
   },
   {
     "id": 230,
-    "name": "Infested Soldier M-01",
+    "name": "Infested Soldier F-01",
     "names": {
-      "english": "Infested Soldier M-01",
-      "japanese": "インフェステッドソルジャー・M-01"
+      "english": "Infested Soldier F-01",
+      "japanese": "インフェステッドソルジャー・F-01"
     },
-    "slug": "infested-soldier-m-01",
+    "slug": "infested-soldier-f-01",
     "rarity": "R+",
     "rarity_name": "",
     "element": "Power",
@@ -78567,12 +78567,12 @@ export const TAIMANIN_SQUAD_CHARACTERS =
     "icon": "230_Gsoldiermod1",
     "lore": {
       "key": "Tbl_Unit_Desc_230",
-      "english": "A former UFS Personal Powered Exoskeleton Unit agent, now reanimated from death by the Revenant's miasma and controlled as a soulless puppet.\n\nGlistening red masses of flesh have metastasized like cancer cells across the high-tech powered exoskeleton, covering its entire body. In place of severed neural signals, grotesque red eyeballs sprouting throughout the fleshy growth forcefully drive the suit's precision hydraulic actuators.\n\nIn particular, the right arm, which is completely swallowed by the twisted flesh, has hideously mutated into a massive blade of organic bone that tears the living to shreds.",
-      "japanese": "死霊騎士の瘴気によって蘇り、魂のない人形として使われている、米連のパーソナル強化外骨格部隊所属だったエージェント。\n\n先端の強化外骨格の上に赤い肉塊が癌細胞の様に増殖して全身を覆い、途切れた神経信号の代わりに肉塊に生えた奇怪な赤い目が精密油圧式アクチュエーターを強制駆動している。\n\n歪んだ肉に完全に飲み込まれてしまった右腕は、生きた者を千切る巨大な骨の刃の形に変形されている。",
-      "korean": "사령기사의 독기에 의해 죽음에서 일어나, 영혼 없는 인형으로서 부려지고 있는 미연의 퍼스널 강화외골격 부대 소속이었던 요원\n\n첨단 강화외골격 위로 붉게 번들거리는 육괴가 암세포처럼 증식하여 온몸을 뒤덮고 있으며, 차갑게 끊어진 신경 신호를 대신해 육괴 곳곳에 돋아난 기괴한 붉은 눈동자들이 정밀 유압식 액추에이터를 강제로 구동하고 있다. \n\n특히 뒤틀린 육괴에 완전히 삼켜진 오른팔은 거대한 유기물 뼈 칼날 형태로 흉측하게 변형되어 살아있는 자를 찢어발긴다.",
-      "chinese_simplified": "生前曾是美联个人强化外骨骼部队所属特工。因死灵骑士的瘴气而从死亡中复苏，以无灵魂的傀儡状态被操纵驱使。\n\n在尖端强化外骨骼的表面，血红色的肉块如恶性肿瘤般增殖覆盖全身，遍布于其上的怪异暗红眼珠取代了断裂的神经信号，强制驱动精密油压致动器。\n\n特别是其被扭曲肉块完全吞噬的右臂，已异变为巨大而锋利的骨刃形态，能将生者残忍撕碎。",
-      "chinese_traditional": "生前曾是美聯個人強化外骨骼部隊所屬特工。因死靈騎士的瘴氣而從死亡中復甦，以無靈魂的傀儡狀態被操縱驅使。\n\n在尖端強化外骨骼的表面，血紅色的肉塊如惡性腫瘤般增殖覆蓋全身，遍布於其上的怪異暗紅眼珠取代了斷裂的神經信號，強制驅動精密油壓致動器。\n\n特別是其被扭曲肉塊完全吞噬的右臂，已異變為巨大而鋒利的骨刃形態，能將生者殘忍撕碎。",
-      "spanish": "Un agente que pertenecía a la unidad de exoesqueletos de combate personalizados de la UFS y que, tras ser devuelto de la muerte por el miasma de una Caballera Espectral, ahora es utilizado como una marioneta sin alma.\n\nSobre su avanzado exoesqueleto de combate, una masa de carne rojiza y brillante prolifera como células cancerosas hasta cubrir todo su cuerpo. En lugar de las señales nerviosas ya extintas, grotescos ojos rojos que brotan por toda la masa de carne fuerzan el funcionamiento de los actuadores hidráulicos de precisión.\n\nEn particular, su brazo derecho, completamente devorado por la retorcida masa de carne, se ha deformado grotescamente hasta convertirse en una enorme cuchilla de hueso orgánico con la que despedaza a los vivos."
+      "english": "A former UFS Personal Powered Exoskeleton Unit agent, now reanimated from death by the Revenant's miasma and controlled as a soulless puppet.\n\nGlistening red masses of flesh have metastasized like cancer cells across the high-tech powered exoskeleton, covering its entire body. In place of severed neural signals, grotesque red eyeballs sprouting throughout the fleshy growths forcibly drive the precision hydraulic actuators.\n\nIn particular, the twisted flesh, hideously intertwined with the right arm holding the gun barrel, immediately aims and pierces through the living the moment it detects them.",
+      "japanese": "死霊騎士の瘴気によって蘇り、魂のない人形として使われている、米連のパーソナル強化外骨格部隊所属だったエージェント。\n\n先端の強化外骨格の上に赤い肉塊が癌細胞の様に増殖して全身を覆い、途切れた神経信号の代わりに肉塊に生えた奇怪な赤い目が精密油圧式アクチュエーターを強制駆動している。\n\n銃を持っていた右腕に絡み歪んだ肉の塊は、生きた者を捕捉すると迷わず銃口を向けて貫いてしまう。",
+      "korean": "사령기사의 독기에 의해 죽음에서 일어나, 영혼 없는 인형으로서 부려지고 있는 미연의 퍼스널 강화외골격 부대 소속이었던 요원.\n\n첨단 강화외골격 위로 붉게 번들거리는 육괴가 암세포처럼 증식하여 온몸을 뒤덮고 있으며, 차갑게 끊어진 신경 신호를 대신해 육괴 곳곳에 돋아난 기괴한 붉은 눈동자들이 정밀 유압식 액추에이터를 강제로 구동하고 있다.\n\n특히 총신을 들고 있던 오른팔과 흉측하게 뒤엉킨 뒤틀린 육괴는, 산 자를 포착하는 순간 지체 없이 총구를 겨누어 꿰뚫어 버린다.",
+      "chinese_simplified": "生前曾是美联个人强化外骨骼部队所属特工。因死灵骑士的瘴气而从死亡中复苏，以无灵魂的傀儡状态被操纵驱使。\n\n在尖端强化外骨骼的表面，血红色的肉块如恶性肿瘤般增殖覆盖全身，遍布于其上的怪异暗红眼珠取代了断裂的神经信号，强制驱动精密油压致动器。\n\n特别是曾提枪上阵的右臂，现已被扭曲肉块缠绕，能在捕捉到生者的瞬间毫无迟疑地瞄准目标，并将之射杀。",
+      "chinese_traditional": "生前曾是美聯個人強化外骨骼部隊所屬特工。因死靈騎士的瘴氣而從死亡中復甦，以無靈魂的傀儡狀態被操縱驅使。\n\n在尖端強化外骨骼的表面，血紅色的肉塊如惡性腫瘤般增殖覆蓋全身，遍布於其上的怪異暗紅眼珠取代了斷裂的神經信號，強制驅動精密油壓致動器。\n\n特別是曾提槍上陣的右臂，現已被扭曲肉塊纏繞，能在捕捉到生者的瞬間毫無遲疑地瞄準目標，並將之射殺。",
+      "spanish": "Un agente que pertenecía a la unidad de exoesqueletos de combate personalizados de la UFS y que, tras ser devuelto de la muerte por el miasma de una Caballera Espectral, ahora es utilizado como una marioneta sin alma.\n\nSobre su avanzado exoesqueleto de combate, una masa de carne rojiza y brillante prolifera como células cancerosas hasta cubrir todo su cuerpo. En lugar de las señales nerviosas ya extintas, grotescos ojos rojos que brotan por toda la masa de carne fuerzan el funcionamiento de los actuadores hidráulicos de precisión.\n\nEn particular, la retorcida masa de carne que se ha entrelazado grotescamente con el brazo derecho que sostenía el arma apunta el cañón sin vacilar en cuanto detecta a un ser vivo y lo atraviesa con sus disparos."
     },
     "stats": {
       "HP": 23963,
@@ -78894,12 +78894,12 @@ export const TAIMANIN_SQUAD_CHARACTERS =
   },
   {
     "id": 231,
-    "name": "Infested Soldier F-01",
+    "name": "Infested Soldier M-01",
     "names": {
-      "english": "Infested Soldier F-01",
-      "japanese": "インフェステッドソルジャー・F-01"
+      "english": "Infested Soldier M-01",
+      "japanese": "インフェステッドソルジャー・M-01"
     },
-    "slug": "infested-soldier-f-01",
+    "slug": "infested-soldier-m-01",
     "rarity": "R+",
     "rarity_name": "",
     "element": "Agility",
@@ -78910,12 +78910,12 @@ export const TAIMANIN_SQUAD_CHARACTERS =
     "icon": "231_Gsoldiermod2",
     "lore": {
       "key": "Tbl_Unit_Desc_231",
-      "english": "A former UFS Personal Powered Exoskeleton Unit agent, now reanimated from death by the Revenant's miasma and controlled as a soulless puppet.\n\nGlistening red masses of flesh have metastasized like cancer cells across the high-tech powered exoskeleton, covering its entire body. In place of severed neural signals, grotesque red eyeballs sprouting throughout the fleshy growths forcibly drive the precision hydraulic actuators.\n\nIn particular, the twisted flesh, hideously intertwined with the right arm holding the gun barrel, immediately aims and pierces through the living the moment it detects them.",
-      "japanese": "死霊騎士の瘴気によって蘇り、魂のない人形として使われている、米連のパーソナル強化外骨格部隊所属だったエージェント。\n\n先端の強化外骨格の上に赤い肉塊が癌細胞の様に増殖して全身を覆い、途切れた神経信号の代わりに肉塊に生えた奇怪な赤い目が精密油圧式アクチュエーターを強制駆動している。\n\n銃を持っていた右腕に絡み歪んだ肉の塊は、生きた者を捕捉すると迷わず銃口を向けて貫いてしまう。",
-      "korean": "사령기사의 독기에 의해 죽음에서 일어나, 영혼 없는 인형으로서 부려지고 있는 미연의 퍼스널 강화외골격 부대 소속이었던 요원.\n\n첨단 강화외골격 위로 붉게 번들거리는 육괴가 암세포처럼 증식하여 온몸을 뒤덮고 있으며, 차갑게 끊어진 신경 신호를 대신해 육괴 곳곳에 돋아난 기괴한 붉은 눈동자들이 정밀 유압식 액추에이터를 강제로 구동하고 있다.\n\n특히 총신을 들고 있던 오른팔과 흉측하게 뒤엉킨 뒤틀린 육괴는, 산 자를 포착하는 순간 지체 없이 총구를 겨누어 꿰뚫어 버린다.",
-      "chinese_simplified": "生前曾是美联个人强化外骨骼部队所属特工。因死灵骑士的瘴气而从死亡中复苏，以无灵魂的傀儡状态被操纵驱使。\n\n在尖端强化外骨骼的表面，血红色的肉块如恶性肿瘤般增殖覆盖全身，遍布于其上的怪异暗红眼珠取代了断裂的神经信号，强制驱动精密油压致动器。\n\n特别是曾提枪上阵的右臂，已被扭曲肉块缠绕，能在捕捉到生者的瞬间毫无迟疑地瞄准目标，并将之射杀。",
-      "chinese_traditional": "生前曾是美聯個人強化外骨骼部隊所屬特工。因死靈騎士的瘴氣而從死亡中復甦，以無靈魂的傀儡狀態被操縱驅使。\n\n在尖端強化外骨骼的表面，血紅色的肉塊如惡性腫瘤般增殖覆蓋全身，遍布於其上的怪異暗紅眼珠取代了斷裂的神經信號，強制驅動精密油壓致動器。\n\n特別是曾提槍上陣的右臂，已被扭曲肉塊纏繞，能在捕捉到生者的瞬間毫無遲疑地瞄準目標，並將之射殺。",
-      "spanish": "Un agente que pertenecía a la unidad de exoesqueletos de combate personalizados de la UFS y que, tras ser devuelto de la muerte por el miasma de una Caballera Espectral, ahora es utilizado como una marioneta sin alma.\n\nSobre su avanzado exoesqueleto de combate, una masa de carne rojiza y brillante prolifera como células cancerosas hasta cubrir todo su cuerpo. En lugar de las señales nerviosas ya extintas, grotescos ojos rojos que brotan por toda la masa de carne fuerzan el funcionamiento de los actuadores hidráulicos de precisión.\n\nEn particular, la retorcida masa de carne que se ha entrelazado grotescamente con el brazo derecho que sostenía el arma apunta el cañón sin vacilar en cuanto detecta a un ser vivo y lo atraviesa con sus disparos."
+      "english": "A former UFS Personal Powered Exoskeleton Unit agent, now reanimated from death by the Revenant's miasma and controlled as a soulless puppet.\n\nGlistening red masses of flesh have metastasized like cancer cells across the high-tech powered exoskeleton, covering its entire body. In place of severed neural signals, grotesque red eyeballs sprouting throughout the fleshy growth forcefully drive the suit's precision hydraulic actuators.\n\nIn particular, the right arm, which is completely swallowed by the twisted flesh, has hideously mutated into a massive blade of organic bone that tears the living to shreds.",
+      "japanese": "死霊騎士の瘴気によって蘇り、魂のない人形として使われている、米連のパーソナル強化外骨格部隊所属だったエージェント。\n\n先端の強化外骨格の上に赤い肉塊が癌細胞の様に増殖して全身を覆い、途切れた神経信号の代わりに肉塊に生えた奇怪な赤い目が精密油圧式アクチュエーターを強制駆動している。\n\n歪んだ肉に完全に飲み込まれてしまった右腕は、生きた者を千切る巨大な骨の刃の形に変形されている。",
+      "korean": "사령기사의 독기에 의해 죽음에서 일어나, 영혼 없는 인형으로서 부려지고 있는 미연의 퍼스널 강화외골격 부대 소속이었던 요원\n\n첨단 강화외골격 위로 붉게 번들거리는 육괴가 암세포처럼 증식하여 온몸을 뒤덮고 있으며, 차갑게 끊어진 신경 신호를 대신해 육괴 곳곳에 돋아난 기괴한 붉은 눈동자들이 정밀 유압식 액추에이터를 강제로 구동하고 있다. \n\n특히 뒤틀린 육괴에 완전히 삼켜진 오른팔은 거대한 유기물 뼈 칼날 형태로 흉측하게 변형되어 살아있는 자를 찢어발긴다.",
+      "chinese_simplified": "生前曾是美联个人强化外骨骼部队所属特工。因死灵骑士的瘴气而从死亡中复苏，以无灵魂的傀儡状态被操纵驱使。\n\n在尖端强化外骨骼的表面，血红色的肉块如恶性肿瘤般增殖覆盖全身，遍布于其上的怪异暗红眼珠取代了断裂的神经信号，强制驱动精密油压致动器。\n\n特别是其被扭曲肉块完全吞噬的右臂，现已异变为巨大而锋利的骨刃形态，能将生者残忍撕碎。",
+      "chinese_traditional": "生前曾是美聯個人強化外骨骼部隊所屬特工。因死靈騎士的瘴氣而從死亡中復甦，以無靈魂的傀儡狀態被操縱驅使。\n\n在尖端強化外骨骼的表面，血紅色的肉塊如惡性腫瘤般增殖覆蓋全身，遍布於其上的怪異暗紅眼珠取代了斷裂的神經信號，強制驅動精密油壓致動器。\n\n特別是其被扭曲肉塊完全吞噬的右臂，現已異變為巨大而鋒利的骨刃形態，能將生者殘忍撕碎。",
+      "spanish": "Un agente que pertenecía a la unidad de exoesqueletos de combate personalizados de la UFS y que, tras ser devuelto de la muerte por el miasma de una Caballera Espectral, ahora es utilizado como una marioneta sin alma.\n\nSobre su avanzado exoesqueleto de combate, una masa de carne rojiza y brillante prolifera como células cancerosas hasta cubrir todo su cuerpo. En lugar de las señales nerviosas ya extintas, grotescos ojos rojos que brotan por toda la masa de carne fuerzan el funcionamiento de los actuadores hidráulicos de precisión.\n\nEn particular, su brazo derecho, completamente devorado por la retorcida masa de carne, se ha deformado grotescamente hasta convertirse en una enorme cuchilla de hueso orgánico con la que despedaza a los vivos."
     },
     "stats": {
       "HP": 40610,
@@ -79256,8 +79256,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
       "english": "A former UFS Personal Powered Exoskeleton Unit special agent, now reanimated from death by the Revenant's miasma and controlled as a soulless puppet.\n\nEncroached upon by the miasma, the powered exoskeleton has been stained a dark crimson. The miasma residing within forcibly drives the precision hydraulic actuators in place of the cold, lifeless body.\n\nIn particular, the shock-absorbing armor, once capable of taking any firepower head-on, has fused with the twisted miasma. Utilizing its overwhelming durability, it ruthlessly charges and crushes the living the moment it catches sight of them.",
       "japanese": "死霊騎士の瘴気によって蘇り、魂のない人形として使われている、米連のパーソナル強化外骨格部隊所属だったエージェント。\n\n先端の強化外骨格の上に赤い肉塊が癌細胞の様に増殖して全身を覆い、途切れた神経信号の代わりに肉塊に生えた奇怪な赤い目が精密油圧式アクチュエーターを強制駆動している。\n\nどんな火力も全身で受け止められた衝撃吸収装甲は歪んだ瘴気と融合して圧倒的な硬さを持ち、生きた者を捕捉すると容赦なく突撃して踏み潰してしまう。",
       "korean": "사령기사의 독기에 의해 죽음에서 일어나, 영혼 없는 인형으로서 부려지고 있는 미연의 퍼스널 강화외골격 부대 소속이었던 특수 요원.\n\n독기에 잠식된 강화외골격은 검붉게 물들었으며, 그 안에 깃든 독기가 차갑게 식은 육체를 대신해 정밀 유압식 액추에이터를 강제로 구동하고 있다.\n\n특히 어떠한 화력도 온몸으로 받아내던 충격 흡수 장갑은 뒤틀린 독기와 융합되어, 압도적인 견고함을 바탕으로 산 자를 포착하는 순간 무자비하게 돌격하여 짓뭉개 버린다.",
-      "chinese_simplified": "生前曾是美联个人强化外骨骼部队所属特工。因死灵骑士的瘴气而从死亡中复苏，以无灵魂的傀儡状态被操纵驱使。\n\n被瘴气蚕食的强化外骨骼表面已呈暗红色，内部凝聚的瘴气取代了冰冷肉身，强制驱动精密油压致动器。\n\n特别是能以全身抵挡强大火力的冲击吸收装甲，与邪恶瘴气融合后展现出压倒性的坚固特质，能在捕捉到生者的瞬间无情突击，将之碾压殆尽。",
-      "chinese_traditional": "生前曾是美聯個人強化外骨骼部隊所屬特工。因死靈騎士的瘴氣而從死亡中復甦，以無靈魂的傀儡狀態被操縱驅使。\n\n被瘴氣蠶食的強化外骨骼表面已呈現暗紅色，內部凝聚的瘴氣取代了冰冷肉身，強制驅動精密油壓致動器。\n\n特別是能以全身抵擋強大火力的衝擊吸收裝甲，與邪惡瘴氣融合後展現出壓倒性的堅固特質，能在捕捉到生者的瞬間無情突擊，將之碾壓殆盡。",
+      "chinese_simplified": "生前曾是美联个人强化外骨骼部队所属特工。因死灵骑士的瘴气而从死亡中复苏，以无灵魂的傀儡状态被操纵驱使。\n\n被瘴气蚕食的强化外骨骼表面已呈暗红色，内部凝聚的瘴气取代了冰冷肉身，强制驱动精密油压致动器。\n\n特别是其能以全身抵挡强大火力的冲击吸收装甲，与邪恶瘴气融合后展现出压倒性的坚固特质，能在捕捉到生者的瞬间无情突击，将之碾压殆尽。",
+      "chinese_traditional": "生前曾是美聯個人強化外骨骼部隊所屬特工。因死靈騎士的瘴氣而從死亡中復甦，以無靈魂的傀儡狀態被操縱驅使。\n\n被瘴氣蠶食的強化外骨骼表面已呈現暗紅色，內部凝聚的瘴氣取代了冰冷肉身，強制驅動精密油壓致動器。\n\n特別是其能以全身抵擋強大火力的衝擊吸收裝甲，與邪惡瘴氣融合後展現出壓倒性的堅固特質，能在捕捉到生者的瞬間無情突擊，將之碾壓殆盡。",
       "spanish": "Un agente especial que pertenecía a la unidad de exoesqueletos de combate personalizados de la UFS y que, tras ser devuelto de la muerte por el miasma de una Caballera Espectral, ahora es utilizado como una marioneta sin alma.\n\nEl exoesqueleto de combate, corrompido por el miasma, se ha teñido de un rojo oscuro, y el miasma que habita en su interior fuerza el funcionamiento de los actuadores hidráulicos de precisión en lugar del cuerpo ya frío y sin vida.\n\nEn particular, la armadura de absorción de impactos, diseñada para resistir todo tipo de ataques, se ha fusionado con el miasma retorcido. Gracias a su abrumadora resistencia, en cuanto detecta a un ser vivo, carga contra él sin piedad y lo aplasta."
     },
     "stats": {
@@ -79599,8 +79599,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
       "english": "A former UFS Personal Powered Exoskeleton Unit special agent, now reanimated from death by the Revenant's miasma and controlled as a soulless puppet.\n\nEncroached upon by the miasma, the powered exoskeleton has turned a dark green, with eerie green poison pustules sprouting across its surface. The miasma residing within forcibly drives the precision hydraulic actuators in place of the cold, lifeless body.\n\nIn particular, the shock-absorbing armor, once capable of taking any firepower head-on, has fused with the twisted miasma. Utilizing its overwhelming durability, it ruthlessly charges and crushes the living the moment it catches sight of them.",
       "japanese": "死霊騎士の瘴気によって蘇り、魂のない人形として使われている、米連のパーソナル強化外骨格部隊所属だったエージェント。\n\n瘴気に呑まれて暗い緑色に変わった強化外骨格の上に毒胞が生え、その中の瘴気が冷たい肉体の代わりに精密油圧式アクチュエーターを強制駆動している。\n\nどんな火力も全身で受け止められた衝撃吸収装甲は歪んだ瘴気と融合して圧倒的な硬さを持ち、生きた者を捕捉すると容赦なく突撃して踏み潰してしまう。",
       "korean": "사령기사의 독기에 의해 죽음에서 일어나, 영혼 없는 인형으로서 부려지고 있는 미연의 퍼스널 강화외골격 부대 소속이었던 특수 요원.\n\n독기에 잠식되어 암록색으로 변해버린 강화외골격 위로 기괴한 초록빛 독포들이 피어오르고 있으며, 그 안에 깃든 독기가 차갑게 식은 육체를 대신해 정밀 유압식 액추에이터를 강제로 구동하고 있다.\n\n특히 어떠한 화력도 온몸으로 받아내던 충격 흡수 장갑은 뒤틀린 독기와 융합되어, 압도적인 견고함을 바탕으로 산 자를 포착하는 순간 무자비하게 돌격하여 짓뭉개 버린다.",
-      "chinese_simplified": "生前曾是美联个人强化外骨骼部队所属特工。因死灵骑士的瘴气而从死亡中复苏，以无灵魂的傀儡状态被操纵驱使。\n\n被瘴气蚕食的强化外骨骼表面已呈暗绿色，其上遍布怪异的绿色毒胞，内部凝聚的瘴气取代了冰冷肉身，强制驱动精密油压致动器。\n\n特别是能以全身抵挡强大火力的冲击吸收装甲，与邪恶瘴气融合后展现出压倒性的坚固特质，能在捕捉到生者的瞬间无情突击，将之碾压殆尽。",
-      "chinese_traditional": "生前曾是美聯個人強化外骨骼部隊所屬特工。因死靈騎士的瘴氣而從死亡中復甦，以無靈魂的傀儡狀態被操縱驅使。\n\n被瘴氣蠶食的強化外骨骼表面已呈現暗綠色，其上遍布怪異的綠色毒胞，內部凝聚的瘴氣取代了冰冷肉身，強制驅動精密油壓致動器。\n\n特別是能以全身抵擋強大火力的衝擊吸收裝甲，與邪惡瘴氣融合後展現出壓倒性的堅固特質，能在捕捉到生者的瞬間無情突擊，將之碾壓殆盡。",
+      "chinese_simplified": "生前曾是美联个人强化外骨骼部队所属特工。因死灵骑士的瘴气而从死亡中复苏，以无灵魂的傀儡状态被操纵驱使。\n\n被瘴气蚕食的强化外骨骼表面已呈暗绿色，其上遍布怪异的绿色毒胞，内部凝聚的瘴气取代了冰冷肉身，强制驱动精密油压致动器。\n\n特别是其能以全身抵挡强大火力的冲击吸收装甲，与邪恶瘴气融合后展现出压倒性的坚固特质，能在捕捉到生者的瞬间无情突击，将之碾压殆尽。",
+      "chinese_traditional": "生前曾是美聯個人強化外骨骼部隊所屬特工。因死靈騎士的瘴氣而從死亡中復甦，以無靈魂的傀儡狀態被操縱驅使。\n\n被瘴氣蠶食的強化外骨骼表面已呈現暗綠色，其上遍布怪異的綠色毒胞，內部凝聚的瘴氣取代了冰冷肉身，強制驅動精密油壓致動器。\n\n特別是其能以全身抵擋強大火力的衝擊吸收裝甲，與邪惡瘴氣融合後展現出壓倒性的堅固特質，能在捕捉到生者的瞬間無情突擊，將之碾壓殆盡。",
       "spanish": "Un agente especial que pertenecía a la unidad de exoesqueletos de combate personalizados de la UFS y que, tras ser devuelto de la muerte por el miasma de una Caballera Espectral, ahora es utilizado como una marioneta sin alma.\n\nSobre el exoesqueleto de combate, que se ha vuelto verde oscuro tras ser corrompido por el miasma, brotan grotescas bolsas de veneno de un intenso color verde. El miasma que habita en su interior fuerza el funcionamiento de los actuadores hidráulicos de precisión en lugar del cuerpo ya frío y sin vida.\n\nEn particular, la armadura de absorción de impactos, diseñada para resistir todo tipo de ataques, se ha fusionado con el miasma retorcido. Gracias a su abrumadora resistencia, en cuanto detecta a un ser vivo, carga contra él sin piedad y lo aplasta."
     },
     "stats": {
@@ -85428,7 +85428,7 @@ export const TAIMANIN_SQUAD_CHARACTERS =
     "lore": {
       "key": "Tbl_Unit_Desc_250",
       "english": "Mizuki Shiranui [Kimono]",
-      "japanese": "水城不知火【着物】",
+      "japanese": "対魔忍、水城ゆきかぜの母親。ゆきかぜが産まれてからは一時期危険な任務から離れ、井河アサギの相談役を務めていた。しかし、ある日夫が任務で亡くなってしまい、現場に復帰せざるを得なかった。自らは「昔に比べれば腕が鈍ってる」とよく言っているものの、その実力は最強の対魔忍ごと井河アサギに匹敵すると言われ、「幻影の対魔忍」として闇の存在から恐れられている。\n\n水遁の術使い。「幻影陣」は水遁使いの中でも極めて希少な技で、水を巧妙に操り幻影を生み出す能力である。幻影を身代わりに攻撃を回避したり、幻影と本体で敵を挟み撃ちにするなど、攻防両面で有効活用できる。\n\n대마인의 참모에게 새해의 시작이란 그리 한가로운 시기가 아니다. 남들이 연휴의 평온을 만끽할 때도 정초부터 산더미 같은 서류와 씨름하던 그녀는, 유키카제의 뇌격으로 정화한 파마의 화살을 챙겨 들고 정갈한 예복으로 갈아입은 뒤 총대장 아사기와 함께 신사를 찾는다.\n\n차가운 겨울 공기 속에서도 경건하게 파마의 화살을 봉납하는 아사기의 곁에는, 온화한 미소를 띤 채 그녀를 보좌하는 시라누이가 늘 그렇듯 함께였다. 그렇게 시라누이는 올 한 해도 대마인 동료들과 모두가 무사하기를 마음 깊이 기원한다.",
       "korean": "대마인, 미즈키 유키카제의 어머니. 유키카제가 태어나면서부터는 일시적으로 위험한 임무에서 벗어나, 이가와 아사기의 조언자 역할을 해 왔다. 하지만, 어느 날 남편이 임무 중 사망해 버리며, 현장에 복귀하게 되었다.\n\n자기 말로는 '현역 시절에 비해 감이 죽었다'고 자주 말하지만, 그 실력은 최강의 대마인, 이가와 아사기에 필적한다고 일컬어지며, \"환영의 대마인\"이라 불리며 어둠의 존재들에게 두려움의 대상이 되고 있다.\n\n수둔술사. \"환영진\"은 수둔술사 중에서도 매우 희소한 기술로, 물을 교묘하게 조종하여 환영을 만들어내는 능력이다. 환영을 방패 삼아 공격을 피하거나, 환영과 본체로 적을 협공하는 등, 공방 양면으로 유용하게 활용할 수 있다.\n\n대마인의 참모에게 새해의 시작이란 그리 한가로운 시기가 아니다. 남들이 연휴의 평온을 만끽할 때도 정초부터 산더미 같은 서류와 씨름하던 그녀는, 유키카제의 뇌격으로 정화한 파마의 화살을 챙겨 들고 정갈한 예복으로 갈아입은 뒤 총대장 아사기와 함께 신사를 찾는다.\n\n차가운 겨울 공기 속에서도 경건하게 파마의 화살을 봉납하는 아사기의 곁에는, 온화한 미소를 띤 채 그녀를 보좌하는 시라누이가 늘 그렇듯 함께였다. 그렇게 시라누이는 올 한 해도 대마인 동료들과 모두가 무사하기를 마음 깊이 기원한다.",
       "chinese_simplified": "水城不知火[和服]",
       "chinese_traditional": "水城不知火[和服]",
@@ -85771,7 +85771,7 @@ export const TAIMANIN_SQUAD_CHARACTERS =
     "lore": {
       "key": "Tbl_Unit_Desc_251",
       "english": "Mizuki Yukikaze [Kimono]",
-      "japanese": "水城ゆきかぜ【着物】",
+      "japanese": "対魔忍、五車学園の生徒。新世代の戦力として期待されて、学生の身分にも関わらず任務に出ることもよくある。任務では先輩の秋山凜子とコンビを組むことが多く、忍法による稲妻の弾丸で敵を打ち倒す姿から“雷撃の対魔忍”の異名を持つ。\n \n勝ち気で負けず嫌い、プライドの高さが玉にキズ。だが、実は人見知りが激しい模様。凜子の弟で幼馴染の秋山達郎とは両想いの間柄だが、恋愛関係に進展できないのが悩み。\n \n雷を操る忍法「雷遁の術」の使い手。攻撃系忍法では最強の火力と言われている術で、その中でもゆきかぜの雷遁はあまりにも強すぎるため、二丁拳銃型のリミッター“ライトニング・シューター”を触媒として制御している。\n\n시라누이의 부탁으로 정월 새벽부터 자신의 뇌격으로 화살을 깨끗이 정화하는 유키카제.\n\n그렇게 정성껏 준비한 화살을 시라누이에게 전달하고는, 아사기를 향하는 그녀의 뒷모습을 밝게 배웅한다. 자신이 정성을 다해 준비한 파마의 화살이 올 한 해도 모두를 지켜주기를 활기찬 미소로 기원하면서...",
       "korean": "대마인, 오차 학원의 학생. 신세대의 전력으로 기대받고 있어, 학생 신분에도 불구하고 임무에 나서는 경우도 자주 있다. 임무에서는 선배인 아키야마 린코와 콤비를 맺는 경우가 많으며, 인법을 통한 번개 탄환으로 적을 쏘아 물리치는 모습에서 '뇌격의 대마인'이라는 이명을 얻었다.\n\n당차고 지기 싫어하며, 프라이드가 높은 게 옥에 티지만, 실은 낯가림을 많이 타는 모양. 린코의 남동생이자 소꿉친구인 아키야마 타츠로와는 서로 짝사랑하는 관계지만, 연애 관계에 진전이 없는 게 고민거리.\n\n번개를 조종하는 인법 \"뇌둔의 술\"의 구사자. 공격계 인법 중에서는 최강의 화력이라 불리는 술법으로, 그 중에서도 유키카제의 뇌둔은 너무나도 강력한 나머지, 쌍권총형 리미터 '라이트닝 슈터'를 촉매로 사용해 제어하고 있다.\n\n시라누이의 부탁으로 정월 새벽부터 자신의 뇌격으로 화살을 깨끗이 정화하는 유키카제.\n\n그렇게 정성껏 준비한 화살을 시라누이에게 전달하고는, 아사기를 향하는 그녀의 뒷모습을 밝게 배웅한다. 자신이 정성을 다해 준비한 파마의 화살이 올 한 해도 모두를 지켜주기를 활기찬 미소로 기원하면서...",
       "chinese_simplified": "水城雪风[和服]",
       "chinese_traditional": "水城雪風[和服]",
@@ -86114,7 +86114,7 @@ export const TAIMANIN_SQUAD_CHARACTERS =
     "lore": {
       "key": "Tbl_Unit_Desc_252",
       "english": "Igawa Asagi [Kimono]",
-      "japanese": "井河アサギ【着物】",
+      "japanese": "対魔忍を率いる総隊長にして最強の対魔忍と目されている正義のくノー。政府によって設立された対魔忍養成学校・五車学園の校長を務めている。\n\n天才的な剣術と体術、人知を超える光速のスピードが武器で、とある任務にて忍法“隼の術”の極意を体得している。得物は忍者刀。\n\n異能系忍法「隼の術」の使い手。1秒の間だけ五感五体を強化させ、6秒ほどの時間のように行動できる。アサギには周囲の動きがスローモーションのように見え、周囲の者からはアサギが光のようなスピードで行動しているように見える。隼の術は心身に激しい消耗を伴うため、一度に何度も能力を解放する事はできない。\n\n대마인을 이끄는 총대장에게 정월 연휴란 온전한 휴식을 의미하지 않는다. 새해 벽두부터 공식적인 신년 인사와 쌓여있는 현안들로 분주하게 지내던 그녀는, 시라누이가 찾아오자 잠시 업무를 멈춘 후, 정갈한 예복으로 갈아입은 뒤 함께 신사를 찾는다.\n\n차가운 겨울 공기 속에서도 흐트러짐 없는 모습으로 시라누이가 정성껏 준비해준 파마의 화살을 봉납하며, 올 한 해도 대마인 동료들과 모두가 무사하기를 마음 깊이 기원한다.",
       "korean": "대마인을 통솔하는 총대장이자 최강의 대마인으로서 주목받는 정의의 쿠노이치. 정부에 의해 설립된 대마인 양성 학교 '오차 학원'의 교장직을 맡고 있다.\n \n천재적인 검술과 체술, 일반인의 인식을 뛰어넘는  광속의 스피드가 무기이며, 어떠한 임무를 계기로  인법 '매의 술'의 극의를 체득하였다. 주 무장은 닌자도.\n \n이능계 인법 \"매의 술\"의 구사자. 1초 동안 오감과 신체능력을 강화하여, 6초 정도의  시간처럼 행동할 수 있다. 아사기에게는 주변의 움직임이 슬로 모션처럼 보이며, 주변에서는 아사기가 빛처럼 빠르게 움직이는 것처럼 보인다. 매의 술은 심신에 극심한 부담을 주기 때문에, 한 번에 몇 번이고 사용할 수는 없다.\n\n대마인을 이끄는 총대장에게 정월 연휴란 온전한 휴식을 의미하지 않는다. 새해 벽두부터 공식적인 신년 인사와 쌓여있는 현안들로 분주하게 지내던 그녀는, 시라누이가 찾아오자 잠시 업무를 멈춘 후, 정갈한 예복으로 갈아입은 뒤 함께 신사를 찾는다.\n\n차가운 겨울 공기 속에서도 흐트러짐 없는 모습으로 시라누이가 정성껏 준비해준 파마의 화살을 봉납하며, 올 한 해도 대마인 동료들과 모두가 무사하기를 마음 깊이 기원한다.",
       "chinese_simplified": "井河阿莎姬[和服]",
       "chinese_traditional": "井河淺蔥[和服]",
@@ -88180,8 +88180,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
     },
     "stats": {
       "HP": 42787,
-      "ATK": 2288,
-      "DEF": 2063,
+      "ATK": 2933,
+      "DEF": 1418,
       "SPD": 84,
       "CRATE": 75,
       "CDMG": 650,
@@ -88191,8 +88191,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
     },
     "base_stats": {
       "HP": 23628,
-      "ATK": 1253,
-      "DEF": 1145,
+      "ATK": 1611,
+      "DEF": 787,
       "SPD": 84,
       "CRATE": 50,
       "CDMG": 575,
@@ -88342,8 +88342,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         "max_level": 10,
         "stats": {
           "HP": 26520,
-          "ATK": 1406,
-          "DEF": 1285,
+          "ATK": 1808,
+          "DEF": 883,
           "SPD": 84,
           "CRATE": 50,
           "CDMG": 575,
@@ -88368,8 +88368,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         "max_level": 20,
         "stats": {
           "HP": 29733,
-          "ATK": 1576,
-          "DEF": 1440,
+          "ATK": 2027,
+          "DEF": 990,
           "SPD": 84,
           "CRATE": 50,
           "CDMG": 575,
@@ -88394,8 +88394,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         "max_level": 30,
         "stats": {
           "HP": 32946,
-          "ATK": 1747,
-          "DEF": 1596,
+          "ATK": 2246,
+          "DEF": 1097,
           "SPD": 84,
           "CRATE": 50,
           "CDMG": 575,
@@ -88420,8 +88420,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         "max_level": 40,
         "stats": {
           "HP": 36160,
-          "ATK": 1917,
-          "DEF": 1752,
+          "ATK": 2465,
+          "DEF": 1204,
           "SPD": 84,
           "CRATE": 50,
           "CDMG": 575,
@@ -88446,8 +88446,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         "max_level": 50,
         "stats": {
           "HP": 39373,
-          "ATK": 2087,
-          "DEF": 1908,
+          "ATK": 2684,
+          "DEF": 1311,
           "SPD": 84,
           "CRATE": 50,
           "CDMG": 575,
@@ -88472,8 +88472,8 @@ export const TAIMANIN_SQUAD_CHARACTERS =
         "max_level": 60,
         "stats": {
           "HP": 42587,
-          "ATK": 2258,
-          "DEF": 2063,
+          "ATK": 2903,
+          "DEF": 1418,
           "SPD": 84,
           "CRATE": 50,
           "CDMG": 575,
@@ -89543,12 +89543,12 @@ export const TAIMANIN_SQUAD_CHARACTERS =
     "icon": "262_Asagi",
     "lore": {
       "key": "Tbl_Unit_Desc_262",
-      "english": "Igawa Asagi [Christmas]",
-      "japanese": "対魔忍を率いる総隊長にして最強の対魔忍と目されている正義のくノー。政府によって設立された対魔忍養成学校・五車学園の校長を務めている。\n\n天才的な剣術と体術、人知を超える光速のスピードが武器で、とある任務にて忍法“隼の術”の極意を体得している。得物は忍者刀。\n\n異能系忍法「隼の術」の使い手。1秒の間だけ五感五体を強化させ、6秒ほどの時間のように行動できる。アサギには周囲の動きがスローモーションのように見え、周囲の者からはアサギが光のようなスピードで行動しているように見える。隼の術は心身に激しい消耗を伴うため、一度に何度も能力を解放する事はできない。\n\n성야에도 묵묵히 서류와 씨름하던 중, 산타 복장으로 들이닥친 사쿠라의 ‘서프라이즈 이벤트’에 휘말려 반강제로 산타 복장을 입게 되었다.\n\n동생의 기세에 밀려 얼떨결에 동참하게 된 그녀였으나, 성야임에도 쉬지 않고 바쁘게 일하는 이들을 일일이 찾아가 총대장다운 따스한 격려의 말을 건넨다. 평소의 엄격함을 내려놓고 미소 짓는 그녀의 모습은, 고된 일상에 지친 이들에게 그 무엇보다 큰 성야의 선물이 되었다.",
+      "english": "The leader of all Taimanins, a group of ninjas who fight for justice. Serves as the headmistress of Gosha Academy, the educational institute for Taimanins.\n\nUtilizes master swordsmanship and superhuman physical capabilities, in addition to her ninja art that allows her to move at a speed beyond human perception. She has awakened her true power during a certain mission. Her weapon of choice is a ninja katana.\n\nUser of the supernatural ninja art, Hawk Art. The art heightens her senses and physical capabilities for one second, allowing her to move as if six seconds have passed. She perceives the world in slow motion while using her ninja art; others perceive her as moving at the speed of light. Since her ninja art greatly exhausts her, she cannot use it multiple times at once.\n\nEven on Christmas Eve, she was silently buried in paperwork—until Sakura barged in decked out in a Santa suit, dragging her into a \"surprise event\" that ended with her half-forced into a Santa outfit of her own.\n\nThough swept along by her younger sister's spirit, she visits the hardworking individuals who continue to work without rest even on Christmas Eve, offering them warm and encouraging words befitting the leader. As she laid aside her usual strictness to offer a gentle smile, her presence became the greatest Christmas gift of all to those worn out by their exhausting daily routines.",
+      "japanese": "対魔忍を率いる総隊長にして最強の対魔忍と目されている正義のくノー。政府によって設立された対魔忍養成学校・五車学園の校長を務めている。\n\n天才的な剣術と体術、人知を超える光速のスピードが武器で、とある任務にて忍法“隼の術”の極意を体得している。得物は忍者刀。\n\n異能系忍法「隼の術」の使い手。1秒の間だけ五感五体を強化させ、6秒ほどの時間のように行動できる。アサギには周囲の動きがスローモーションのように見え、周囲の者からはアサギが光のようなスピードで行動しているように見える。隼の術は心身に激しい消耗を伴うため、一度に何度も能力を解放する事はできない。\n\n聖夜にも黙々と書類を片づけていた彼女は、サンタ衣装を着て押しかけてきたさくらの「サプライズイベント」に巻き込まれ、半ば強制的にサンタ衣装を着ることになってしまった。\n\n妹の勢いに押され、どさくさ紛れて同参した彼女だったが、聖夜にも休めず忙しく働いている皆に一人ずづ訪問し、総隊長らしい暖かい励ましの言葉を渡したという。普段の厳しさを下ろして微笑む彼女の姿は、辛い日常に疲れた者たちには何よりも大きな聖夜のプレゼントになったらしい。",
       "korean": "대마인을 통솔하는 총대장이자 최강의 대마인으로서 주목받는 정의의 쿠노이치. 정부에 의해 설립된 대마인 양성 학교 '오차 학원'의 교장직을 맡고 있다.\n \n천재적인 검술과 체술, 일반인의 인식을 뛰어넘는  광속의 스피드가 무기이며, 어떠한 임무를 계기로  인법 '매의 술'의 극의를 체득하였다. 주 무장은 닌자도.\n \n이능계 인법 \"매의 술\"의 구사자. 1초 동안 오감과 신체능력을 강화하여, 6초 정도의  시간처럼 행동할 수 있다. 아사기에게는 주변의 움직임이 슬로 모션처럼 보이며, 주변에서는 아사기가 빛처럼 빠르게 움직이는 것처럼 보인다. 매의 술은 심신에 극심한 부담을 주기 때문에, 한 번에 몇 번이고 사용할 수는 없다.\n\n성야에도 묵묵히 서류와 씨름하던 중, 산타 복장으로 들이닥친 사쿠라의 ‘서프라이즈 이벤트’에 휘말려 반강제로 산타 복장을 입게 되었다.\n\n동생의 기세에 밀려 얼떨결에 동참하게 된 그녀였으나, 성야임에도 쉬지 않고 바쁘게 일하는 이들을 일일이 찾아가 총대장다운 따스한 격려의 말을 건넨다. 평소의 엄격함을 내려놓고 미소 짓는 그녀의 모습은, 고된 일상에 지친 이들에게 그 무엇보다 큰 성야의 선물이 되었다.",
-      "chinese_simplified": "井河阿莎姬[圣诞]",
-      "chinese_traditional": "井河淺蔥[聖誕]",
-      "spanish": "Igawa Asagi [Navidad]"
+      "chinese_simplified": "统领对魔忍的总队长、以「最强对魔忍」之名备受瞩目的正义女忍，担任由政府设立的对魔忍培育机构——五车学园的校长。\n\n以天才般的剑术、体术和超越常人的光速作为武器，在某个任务中学会忍法「隼之术」的奥义。主要武器是忍者刀。\n\n异能系忍法「隼之术」的使用者。阿莎姬强化五感五体后，她的1秒就等于正常时间的6秒。对阿莎姬而言，周边的动静看起来都像慢动作一样，而周围的人看阿莎姬则是像以光速一般动作。隼之术伴随着激烈的身心消耗，无法在一次使用时， 多次释放能力。\n\n纵使在圣诞夜，她仍默默与公文苦战，却遭身穿圣诞老人装突袭的樱卷入「惊喜企划」，被迫穿上了圣诞老人装。\n\n虽说是被妹妹的气势压制才半推半就地参与，但她依然一一造访在圣诞夜中坚守岗位的每个人，献上符合总队长风范的温暖鼓舞。卸下平日的严格、露出温柔笑容的她，成了犒赏疲惫人们最棒的圣诞礼物。",
+      "chinese_traditional": "統領對魔忍的總隊長、以「最強對魔忍」之名備受矚目的正義女忍，擔任由政府設立的對魔忍培育機構——五車學園的校長。\n \n以天才般的劍術、體術和超越常人的光速作為武器，在某個任務中學會忍法「隼之術」的奧義。主要武器是忍者刀。\n \n異能系忍法「隼之術」的使用者。淺蔥強化五感五體後，她的1秒就等於正常人的6秒。對淺蔥而言，周邊動靜看起來都像慢動作一樣，而周圍的人看淺蔥則是像以光速一般動作。隼之術伴隨著激烈的身心消耗，無法在一次使用時，多次釋放能力。\n\n縱使在聖誕夜，她仍默默與公文苦戰，卻遭身穿聖誕老人裝突襲的櫻捲入「驚喜企劃」，被迫穿上了聖誕老人裝。\n\n雖說是被妹妹的氣勢壓制才半推半就地參與，但她依然一一造訪在聖誕夜中堅守崗位的每個人，獻上符合總隊長風範的溫暖鼓舞。卸下平日的嚴格、露出溫柔笑容的她，成了犒賞疲憊人們最棒的聖誕禮物。",
+      "spanish": "Es la líder de todas las Taimanin, el grupo de ninjas que luchan por la justicia. También dirige la Academia Gosha, la institución encargada de formar a las futuras Taimanin.\n\nDomina la espada y posee habilidades físicas sobrehumanas, además de un arte ninja que le permite moverse a una velocidad imposible de percibir para el ojo humano. Durante cierta misión, despertó su auténtico poder. Su arma predilecta es una katana ninja.\n\nEs usuaria del \"Arte Halcón\", un arte ninja sobrenatural que incrementa sus sentidos y capacidades físicas durante un segundo, permitiéndole actuar como si hubieran transcurrido seis. Mientras lo activa, percibe el mundo en cámara lenta, y los demás la ven moverse casi a la velocidad de la luz. Debido a lo exigente que es para su cuerpo, no puede utilizar este arte varias vez(ces) de forma consecutiva.\n\nMientras seguía lidiando en silencio con el papeleo incluso en Nochebuena, Sakura irrumpió vestida de Santa y la arrastró a su \"evento sorpresa\", obligándola prácticamente a ponerse también un traje de Santa.\n\nAunque se había sumado casi sin darse cuenta, arrastrada por el entusiasmo de su hermana menor, fue a visitar uno por uno a quienes seguían trabajando sin descanso incluso en Nochebuena, dedicándoles cálidas palabras de ánimo dignas de una comandante en jefe. Su sonrisa, libre de la severidad habitual, se convirtió en el mejor regalo de Nochebuena para quienes estaban agotados por la dura rutina diaria."
     },
     "stats": {
       "HP": 45978,
@@ -89886,12 +89886,12 @@ export const TAIMANIN_SQUAD_CHARACTERS =
     "icon": "263_Sakura",
     "lore": {
       "key": "Tbl_Unit_Desc_263",
-      "english": "Igawa Sakura [Christmas]",
-      "japanese": "対魔忍。五車学園の生徒。アサギの妹であり、いつも明るく陽気で人懐っこい印象を受ける美少女。姉同様、かなり希少な異能系の忍法“影遁の術”を操るくノ一。姉のように正義のために戦いたいとアサギの反対を押し切って対魔忍となる。その後、姉を助けるため数多くの任務をこなしつつ、目立たないが優秀な対魔忍として、その名を連ねるまでに。\n\n異能系忍法「影遁の術」の使い手。人やものの影に潜んだり影から影へ瞬時に移動できる。また、影を鮫や熊などの動物の形や、刃物の形に変えて、影そのものを武器として活用する攻撃を得意としている。得物は忍者小太刀の二刀流。\n\n성야를 맞아 사쿠라가 야심 차게 준비한 서프라이즈 이벤트. 성야에도 묵묵히 서류와 씨름하던 아사기와 무라사키를 기습해, 각각 산타와 트리 복장으로 갈아입힌 그녀는 특유의 활기찬 발걸음으로 오차 곳곳을 누비기 시작한다. \n\n성야임에도 불구하고 소임을 다하며 바쁘게 일하는 이들을 격려하기 위해, 영둔(影遁)의 술을 사용해 그림자 속에서 홀연히 나타나 깜짝 놀라게 한 뒤 따스한 진심이 담긴 깜짝 선물을 건넨다.",
+      "english": "Asagi's younger sister. Always bright and friendly. A gorgeous young girl who gives off a cheerful vibe. Born with a rare ninja art just like her sister, she is a ninja who uses \"Shadow Art\". She became a Taimanin much to her sister's objection because she also wanted to fight for justice like her sister, Asagi. Sakura has helped her sister in multiple missions, and although she's not noticeable, she has made a name for herself as an exemplary Taimanin.\n\nUser of the supernatural ninja art, \"Shadow Art\". It gives the user the ability to meld into shadow or teleport between shadows. She is also capable of shaping shadows into animals like sharks or bears, or using the shadow itself as a bladed weapon. She uses dual-wielding ninja daggers as her main weapon.\n\nSakura ambitiously prepared a surprise event for Christmas Eve. Ambushing Asagi and Murasaki while they were silently buried in paperwork, she forced them into Santa and Christmas tree costumes before darting across Gosha with her signature energetic stride.\n\nTo cheer on those still hard at work on the holiday, fulfilling their duties, she uses the Art of Shadow Concealment to emerge without a sound from the dark—startling them first, only to hand over a heartfelt surprise gift.",
+      "japanese": "対魔忍。五車学園の生徒。アサギの妹であり、いつも明るく陽気で人懐っこい印象を受ける美少女。姉同様、かなり希少な異能系の忍法“影遁の術”を操るくノ一。姉のように正義のために戦いたいとアサギの反対を押し切って対魔忍となる。その後、姉を助けるため数多くの任務をこなしつつ、目立たないが優秀な対魔忍として、その名を連ねるまでに。\n\n異能系忍法「影遁の術」の使い手。人やものの影に潜んだり影から影へ瞬時に移動できる。また、影を鮫や熊などの動物の形や、刃物の形に変えて、影そのものを武器として活用する攻撃を得意としている。得物は忍者小太刀の二刀流。\n\nクリスマスを迎え、さくらが意気込んで準備したサプライズイベント。聖夜にもかかわらず黙々と書類を片づけていたアサギと紫を奇襲し、それぞれサンタとツリーの衣装に着替えさせた彼女は、彼女特有の軽快な足取りで五車中を駆け回り始める。\n\n聖夜にも職務を全うして忙しく働く人々を励ますため、影遁の術を使って影の中からふっと現れて驚かせた後、温かい真心が込められたサプライズプレゼントを手渡す。",
       "korean": "아사기의 여동생. 언제나 밝고 상냥하며, 화려하면서도 활발한 인상을 주는 미소녀. 언니와 같이 상당히 희소한 이능계 인법 \"영둔의 술\"을 다루는 쿠노이치. 자신의 언니처럼 정의를 위해 싸우고 싶다는 이유로 아사기의 반대를 무릅쓰고 대마인이 되었다. 그 후 언니를 돕기 위해 수많은 임무를 달성해 왔으며 눈에 띄지는 않으나 우수한 대마인으로 그 이름이 알려지게 되었다.\n \n이능계 인법 \"영둔의 술\"의 구사자. 사람이나 사물의 그림자 속에 숨거나, 그림자 사이를 순식간에 이동할 수 있다. 또한, 그림자를 상어나 곰 등 동물의 형태나 칼날 형태로 만들어, 그림자 그 자체를 활용한 공격을 주특기로 삼는다. 주 무기는 닌자 소태도 이도류.\n\n성야를 맞아 사쿠라가 야심 차게 준비한 서프라이즈 이벤트. 성야에도 묵묵히 서류와 씨름하던 아사기와 무라사키를 기습해, 각각 산타와 트리 복장으로 갈아입힌 그녀는 특유의 활기찬 발걸음으로 오차 곳곳을 누비기 시작한다. \n\n성야임에도 불구하고 소임을 다하며 바쁘게 일하는 이들을 격려하기 위해, 영둔(影遁)의 술을 사용해 그림자 속에서 홀연히 나타나 깜짝 놀라게 한 뒤 따스한 진심이 담긴 깜짝 선물을 건넨다.",
-      "chinese_simplified": "井河樱[圣诞]",
-      "chinese_traditional": "井河櫻[聖誕]",
-      "spanish": "Igawa Sakura [Navidad]"
+      "chinese_simplified": "阿莎姬的妹妹。总是给人一种活泼开朗，和蔼可亲形象的美少女。和阿莎姬相同，天生就带着稀有忍法「影遁之术」。樱也想和姐姐一样为正义而战，因此不顾阿莎姬的反对，成为对魔忍。之后更是帮助姐姐，完成数以万计的任务，即使不显眼，还是以优秀对魔忍身份扬名内外。\n \n异能系忍法「影遁之术」的使用者。可以潜伏在人或物的影子中，或是从影子瞬移到另一个影子。此外，她的特技是将影子做成鲨鱼、熊等动物或是刀刃的形状，活用影子本身进行攻击。主武器是忍者小太刀二刀流。\n\n适逢圣诞夜，樱精心筹划了一场惊喜活动。她突袭了正在默默处理公文的阿莎姬与紫，替两人分别换上圣诞老人与圣诞树造型服装后，踩着元气十足的步伐穿梭于五车各处。\n\n为了激励在圣诞夜仍坚守岗位、忙碌奔波的人们，她发动「影遁之术」自阴影中骤然现身惊吓众人，随后递上一份满怀温情的惊喜赠礼。",
+      "chinese_traditional": "淺蔥的妹妹。總是給人一種活潑開朗，和藹可親形象的美少女。和淺蔥相同，天生就帶著稀有忍法「影遁之術」。櫻也想和姊姊一樣為正義而戰，因此不顧淺蔥反對，成為對魔忍。之後更是幫助姊姊，完成數以萬計的任務，即使不顯眼，還是以優秀對魔忍身分揚名內外。\n \n異能系忍法「影遁之術」的使用者。可以潛伏在人或物的影子中，或是從影子瞬移到另一個影子。此外，她的特技是將影子做成鯊魚、熊等動物或是刀刃的形狀，活用影子本身進行攻擊。主武器是忍者小太刀二刀流。\n\n適逢聖誕夜，櫻精心籌劃了一場驚喜活動。她突襲了正在默默處理公文的淺蔥與紫，替兩人分別換上聖誕老人與聖誕樹造型服裝後，踩著元氣十足的步伐穿梭於五車各處。\n\n為了激勵在聖誕夜仍堅守崗位、忙碌奔波的人們，她發動「影遁之術」自陰影中驟然現身驚嚇眾人，隨後遞上一份滿懷溫情的驚喜贈禮。",
+      "spanish": "La hermana menor de Asagi. Siempre alegre y amistosa, es una joven que irradia tanto encanto como energía. Nacida con un raro arte ninja, al igual que su hermana, domina el Arte de la Sombra. Se convirtió en Taimanin a pesar de la objeción de Asagi, pues también deseaba luchar por la justicia como ella. Sakura ha asistido a su hermana en numerosas misiones y, aunque no siempre recibe el reconocimiento que merece, se ha ganado un nombre como Taimanin ejemplar.\n\nUsuaria del \"Arte de la Sombra\", un arte ninja sobrenatural que le permite fundirse con las sombras o desplazarse entre ellas. También puede dar forma a las sombras para crear animales, como tiburones u osos, o emplearlas como armas cortantes. Su armamento principal son dos dagas ninja que empuña simultáneamente.\n\nUn evento sorpresa que Sakura preparó con gran entusiasmo para Nochebuena. Tras tomar por sorpresa a Asagi y Murasaki, que seguían revisando documentos en silencio incluso esa noche, y hacerlas vestirse de Santa y de árbol de Navidad, respectivamente, comenzó a recorrer cada rincón de Gosha con su energía habitual.\n\nPara animar a quienes seguían ocupados cumpliendo con su deber incluso en Nochebuena, usa el Arte de la Sombra para aparecer de repente entre las sombras y sorprenderlos, antes de entregarles un regalo lleno de cariño y sinceridad."
     },
     "stats": {
       "HP": 55617,
@@ -90229,12 +90229,12 @@ export const TAIMANIN_SQUAD_CHARACTERS =
     "icon": "264_Murasaki",
     "lore": {
       "key": "Tbl_Unit_Desc_264",
-      "english": "Yatsu Murasaki [Christmas]",
-      "japanese": "対魔忍、五車学園の教師。アサギが頭領を務める一派の下忍の出で、兄の八津九郎も同じく対魔忍として活躍している。ポストアサギ、次代の対魔忍隊長と将来を嘱望されている。\n \nクールな見た目で分かりづらいけど、本当は優しい性格。アサギに憧れ以上の強い感情を抱いており、アサギの前ではシドロモドロになってしまう。ネコ好きだがネコに怖がられるのが悩み。\n \n異能系忍法「不死覚醒」の使い手。文字通り不死の肉体を持つ忍法で、超人的な再生能力を誇る。心臓と脳を同時に破壊されない限り、死すら克服できる。また、不死の肉体は細身の肢体では想像できない怪力と瞬発力を有していて、巨大戦斧を軽々に振る舞いパワーフルな肉弾戦に挑む。\n\n성야에도 아사기와 함께 묵묵히 서류와 씨름하던 중, 산타 복장으로 들이닥친 사쿠라의 ‘서프라이즈 이벤트’에 휘말려 엉뚱하게도 트리 복장을 입게 되었다. \n\n처음에는 사쿠라의 갑작스러운 제안에 냉담한 반응을 보였으나, 사쿠라에게 반강제로 산타 복장을 입게 된 아사기를 보고는 결국 마지못해 이벤트에 동참한다. 아사기와 사뭇 다른 자신의 복장에 투덜거리면서도, 오차 곳곳을 누비며 바쁜 이들에게 작지만 특별한 휴식을 선사한다.",
+      "english": "Taimanin, a teacher at Gosha Academy. She is from a family of the lower ninja faction that serves Asagi as their master. Her brother, Yatsu Kuro, is also active as a Taimanin. She is expected to become the next Asagi, the captain of the new generation Taimanins.\n\nIt's hard to know from her cold appearance, but she is kind and thoughtful. She has strong feelings towards Asagi, which seem more than simple admiration, so she becomes much softer in front of her. She likes cats, but unfortunately, cats are afraid of her.\n\nUser of the supernatural ninja art, \"Awakened Immortal\", which allows her to become immortal with superhuman restoration abilities. Unless her heart and brain are destroyed simultaneously, she will remain immortal. Furthermore, her immortal body has unimaginable power and agility, which allows her to perform powerful hand-to-hand combat and to swing her giant axe without breaking a sweat.\n\nEven on Christmas Eve, she was silently buried in paperwork alongside Asagi—until Sakura barged in decked out in a Santa suit, dragging her into a \"surprise event\" that somehow ended with her shoved into a Christmas tree costume.\n\nAlthough she reacted indifferently toward Sakura's sudden proposition, seeing Asagi semi-forced into a Santa outfit by Sakura convinced her to join in reluctantly. Though she grumbled the whole way about how ridiculous her outfit was compared to Asagi's, she still roamed across Gosha to bring a small yet special moment of respite to those hard at work.",
+      "japanese": "対魔忍、五車学園の教師。アサギが頭領を務める一派の下忍の出で、兄の八津九郎も同じく対魔忍として活躍している。ポストアサギ、次代の対魔忍隊長と将来を嘱望されている。\n \nクールな見た目で分かりづらいけど、本当は優しい性格。アサギに憧れ以上の強い感情を抱いており、アサギの前ではシドロモドロになってしまう。ネコ好きだがネコに怖がられるのが悩み。\n \n異能系忍法「不死覚醒」の使い手。文字通り不死の肉体を持つ忍法で、超人的な再生能力を誇る。心臓と脳を同時に破壊されない限り、死すら克服できる。また、不死の肉体は細身の肢体では想像できない怪力と瞬発力を有していて、巨大戦斧を軽々に振る舞いパワーフルな肉弾戦に挑む。\n\n聖夜にもアサギと共に黙々と書類を片付けていたところ、サンタ衣装で押しかけてきたさくらの「サプライズイベント」に巻き込まれ、思いがけずツリーの衣装を着ることになってしまった。\n\n最初はさくらの突然の提案に冷淡な反応を見せたが、彼女に半ば強制的にサンタの衣装を着せられたアサギを見て、結局しぶしぶイベントに参加することになる。アサギとはすっかり異なる自分の衣装に文句を言いながらも、街のあちこちを駆け回り、忙しい人々にささやかながらも特別な休息を届ける。",
       "korean": "대마인, 오차 학원의 교사. 아사기를 두령으로 섬기는 일파의 하급 닌자 출신으로, 오빠 야츠 쿠로 또한 대마인으로서 활약하고 있다. 포스트 아사기, 차세대 대마인 대장으로서 장래가 촉망받고 있다.\n \n쿨한 겉모습으로는 알기 어렵지만, 실제로는 상냥한 성격. 아사기에게는 동경 이상의 강한 감정을 품고 있어, 아사기 앞에서는 풀어져 버린다. 고양이를 좋아하지만 고양이들이 무서워하는 것이 고민거리.\n \n이능계 인법 \"불사각성\"의 구사자. 말 그대로 불사의 육체를 지니는 인법으로, 초인적인 재생력을 자랑한다. 심장과 뇌가 동시에 파괴되지 않는 한, 죽음조차 극복할 수 있다. 또한 불사의 육체는 가냘픈 몸에서는 상상조차 할 수 없는 괴력과 순발력을 지녀, 거대한 전투 도끼를 가볍게 휘두르며 파워풀한 육탄전을 벌인다.\n\n성야에도 아사기와 함께 묵묵히 서류와 씨름하던 중, 산타 복장으로 들이닥친 사쿠라의 ‘서프라이즈 이벤트’에 휘말려 엉뚱하게도 트리 복장을 입게 되었다. \n\n처음에는 사쿠라의 갑작스러운 제안에 냉담한 반응을 보였으나, 사쿠라에게 반강제로 산타 복장을 입게 된 아사기를 보고는 결국 마지못해 이벤트에 동참한다. 아사기와 사뭇 다른 자신의 복장에 투덜거리면서도, 오차 곳곳을 누비며 바쁜 이들에게 작지만 특별한 휴식을 선사한다.",
-      "chinese_simplified": "八津紫[圣诞]",
-      "chinese_traditional": "八津紫[聖誕]",
-      "spanish": "Yatsu Murasaki [Navidad]"
+      "chinese_simplified": "对魔忍，身兼五车学园的教师，以阿莎姬为首的忍者一派。哥哥八津九郎也以对魔忍身份活跃着。以阿莎姬为榜样，作为新世代的队长被寄予厚望。\n\n冷酷的外表看似无法接近，但实际上非常和蔼可亲。对阿莎姬有着超越尊敬以上的感情，在她面前会非常直率。很喜欢猫，所以对于猫会害怕自己感到烦恼。\n\n异能系忍法「不死觉醒」的使用者。顾名思义，是能让肉体呈现不死，拥有超人般再生能力的忍法。只要心脏和脑不是同时被破坏，就能无限再生。此外，因为不死觉醒让身躯纤细的她拥有无法想象的怪力和爆发力；所以她能轻松挥舞巨大的战斧，进行强力的辗压战。\n\n纵使在圣诞夜，她仍与阿莎姬默默处理着堆积如山的公文；却被身穿圣诞老人装突袭的樱卷入「惊喜企划」，无奈穿上了圣诞树造型装。\n\n原先对樱突如其来的提案态度冷淡，但看见连阿莎姬都被半强迫换上圣诞老人装后，终究还是勉强答应同乐。即便对自己与阿莎姬天差地远的服装大发牢骚，却仍穿梭于五车各处，为忙碌的人们献上一抹微小却温馨的片刻休憩。",
+      "chinese_traditional": "對魔忍，身兼五車學園的教師，以淺蔥為首的忍者一派。哥哥八津九郎也以對魔忍身分活躍著。以淺蔥為榜樣，作為新世代的隊長被寄予厚望。\n \n冷酷的外表看似無法接近，但實際上非常和藹可親。對淺蔥有著超越尊敬以上的感情，在她面前會非常直率。很喜歡貓，所以對於貓會害怕自己感到煩惱。\n \n異能系忍法「不死覺醒」的使用者。顧名思義，是能讓肉體呈現不死，擁有超人般再生能力的忍法。只要心臟和腦不是同時被破壞，就能無限再生。此外，因為不死覺醒讓身軀纖細的她擁有無法想像的怪力和爆發力；所以她能輕鬆揮舞巨大的戰斧，進行強力的輾壓戰。\n\n縱使在聖誕夜，她仍與淺蔥默默處理著堆積如山的公文；卻被身穿聖誕老人裝突襲的櫻捲入「驚喜企劃」，無奈穿上了聖誕樹造型裝。\n\n原先對櫻突如其來的提案態度冷淡，但看見連淺蔥都被半強迫換上聖誕老人裝後，終究還是勉強答應同樂。即便對自己與淺蔥天差地遠的服裝大發牢騷，卻仍穿梭於五車各處，為忙碌的人們獻上一抹微小卻溫馨的片刻休憩。",
+      "spanish": "Taimanin, maestra de la Academia Gosha. Como exninja de rango bajo de una facción que sirve a Asagi como su maestra, su hermano Yatsu Kuro también está activo como Taimanin. Se espera que se convierta en la próxima Asagi, la capitana Taimanin de la nueva generación.\n\nAunque su apariencia fría dificulta percibirlo, es amable y considerada. Siente un afecto por Asagi que parece ir más allá de la simple admiración, por lo que suele mostrarse mucho más suave frente a ella. Le gustan los gatos, pero, lamentablemente, los gatos le tienen miedo.\n\nUsuaria del Inmortal Despierto, un arte ninja sobrenatural que le permite alcanzar un estado de inmortalidad con habilidades de regeneración sobrehumanas. A menos que su corazón y su cerebro sean destruidos simultáneamente, puede escapar de la muerte. Además, su cuerpo inmortal posee una fuerza y una agilidad inimaginables, lo que le permite destacar en el combate cuerpo a cuerpo, blandir un hacha gigante y moverla con la ligereza de una pluma.\n\nMientras revisaba documentos en silencio junto a Asagi incluso en Nochebuena, Sakura irrumpió vestida de Santa y la arrastró a su «evento sorpresa», por lo que terminó, inesperadamente, disfrazada de árbol de Navidad.\n\nAl principio reaccionó con frialdad a la repentina propuesta de Sakura, pero al ver a Asagi, a quien Sakura prácticamente había obligado a vestirse de Santa, acabó sumándose al evento a regañadientes. Aunque refunfuña por lo diferente que es su atuendo del de Asagi, recorre cada rincón de Gosha para ofrecer a quienes están ocupados un breve pero especial momento de descanso."
     },
     "stats": {
       "HP": 56742,
@@ -91601,12 +91601,12 @@ export const TAIMANIN_SQUAD_CHARACTERS =
     "icon": "268_Maika",
     "lore": {
       "key": "Tbl_Unit_Desc_268",
-      "english": "Kamimura Maika [Future]",
-      "japanese": "언젠가 도달할, 무수한 미래의 편린.\n\n과거, 거칠었던 양아치 소녀는 수많은 사선을 넘으며 다듬어진 여유와 성숙미를 풍기는 누님으로 거듭났다.\n\n제어 불가능한 초고온의 폭염을 내뿜으며 ‘폭염’이라 불리던 과거를 지나, 이제는 모든 것을 태워 없애는 절대 열량을 완벽하게 통제하며 ‘화신(火神)’의 대마인이라 불린다.",
+      "english": "A glimpse of a future that may one day come to pass.\n\nThe rough, delinquent girl of the past has braved countless brushes with death, blossoming into an alluring big-sister figure radiating seasoned composure and maturity.\n\nLeaving behind the days when she was known as the 'Scorching Fire' while spewing uncontrollable, super-heated fire, she has achieved absolute mastery over thermal power capable of incinerating everything in its path, earning her the title of the 'Fire God Taimanin'.",
+      "japanese": "いつか辿り着く、無数の未来の片鱗。\n\nかつての荒々しいヤンキー娘は、幾多の死線を超えて鍛えられた余裕と大人の魅力が溢れるお姉さんに進化している。\n\n制御できない超高温の爆炎を放つことにより「爆炎」と呼ばれていた過去を過ぎて、今は全てを焼き尽くす絶対熱量を完璧に制する「火神」の対魔忍と呼ばれている。",
       "korean": "언젠가 도달할, 무수한 미래의 편린.\n\n과거, 거칠었던 양아치 소녀는 수많은 사선을 넘으며 다듬어진 여유와 성숙미를 풍기는 누님으로 거듭났다.\n\n제어 불가능한 초고온의 폭염을 내뿜으며 ‘폭염’이라 불리던 과거를 지나, 이제는 모든 것을 태워 없애는 절대 열량을 완벽하게 통제하며 ‘화신(火神)’의 대마인이라 불린다.",
-      "chinese_simplified": "268.神村舞华[未来]",
-      "chinese_traditional": "268.神村舞華[未來]",
-      "spanish": "Kamimura Maika [Futuro]"
+      "chinese_simplified": "终将迎来的、无数的未来碎片。\n\n过去那个脾气火爆的小太妹，在跨越无数生死关头的淬炼后，蜕变为散发沉稳从容与成熟魅力的可靠大姐头。\n\n告别以往因释放出无法控制的超高温烈焰而被称为「爆炎」的过去，现在的她，已能完美驾驭足以焚尽万物的绝对热量，被世人称为「火神」对魔忍。",
+      "chinese_traditional": "終將迎來的、無數的未來碎片。\n\n過去那個脾氣火爆的小太妹，在跨越無數生死關頭的淬鍊後，蛻變為散發沉穩從容與成熟魅力的可靠大姐頭。\n\n告別以往因釋放出無法控制的超高溫烈焰而被稱為「爆炎」的過去，現在的她，已能完美駕馭足以焚盡萬物的絕對熱量，被世人稱為「火神」對魔忍。",
+      "spanish": "Un fragmento de los innumerables futuros que algún día llegarán.\n\nLa que antaño fuera una joven delincuente de carácter rudo se ha convertido, tras sobrevivir a innumerables situaciones al borde de la muerte, en una mujer que irradia aplomo y madurez.\n\nAtrás quedaron los días en que la llamaban \"Llamarada\" por las llamaradas incontrolables de altísima temperatura que desataba. Ahora domina a la perfección un calor absoluto capaz de reducirlo todo a cenizas y es conocida como la Taimanin \"Diosa del Fuego\"."
     },
     "stats": {
       "HP": 44077,
@@ -103951,7 +103951,7 @@ export const TAIMANIN_SQUAD_CHARACTERS =
       "key": "Tbl_Unit_Desc_304",
       "english": "[Tbl_Unit_Desc_304]",
       "japanese": "[Tbl_Unit_Desc_304]",
-      "korean": "[Tbl_Unit_Desc_304]",
+      "korean": "[신년] 미즈키 유키카제",
       "chinese_simplified": "[Tbl_Unit_Desc_304]",
       "chinese_traditional": "[Tbl_Unit_Desc_304]",
       "spanish": "[Tbl_Unit_Desc_304]"
@@ -104294,7 +104294,7 @@ export const TAIMANIN_SQUAD_CHARACTERS =
       "key": "Tbl_Unit_Desc_305",
       "english": "[Tbl_Unit_Desc_305]",
       "japanese": "[Tbl_Unit_Desc_305]",
-      "korean": "[Tbl_Unit_Desc_305]",
+      "korean": "[신년] 이가와 아사기",
       "chinese_simplified": "[Tbl_Unit_Desc_305]",
       "chinese_traditional": "[Tbl_Unit_Desc_305]",
       "spanish": "[Tbl_Unit_Desc_305]"

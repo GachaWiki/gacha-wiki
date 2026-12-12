@@ -15,8 +15,8 @@
  "icon": "264_Murasaki",
  "model": "264_Murasaki/Unit/prf_264",
  "animation_event": "264_murasaki",
- "book_index": 0,
- "acquisition_id": 10002,
+ "book_index": 23,
+ "acquisition_id": 10003,
  "btl_power": 8950,
  "btl_rate": 432037,
  "names": {
@@ -27,12 +27,12 @@
  },
  "lore": {
   "key": "Tbl_Unit_Desc_264",
-  "english": "Yatsu Murasaki [Christmas]",
-  "japanese": "対魔忍、五車学園の教師。アサギが頭領を務める一派の下忍の出で、兄の八津九郎も同じく対魔忍として活躍している。ポストアサギ、次代の対魔忍隊長と将来を嘱望されている。\n \nクールな見た目で分かりづらいけど、本当は優しい性格。アサギに憧れ以上の強い感情を抱いており、アサギの前ではシドロモドロになってしまう。ネコ好きだがネコに怖がられるのが悩み。\n \n異能系忍法「不死覚醒」の使い手。文字通り不死の肉体を持つ忍法で、超人的な再生能力を誇る。心臓と脳を同時に破壊されない限り、死すら克服できる。また、不死の肉体は細身の肢体では想像できない怪力と瞬発力を有していて、巨大戦斧を軽々に振る舞いパワーフルな肉弾戦に挑む。\n\n성야에도 아사기와 함께 묵묵히 서류와 씨름하던 중, 산타 복장으로 들이닥친 사쿠라의 ‘서프라이즈 이벤트’에 휘말려 엉뚱하게도 트리 복장을 입게 되었다. \n\n처음에는 사쿠라의 갑작스러운 제안에 냉담한 반응을 보였으나, 사쿠라에게 반강제로 산타 복장을 입게 된 아사기를 보고는 결국 마지못해 이벤트에 동참한다. 아사기와 사뭇 다른 자신의 복장에 투덜거리면서도, 오차 곳곳을 누비며 바쁜 이들에게 작지만 특별한 휴식을 선사한다.",
+  "english": "Taimanin, a teacher at Gosha Academy. She is from a family of the lower ninja faction that serves Asagi as their master. Her brother, Yatsu Kuro, is also active as a Taimanin. She is expected to become the next Asagi, the captain of the new generation Taimanins.\n\nIt's hard to know from her cold appearance, but she is kind and thoughtful. She has strong feelings towards Asagi, which seem more than simple admiration, so she becomes much softer in front of her. She likes cats, but unfortunately, cats are afraid of her.\n\nUser of the supernatural ninja art, \"Awakened Immortal\", which allows her to become immortal with superhuman restoration abilities. Unless her heart and brain are destroyed simultaneously, she will remain immortal. Furthermore, her immortal body has unimaginable power and agility, which allows her to perform powerful hand-to-hand combat and to swing her giant axe without breaking a sweat.\n\nEven on Christmas Eve, she was silently buried in paperwork alongside Asagi—until Sakura barged in decked out in a Santa suit, dragging her into a \"surprise event\" that somehow ended with her shoved into a Christmas tree costume.\n\nAlthough she reacted indifferently toward Sakura's sudden proposition, seeing Asagi semi-forced into a Santa outfit by Sakura convinced her to join in reluctantly. Though she grumbled the whole way about how ridiculous her outfit was compared to Asagi's, she still roamed across Gosha to bring a small yet special moment of respite to those hard at work.",
+  "japanese": "対魔忍、五車学園の教師。アサギが頭領を務める一派の下忍の出で、兄の八津九郎も同じく対魔忍として活躍している。ポストアサギ、次代の対魔忍隊長と将来を嘱望されている。\n \nクールな見た目で分かりづらいけど、本当は優しい性格。アサギに憧れ以上の強い感情を抱いており、アサギの前ではシドロモドロになってしまう。ネコ好きだがネコに怖がられるのが悩み。\n \n異能系忍法「不死覚醒」の使い手。文字通り不死の肉体を持つ忍法で、超人的な再生能力を誇る。心臓と脳を同時に破壊されない限り、死すら克服できる。また、不死の肉体は細身の肢体では想像できない怪力と瞬発力を有していて、巨大戦斧を軽々に振る舞いパワーフルな肉弾戦に挑む。\n\n聖夜にもアサギと共に黙々と書類を片付けていたところ、サンタ衣装で押しかけてきたさくらの「サプライズイベント」に巻き込まれ、思いがけずツリーの衣装を着ることになってしまった。\n\n最初はさくらの突然の提案に冷淡な反応を見せたが、彼女に半ば強制的にサンタの衣装を着せられたアサギを見て、結局しぶしぶイベントに参加することになる。アサギとはすっかり異なる自分の衣装に文句を言いながらも、街のあちこちを駆け回り、忙しい人々にささやかながらも特別な休息を届ける。",
   "korean": "대마인, 오차 학원의 교사. 아사기를 두령으로 섬기는 일파의 하급 닌자 출신으로, 오빠 야츠 쿠로 또한 대마인으로서 활약하고 있다. 포스트 아사기, 차세대 대마인 대장으로서 장래가 촉망받고 있다.\n \n쿨한 겉모습으로는 알기 어렵지만, 실제로는 상냥한 성격. 아사기에게는 동경 이상의 강한 감정을 품고 있어, 아사기 앞에서는 풀어져 버린다. 고양이를 좋아하지만 고양이들이 무서워하는 것이 고민거리.\n \n이능계 인법 \"불사각성\"의 구사자. 말 그대로 불사의 육체를 지니는 인법으로, 초인적인 재생력을 자랑한다. 심장과 뇌가 동시에 파괴되지 않는 한, 죽음조차 극복할 수 있다. 또한 불사의 육체는 가냘픈 몸에서는 상상조차 할 수 없는 괴력과 순발력을 지녀, 거대한 전투 도끼를 가볍게 휘두르며 파워풀한 육탄전을 벌인다.\n\n성야에도 아사기와 함께 묵묵히 서류와 씨름하던 중, 산타 복장으로 들이닥친 사쿠라의 ‘서프라이즈 이벤트’에 휘말려 엉뚱하게도 트리 복장을 입게 되었다. \n\n처음에는 사쿠라의 갑작스러운 제안에 냉담한 반응을 보였으나, 사쿠라에게 반강제로 산타 복장을 입게 된 아사기를 보고는 결국 마지못해 이벤트에 동참한다. 아사기와 사뭇 다른 자신의 복장에 투덜거리면서도, 오차 곳곳을 누비며 바쁜 이들에게 작지만 특별한 휴식을 선사한다.",
-  "chinese_simplified": "八津紫[圣诞]",
-  "chinese_traditional": "八津紫[聖誕]",
-  "spanish": "Yatsu Murasaki [Navidad]"
+  "chinese_simplified": "对魔忍，身兼五车学园的教师，以阿莎姬为首的忍者一派。哥哥八津九郎也以对魔忍身份活跃着。以阿莎姬为榜样，作为新世代的队长被寄予厚望。\n\n冷酷的外表看似无法接近，但实际上非常和蔼可亲。对阿莎姬有着超越尊敬以上的感情，在她面前会非常直率。很喜欢猫，所以对于猫会害怕自己感到烦恼。\n\n异能系忍法「不死觉醒」的使用者。顾名思义，是能让肉体呈现不死，拥有超人般再生能力的忍法。只要心脏和脑不是同时被破坏，就能无限再生。此外，因为不死觉醒让身躯纤细的她拥有无法想象的怪力和爆发力；所以她能轻松挥舞巨大的战斧，进行强力的辗压战。\n\n纵使在圣诞夜，她仍与阿莎姬默默处理着堆积如山的公文；却被身穿圣诞老人装突袭的樱卷入「惊喜企划」，无奈穿上了圣诞树造型装。\n\n原先对樱突如其来的提案态度冷淡，但看见连阿莎姬都被半强迫换上圣诞老人装后，终究还是勉强答应同乐。即便对自己与阿莎姬天差地远的服装大发牢骚，却仍穿梭于五车各处，为忙碌的人们献上一抹微小却温馨的片刻休憩。",
+  "chinese_traditional": "對魔忍，身兼五車學園的教師，以淺蔥為首的忍者一派。哥哥八津九郎也以對魔忍身分活躍著。以淺蔥為榜樣，作為新世代的隊長被寄予厚望。\n \n冷酷的外表看似無法接近，但實際上非常和藹可親。對淺蔥有著超越尊敬以上的感情，在她面前會非常直率。很喜歡貓，所以對於貓會害怕自己感到煩惱。\n \n異能系忍法「不死覺醒」的使用者。顧名思義，是能讓肉體呈現不死，擁有超人般再生能力的忍法。只要心臟和腦不是同時被破壞，就能無限再生。此外，因為不死覺醒讓身軀纖細的她擁有無法想像的怪力和爆發力；所以她能輕鬆揮舞巨大的戰斧，進行強力的輾壓戰。\n\n縱使在聖誕夜，她仍與淺蔥默默處理著堆積如山的公文；卻被身穿聖誕老人裝突襲的櫻捲入「驚喜企劃」，無奈穿上了聖誕樹造型裝。\n\n原先對櫻突如其來的提案態度冷淡，但看見連淺蔥都被半強迫換上聖誕老人裝後，終究還是勉強答應同樂。即便對自己與淺蔥天差地遠的服裝大發牢騷，卻仍穿梭於五車各處，為忙碌的人們獻上一抹微小卻溫馨的片刻休憩。",
+  "spanish": "Taimanin, maestra de la Academia Gosha. Como exninja de rango bajo de una facción que sirve a Asagi como su maestra, su hermano Yatsu Kuro también está activo como Taimanin. Se espera que se convierta en la próxima Asagi, la capitana Taimanin de la nueva generación.\n\nAunque su apariencia fría dificulta percibirlo, es amable y considerada. Siente un afecto por Asagi que parece ir más allá de la simple admiración, por lo que suele mostrarse mucho más suave frente a ella. Le gustan los gatos, pero, lamentablemente, los gatos le tienen miedo.\n\nUsuaria del Inmortal Despierto, un arte ninja sobrenatural que le permite alcanzar un estado de inmortalidad con habilidades de regeneración sobrehumanas. A menos que su corazón y su cerebro sean destruidos simultáneamente, puede escapar de la muerte. Además, su cuerpo inmortal posee una fuerza y una agilidad inimaginables, lo que le permite destacar en el combate cuerpo a cuerpo, blandir un hacha gigante y moverla con la ligereza de una pluma.\n\nMientras revisaba documentos en silencio junto a Asagi incluso en Nochebuena, Sakura irrumpió vestida de Santa y la arrastró a su «evento sorpresa», por lo que terminó, inesperadamente, disfrazada de árbol de Navidad.\n\nAl principio reaccionó con frialdad a la repentina propuesta de Sakura, pero al ver a Asagi, a quien Sakura prácticamente había obligado a vestirse de Santa, acabó sumándose al evento a regañadientes. Aunque refunfuña por lo diferente que es su atuendo del de Asagi, recorre cada rincón de Gosha para ofrecer a quienes están ocupados un breve pero especial momento de descanso."
  },
  "base_stats": {
   "HP": 30788,
@@ -477,36 +477,40 @@
   },
   {
    "id": 26401,
-   "name": "",
+   "name": "[&Color_Cyan]Sacred Tree Flash[-]",
    "name_key": "Tbl_UnitSkill_Name_26401",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Sacred Tree Flash",
+   "description": "Swings a gigantic weapon fiercely at the enemy.\n[&Common_Word_Skill_ATKCOSTHP]\n[&Common_Word_Skill_DMGDEF]",
    "description_key": "Tbl_UnitSkill_Desc_26401",
-   "description_readable": "",
+   "description_readable": "Swings a gigantic weapon fiercely at the enemy.\nDamage increases in proportion to HP lost.\nDeals damage proportional to the character's DEF.",
    "type_description": "[Normal Attack]",
    "type_description_readable": "[Normal Attack]",
    "icon": "26401",
    "cooldown": 0,
    "hit_count": 1,
    "additional_hits": 0,
-   "damage_scaling": "[ATK]",
-   "skill_level_scaling": "[D:10]/[P:10]/[D:10]/[P:10]/[D:10]",
-   "multiplier": 504.0,
+   "damage_scaling": "[DEF]/[CostHP]",
+   "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
+   "multiplier": 402.0,
    "damage": {
     "scaling": [
      {
-      "stat": "ATK",
-      "pct": 504.0
+      "stat": "DEF",
+      "pct": 402.0
+     },
+     {
+      "stat": "Lost HP",
+      "pct": 18
      }
     ],
     "hits": [
      {
-      "pct": 504.0,
+      "pct": 402.0,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": 504.0
+    "total": null
    },
    "effects": [],
    "battle_options": "2640101/2640102",
@@ -523,25 +527,25 @@
   },
   {
    "id": 26402,
-   "name": "",
+   "name": "[&Color_Cyan]Sacred Tree Combo[-]",
    "name_key": "Tbl_UnitSkill_Name_26402",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Sacred Tree Combo",
+   "description": "Strikes down the enemy with the weapon [A:26402] time(s).\n[&Common_Word_Skill_DMGDEF]\nGrants [&Color_Cyan]([V3:2640202]%)[-] [&DefUp] to the character on the [&Common_Word_Skill_ActionLast].\n[&Common_Word_Skill_ValueTurn]: [V2:2640202] turn(s)\nIf the character's [&HP] is less than [&Color_Cyan]30%[-], the duration of [V3:2640203] [&Common_Word_Skill_Random] [&Buff](s) the character has increases by [V2:2640203] turn(s) at a [&Color_Cyan][R:2640203]%[-] chance on the [&Common_Word_Skill_ActionLast].",
    "description_key": "Tbl_UnitSkill_Desc_26402",
-   "description_readable": "",
+   "description_readable": "Strikes down the enemy with the weapon 4 time(s).\nDeals damage proportional to the character's DEF.\nGrants (40%) DEF UP to the character on the Last Attack.\nDuration: 2 turn(s)\nIf the character's HP is less than 30%, the duration of 1 Random Buff(s) the character has increases by 1 turn(s) at a 30% chance on the Last Attack.",
    "type_description": "[Attack Skill]",
    "type_description_readable": "[Attack Skill]",
    "icon": "26402",
    "cooldown": 3,
    "hit_count": 4,
    "additional_hits": 0,
-   "damage_scaling": "[ATK]",
-   "skill_level_scaling": "[D:10]/[P:10]/[D:10]/[P:10]/[D:10]",
+   "damage_scaling": "[DEF]",
+   "skill_level_scaling": "[B:10]/[P:10]/[B:10]/[P:10]/[B:10]",
    "multiplier": 173.1,
    "damage": {
     "scaling": [
      {
-      "stat": "ATK",
+      "stat": "DEF",
       "pct": 173.1
      }
     ],
@@ -570,47 +574,45 @@
   },
   {
    "id": 26403,
-   "name": "",
+   "name": "[&Color_Cyan]Holy Night Strike[-]",
    "name_key": "Tbl_UnitSkill_Name_26403",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Holy Night Strike",
+   "description": "Uproots a giant tree and swings it at the enemy.\n[&Common_Word_Skill_DMGDEF]\nWhen attacking, inflicts [&Stun] on the target if the character's [&HP] is less than [&Color_Cyan]30%[-].\n[&Common_Word_Skill_ValueTurn]: [V2:2640302] turn(s)\nGains [&Color_Cyan]([V3:2640303]%)[-] [&DmgReflect] [&Common_Word_Skill_ActionAfter].\nIf the character's [&HP] is less than [&Color_Cyan]50%[-], the [&DmgReflect] effect increases by [&Color_Cyan][V3:2640304]%[-].\nIf the character's [&HP] is less than [&Color_Cyan]30%[-], the [&DmgReflect] effect increases by [&Color_Cyan][V3:2640305]%[-].\n[&Common_Word_Skill_ValueTurn]: [V2:2640303] turn(s)",
    "description_key": "Tbl_UnitSkill_Desc_26403",
-   "description_readable": "",
+   "description_readable": "Uproots a giant tree and swings it at the enemy.\nDeals damage proportional to the character's DEF.\nWhen attacking, inflicts Faint on the target if the character's HP is less than 30%.\nDuration: 1 turn(s)\nGains (10%) Damage Reflect after the attack.\nIf the character's HP is less than 50%, the Damage Reflect effect increases by 10%.\nIf the character's HP is less than 30%, the Damage Reflect effect increases by 15%.\nDuration: 2 turn(s)",
    "type_description": "[Ultimate Skill]",
    "type_description_readable": "[Ultimate Skill]",
    "icon": "26403",
    "cooldown": 5,
    "hit_count": 1,
    "additional_hits": 0,
-   "damage_scaling": "[ATK]/[NowHP]",
+   "damage_scaling": "[DEF]",
    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-   "multiplier": 641.0,
+   "multiplier": 726.9,
    "damage": {
     "scaling": [
      {
-      "stat": "ATK",
-      "pct": 641.0
-     },
-     {
-      "stat": "Current HP",
-      "pct": 31
+      "stat": "DEF",
+      "pct": 726.9
      }
     ],
     "hits": [
      {
-      "pct": 641.0,
+      "pct": 726.9,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": null
+    "total": 726.9
    },
    "effects": [],
-   "battle_options": "2640301/2640302/2640303",
+   "battle_options": "2640301/2640302/2640303/2640304/2640305",
    "battle_option_ids": [
     2640301,
     2640302,
-    2640303
+    2640303,
+    2640304,
+    2640305
    ],
    "evolution_level_required": 1,
    "trigger_keyword": "",
@@ -621,12 +623,12 @@
   },
   {
    "id": 26404,
-   "name": "",
+   "name": "[&Color_Cyan]Undying Sacred Tree[-]",
    "name_key": "Tbl_UnitSkill_Name_26404",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Undying Sacred Tree",
+   "description": "At the end of each side's turn, [&Provocation]s 2 [&Common_Word_Skill_Random] enemies if the character has [&DmgReflect].\n[&Common_Word_Skill_ValueTurn]: [V2:2640401] turn(s)",
    "description_key": "Tbl_UnitSkill_Desc_26404",
-   "description_readable": "",
+   "description_readable": "At the end of each side's turn, Taunts 2 Random enemies if the character has Damage Reflect.\nDuration: 2 turn(s)",
    "type_description": "[Passive Skill]",
    "type_description_readable": "[Passive Skill]",
    "icon": "26404",
@@ -634,7 +636,7 @@
    "hit_count": 0,
    "additional_hits": 0,
    "damage_scaling": "",
-   "skill_level_scaling": "[H:10]/[H:10]/[H:10]/[H:10]/[H:10]",
+   "skill_level_scaling": "",
    "multiplier": null,
    "damage": null,
    "effects": [],
@@ -650,5 +652,131 @@
    "cutscene_flag": 0
   }
  ],
- "weapons": []
+ "weapons": [
+  {
+   "id": 26401,
+   "name": "[&Color_Orange]Holy Star Axe[-]",
+   "name_key": "Tbl_UnitWeapon_Name_26401",
+   "icon": "Weapon_26401.png",
+   "rarity": 5,
+   "weapon_type": 264,
+   "opt_type": 11,
+   "opt_value": 47,
+   "skill_slot": 26401,
+   "skill_id": 26411,
+   "skill_data": {
+    "id": 26411,
+    "name": "<[&Tbl_UnitWeapon_Name_26401]> [&Tbl_UnitSkill_Name_26401]",
+    "name_key": "Tbl_UnitSkill_Name_26411",
+    "name_readable": "<Holy Star Axe> Sacred Tree Flash",
+    "description": "Swings a gigantic weapon fiercely at the enemy.\n[&Common_Word_Skill_ATKCOSTHP]\n[&Common_Word_Skill_DMGDEF]\nPerforms a [&Common_Word_Skill_ShieldPenetrate] attack.",
+    "description_key": "Tbl_UnitSkill_Desc_26411",
+    "description_readable": "Swings a gigantic weapon fiercely at the enemy.\nDamage increases in proportion to HP lost.\nDeals damage proportional to the character's DEF.\nPerforms a Shield Penetrate attack.",
+    "type_description": "[Normal Attack]",
+    "type_description_readable": "[Normal Attack]",
+    "icon": "26411",
+    "cooldown": 0,
+    "hit_count": 1,
+    "additional_hits": 0,
+    "damage_scaling": "[DEF]/[CostHP]",
+    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
+    "multiplier": 402.0,
+    "damage": {
+     "scaling": [
+      {
+       "stat": "DEF",
+       "pct": 402.0
+      },
+      {
+       "stat": "Lost HP",
+       "pct": 18
+      }
+     ],
+     "hits": [
+      {
+       "pct": 402.0,
+       "count": 1,
+       "tar": ""
+      }
+     ],
+     "total": null
+    },
+    "effects": [],
+    "battle_options": "2641101/2641102",
+    "battle_option_ids": [
+     2641101,
+     2641102
+    ],
+    "evolution_level_required": 0,
+    "trigger_keyword": "",
+    "aura_info": "",
+    "skill_button_type": 0,
+    "camera_type": 0,
+    "cutscene_flag": 0
+   }
+  },
+  {
+   "id": 26402,
+   "name": "[&Color_Orange]Grand Carol Bell[-]",
+   "name_key": "Tbl_UnitWeapon_Name_26402",
+   "icon": "Weapon_26402.png",
+   "rarity": 5,
+   "weapon_type": 264,
+   "opt_type": 12,
+   "opt_value": 47,
+   "skill_slot": 26403,
+   "skill_id": 26413,
+   "skill_data": {
+    "id": 26413,
+    "name": "<[&Tbl_UnitWeapon_Name_26402]> [&Tbl_UnitSkill_Name_26403]",
+    "name_key": "Tbl_UnitSkill_Name_26413",
+    "name_readable": "<Grand Carol Bell> Holy Night Strike",
+    "description": "Uproots a giant tree and swings it at the enemy.\n[&Common_Word_Skill_DMGDEF]\nGrants [&Color_Cyan]([V3:2641303]%)[-] [&DmgReflect] to the character and the ally with the lowest [&HP] [&Common_Word_Skill_ActionAfter].\nIf the character's [&HP] is less than [&Color_Cyan]50%[-], the [&DmgReflect] effect increases by [&Color_Cyan][V3:2641304]%[-].\nIf the character's [&HP] is less than [&Color_Cyan]30%[-], the [&DmgReflect] effect increases by [&Color_Cyan][V3:2641305]%[-].\n[&Common_Word_Skill_ValueTurn]: [V2:2641303] turn(s)",
+    "description_key": "Tbl_UnitSkill_Desc_26413",
+    "description_readable": "Uproots a giant tree and swings it at the enemy.\nDeals damage proportional to the character's DEF.\nGrants (10%) Damage Reflect to the character and the ally with the lowest HP after the attack.\nIf the character's HP is less than 50%, the Damage Reflect effect increases by 10%.\nIf the character's HP is less than 30%, the Damage Reflect effect increases by 15%.\nDuration: 2 turn(s)",
+    "type_description": "[Ultimate Skill]",
+    "type_description_readable": "[Ultimate Skill]",
+    "icon": "26413",
+    "cooldown": 5,
+    "hit_count": 1,
+    "additional_hits": 0,
+    "damage_scaling": "[DEF]",
+    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
+    "multiplier": 615.0,
+    "damage": {
+     "scaling": [
+      {
+       "stat": "DEF",
+       "pct": 615.0
+      }
+     ],
+     "hits": [
+      {
+       "pct": 615.0,
+       "count": 1,
+       "tar": ""
+      }
+     ],
+     "total": 615.0
+    },
+    "effects": [],
+    "battle_options": "2641301/2641302/2641303/2641304/2641305/2641306/2641307",
+    "battle_option_ids": [
+     2641301,
+     2641302,
+     2641303,
+     2641304,
+     2641305,
+     2641306,
+     2641307
+    ],
+    "evolution_level_required": 1,
+    "trigger_keyword": "",
+    "aura_info": "",
+    "skill_button_type": 0,
+    "camera_type": 0,
+    "cutscene_flag": 2
+   }
+  }
+ ]
 }

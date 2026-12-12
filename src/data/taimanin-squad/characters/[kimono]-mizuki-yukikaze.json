@@ -28,7 +28,7 @@
  "lore": {
   "key": "Tbl_Unit_Desc_251",
   "english": "Mizuki Yukikaze [Kimono]",
-  "japanese": "水城ゆきかぜ【着物】",
+  "japanese": "対魔忍、五車学園の生徒。新世代の戦力として期待されて、学生の身分にも関わらず任務に出ることもよくある。任務では先輩の秋山凜子とコンビを組むことが多く、忍法による稲妻の弾丸で敵を打ち倒す姿から“雷撃の対魔忍”の異名を持つ。\n \n勝ち気で負けず嫌い、プライドの高さが玉にキズ。だが、実は人見知りが激しい模様。凜子の弟で幼馴染の秋山達郎とは両想いの間柄だが、恋愛関係に進展できないのが悩み。\n \n雷を操る忍法「雷遁の術」の使い手。攻撃系忍法では最強の火力と言われている術で、その中でもゆきかぜの雷遁はあまりにも強すぎるため、二丁拳銃型のリミッター“ライトニング・シューター”を触媒として制御している。\n\n시라누이의 부탁으로 정월 새벽부터 자신의 뇌격으로 화살을 깨끗이 정화하는 유키카제.\n\n그렇게 정성껏 준비한 화살을 시라누이에게 전달하고는, 아사기를 향하는 그녀의 뒷모습을 밝게 배웅한다. 자신이 정성을 다해 준비한 파마의 화살이 올 한 해도 모두를 지켜주기를 활기찬 미소로 기원하면서...",
   "korean": "대마인, 오차 학원의 학생. 신세대의 전력으로 기대받고 있어, 학생 신분에도 불구하고 임무에 나서는 경우도 자주 있다. 임무에서는 선배인 아키야마 린코와 콤비를 맺는 경우가 많으며, 인법을 통한 번개 탄환으로 적을 쏘아 물리치는 모습에서 '뇌격의 대마인'이라는 이명을 얻었다.\n\n당차고 지기 싫어하며, 프라이드가 높은 게 옥에 티지만, 실은 낯가림을 많이 타는 모양. 린코의 남동생이자 소꿉친구인 아키야마 타츠로와는 서로 짝사랑하는 관계지만, 연애 관계에 진전이 없는 게 고민거리.\n\n번개를 조종하는 인법 \"뇌둔의 술\"의 구사자. 공격계 인법 중에서는 최강의 화력이라 불리는 술법으로, 그 중에서도 유키카제의 뇌둔은 너무나도 강력한 나머지, 쌍권총형 리미터 '라이트닝 슈터'를 촉매로 사용해 제어하고 있다.\n\n시라누이의 부탁으로 정월 새벽부터 자신의 뇌격으로 화살을 깨끗이 정화하는 유키카제.\n\n그렇게 정성껏 준비한 화살을 시라누이에게 전달하고는, 아사기를 향하는 그녀의 뒷모습을 밝게 배웅한다. 자신이 정성을 다해 준비한 파마의 화살이 올 한 해도 모두를 지켜주기를 활기찬 미소로 기원하면서...",
   "chinese_simplified": "水城雪风[和服]",
   "chinese_traditional": "水城雪風[和服]",
@@ -457,22 +457,22 @@
    "type_description_readable": "[Normal Attack]",
    "icon": "25101",
    "cooldown": 0,
-   "hit_count": 1,
+   "hit_count": 5,
    "additional_hits": 0,
    "damage_scaling": "[ATK]",
    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-   "multiplier": 504.0,
+   "multiplier": 100.8,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 504.0
+      "pct": 100.8
      }
     ],
     "hits": [
      {
-      "pct": 504.0,
-      "count": 1,
+      "pct": 100.8,
+      "count": 5,
       "tar": ""
      }
     ],
@@ -499,21 +499,35 @@
    "description": "",
    "description_key": "Tbl_UnitSkill_Desc_25102",
    "description_readable": "",
-   "type_description": "[Support Skill]",
-   "type_description_readable": "[Support Skill]",
+   "type_description": "[Attack Skill]",
+   "type_description_readable": "[Attack Skill]",
    "icon": "25102",
    "cooldown": 3,
    "hit_count": 1,
    "additional_hits": 0,
-   "damage_scaling": "",
-   "skill_level_scaling": "[B:10]/[B:10]/[B:10]/[B:10]/[B:10]",
-   "multiplier": null,
-   "damage": null,
+   "damage_scaling": "[ATK]",
+   "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
+   "multiplier": 769.1,
+   "damage": {
+    "scaling": [
+     {
+      "stat": "ATK",
+      "pct": 769.1
+     }
+    ],
+    "hits": [
+     {
+      "pct": 769.1,
+      "count": 1,
+      "tar": ""
+     }
+    ],
+    "total": 769.1
+   },
    "effects": [],
-   "battle_options": "2510201/2510202",
+   "battle_options": "2510201",
    "battle_option_ids": [
-    2510201,
-    2510202
+    2510201
    ],
    "evolution_level_required": 0,
    "trigger_keyword": "",
@@ -536,30 +550,14 @@
    "cooldown": 5,
    "hit_count": 1,
    "additional_hits": 0,
-   "damage_scaling": "[ATK]",
-   "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-   "multiplier": 458.5,
-   "damage": {
-    "scaling": [
-     {
-      "stat": "ATK",
-      "pct": 458.5
-     }
-    ],
-    "hits": [
-     {
-      "pct": 458.5,
-      "count": 1,
-      "tar": "all enemies"
-     }
-    ],
-    "total": 458.5
-   },
+   "damage_scaling": "",
+   "skill_level_scaling": "[B:10]/[B:10]/[B:10]/[B:10]/[B:10]",
+   "multiplier": null,
+   "damage": null,
    "effects": [],
-   "battle_options": "2510301/2510302",
+   "battle_options": "2510301",
    "battle_option_ids": [
-    2510301,
-    2510302
+    2510301
    ],
    "evolution_level_required": 1,
    "trigger_keyword": "",
@@ -602,7 +600,7 @@
  "weapons": [
   {
    "id": 25101,
-   "name": "[&Color_Orange][-]",
+   "name": "[&Color_Orange]Yakuyoke Oni Flintlock[-]",
    "name_key": "Tbl_UnitWeapon_Name_25101",
    "icon": "Weapon_25101.png",
    "rarity": 5,
@@ -623,22 +621,22 @@
     "type_description_readable": "[Normal Attack]",
     "icon": "25111",
     "cooldown": 0,
-    "hit_count": 1,
+    "hit_count": 5,
     "additional_hits": 0,
     "damage_scaling": "[ATK]",
     "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-    "multiplier": 525.0,
+    "multiplier": 105.0,
     "damage": {
      "scaling": [
       {
        "stat": "ATK",
-       "pct": 525.0
+       "pct": 105.0
       }
      ],
      "hits": [
       {
-       "pct": 525.0,
-       "count": 1,
+       "pct": 105.0,
+       "count": 5,
        "tar": ""
       }
      ],
@@ -659,7 +657,7 @@
   },
   {
    "id": 25102,
-   "name": "[&Color_Orange][-]",
+   "name": "[&Color_Orange]Sakura Torii Shooter[-]",
    "name_key": "Tbl_UnitWeapon_Name_25102",
    "icon": "Weapon_25102.png",
    "rarity": 5,
@@ -676,14 +674,14 @@
     "description": "",
     "description_key": "Tbl_UnitSkill_Desc_25112",
     "description_readable": "",
-    "type_description": "[Support Skill]",
-    "type_description_readable": "[Support Skill]",
+    "type_description": "[Attack Skill]",
+    "type_description_readable": "[Attack Skill]",
     "icon": "25112",
     "cooldown": 5,
     "hit_count": 1,
     "additional_hits": 0,
-    "damage_scaling": "",
-    "skill_level_scaling": "[B:10]/[B:10]/[B:10]/[B:10]/[B:10]",
+    "damage_scaling": "[ATK]",
+    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
     "multiplier": null,
     "damage": null,
     "effects": [],

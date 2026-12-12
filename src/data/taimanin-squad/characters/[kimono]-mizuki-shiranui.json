@@ -28,7 +28,7 @@
  "lore": {
   "key": "Tbl_Unit_Desc_250",
   "english": "Mizuki Shiranui [Kimono]",
-  "japanese": "水城不知火【着物】",
+  "japanese": "対魔忍、水城ゆきかぜの母親。ゆきかぜが産まれてからは一時期危険な任務から離れ、井河アサギの相談役を務めていた。しかし、ある日夫が任務で亡くなってしまい、現場に復帰せざるを得なかった。自らは「昔に比べれば腕が鈍ってる」とよく言っているものの、その実力は最強の対魔忍ごと井河アサギに匹敵すると言われ、「幻影の対魔忍」として闇の存在から恐れられている。\n\n水遁の術使い。「幻影陣」は水遁使いの中でも極めて希少な技で、水を巧妙に操り幻影を生み出す能力である。幻影を身代わりに攻撃を回避したり、幻影と本体で敵を挟み撃ちにするなど、攻防両面で有効活用できる。\n\n대마인의 참모에게 새해의 시작이란 그리 한가로운 시기가 아니다. 남들이 연휴의 평온을 만끽할 때도 정초부터 산더미 같은 서류와 씨름하던 그녀는, 유키카제의 뇌격으로 정화한 파마의 화살을 챙겨 들고 정갈한 예복으로 갈아입은 뒤 총대장 아사기와 함께 신사를 찾는다.\n\n차가운 겨울 공기 속에서도 경건하게 파마의 화살을 봉납하는 아사기의 곁에는, 온화한 미소를 띤 채 그녀를 보좌하는 시라누이가 늘 그렇듯 함께였다. 그렇게 시라누이는 올 한 해도 대마인 동료들과 모두가 무사하기를 마음 깊이 기원한다.",
   "korean": "대마인, 미즈키 유키카제의 어머니. 유키카제가 태어나면서부터는 일시적으로 위험한 임무에서 벗어나, 이가와 아사기의 조언자 역할을 해 왔다. 하지만, 어느 날 남편이 임무 중 사망해 버리며, 현장에 복귀하게 되었다.\n\n자기 말로는 '현역 시절에 비해 감이 죽었다'고 자주 말하지만, 그 실력은 최강의 대마인, 이가와 아사기에 필적한다고 일컬어지며, \"환영의 대마인\"이라 불리며 어둠의 존재들에게 두려움의 대상이 되고 있다.\n\n수둔술사. \"환영진\"은 수둔술사 중에서도 매우 희소한 기술로, 물을 교묘하게 조종하여 환영을 만들어내는 능력이다. 환영을 방패 삼아 공격을 피하거나, 환영과 본체로 적을 협공하는 등, 공방 양면으로 유용하게 활용할 수 있다.\n\n대마인의 참모에게 새해의 시작이란 그리 한가로운 시기가 아니다. 남들이 연휴의 평온을 만끽할 때도 정초부터 산더미 같은 서류와 씨름하던 그녀는, 유키카제의 뇌격으로 정화한 파마의 화살을 챙겨 들고 정갈한 예복으로 갈아입은 뒤 총대장 아사기와 함께 신사를 찾는다.\n\n차가운 겨울 공기 속에서도 경건하게 파마의 화살을 봉납하는 아사기의 곁에는, 온화한 미소를 띤 채 그녀를 보좌하는 시라누이가 늘 그렇듯 함께였다. 그렇게 시라누이는 올 한 해도 대마인 동료들과 모두가 무사하기를 마음 깊이 기원한다.",
   "chinese_simplified": "水城不知火[和服]",
   "chinese_traditional": "水城不知火[和服]",
@@ -617,5 +617,120 @@
    "cutscene_flag": 0
   }
  ],
- "weapons": []
+ "weapons": [
+  {
+   "id": 25001,
+   "name": "[&Color_Orange]Murakumo Naginata[-]",
+   "name_key": "Tbl_UnitWeapon_Name_25001",
+   "icon": "Weapon_25001.png",
+   "rarity": 5,
+   "weapon_type": 250,
+   "opt_type": 11,
+   "opt_value": 47,
+   "skill_slot": 25001,
+   "skill_id": 25011,
+   "skill_data": {
+    "id": 25011,
+    "name": "",
+    "name_key": "Tbl_UnitSkill_Name_25011",
+    "name_readable": "",
+    "description": "",
+    "description_key": "Tbl_UnitSkill_Desc_25011",
+    "description_readable": "",
+    "type_description": "[Normal Attack]",
+    "type_description_readable": "[Normal Attack]",
+    "icon": "25011",
+    "cooldown": 0,
+    "hit_count": 1,
+    "additional_hits": 0,
+    "damage_scaling": "[ATK]",
+    "skill_level_scaling": "[D:10]/[P:10]/[D:10]/[P:10]/[D:10]",
+    "multiplier": 525.0,
+    "damage": {
+     "scaling": [
+      {
+       "stat": "ATK",
+       "pct": 525.0
+      }
+     ],
+     "hits": [
+      {
+       "pct": 525.0,
+       "count": 1,
+       "tar": ""
+      }
+     ],
+     "total": 525.0
+    },
+    "effects": [],
+    "battle_options": "2501101",
+    "battle_option_ids": [
+     2501101
+    ],
+    "evolution_level_required": 0,
+    "trigger_keyword": "",
+    "aura_info": "",
+    "skill_button_type": 0,
+    "camera_type": 0,
+    "cutscene_flag": 0
+   }
+  },
+  {
+   "id": 25002,
+   "name": "[&Color_Orange]Hatsuhi Naginata[-]",
+   "name_key": "Tbl_UnitWeapon_Name_25002",
+   "icon": "Weapon_25002.png",
+   "rarity": 5,
+   "weapon_type": 250,
+   "opt_type": 11,
+   "opt_value": 47,
+   "skill_slot": 25002,
+   "skill_id": 25012,
+   "skill_data": {
+    "id": 25012,
+    "name": "",
+    "name_key": "Tbl_UnitSkill_Name_25012",
+    "name_readable": "",
+    "description": "",
+    "description_key": "Tbl_UnitSkill_Desc_25012",
+    "description_readable": "",
+    "type_description": "[Attack Skill]",
+    "type_description_readable": "[Attack Skill]",
+    "icon": "25012",
+    "cooldown": 3,
+    "hit_count": 1,
+    "additional_hits": 0,
+    "damage_scaling": "[ATK]",
+    "skill_level_scaling": "[D:10]/[P:10]/[D:10]/[P:10]/[D:10]",
+    "multiplier": 769.1,
+    "damage": {
+     "scaling": [
+      {
+       "stat": "ATK",
+       "pct": 769.1
+      }
+     ],
+     "hits": [
+      {
+       "pct": 769.1,
+       "count": 1,
+       "tar": ""
+      }
+     ],
+     "total": 769.1
+    },
+    "effects": [],
+    "battle_options": "2501201",
+    "battle_option_ids": [
+     2501201
+    ],
+    "evolution_level_required": 0,
+    "trigger_keyword": "",
+    "aura_info": "",
+    "skill_button_type": 0,
+    "camera_type": 0,
+    "cutscene_flag": 0
+   }
+  }
+ ]
 }

@@ -1,44 +1,44 @@
 {
- "id": 230,
+ "id": 231,
  "name": "Infested Soldier M-01",
- "name_key": "Tbl_Unit_Name_230",
+ "name_key": "Tbl_Unit_Name_231",
  "slug": "infested-soldier-m-01",
  "rarity": "R+",
  "rarity_stars": "★★",
  "rarity_numeric": 2,
- "element": "Power",
- "element_numeric": 1,
- "role": "Attacker",
- "role_numeric": 1,
+ "element": "Agility",
+ "element_numeric": 3,
+ "role": "Support",
+ "role_numeric": 3,
  "trait": "Moon",
  "disposition_numeric": 1,
- "icon": "230_Gsoldiermod1",
- "model": "230_Gsoldiermod1/Unit/prf_230",
- "animation_event": "230_gsoldiermod1",
+ "icon": "231_Gsoldiermod2",
+ "model": "231_Gsoldiermod2/Unit/prf_231",
+ "animation_event": "231_gsoldiermod2",
  "book_index": 0,
  "acquisition_id": 10001,
  "btl_power": 5800,
- "btl_rate": 274033,
+ "btl_rate": 462430,
  "names": {
-  "key": "Tbl_Unit_Name_230",
+  "key": "Tbl_Unit_Name_231",
   "english": "Infested Soldier M-01",
   "japanese": "インフェステッドソルジャー・M-01",
   "korean": "인페스티드 솔져 M-01"
  },
  "lore": {
-  "key": "Tbl_Unit_Desc_230",
+  "key": "Tbl_Unit_Desc_231",
   "english": "A former UFS Personal Powered Exoskeleton Unit agent, now reanimated from death by the Revenant's miasma and controlled as a soulless puppet.\n\nGlistening red masses of flesh have metastasized like cancer cells across the high-tech powered exoskeleton, covering its entire body. In place of severed neural signals, grotesque red eyeballs sprouting throughout the fleshy growth forcefully drive the suit's precision hydraulic actuators.\n\nIn particular, the right arm, which is completely swallowed by the twisted flesh, has hideously mutated into a massive blade of organic bone that tears the living to shreds.",
   "japanese": "死霊騎士の瘴気によって蘇り、魂のない人形として使われている、米連のパーソナル強化外骨格部隊所属だったエージェント。\n\n先端の強化外骨格の上に赤い肉塊が癌細胞の様に増殖して全身を覆い、途切れた神経信号の代わりに肉塊に生えた奇怪な赤い目が精密油圧式アクチュエーターを強制駆動している。\n\n歪んだ肉に完全に飲み込まれてしまった右腕は、生きた者を千切る巨大な骨の刃の形に変形されている。",
   "korean": "사령기사의 독기에 의해 죽음에서 일어나, 영혼 없는 인형으로서 부려지고 있는 미연의 퍼스널 강화외골격 부대 소속이었던 요원\n\n첨단 강화외골격 위로 붉게 번들거리는 육괴가 암세포처럼 증식하여 온몸을 뒤덮고 있으며, 차갑게 끊어진 신경 신호를 대신해 육괴 곳곳에 돋아난 기괴한 붉은 눈동자들이 정밀 유압식 액추에이터를 강제로 구동하고 있다. \n\n특히 뒤틀린 육괴에 완전히 삼켜진 오른팔은 거대한 유기물 뼈 칼날 형태로 흉측하게 변형되어 살아있는 자를 찢어발긴다.",
-  "chinese_simplified": "生前曾是美联个人强化外骨骼部队所属特工。因死灵骑士的瘴气而从死亡中复苏，以无灵魂的傀儡状态被操纵驱使。\n\n在尖端强化外骨骼的表面，血红色的肉块如恶性肿瘤般增殖覆盖全身，遍布于其上的怪异暗红眼珠取代了断裂的神经信号，强制驱动精密油压致动器。\n\n特别是其被扭曲肉块完全吞噬的右臂，已异变为巨大而锋利的骨刃形态，能将生者残忍撕碎。",
-  "chinese_traditional": "生前曾是美聯個人強化外骨骼部隊所屬特工。因死靈騎士的瘴氣而從死亡中復甦，以無靈魂的傀儡狀態被操縱驅使。\n\n在尖端強化外骨骼的表面，血紅色的肉塊如惡性腫瘤般增殖覆蓋全身，遍布於其上的怪異暗紅眼珠取代了斷裂的神經信號，強制驅動精密油壓致動器。\n\n特別是其被扭曲肉塊完全吞噬的右臂，已異變為巨大而鋒利的骨刃形態，能將生者殘忍撕碎。",
+  "chinese_simplified": "生前曾是美联个人强化外骨骼部队所属特工。因死灵骑士的瘴气而从死亡中复苏，以无灵魂的傀儡状态被操纵驱使。\n\n在尖端强化外骨骼的表面，血红色的肉块如恶性肿瘤般增殖覆盖全身，遍布于其上的怪异暗红眼珠取代了断裂的神经信号，强制驱动精密油压致动器。\n\n特别是其被扭曲肉块完全吞噬的右臂，现已异变为巨大而锋利的骨刃形态，能将生者残忍撕碎。",
+  "chinese_traditional": "生前曾是美聯個人強化外骨骼部隊所屬特工。因死靈騎士的瘴氣而從死亡中復甦，以無靈魂的傀儡狀態被操縱驅使。\n\n在尖端強化外骨骼的表面，血紅色的肉塊如惡性腫瘤般增殖覆蓋全身，遍布於其上的怪異暗紅眼珠取代了斷裂的神經信號，強制驅動精密油壓致動器。\n\n特別是其被扭曲肉塊完全吞噬的右臂，現已異變為巨大而鋒利的骨刃形態，能將生者殘忍撕碎。",
   "spanish": "Un agente que pertenecía a la unidad de exoesqueletos de combate personalizados de la UFS y que, tras ser devuelto de la muerte por el miasma de una Caballera Espectral, ahora es utilizado como una marioneta sin alma.\n\nSobre su avanzado exoesqueleto de combate, una masa de carne rojiza y brillante prolifera como células cancerosas hasta cubrir todo su cuerpo. En lugar de las señales nerviosas ya extintas, grotescos ojos rojos que brotan por toda la masa de carne fuerzan el funcionamiento de los actuadores hidráulicos de precisión.\n\nEn particular, su brazo derecho, completamente devorado por la retorcida masa de carne, se ha deformado grotescamente hasta convertirse en una enorme cuchilla de hueso orgánico con la que despedaza a los vivos."
  },
  "base_stats": {
-  "HP": 12528,
-  "ATK": 928,
-  "DEF": 765,
-  "SPD": 71,
+  "HP": 21344,
+  "ATK": 556,
+  "DEF": 696,
+  "SPD": 73,
   "CRATE": 25,
   "CDMG": 500,
   "CRES": 0,
@@ -46,23 +46,23 @@
   "EVD": 0
  },
  "stats": {
-  "HP": 23963,
-  "ATK": 1790,
-  "DEF": 1451,
-  "SPD": 71,
-  "CRATE": 50,
-  "CDMG": 575,
+  "HP": 40610,
+  "ATK": 1069,
+  "DEF": 1345,
+  "SPD": 73,
+  "CRATE": 25,
+  "CDMG": 500,
   "CRES": 0,
-  "ACC": 0,
+  "ACC": 50,
   "EVD": 0
  },
- "evol_stat_id": 1,
- "evol_stat_type": "Attacker",
+ "evol_stat_id": 3,
+ "evol_stat_type": "Support",
  "evolution_bonuses": {
   "1": {
-   "HP": 40,
-   "ATK": 6,
-   "DEF": 0,
+   "HP": 25,
+   "ATK": 3,
+   "DEF": 5,
    "SPD": 0,
    "CRATE": 0,
    "CDMG": 0,
@@ -71,9 +71,9 @@
    "EVD": 0
   },
   "2": {
-   "HP": 80,
-   "ATK": 12,
-   "DEF": 0,
+   "HP": 50,
+   "ATK": 6,
+   "DEF": 10,
    "SPD": 0,
    "CRATE": 0,
    "CDMG": 0,
@@ -82,9 +82,9 @@
    "EVD": 0
   },
   "3": {
-   "HP": 120,
-   "ATK": 18,
-   "DEF": 0,
+   "HP": 75,
+   "ATK": 9,
+   "DEF": 15,
    "SPD": 0,
    "CRATE": 0,
    "CDMG": 0,
@@ -93,9 +93,9 @@
    "EVD": 0
   },
   "4": {
-   "HP": 160,
-   "ATK": 24,
-   "DEF": 0,
+   "HP": 100,
+   "ATK": 12,
+   "DEF": 20,
    "SPD": 0,
    "CRATE": 0,
    "CDMG": 0,
@@ -104,9 +104,9 @@
    "EVD": 0
   },
   "5": {
-   "HP": 200,
-   "ATK": 30,
-   "DEF": 0,
+   "HP": 125,
+   "ATK": 15,
+   "DEF": 25,
    "SPD": 0,
    "CRATE": 0,
    "CDMG": 0,
@@ -115,22 +115,22 @@
    "EVD": 0
   },
   "6": {
-   "HP": 200,
-   "ATK": 30,
-   "DEF": 0,
+   "HP": 125,
+   "ATK": 15,
+   "DEF": 25,
    "SPD": 0,
-   "CRATE": 25,
-   "CDMG": 75,
+   "CRATE": 0,
+   "CDMG": 0,
    "CRES": 0,
-   "ACC": 0,
+   "ACC": 50,
    "EVD": 0
   }
  },
  "evolution_bonuses_per_grade": {
   "1": {
-   "HP": 40,
-   "ATK": 6,
-   "DEF": 0,
+   "HP": 25,
+   "ATK": 3,
+   "DEF": 5,
    "SPD": 0,
    "CRATE": 0,
    "CDMG": 0,
@@ -139,9 +139,9 @@
    "EVD": 0
   },
   "2": {
-   "HP": 80,
-   "ATK": 12,
-   "DEF": 0,
+   "HP": 50,
+   "ATK": 6,
+   "DEF": 10,
    "SPD": 0,
    "CRATE": 0,
    "CDMG": 0,
@@ -150,9 +150,9 @@
    "EVD": 0
   },
   "3": {
-   "HP": 120,
-   "ATK": 18,
-   "DEF": 0,
+   "HP": 75,
+   "ATK": 9,
+   "DEF": 15,
    "SPD": 0,
    "CRATE": 0,
    "CDMG": 0,
@@ -161,9 +161,9 @@
    "EVD": 0
   },
   "4": {
-   "HP": 160,
-   "ATK": 24,
-   "DEF": 0,
+   "HP": 100,
+   "ATK": 12,
+   "DEF": 20,
    "SPD": 0,
    "CRATE": 0,
    "CDMG": 0,
@@ -172,9 +172,9 @@
    "EVD": 0
   },
   "5": {
-   "HP": 200,
-   "ATK": 30,
-   "DEF": 0,
+   "HP": 125,
+   "ATK": 15,
+   "DEF": 25,
    "SPD": 0,
    "CRATE": 0,
    "CDMG": 0,
@@ -183,14 +183,14 @@
    "EVD": 0
   },
   "6": {
-   "HP": 200,
-   "ATK": 30,
-   "DEF": 0,
+   "HP": 125,
+   "ATK": 15,
+   "DEF": 25,
    "SPD": 0,
-   "CRATE": 25,
-   "CDMG": 75,
+   "CRATE": 0,
+   "CDMG": 0,
    "CRES": 0,
-   "ACC": 0,
+   "ACC": 50,
    "EVD": 0
   }
  },
@@ -199,10 +199,10 @@
    "grade": 1,
    "max_level": 10,
    "stats": {
-    "HP": 14241,
-    "ATK": 1054,
-    "DEF": 869,
-    "SPD": 71,
+    "HP": 24263,
+    "ATK": 632,
+    "DEF": 791,
+    "SPD": 73,
     "CRATE": 25,
     "CDMG": 500,
     "CRES": 0,
@@ -210,9 +210,9 @@
     "EVD": 0
    },
    "evolution_bonus_total": {
-    "HP": 40,
-    "ATK": 6,
-    "DEF": 0,
+    "HP": 25,
+    "ATK": 3,
+    "DEF": 5,
     "SPD": 0,
     "CRATE": 0,
     "CDMG": 0,
@@ -225,10 +225,10 @@
    "grade": 2,
    "max_level": 20,
    "stats": {
-    "HP": 16146,
-    "ATK": 1196,
-    "DEF": 985,
-    "SPD": 71,
+    "HP": 27508,
+    "ATK": 716,
+    "DEF": 897,
+    "SPD": 73,
     "CRATE": 25,
     "CDMG": 500,
     "CRES": 0,
@@ -236,9 +236,9 @@
     "EVD": 0
    },
    "evolution_bonus_total": {
-    "HP": 80,
-    "ATK": 12,
-    "DEF": 0,
+    "HP": 50,
+    "ATK": 6,
+    "DEF": 10,
     "SPD": 0,
     "CRATE": 0,
     "CDMG": 0,
@@ -251,10 +251,10 @@
    "grade": 3,
    "max_level": 30,
    "stats": {
-    "HP": 18050,
-    "ATK": 1337,
-    "DEF": 1102,
-    "SPD": 71,
+    "HP": 30752,
+    "ATK": 801,
+    "DEF": 1002,
+    "SPD": 73,
     "CRATE": 25,
     "CDMG": 500,
     "CRES": 0,
@@ -262,9 +262,9 @@
     "EVD": 0
    },
    "evolution_bonus_total": {
-    "HP": 120,
-    "ATK": 18,
-    "DEF": 0,
+    "HP": 75,
+    "ATK": 9,
+    "DEF": 15,
     "SPD": 0,
     "CRATE": 0,
     "CDMG": 0,
@@ -277,10 +277,10 @@
    "grade": 4,
    "max_level": 40,
    "stats": {
-    "HP": 19954,
-    "ATK": 1478,
-    "DEF": 1218,
-    "SPD": 71,
+    "HP": 33996,
+    "ATK": 885,
+    "DEF": 1108,
+    "SPD": 73,
     "CRATE": 25,
     "CDMG": 500,
     "CRES": 0,
@@ -288,9 +288,9 @@
     "EVD": 0
    },
    "evolution_bonus_total": {
-    "HP": 160,
-    "ATK": 24,
-    "DEF": 0,
+    "HP": 100,
+    "ATK": 12,
+    "DEF": 20,
     "SPD": 0,
     "CRATE": 0,
     "CDMG": 0,
@@ -303,10 +303,10 @@
    "grade": 5,
    "max_level": 50,
    "stats": {
-    "HP": 21858,
-    "ATK": 1619,
-    "DEF": 1334,
-    "SPD": 71,
+    "HP": 37241,
+    "ATK": 970,
+    "DEF": 1214,
+    "SPD": 73,
     "CRATE": 25,
     "CDMG": 500,
     "CRES": 0,
@@ -314,9 +314,9 @@
     "EVD": 0
    },
    "evolution_bonus_total": {
-    "HP": 200,
-    "ATK": 30,
-    "DEF": 0,
+    "HP": 125,
+    "ATK": 15,
+    "DEF": 25,
     "SPD": 0,
     "CRATE": 0,
     "CDMG": 0,
@@ -329,10 +329,10 @@
    "grade": 6,
    "max_level": 60,
    "stats": {
-    "HP": 23763,
-    "ATK": 1760,
-    "DEF": 1451,
-    "SPD": 71,
+    "HP": 40485,
+    "ATK": 1054,
+    "DEF": 1320,
+    "SPD": 73,
     "CRATE": 25,
     "CDMG": 500,
     "CRES": 0,
@@ -340,14 +340,14 @@
     "EVD": 0
    },
    "evolution_bonus_total": {
-    "HP": 200,
-    "ATK": 30,
-    "DEF": 0,
+    "HP": 125,
+    "ATK": 15,
+    "DEF": 25,
     "SPD": 0,
-    "CRATE": 25,
-    "CDMG": 75,
+    "CRATE": 0,
+    "CDMG": 0,
     "CRES": 0,
-    "ACC": 0,
+    "ACC": 50,
     "EVD": 0
    }
   }
@@ -357,10 +357,10 @@
    "level": 10,
    "grade_required": 1,
    "stats": {
-    "HP": 14241,
-    "ATK": 1054,
-    "DEF": 869,
-    "SPD": 71,
+    "HP": 24263,
+    "ATK": 632,
+    "DEF": 791,
+    "SPD": 73,
     "CRATE": 25,
     "CDMG": 500,
     "CRES": 0,
@@ -372,10 +372,10 @@
    "level": 20,
    "grade_required": 2,
    "stats": {
-    "HP": 16146,
-    "ATK": 1196,
-    "DEF": 985,
-    "SPD": 71,
+    "HP": 27508,
+    "ATK": 716,
+    "DEF": 897,
+    "SPD": 73,
     "CRATE": 25,
     "CDMG": 500,
     "CRES": 0,
@@ -387,10 +387,10 @@
    "level": 30,
    "grade_required": 3,
    "stats": {
-    "HP": 18050,
-    "ATK": 1337,
-    "DEF": 1102,
-    "SPD": 71,
+    "HP": 30752,
+    "ATK": 801,
+    "DEF": 1002,
+    "SPD": 73,
     "CRATE": 25,
     "CDMG": 500,
     "CRES": 0,
@@ -402,10 +402,10 @@
    "level": 40,
    "grade_required": 4,
    "stats": {
-    "HP": 19954,
-    "ATK": 1478,
-    "DEF": 1218,
-    "SPD": 71,
+    "HP": 33996,
+    "ATK": 885,
+    "DEF": 1108,
+    "SPD": 73,
     "CRATE": 25,
     "CDMG": 500,
     "CRES": 0,
@@ -417,10 +417,10 @@
    "level": 50,
    "grade_required": 5,
    "stats": {
-    "HP": 21858,
-    "ATK": 1619,
-    "DEF": 1334,
-    "SPD": 71,
+    "HP": 37241,
+    "ATK": 970,
+    "DEF": 1214,
+    "SPD": 73,
     "CRATE": 25,
     "CDMG": 500,
     "CRES": 0,
@@ -432,10 +432,10 @@
    "level": 60,
    "grade_required": 6,
    "stats": {
-    "HP": 23763,
-    "ATK": 1760,
-    "DEF": 1451,
-    "SPD": 71,
+    "HP": 40485,
+    "ATK": 1054,
+    "DEF": 1320,
+    "SPD": 73,
     "CRATE": 25,
     "CDMG": 500,
     "CRES": 0,
@@ -446,42 +446,42 @@
  },
  "skills": [
   {
-   "id": 23001,
-   "name": "[&Color_Cyan]Infected Barrage Shot[-]",
-   "name_key": "Tbl_UnitSkill_Name_23001",
-   "name_readable": "Infected Barrage Shot",
-   "description": "",
-   "description_key": "Tbl_UnitSkill_Desc_23001",
-   "description_readable": "",
+   "id": 23101,
+   "name": "[&Color_Cyan]Bone Slash[-]",
+   "name_key": "Tbl_UnitSkill_Name_23101",
+   "name_readable": "Bone Slash",
+   "description": "Swings a sharply transformed arm to attack.",
+   "description_key": "Tbl_UnitSkill_Desc_23101",
+   "description_readable": "Swings a sharply transformed arm to attack.",
    "type_description": "[Normal Attack]",
    "type_description_readable": "[Normal Attack]",
-   "icon": "23001",
+   "icon": "23101",
    "cooldown": 0,
-   "hit_count": 6,
+   "hit_count": 1,
    "additional_hits": 0,
    "damage_scaling": "[ATK]",
    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-   "multiplier": 87.5,
+   "multiplier": 525.0,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 87.5
+      "pct": 525.0
      }
     ],
     "hits": [
      {
-      "pct": 87.5,
-      "count": 6,
+      "pct": 525.0,
+      "count": 1,
       "tar": ""
      }
     ],
     "total": 525.0
    },
    "effects": [],
-   "battle_options": "2300101",
+   "battle_options": "2310101",
    "battle_option_ids": [
-    2300101
+    2310101
    ],
    "evolution_level_required": 0,
    "trigger_keyword": "",
@@ -491,43 +491,47 @@
    "cutscene_flag": 0
   },
   {
-   "id": 23002,
-   "name": "[&Color_Cyan]Infected Charge Shot[-]",
-   "name_key": "Tbl_UnitSkill_Name_23002",
-   "name_readable": "Infected Charge Shot",
-   "description": "",
-   "description_key": "Tbl_UnitSkill_Desc_23002",
-   "description_readable": "",
+   "id": 23102,
+   "name": "[&Color_Cyan]Bone Cleave[-]",
+   "name_key": "Tbl_UnitSkill_Name_23102",
+   "name_readable": "Bone Cleave",
+   "description": "Uses a sharply transformed arm to slash the enemy powerfully.\n[&Common_Word_Skill_Damage] increases in proportion to [&HP] lost.\nIf the target is afflicted with [&DefDown] [&DeBuff], [&Common_Word_Skill_CriticalRate] increases by [&Color_Cyan]([V3:2310202]%)[-].",
+   "description_key": "Tbl_UnitSkill_Desc_23102",
+   "description_readable": "Uses a sharply transformed arm to slash the enemy powerfully.\nDMG increases in proportion to HP lost.\nIf the target is afflicted with DEF DOWN Debuff, CRIT Rate increases by (40%).",
    "type_description": "[Attack Skill]",
    "type_description_readable": "[Attack Skill]",
-   "icon": "23002",
+   "icon": "23102",
    "cooldown": 3,
    "hit_count": 1,
    "additional_hits": 0,
-   "damage_scaling": "[ATK]",
-   "skill_level_scaling": "[B:10]/[B:10]/[B:10]/[B:10]/[B:10]",
-   "multiplier": 738.4,
+   "damage_scaling": "[ATK]/[CostHP]",
+   "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
+   "multiplier": 572.1,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 738.4
+      "pct": 572.1
+     },
+     {
+      "stat": "Lost HP",
+      "pct": 27
      }
     ],
     "hits": [
      {
-      "pct": 738.4,
+      "pct": 572.1,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": 738.4
+    "total": null
    },
    "effects": [],
-   "battle_options": "2300201/2300202",
+   "battle_options": "2310201/2310202",
    "battle_option_ids": [
-    2300201,
-    2300202
+    2310201,
+    2310202
    ],
    "evolution_level_required": 0,
    "trigger_keyword": "",

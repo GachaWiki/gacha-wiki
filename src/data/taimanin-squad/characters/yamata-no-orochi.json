@@ -470,7 +470,7 @@
    ],
    "evolution_level_required": 3,
    "trigger_keyword": "",
-   "aura_info": "25,QUEST_TACTICS_ANALYSIS,Destruction,Acc",
+   "aura_info": "25,QUEST_TACTICS_BOSSINVADE,Destruction,Acc",
    "skill_button_type": -2,
    "camera_type": 0,
    "cutscene_flag": 0

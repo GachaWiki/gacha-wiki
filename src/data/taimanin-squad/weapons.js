@@ -1,5 +1,5 @@
 // Taimanin Squad Weapon Data
-// Generated from game data (build 119, 2026-09-21) - 257 weapons
+// Generated from game data (build 119, 2026-09-21) - 267 weapons
 
 export const TAIMANIN_SQUAD_WEAPONS =
 [
@@ -15,7 +15,7 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "bonus_value": 4.7,
     "skill_id": 113,
     "skill_name": "<Tokizaki> Koujin Zanka",
-    "skill_desc": "Moves as fast as light and instantly attacks the enemy 6 time(s).\nTarget hit is inflicted with (-19.5%) SPD DOWN at a 99% chance and has their Turn Gauge reduced by (15%) at a 65% chance on Last Attack.",
+    "skill_desc": "Moves as fast as light and instantly attacks the enemy 6 time(s).\nTarget hit is inflicted with (-19.5%) SPD DOWN at a 99% chance and has their Turn Gauge reduced by (15%) at a 65% chance on the Last Attack.\nDuration: 2 turn(s)",
     "skill_type": "[Ultimate Skill]",
     "skill_damage": {
       "scaling": [
@@ -184,7 +184,7 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "bonus_value": 5.7,
     "skill_id": 512,
     "skill_name": "<Assasin's Dagger> Shadow Arts: Beast Call",
-    "skill_desc": "Summons a shadow creature and sends it toward the enemy.\nInflicts (-40%) DEF DOWN to the target at a 95% chance before the attack.\nDuration: 2 turn(s)\nGoes into Stealth mode when defeating an enemy with this skill.\nDuration: 2 turn(s)",
+    "skill_desc": "Summons a shadow creature and sends it toward the enemy.\nGoes into Stealth mode before the attack.\nDuration: 2 turn(s)\nInflicts (-40%) DEF DOWN on the target at a 95% chance before the attack.\nDuration: 2 turn(s)",
     "skill_type": "[Attack Skill]",
     "skill_damage": {
       "scaling": [
@@ -220,7 +220,7 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "bonus_value": 3.5,
     "skill_id": 514,
     "skill_name": "<Kagedachi> Mischief Taimanin",
-    "skill_desc": "When CRIT ATK lands, fills the character's Turn Gauge by (20%) at a fixed chance of 25%.",
+    "skill_desc": "When using Shadow Arts: Shadow Ambush while the character is not in Stealth mode, Shadow Arts: Hundred Ghost March's Cooldown time is reduced by -1 turn(s).\nWhen using Shadow Arts: Hundred Ghost March while the character is in Stealth mode, the target is inflicted with Confusion at a 25% chance.\nDuration: 1 turn(s)",
     "skill_type": "[Passive Skill]",
     "skill_damage": null,
     "skill_icon": "514",
@@ -1277,7 +1277,7 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "bonus_value": 5.7,
     "skill_id": 2614,
     "skill_name": "<Love of Restraints> Manmade Demon",
-    "skill_desc": "Recovers 4.5% of Max. HP whenever an enemy dies, and fills Turn Gauge by (20%) at a 20% chance.\nThe DMG of all of Noah's skills increase the lower the HP.",
+    "skill_desc": "Recovers 4.5% of Max. HP whenever an enemy dies, and fills Turn Gauge by (20%) at a 20% chance.\nThe DMG of all Noah's skills increases the lower her HP is.",
     "skill_type": "[Passive Skill]",
     "skill_damage": null,
     "skill_icon": "2614",
@@ -1334,7 +1334,7 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "bonus_value": 3.5,
     "skill_id": 2714,
     "skill_name": "<Ruby Eye> Queen of the Inferno",
-    "skill_desc": "If the character's HP is 50% or more, DMG taken decreases by (-12.5%).\n[Always-active passive effect regardless of cooldown]\nDMG increases by 12.5%/17.5%/22.5%/27.5%, depending on the number of enemies afflicted with Burn (1/2/3/4).",
+    "skill_desc": "If the character's HP is 50% or more, DMG taken decreases by (-12.5%).\nDMG increases by 12.5%/17.5%/22.5%/27.5%, depending on the number of enemies afflicted with Burn (1/2/3/4).",
     "skill_type": "[Passive Skill]",
     "skill_damage": null,
     "skill_icon": "2714",
@@ -1588,29 +1588,29 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "name": "Lightning Saber II Raizin",
     "slot": "Weapon 1",
     "rarity_stars": 5,
-    "opt_type": 8,
-    "opt_type_name": "Accuracy",
-    "opt_value": 20,
-    "bonus_value": 2.0,
+    "opt_type": 5,
+    "opt_type_name": "Critical Rate",
+    "opt_value": 35,
+    "bonus_value": 3.5,
     "skill_id": 3213,
     "skill_name": "<Lightning Saber II Raizin> Lightning Art: Chain Volt",
-    "skill_desc": "Overcharges both swords with electricity and slashes at the enemy.\nRemoves the target's 1 Random Buffs and inflicts Faint at a 20% chance on the Last Attack.\nDuration: 1 turn(s)\nIf the character performs CRIT ATK, absorbs (12.5%) of the Turn Gauge at a 60% chance.\nIf the character has Overclock, increases CRIT Rate by (37.5%).",
+    "skill_desc": "Overcharges both swords with electricity and slashes the enemy.\nIf the target is not afflicted with Electrocute, inflicts Electrocute at a 35% chance.\nDuration: 2 turn(s)\nIf the target is afflicted with Electrocute, increases CRIT DMG by (65%).\nIf the character has Overclock, increases DMG by (45%).",
     "skill_type": "[Ultimate Skill]",
     "skill_damage": {
       "scaling": [
         {
           "stat": "ATK",
-          "pct": 835.9
+          "pct": 900.2
         }
       ],
       "hits": [
         {
-          "pct": 835.9,
+          "pct": 900.2,
           "count": 1,
           "tar": ""
         }
       ],
-      "total": 835.9
+      "total": 900.2
     },
     "skill_icon": "3213",
     "char_name": "Rin",
@@ -1624,13 +1624,13 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "name": "Mist Grave",
     "slot": "Weapon 2",
     "rarity_stars": 5,
-    "opt_type": 9,
-    "opt_type_name": "Evasion",
+    "opt_type": 8,
+    "opt_type_name": "Accuracy",
     "opt_value": 20,
     "bonus_value": 2.0,
     "skill_id": 3214,
     "skill_name": "<Mist Grave> Volt Taimanin",
-    "skill_desc": "If the target is inflicted with Electrocute, DMG increases by (7.5%).\nIf the target is inflicted with Faint, CRIT Rate increases by (7.5%).\nOn Turn Start, gains (30%) Overclock if the character has ATK UP.\nDuration: 2 turn(s)\nInflicts Electrocute on 2 Random enemies upon death. This effect ignores Debuff Block.\nDuration: 2 turn(s)",
+    "skill_desc": "On Turn Start, if the character has ATK UP, gains (30%) Overclock.\nIf the character already has Overclock, this does not reset Overclock Buff duration.\nDuration: 2 turn(s)\nIf the character is defeated, inflicts Electrocute on 2 Random enemies.\nThis effect ignores Debuff Block.\nDuration: 2 turn(s)\nIf the character has Overclock, fills the Turn Gauge by (20%) on the Last Attack.",
     "skill_type": "[Passive Skill]",
     "skill_damage": null,
     "skill_icon": "3214",
@@ -1744,7 +1744,7 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "bonus_value": 3.5,
     "skill_id": 3412,
     "skill_name": "<Grid Edge Blade> Fuuma Martial Art: Shatter",
-    "skill_desc": "Attacks the enemy 4 times with a dagger and then a laser from the left hand.\nInflicts (-40%) DEF DOWN before the attack.\nDuration: 2 turn(s)\nGains (10%) Damage Reflect after the attack. \nDuration: 2 turn(s)",
+    "skill_desc": "Attacks the enemy with a dagger, then fires a laser from the left hand to strike a total of 4 time(s).\nInflicts (-40%) DEF DOWN at a 95% chance before the attack.\nDuration: 2 turn(s)\nGains (10%) Damage Reflect after the attack.\nDuration: 2 turn(s)",
     "skill_type": "[Attack Skill]",
     "skill_damage": {
       "scaling": [
@@ -1929,33 +1929,105 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "large_icon": "Weapon_3702_m.png"
   },
   {
-    "id": 3901,
-    "unit_id": 39,
-    "name": "Spring Breeze",
+    "id": 3801,
+    "unit_id": 38,
+    "name": "Escort Gear \"V\"",
     "slot": "Weapon 1",
-    "rarity_stars": 4,
-    "opt_type": 9,
-    "opt_type_name": "Evasion",
-    "opt_value": 20,
-    "bonus_value": 2.0,
-    "skill_id": 3911,
-    "skill_name": "<Spring Breeze> Taimanin Art: Spear",
-    "skill_desc": "Using the character's abilities and spear, attacks the enemy a total of 3 times.\nTaunts the target hit at a 5% chance.\nDuration: 2 turn(s)\nDamage increases in proportion to HP lost.",
+    "rarity_stars": 5,
+    "opt_type": 7,
+    "opt_type_name": "Critical Resistance",
+    "opt_value": 35,
+    "bonus_value": 3.5,
+    "skill_id": 3811,
+    "skill_name": "",
+    "skill_desc": "",
     "skill_type": "[Normal Attack]",
     "skill_damage": {
       "scaling": [
         {
           "stat": "ATK",
-          "pct": 134.0
-        },
-        {
-          "stat": "Lost HP",
-          "pct": 6
+          "pct": 525.0
         }
       ],
       "hits": [
         {
-          "pct": 134.0,
+          "pct": 525.0,
+          "count": 1,
+          "tar": ""
+        }
+      ],
+      "total": 525.0
+    },
+    "skill_icon": "3811",
+    "char_name": "Saika",
+    "char_icon": "38_Saika",
+    "icon": "Weapon_3801.png",
+    "large_icon": "Weapon_3801_m.png"
+  },
+  {
+    "id": 3802,
+    "unit_id": 38,
+    "name": "Blanc Rose Step",
+    "slot": "Weapon 2",
+    "rarity_stars": 5,
+    "opt_type": 8,
+    "opt_type_name": "Accuracy",
+    "opt_value": 20,
+    "bonus_value": 2.0,
+    "skill_id": 3812,
+    "skill_name": "",
+    "skill_desc": "",
+    "skill_type": "[Attack Skill]",
+    "skill_damage": {
+      "scaling": [
+        {
+          "stat": "ATK",
+          "pct": 769.1
+        }
+      ],
+      "hits": [
+        {
+          "pct": 769.1,
+          "count": 1,
+          "tar": ""
+        }
+      ],
+      "total": 769.1
+    },
+    "skill_icon": "3812",
+    "char_name": "Saika",
+    "char_icon": "38_Saika",
+    "icon": "Weapon_3802.png",
+    "large_icon": "Weapon_3802_m.png"
+  },
+  {
+    "id": 3901,
+    "unit_id": 39,
+    "name": "Spring Breeze",
+    "slot": "Weapon 1",
+    "rarity_stars": 4,
+    "opt_type": 8,
+    "opt_type_name": "Accuracy",
+    "opt_value": 20,
+    "bonus_value": 2.0,
+    "skill_id": 3911,
+    "skill_name": "<Spring Breeze> Taimanin Art: Spear",
+    "skill_desc": "Using the character's abilities and spear, attacks the enemy a total of 3 times.\nDamage increases in proportion to the character's DMG.\nInflicts (3.5%) Burn on the target hit at a 5% chance.\nDuration: 3 turn(s)\nPerforms a (30%) Burn Debuff Resonance attack on the Last Attack.",
+    "skill_type": "[Normal Attack]",
+    "skill_damage": {
+      "scaling": [
+        {
+          "stat": "ATK",
+          "pct": 119.6
+        },
+        {
+          "stat": "DEF",
+          "pct": 78
+        }
+      ],
+      "hits": [
+        {
+          "pct": 119.6,
           "count": 3,
           "tar": ""
         }
@@ -1974,13 +2046,13 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "name": "Haruhara",
     "slot": "Weapon 2",
     "rarity_stars": 4,
-    "opt_type": 10,
-    "opt_type_name": "HP",
+    "opt_type": 11,
+    "opt_type_name": "ATK",
     "opt_value": 47,
     "bonus_value": 4.7,
     "skill_id": 3912,
     "skill_name": "<Haruhara> Reorganize",
-    "skill_desc": "Assumes a battle ready stance and gains an Extra Turn, restoring 18% of Max. HP.",
+    "skill_desc": "Assumes a battle-ready stance and gains (25%) ACC UP and (40%) ATK UP.\nDuration: 2 turn(s)",
     "skill_type": "[Support Skill]",
     "skill_damage": null,
     "skill_icon": "3912",
@@ -2651,7 +2723,7 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "bonus_value": 3.5,
     "skill_id": 5312,
     "skill_name": "<Utzuro> Momochi Assassin Arts: Serpent",
-    "skill_desc": "Draws two swords from the back and stabs the enemy 7 times.\nTarget hit is inflicted with Immobilize at a 5% chance.\nDuration: 2 turn(s)\nWhen enemy is defeated, inflicts ALL enemies with (3.5%) Burn at a 60% chance.\nDuration: 3 turn(s)",
+    "skill_desc": "Draws two swords from the back and stabs the enemy 7 times.\nTarget hit is inflicted with Immobilize at a 5% chance.\nDuration: 2 turn(s)\nWhen the enemy is defeated, inflicts (3.5%) Burn on ALL enemies at a 60% chance.\nDuration: 3 turn(s)",
     "skill_type": "[Attack Skill]",
     "skill_damage": {
       "scaling": [
@@ -4477,7 +4549,7 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "bonus_value": 2.0,
     "skill_id": 9913,
     "skill_name": "<Blood Swarm> Satellite Burst",
-    "skill_desc": "",
+    "skill_desc": "Launches multiple drones into the air and fires indiscriminately toward the enemy side to attack 7 time(s).\nPerforms a (100%) Poison Debuff Resonance attack.\nRemoves the Poison the target has after the attack.",
     "skill_type": "[Ultimate Skill]",
     "skill_damage": {
       "scaling": [
@@ -4513,7 +4585,7 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "bonus_value": 3.5,
     "skill_id": 9914,
     "skill_name": "<Phantom Beelzebub> Silver Yaksha",
-    "skill_desc": "",
+    "skill_desc": "On Turn Start, if the enemies have 3 or more Poison in total and at least 1 enemy is defeated, reduces the Satellite Burst's Cooldown time by -1 turn(s).\nWhen Poison is inflicted on an enemy, additionally increases the duration of the Poison by 1 turn(s). [Always-active passive effect regardless of cooldown]",
     "skill_type": "[Passive Skill]",
     "skill_damage": null,
     "skill_icon": "9914",
@@ -6332,16 +6404,16 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "large_icon": "Weapon_24802_m.png"
   },
   {
-    "id": 25101,
-    "unit_id": 251,
-    "name": "",
+    "id": 25001,
+    "unit_id": 250,
+    "name": "Murakumo Naginata",
     "slot": "Weapon 1",
     "rarity_stars": 5,
     "opt_type": 11,
     "opt_type_name": "ATK",
     "opt_value": 47,
     "bonus_value": 4.7,
-    "skill_id": 25111,
+    "skill_id": 25011,
     "skill_name": "",
     "skill_desc": "",
     "skill_type": "[Normal Attack]",
@@ -6361,6 +6433,78 @@ export const TAIMANIN_SQUAD_WEAPONS =
       ],
       "total": 525.0
     },
+    "skill_icon": "25011",
+    "char_name": "Shiranui",
+    "char_icon": "250_Shiranui",
+    "icon": "Weapon_25001.png",
+    "large_icon": "Weapon_25001_m.png"
+  },
+  {
+    "id": 25002,
+    "unit_id": 250,
+    "name": "Hatsuhi Naginata",
+    "slot": "Weapon 2",
+    "rarity_stars": 5,
+    "opt_type": 11,
+    "opt_type_name": "ATK",
+    "opt_value": 47,
+    "bonus_value": 4.7,
+    "skill_id": 25012,
+    "skill_name": "",
+    "skill_desc": "",
+    "skill_type": "[Attack Skill]",
+    "skill_damage": {
+      "scaling": [
+        {
+          "stat": "ATK",
+          "pct": 769.1
+        }
+      ],
+      "hits": [
+        {
+          "pct": 769.1,
+          "count": 1,
+          "tar": ""
+        }
+      ],
+      "total": 769.1
+    },
+    "skill_icon": "25012",
+    "char_name": "Shiranui",
+    "char_icon": "250_Shiranui",
+    "icon": "Weapon_25002.png",
+    "large_icon": "Weapon_25002_m.png"
+  },
+  {
+    "id": 25101,
+    "unit_id": 251,
+    "name": "Yakuyoke Oni Flintlock",
+    "slot": "Weapon 1",
+    "rarity_stars": 5,
+    "opt_type": 11,
+    "opt_type_name": "ATK",
+    "opt_value": 47,
+    "bonus_value": 4.7,
+    "skill_id": 25111,
+    "skill_name": "",
+    "skill_desc": "",
+    "skill_type": "[Normal Attack]",
+    "skill_damage": {
+      "scaling": [
+        {
+          "stat": "ATK",
+          "pct": 105.0
+        }
+      ],
+      "hits": [
+        {
+          "pct": 105.0,
+          "count": 5,
+          "tar": ""
+        }
+      ],
+      "total": 525.0
+    },
     "skill_icon": "25111",
     "char_name": "Yukikaze",
     "char_icon": "251_Yukikaze",
@@ -6370,7 +6514,7 @@ export const TAIMANIN_SQUAD_WEAPONS =
   {
     "id": 25102,
     "unit_id": 251,
-    "name": "",
+    "name": "Sakura Torii Shooter",
     "slot": "Weapon 2",
     "rarity_stars": 5,
     "opt_type": 11,
@@ -6380,13 +6524,55 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "skill_id": 25112,
     "skill_name": "",
     "skill_desc": "",
-    "skill_type": "[Support Skill]",
+    "skill_type": "[Attack Skill]",
     "skill_damage": null,
     "skill_icon": "25112",
     "char_name": "Yukikaze",
     "char_icon": "251_Yukikaze",
     "icon": "Weapon_25102.png",
     "large_icon": "Weapon_25102_m.png"
+  },
+  {
+    "id": 25201,
+    "unit_id": 252,
+    "name": "Akane no Akatsuki",
+    "slot": "Weapon 1",
+    "rarity_stars": 5,
+    "opt_type": 11,
+    "opt_type_name": "ATK",
+    "opt_value": 47,
+    "bonus_value": 4.7,
+    "skill_id": 25212,
+    "skill_name": "",
+    "skill_desc": "",
+    "skill_type": "[Attack Skill]",
+    "skill_damage": null,
+    "skill_icon": "25212",
+    "char_name": "Asagi",
+    "char_icon": "252_Asagi",
+    "icon": "Weapon_25201.png",
+    "large_icon": "Weapon_25201_m.png"
+  },
+  {
+    "id": 25202,
+    "unit_id": 252,
+    "name": "Ayagasumi Katana",
+    "slot": "Weapon 2",
+    "rarity_stars": 5,
+    "opt_type": 11,
+    "opt_type_name": "ATK",
+    "opt_value": 47,
+    "bonus_value": 4.7,
+    "skill_id": 25214,
+    "skill_name": "",
+    "skill_desc": "",
+    "skill_type": "[Passive Skill]",
+    "skill_damage": null,
+    "skill_icon": "25214",
+    "char_name": "Asagi",
+    "char_icon": "252_Asagi",
+    "icon": "Weapon_25202.png",
+    "large_icon": "Weapon_25202_m.png"
   },
   {
     "id": 25301,
@@ -6740,7 +6926,7 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "bonus_value": 5.7,
     "skill_id": 25812,
     "skill_name": "<Shiranami> Void Style: Ocean Downpour",
-    "skill_desc": "Fires X-shaped sword aura, then unleashes a massive water stream using Void Art over the enemy's head to attack 5 times.\nDMG increases by 2% of the target's lost HP when attacking.\nIf the target's HP is below 40%, removes the target's Protective Shield.",
+    "skill_desc": "Fires X-shaped sword aura, then unleashes a massive water stream using Void Art over the enemy's head to attack 5 time(s).\nDMG increases by 2% of the target's lost HP when attacking.\nIf the target's HP is below 40%, removes the target's Protective Shield before the attack.",
     "skill_type": "[Attack Skill]",
     "skill_damage": {
       "scaling": [
@@ -6951,9 +7137,81 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "large_icon": "Weapon_26102_m.png"
   },
   {
+    "id": 26201,
+    "unit_id": 262,
+    "name": "Rudolph Ribbon Staff",
+    "slot": "Weapon 1",
+    "rarity_stars": 4,
+    "opt_type": 10,
+    "opt_type_name": "HP",
+    "opt_value": 47,
+    "bonus_value": 4.7,
+    "skill_id": 26211,
+    "skill_name": "<Rudolph Ribbon Staff> Sacred Lotus",
+    "skill_desc": "Approaches the enemy and attacks the target 3 time(s) with the cane.\nInflicts (-40%) ACC DOWN at a 30% chance on the Last Attack.\nDuration: 2 turn(s)\nIf the target has Debuff, the Turn Gauge reduces by (15%) at a 20% chance on the Last Attack.",
+    "skill_type": "[Normal Attack]",
+    "skill_damage": {
+      "scaling": [
+        {
+          "stat": "ATK",
+          "pct": 157.5
+        }
+      ],
+      "hits": [
+        {
+          "pct": 157.5,
+          "count": 3,
+          "tar": ""
+        }
+      ],
+      "total": 472.5
+    },
+    "skill_icon": "26211",
+    "char_name": "Asagi",
+    "char_icon": "262_Asagi",
+    "icon": "Weapon_26201.png",
+    "large_icon": "Weapon_26201_m.png"
+  },
+  {
+    "id": 26202,
+    "unit_id": 262,
+    "name": "Ruby Noel Staff",
+    "slot": "Weapon 2",
+    "rarity_stars": 4,
+    "opt_type": 9,
+    "opt_type_name": "Evasion",
+    "opt_value": 20,
+    "bonus_value": 2.0,
+    "skill_id": 26212,
+    "skill_name": "<Ruby Noel Staff> Holy Bloom Barrage",
+    "skill_desc": "Lifts the enemy into the air and stabs the target midair 6 time(s).\nReduces the Turn Gauge by (15%) at a 10% chance upon landing a hit.\nIf the target is not afflicted with Confusion, inflicts (-34.5%) EVD DOWN at a 99% chance on the Last Attack.\nDuration: 2 turn(s)",
+    "skill_type": "[Attack Skill]",
+    "skill_damage": {
+      "scaling": [
+        {
+          "stat": "ATK",
+          "pct": 115.4
+        }
+      ],
+      "hits": [
+        {
+          "pct": 115.4,
+          "count": 6,
+          "tar": ""
+        }
+      ],
+      "total": 692.4
+    },
+    "skill_icon": "26212",
+    "char_name": "Asagi",
+    "char_icon": "262_Asagi",
+    "icon": "Weapon_26202.png",
+    "large_icon": "Weapon_26202_m.png"
+  },
+  {
     "id": 26301,
     "unit_id": 263,
-    "name": "Gingerman Sugar Edge",
+    "name": "Gingerbread Man Sugar Edge",
     "slot": "Weapon 1",
     "rarity_stars": 5,
     "opt_type": 10,
@@ -6961,24 +7219,24 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "opt_value": 47,
     "bonus_value": 4.7,
     "skill_id": 26312,
-    "skill_name": "",
-    "skill_desc": "",
+    "skill_name": "<Gingerbread Man Sugar Edge> Rudolf Crush",
+    "skill_desc": "Summons a shadow deer and sends it toward the enemy.\nRemoves 1 Random Buff(s) from the target hit.\nInflicts Immobilize on the enemy with the highest ATK at a 45% chance.\nDuration: 2 turn(s)",
     "skill_type": "[Attack Skill]",
     "skill_damage": {
       "scaling": [
         {
           "stat": "ATK",
-          "pct": 738.4
+          "pct": 692.2
         }
       ],
       "hits": [
         {
-          "pct": 738.4,
+          "pct": 692.2,
           "count": 1,
           "tar": ""
         }
       ],
-      "total": 738.4
+      "total": 692.2
     },
     "skill_icon": "26312",
     "char_name": "Sakura",
@@ -6997,8 +7255,8 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "opt_value": 20,
     "bonus_value": 2.0,
     "skill_id": 26314,
-    "skill_name": "",
-    "skill_desc": "",
+    "skill_name": "<Snowman Icicle> Cheeky Santa",
+    "skill_desc": "On Round Start, inflicts (-28.5%) EVD DOWN on the enemy with the highest SPD.\nDuration: 2 turn(s)\nFills the Turn Gauges of the character and the ally with the lowest HP by (20%) after the attack.",
     "skill_type": "[Passive Skill]",
     "skill_damage": null,
     "skill_icon": "26314",
@@ -7006,6 +7264,82 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "char_icon": "263_Sakura",
     "icon": "Weapon_26302.png",
     "large_icon": "Weapon_26302_m.png"
+  },
+  {
+    "id": 26401,
+    "unit_id": 264,
+    "name": "Holy Star Axe",
+    "slot": "Weapon 1",
+    "rarity_stars": 5,
+    "opt_type": 11,
+    "opt_type_name": "ATK",
+    "opt_value": 47,
+    "bonus_value": 4.7,
+    "skill_id": 26411,
+    "skill_name": "<Holy Star Axe> Sacred Tree Flash",
+    "skill_desc": "Swings a gigantic weapon fiercely at the enemy.\nDamage increases in proportion to HP lost.\nDeals damage proportional to the character's DEF.\nPerforms a Shield Penetrate attack.",
+    "skill_type": "[Normal Attack]",
+    "skill_damage": {
+      "scaling": [
+        {
+          "stat": "DEF",
+          "pct": 402.0
+        },
+        {
+          "stat": "Lost HP",
+          "pct": 18
+        }
+      ],
+      "hits": [
+        {
+          "pct": 402.0,
+          "count": 1,
+          "tar": ""
+        }
+      ],
+      "total": null
+    },
+    "skill_icon": "26411",
+    "char_name": "Murasaki",
+    "char_icon": "264_Murasaki",
+    "icon": "Weapon_26401.png",
+    "large_icon": "Weapon_26401_m.png"
+  },
+  {
+    "id": 26402,
+    "unit_id": 264,
+    "name": "Grand Carol Bell",
+    "slot": "Weapon 2",
+    "rarity_stars": 5,
+    "opt_type": 12,
+    "opt_type_name": "DEF",
+    "opt_value": 47,
+    "bonus_value": 4.7,
+    "skill_id": 26413,
+    "skill_name": "<Grand Carol Bell> Holy Night Strike",
+    "skill_desc": "Uproots a giant tree and swings it at the enemy.\nDeals damage proportional to the character's DEF.\nGrants (10%) Damage Reflect to the character and the ally with the lowest HP after the attack.\nIf the character's HP is less than 50%, the Damage Reflect effect increases by 10%.\nIf the character's HP is less than 30%, the Damage Reflect effect increases by 15%.\nDuration: 2 turn(s)",
+    "skill_type": "[Ultimate Skill]",
+    "skill_damage": {
+      "scaling": [
+        {
+          "stat": "DEF",
+          "pct": 615.0
+        }
+      ],
+      "hits": [
+        {
+          "pct": 615.0,
+          "count": 1,
+          "tar": ""
+        }
+      ],
+      "total": 615.0
+    },
+    "skill_icon": "26413",
+    "char_name": "Murasaki",
+    "char_icon": "264_Murasaki",
+    "icon": "Weapon_26402.png",
+    "large_icon": "Weapon_26402_m.png"
   },
   {
     "id": 26701,
@@ -7070,31 +7404,31 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "name": "Gamma Flame Saber",
     "slot": "Weapon 1",
     "rarity_stars": 5,
-    "opt_type": 12,
-    "opt_type_name": "DEF",
+    "opt_type": 11,
+    "opt_type_name": "ATK",
     "opt_value": 47,
     "bonus_value": 4.7,
-    "skill_id": 26813,
-    "skill_name": "",
-    "skill_desc": "",
-    "skill_type": "[Ultimate Skill]",
+    "skill_id": 26812,
+    "skill_name": "<Gamma Flame Saber>Blaze Trail",
+    "skill_desc": "Approaches the enemy and slashes fiercely 3 time(s).\nIf the target is not afflicted with Burn, inflicts (50%) Vulnerable to Burn at a 99% chance on the Last Attack.\nDuration: 2 turn(s)\nIf the target is afflicted with Burn, inflicts additional (3.5%) Burn at a 65% chance on the Last Attack.\nDuration: 3 turn(s)\nIf Burn was inflicted on the target, removes 1 Random Buff(s) from the target after the attack.",
+    "skill_type": "[Attack Skill]",
     "skill_damage": {
       "scaling": [
         {
           "stat": "ATK",
-          "pct": 911.9
+          "pct": 215.4
         }
       ],
       "hits": [
         {
-          "pct": 911.9,
-          "count": 1,
+          "pct": 215.4,
+          "count": 3,
           "tar": ""
         }
       ],
-      "total": 911.9
+      "total": 646.2
     },
-    "skill_icon": "26813",
+    "skill_icon": "26812",
     "char_name": "Maika",
     "char_icon": "268_Maika",
     "icon": "Weapon_26801.png",
@@ -7106,13 +7440,13 @@ export const TAIMANIN_SQUAD_WEAPONS =
     "name": "Tachyon Pulse Saber",
     "slot": "Weapon 2",
     "rarity_stars": 5,
-    "opt_type": 12,
-    "opt_type_name": "DEF",
-    "opt_value": 47,
-    "bonus_value": 4.7,
+    "opt_type": 6,
+    "opt_type_name": "Critical Damage",
+    "opt_value": 57,
+    "bonus_value": 5.7,
     "skill_id": 26814,
-    "skill_name": "",
-    "skill_desc": "",
+    "skill_name": "<Tachyon Pulse Saber>Fire God Taimanin",
+    "skill_desc": "Additionally inflicts (3.5%) Burn to the enemy at a 15% chance if the character successfully inflicted Burn to them .\nDuration: 3 turn(s) \nWhen hit by an enemy afflicted with Burn, reduces DMG taken by (-10%) for each Burn the enemy has.\nStacks up to 5 time(s).",
     "skill_type": "[Passive Skill]",
     "skill_damage": null,
     "skill_icon": "26814",

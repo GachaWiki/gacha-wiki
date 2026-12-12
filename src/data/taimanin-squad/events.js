@@ -7,6 +7,30 @@
 
 export const TS_EVENTS = [
   {
+    id: 'no-christmas-under-my-watch',
+    type: 'story',
+    name: 'No Christmas Under My Watch',
+    start: '2026-12-03',
+    end: '2026-12-31',
+    rewardUnit: { name: '[Holy Night] Igawa Sakura', icon: '263_Sakura', rarity: 'Legend' },
+    rewardWeapon: 'Gingerbread Man Sugar Edge',
+    notes: 'Complete event missions and spend Event Tickets at the event shop. Unclaimed rewards are deleted when the event ends; leftover Event Tickets carry over to the next event.',
+    image: 'https://k2b1c5ab57ed98e51.gachawiki.info/taimanin-squad/news/img020.webp',
+    source: '2026-12-03-december-3rd-maintenance-complete',
+  },
+  {
+    id: 'ragnarok-login',
+    type: 'login',
+    name: 'Ragnarok\'s Login Event',
+    start: '2026-12-04',
+    end: '2027-01-17',
+    rewardUnit: null,
+    rewardWeapon: null,
+    notes: 'Log in for 30 days for Fragment: Ragnarok, Premium Recruit Ticket, Promotion Certificate: 5☆, Christmas Gift Box and more.',
+    image: null,
+    source: '2026-12-03-december-3rd-maintenance-complete',
+  },
+  {
     id: 'halloween-heroes',
     type: 'story',
     name: 'Halloween Heroes',

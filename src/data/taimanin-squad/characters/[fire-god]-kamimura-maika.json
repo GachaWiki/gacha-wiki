@@ -16,7 +16,7 @@
  "model": "268_Maika/Unit/prf_268",
  "animation_event": "268_maika",
  "book_index": 0,
- "acquisition_id": 10002,
+ "acquisition_id": 10004,
  "btl_power": 8950,
  "btl_rate": 344620,
  "names": {
@@ -27,12 +27,12 @@
  },
  "lore": {
   "key": "Tbl_Unit_Desc_268",
-  "english": "Kamimura Maika [Future]",
-  "japanese": "언젠가 도달할, 무수한 미래의 편린.\n\n과거, 거칠었던 양아치 소녀는 수많은 사선을 넘으며 다듬어진 여유와 성숙미를 풍기는 누님으로 거듭났다.\n\n제어 불가능한 초고온의 폭염을 내뿜으며 ‘폭염’이라 불리던 과거를 지나, 이제는 모든 것을 태워 없애는 절대 열량을 완벽하게 통제하며 ‘화신(火神)’의 대마인이라 불린다.",
+  "english": "A glimpse of a future that may one day come to pass.\n\nThe rough, delinquent girl of the past has braved countless brushes with death, blossoming into an alluring big-sister figure radiating seasoned composure and maturity.\n\nLeaving behind the days when she was known as the 'Scorching Fire' while spewing uncontrollable, super-heated fire, she has achieved absolute mastery over thermal power capable of incinerating everything in its path, earning her the title of the 'Fire God Taimanin'.",
+  "japanese": "いつか辿り着く、無数の未来の片鱗。\n\nかつての荒々しいヤンキー娘は、幾多の死線を超えて鍛えられた余裕と大人の魅力が溢れるお姉さんに進化している。\n\n制御できない超高温の爆炎を放つことにより「爆炎」と呼ばれていた過去を過ぎて、今は全てを焼き尽くす絶対熱量を完璧に制する「火神」の対魔忍と呼ばれている。",
   "korean": "언젠가 도달할, 무수한 미래의 편린.\n\n과거, 거칠었던 양아치 소녀는 수많은 사선을 넘으며 다듬어진 여유와 성숙미를 풍기는 누님으로 거듭났다.\n\n제어 불가능한 초고온의 폭염을 내뿜으며 ‘폭염’이라 불리던 과거를 지나, 이제는 모든 것을 태워 없애는 절대 열량을 완벽하게 통제하며 ‘화신(火神)’의 대마인이라 불린다.",
-  "chinese_simplified": "268.神村舞华[未来]",
-  "chinese_traditional": "268.神村舞華[未來]",
-  "spanish": "Kamimura Maika [Futuro]"
+  "chinese_simplified": "终将迎来的、无数的未来碎片。\n\n过去那个脾气火爆的小太妹，在跨越无数生死关头的淬炼后，蜕变为散发沉稳从容与成熟魅力的可靠大姐头。\n\n告别以往因释放出无法控制的超高温烈焰而被称为「爆炎」的过去，现在的她，已能完美驾驭足以焚尽万物的绝对热量，被世人称为「火神」对魔忍。",
+  "chinese_traditional": "終將迎來的、無數的未來碎片。\n\n過去那個脾氣火爆的小太妹，在跨越無數生死關頭的淬鍊後，蛻變為散發沉穩從容與成熟魅力的可靠大姐頭。\n\n告別以往因釋放出無法控制的超高溫烈焰而被稱為「爆炎」的過去，現在的她，已能完美駕馭足以焚盡萬物的絕對熱量，被世人稱為「火神」對魔忍。",
+  "spanish": "Un fragmento de los innumerables futuros que algún día llegarán.\n\nLa que antaño fuera una joven delincuente de carácter rudo se ha convertido, tras sobrevivir a innumerables situaciones al borde de la muerte, en una mujer que irradia aplomo y madurez.\n\nAtrás quedaron los días en que la llamaban \"Llamarada\" por las llamaradas incontrolables de altísima temperatura que desataba. Ahora domina a la perfección un calor absoluto capaz de reducirlo todo a cenizas y es conocida como la Taimanin \"Diosa del Fuego\"."
  },
  "base_stats": {
   "HP": 24344,
@@ -477,12 +477,12 @@
   },
   {
    "id": 26801,
-   "name": "",
+   "name": "[&Color_Cyan]Blaze Slash[-]",
    "name_key": "Tbl_UnitSkill_Name_26801",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Blaze Slash",
+   "description": "Leaps toward the enemy and slashes vertically.\nTarget hit is inflicted with [&Color_Cyan]([V3:2680102]%)[-] [&Burn] at a [&Color_Cyan][R:2680102]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:2680102] turn(s)\nWhen attacking an enemy afflicted with [&Burn], [&Common_Word_Skill_Damage] increases by [&Color_Cyan]([V3:2680103]%)[-].",
    "description_key": "Tbl_UnitSkill_Desc_26801",
-   "description_readable": "",
+   "description_readable": "Leaps toward the enemy and slashes vertically.\nTarget hit is inflicted with (3.5%) Burn at a 15% chance.\nDuration: 3 turn(s)\nWhen attacking an enemy afflicted with Burn, DMG increases by (7.5%).",
    "type_description": "[Normal Attack]",
    "type_description_readable": "[Normal Attack]",
    "icon": "26801",
@@ -490,29 +490,30 @@
    "hit_count": 1,
    "additional_hits": 0,
    "damage_scaling": "[ATK]",
-   "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-   "multiplier": 504.0,
+   "skill_level_scaling": "[D:10]/[P:10]/[D:10]/[P:10]/[D:10]",
+   "multiplier": 472.5,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 504.0
+      "pct": 472.5
      }
     ],
     "hits": [
      {
-      "pct": 504.0,
+      "pct": 472.5,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": 504.0
+    "total": 472.5
    },
    "effects": [],
-   "battle_options": "2680101/2680102",
+   "battle_options": "2680101/2680102/2680103",
    "battle_option_ids": [
     2680101,
-    2680102
+    2680102,
+    2680103
    ],
    "evolution_level_required": 0,
    "trigger_keyword": "",
@@ -523,36 +524,36 @@
   },
   {
    "id": 26802,
-   "name": "",
+   "name": "[&Color_Cyan]Blaze Trail[-]",
    "name_key": "Tbl_UnitSkill_Name_26802",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Blaze Trail",
+   "description": "Approaches the enemy and slashes fiercely [A:26802] time(s).\nInflicts [&Color_Cyan]([V3:2680202]%)[-] [&Burn] at a [&Color_Cyan][R:2680202]%[-] chance on the [&Common_Word_Skill_ActionLast].\n[&Common_Word_Skill_ValueTurn]: [V2:2680202] turn(s)\nIf [&Burn] was inflicted on the target, removes [V3:2680203] [&Common_Word_Skill_Random] [&Buff](s) from the target [&Common_Word_Skill_ActionAfter].",
    "description_key": "Tbl_UnitSkill_Desc_26802",
-   "description_readable": "",
+   "description_readable": "Approaches the enemy and slashes fiercely 3 time(s).\nInflicts (3.5%) Burn at a 65% chance on the Last Attack.\nDuration: 3 turn(s)\nIf Burn was inflicted on the target, removes 1 Random Buff(s) from the target after the attack.",
    "type_description": "[Attack Skill]",
    "type_description_readable": "[Attack Skill]",
    "icon": "26802",
    "cooldown": 3,
-   "hit_count": 1,
+   "hit_count": 3,
    "additional_hits": 0,
    "damage_scaling": "[ATK]",
    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-   "multiplier": 692.2,
+   "multiplier": 230.7,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 692.2
+      "pct": 230.7
      }
     ],
     "hits": [
      {
-      "pct": 692.2,
-      "count": 1,
+      "pct": 230.7,
+      "count": 3,
       "tar": ""
      }
     ],
-    "total": 692.2
+    "total": 692.1
    },
    "effects": [],
    "battle_options": "2680201/2680202/2680203",
@@ -570,12 +571,12 @@
   },
   {
    "id": 26803,
-   "name": "",
+   "name": "[&Color_Cyan]Ignite Divide[-]",
    "name_key": "Tbl_UnitSkill_Name_26803",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Ignite Divide",
+   "description": "Sends a path of fire toward the enemy to deal damage.\n[&Common_Word_Skill_Damage] increases by [&Color_Cyan][V3:2680302]%[-] for each [&Burn] the enemy has.\nStacks up to 5 time(s).\nPerforms a ([&Color_Cyan][V3:2680303]%[-]/[&Color_Cyan][V3:2680304]%[-]/[&Color_Cyan][V3:2680305]%[-]/[&Color_Cyan][V3:2680306]%[-]) [&Common_Word_Skill_DmgDrainHp] attack, depending on the number of enemies afflicted with [&Burn] (1/2/3/4).",
    "description_key": "Tbl_UnitSkill_Desc_26803",
-   "description_readable": "",
+   "description_readable": "Sends a path of fire toward the enemy to deal damage.\nDMG increases by 12.5% for each Burn the enemy has.\nStacks up to 5 time(s).\nPerforms a (15%/16.5%/18%/19.5%) Life Steal attack, depending on the number of enemies afflicted with Burn (1/2/3/4).",
    "type_description": "[Ultimate Skill]",
    "type_description_readable": "[Ultimate Skill]",
    "icon": "26803",
@@ -584,29 +585,32 @@
    "additional_hits": 0,
    "damage_scaling": "[ATK]",
    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-   "multiplier": 911.9,
+   "multiplier": 729.5,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 911.9
+      "pct": 729.5
      }
     ],
     "hits": [
      {
-      "pct": 911.9,
+      "pct": 729.5,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": 911.9
+    "total": 729.5
    },
    "effects": [],
-   "battle_options": "2680301/2680302/2680303",
+   "battle_options": "2680301/2680302/2680303/2680304/2680305/2680306",
    "battle_option_ids": [
     2680301,
     2680302,
-    2680303
+    2680303,
+    2680304,
+    2680305,
+    2680306
    ],
    "evolution_level_required": 1,
    "trigger_keyword": "",
@@ -617,12 +621,12 @@
   },
   {
    "id": 26804,
-   "name": "",
+   "name": "[&Color_Cyan]Fire God Taimanin[-]",
    "name_key": "Tbl_UnitSkill_Name_26804",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Fire God Taimanin",
+   "description": "Additionally inflicts 1 more [&Burn] to the enemy if the character successfully inflicted [&Burn] to them.\nWhen attacking an enemy afflicted with [&Burn], increases the target's [&Burn] duration by [V2:2680401] turn(s).\nWhen attacking an enemy afflicted with [&Burn], inflicts [&Color_Cyan]([V3:2680402]%)[-] [&HealRateDown] at a [&Color_Cyan][R:2680402]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:2680402] turn(s)\nUpon successfully inflicting [&Burn] to an enemy through an attack, inflicts [&Color_Cyan]([V3:2680403]%)[-] [&Burn] at a [&Color_Cyan][R:2680403]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:2680403] turn(s)",
    "description_key": "Tbl_UnitSkill_Desc_26804",
-   "description_readable": "",
+   "description_readable": "Additionally inflicts 1 more Burn to the enemy if the character successfully inflicted Burn to them.\nWhen attacking an enemy afflicted with Burn, increases the target's Burn duration by 1 turn(s).\nWhen attacking an enemy afflicted with Burn, inflicts (75%) Heal Reduction at a 99% chance.\nDuration: 2 turn(s)\nUpon successfully inflicting Burn to an enemy through an attack, inflicts (3.5%) Burn at a 75% chance.\nDuration: 3 turn(s)",
    "type_description": "[Passive Skill]",
    "type_description_readable": "[Passive Skill]",
    "icon": "26804",
@@ -634,10 +638,11 @@
    "multiplier": null,
    "damage": null,
    "effects": [],
-   "battle_options": "2680401/2680402",
+   "battle_options": "2680401/2680402/2680403",
    "battle_option_ids": [
     2680401,
-    2680402
+    2680402,
+    2680403
    ],
    "evolution_level_required": 2,
    "trigger_keyword": "",
@@ -655,56 +660,57 @@
    "icon": "Weapon_26801.png",
    "rarity": 5,
    "weapon_type": 268,
-   "opt_type": 12,
+   "opt_type": 11,
    "opt_value": 47,
-   "skill_slot": 26803,
-   "skill_id": 26813,
+   "skill_slot": 26802,
+   "skill_id": 26812,
    "skill_data": {
-    "id": 26813,
-    "name": "",
-    "name_key": "Tbl_UnitSkill_Name_26813",
-    "name_readable": "",
-    "description": "",
-    "description_key": "Tbl_UnitSkill_Desc_26813",
-    "description_readable": "",
-    "type_description": "[Ultimate Skill]",
-    "type_description_readable": "[Ultimate Skill]",
-    "icon": "26813",
-    "cooldown": 6,
-    "hit_count": 1,
+    "id": 26812,
+    "name": "<[&Tbl_UnitWeapon_Name_26801]>[&Color_Cyan]Blaze Trail[-]",
+    "name_key": "Tbl_UnitSkill_Name_26812",
+    "name_readable": "<Gamma Flame Saber>Blaze Trail",
+    "description": "Approaches the enemy and slashes fiercely [A:26812] time(s).\nIf the target is not afflicted with [&Burn], inflicts [&Color_Cyan]([V3:2681202]%)[-] [&BurnDmg] at a [&Color_Cyan][R:2681202]%[-] chance on the [&Common_Word_Skill_ActionLast].\n[&Common_Word_Skill_ValueTurn]: [V2:2681202] turn(s)\nIf the target is afflicted with [&Burn], inflicts additional [&Color_Cyan]([V3:2681203]%)[-] [&Burn] at a [&Color_Cyan][R:2681203]%[-] chance on the [&Common_Word_Skill_ActionLast].\n[&Common_Word_Skill_ValueTurn]: [V2:2681203] turn(s)\nIf [&Burn] was inflicted on the target, removes [V3:2681204] [&Common_Word_Skill_Random] [&Buff](s) from the target [&Common_Word_Skill_ActionAfter].",
+    "description_key": "Tbl_UnitSkill_Desc_26812",
+    "description_readable": "Approaches the enemy and slashes fiercely 3 time(s).\nIf the target is not afflicted with Burn, inflicts (50%) Vulnerable to Burn at a 99% chance on the Last Attack.\nDuration: 2 turn(s)\nIf the target is afflicted with Burn, inflicts additional (3.5%) Burn at a 65% chance on the Last Attack.\nDuration: 3 turn(s)\nIf Burn was inflicted on the target, removes 1 Random Buff(s) from the target after the attack.",
+    "type_description": "[Attack Skill]",
+    "type_description_readable": "[Attack Skill]",
+    "icon": "26812",
+    "cooldown": 3,
+    "hit_count": 3,
     "additional_hits": 0,
     "damage_scaling": "[ATK]",
     "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-    "multiplier": 911.9,
+    "multiplier": 215.4,
     "damage": {
      "scaling": [
       {
        "stat": "ATK",
-       "pct": 911.9
+       "pct": 215.4
       }
      ],
      "hits": [
       {
-       "pct": 911.9,
-       "count": 1,
+       "pct": 215.4,
+       "count": 3,
        "tar": ""
       }
      ],
-     "total": 911.9
+     "total": 646.2
     },
     "effects": [],
-    "battle_options": "2681301/2681302/2681303",
+    "battle_options": "2681201/2681202/2681203/2681204",
     "battle_option_ids": [
-     2681301,
-     2681302,
-     2681303
+     2681201,
+     2681202,
+     2681203,
+     2681204
     ],
-    "evolution_level_required": 1,
+    "evolution_level_required": 0,
     "trigger_keyword": "",
     "aura_info": "",
     "skill_button_type": 0,
     "camera_type": 0,
-    "cutscene_flag": 2
+    "cutscene_flag": 0
    }
   },
   {
@@ -714,18 +720,18 @@
    "icon": "Weapon_26802.png",
    "rarity": 5,
    "weapon_type": 268,
-   "opt_type": 12,
-   "opt_value": 47,
+   "opt_type": 6,
+   "opt_value": 57,
    "skill_slot": 26804,
    "skill_id": 26814,
    "skill_data": {
     "id": 26814,
-    "name": "",
+    "name": "<[&Tbl_UnitWeapon_Name_26802]>[&Color_Cyan]Fire God Taimanin[-]",
     "name_key": "Tbl_UnitSkill_Name_26814",
-    "name_readable": "",
-    "description": "",
+    "name_readable": "<Tachyon Pulse Saber>Fire God Taimanin",
+    "description": "Additionally inflicts [&Color_Cyan]([V3:2680102]%)[-] [&Burn] to the enemy at a [&Color_Cyan][R:2680102]%[-] chance if the character successfully inflicted [&Burn] to them .\n[&Common_Word_Skill_ValueTurn]: [V2:2680102] turn(s) \nWhen hit by an enemy afflicted with [&Burn], reduces [&Common_Word_Skill_Damage] taken by [&Color_Cyan]([V3:2681402]%)[-] for each [&Burn] the enemy has.\nStacks up to 5 time(s).",
     "description_key": "Tbl_UnitSkill_Desc_26814",
-    "description_readable": "",
+    "description_readable": "Additionally inflicts (3.5%) Burn to the enemy at a 15% chance if the character successfully inflicted Burn to them .\nDuration: 3 turn(s) \nWhen hit by an enemy afflicted with Burn, reduces DMG taken by (-10%) for each Burn the enemy has.\nStacks up to 5 time(s).",
     "type_description": "[Passive Skill]",
     "type_description_readable": "[Passive Skill]",
     "icon": "26814",

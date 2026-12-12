@@ -647,5 +647,120 @@
    "cutscene_flag": 0
   }
  ],
- "weapons": []
+ "weapons": [
+  {
+   "id": 3801,
+   "name": "[&Color_Orange]Escort Gear \"V\"[-]",
+   "name_key": "Tbl_UnitWeapon_Name_3801",
+   "icon": "Weapon_3801.png",
+   "rarity": 5,
+   "weapon_type": 38,
+   "opt_type": 7,
+   "opt_value": 35,
+   "skill_slot": 3801,
+   "skill_id": 3811,
+   "skill_data": {
+    "id": 3811,
+    "name": "",
+    "name_key": "Tbl_UnitSkill_Name_3811",
+    "name_readable": "",
+    "description": "",
+    "description_key": "Tbl_UnitSkill_Desc_3811",
+    "description_readable": "",
+    "type_description": "[Normal Attack]",
+    "type_description_readable": "[Normal Attack]",
+    "icon": "3811",
+    "cooldown": 0,
+    "hit_count": 1,
+    "additional_hits": 0,
+    "damage_scaling": "[ATK]",
+    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
+    "multiplier": 525.0,
+    "damage": {
+     "scaling": [
+      {
+       "stat": "ATK",
+       "pct": 525.0
+      }
+     ],
+     "hits": [
+      {
+       "pct": 525.0,
+       "count": 1,
+       "tar": ""
+      }
+     ],
+     "total": 525.0
+    },
+    "effects": [],
+    "battle_options": "381101",
+    "battle_option_ids": [
+     381101
+    ],
+    "evolution_level_required": 0,
+    "trigger_keyword": "",
+    "aura_info": "",
+    "skill_button_type": 0,
+    "camera_type": 0,
+    "cutscene_flag": 0
+   }
+  },
+  {
+   "id": 3802,
+   "name": "[&Color_Orange]Blanc Rose Step[-]",
+   "name_key": "Tbl_UnitWeapon_Name_3802",
+   "icon": "Weapon_3802.png",
+   "rarity": 5,
+   "weapon_type": 38,
+   "opt_type": 8,
+   "opt_value": 20,
+   "skill_slot": 3802,
+   "skill_id": 3812,
+   "skill_data": {
+    "id": 3812,
+    "name": "",
+    "name_key": "Tbl_UnitSkill_Name_3812",
+    "name_readable": "",
+    "description": "",
+    "description_key": "Tbl_UnitSkill_Desc_3812",
+    "description_readable": "",
+    "type_description": "[Attack Skill]",
+    "type_description_readable": "[Attack Skill]",
+    "icon": "3812",
+    "cooldown": 3,
+    "hit_count": 1,
+    "additional_hits": 0,
+    "damage_scaling": "[ATK]",
+    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
+    "multiplier": 769.1,
+    "damage": {
+     "scaling": [
+      {
+       "stat": "ATK",
+       "pct": 769.1
+      }
+     ],
+     "hits": [
+      {
+       "pct": 769.1,
+       "count": 1,
+       "tar": ""
+      }
+     ],
+     "total": 769.1
+    },
+    "effects": [],
+    "battle_options": "381201",
+    "battle_option_ids": [
+     381201
+    ],
+    "evolution_level_required": 0,
+    "trigger_keyword": "",
+    "aura_info": "",
+    "skill_button_type": 0,
+    "camera_type": 0,
+    "cutscene_flag": 0
+   }
+  }
+ ]
 }

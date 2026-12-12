@@ -477,9 +477,9 @@
   },
   {
    "id": 30201,
-   "name": "[&Color_Cyan]Blood Mark[-]",
+   "name": "[&Color_Cyan]Crimson Edge[-]",
    "name_key": "Tbl_UnitSkill_Name_30201",
-   "name_readable": "Blood Mark",
+   "name_readable": "Crimson Edge",
    "description": "Manifests a sword of blood under the enemy to attack.\nIf the character's [&HP] is more than [&Color_Cyan]50%[-] when using the skill, inflicts [&Color_Cyan]([V3:3020102]%)[-] [&Bleeding] at a [&Color_Cyan][R:3020102]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:3020102] turn(s)\nIf the character's [&HP] is less than [&Color_Cyan]50%[-] when using the skill, inflicts [&Color_Cyan]([V3:3020103]%)[-] [&Bleeding].\n[&Common_Word_Skill_ValueTurn]: [V2:3020103] turn(s)",
    "description_key": "Tbl_UnitSkill_Desc_30201",
    "description_readable": "Manifests a sword of blood under the enemy to attack.\nIf the character's HP is more than 50% when using the skill, inflicts (10%) Bleed at a 15% chance.\nDuration: 3 turn(s)\nIf the character's HP is less than 50% when using the skill, inflicts (10%) Bleed.\nDuration: 3 turn(s)",

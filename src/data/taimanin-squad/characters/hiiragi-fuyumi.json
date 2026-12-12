@@ -480,32 +480,32 @@
    "name": "[&Color_Cyan]Taimanin Art: Spear[-]",
    "name_key": "Tbl_UnitSkill_Name_3901",
    "name_readable": "Taimanin Art: Spear",
-   "description": "Using the character's abilities and spear, attacks the enemy a total of 3 times.\nTarget hit is inflicted with [&Color_Cyan]([V3:390102]%)[-] [&Burn] at a [&Color_Cyan][R:390102]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:390102] turn(s)\n[&Common_Word_Skill_ATKCOSTHP]",
+   "description": "Using the character's abilities and spear, attacks the enemy a total of 3 times.\n[&Common_Word_Skill_Damage] increases in proportion to the character's DEF.\nInflicts [&Color_Cyan]([V3:390102]%)[-] [&Burn] on the target hit at a [&Color_Cyan][R:390102]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:390102] turn(s)\n[&Common_Word_Skill_ATKCOSTHP]",
    "description_key": "Tbl_UnitSkill_Desc_3901",
-   "description_readable": "Using the character's abilities and spear, attacks the enemy a total of 3 times.\nTarget hit is inflicted with (3.5%) Burn at a 5% chance.\nDuration: 3 turn(s)\nDamage increases in proportion to HP lost.",
+   "description_readable": "Using the character's abilities and spear, attacks the enemy a total of 3 times.\nDMG increases in proportion to the character's DEF.\nInflicts (3.5%) Burn on the target hit at a 5% chance.\nDuration: 3 turn(s)\nDamage increases in proportion to HP lost.",
    "type_description": "[Normal Attack]",
    "type_description_readable": "[Normal Attack]",
    "icon": "3901",
    "cooldown": 0,
    "hit_count": 3,
    "additional_hits": 0,
-   "damage_scaling": "[ATK]/[CostHP]",
+   "damage_scaling": "[ATK]/[DEF]",
    "skill_level_scaling": "[D:10]/[P:10]/[D:10]/[P:10]/[D:10]",
-   "multiplier": 134.0,
+   "multiplier": 126.0,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 134.0
+      "pct": 126.0
      },
      {
-      "stat": "Lost HP",
-      "pct": 6
+      "stat": "DEF",
+      "pct": 84
      }
     ],
     "hits": [
      {
-      "pct": 134.0,
+      "pct": 126.0,
       "count": 3,
       "tar": ""
      }
@@ -530,9 +530,9 @@
    "name": "[&Color_Cyan]Reorganize[-]",
    "name_key": "Tbl_UnitSkill_Name_3902",
    "name_readable": "Reorganize",
-   "description": "Assumes a battle ready stance and gains [&Color_Cyan]([V3:390201]%) [&HealTurn][-] and [&Color_Cyan]([V3:390202]%)[-] [&DmgReflect].\n[&Common_Word_Skill_ValueTurn]: [V2:390201] turn(s)",
+   "description": "Assumes a battle-ready stance and gains [&Color_Cyan]([V3:390201]%)[-] [&AccUp] and [&Color_Cyan]([V3:390202]%)[-] [&SpdUp].\n[&Common_Word_Skill_ValueTurn]: [V2:390202] turn(s)",
    "description_key": "Tbl_UnitSkill_Desc_3902",
-   "description_readable": "Assumes a battle ready stance and gains (5%) Healing Over Time and (10%) Damage Reflect.\nDuration: 3 turn(s)",
+   "description_readable": "Assumes a battle-ready stance and gains (25%) ACC UP and (19.5%) SPD UP.\nDuration: 2 turn(s)",
    "type_description": "[Support Skill]",
    "type_description_readable": "[Support Skill]",
    "icon": "3902",
@@ -561,33 +561,37 @@
    "name": "[&Color_Cyan]Surprise Dust[-]",
    "name_key": "Tbl_UnitSkill_Name_3903",
    "name_readable": "Surprise Dust",
-   "description": "Throws a spear imbued with the character's abilities, attacking the enemy 1 time.\nInflicts [&Color_Cyan]([V3:390302]%) [&Burn][-] to the target at a [&Color_Cyan][R:390302]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:390302] turn(s)\nIf the target's [&HP] is [&Color_Cyan]70%[-] or more, performs a [&Color_Cyan]([V3:390303]%)[-] [&Common_Word_Skill_DefPenetrate] attack.\nIf the target's [&HP] is less than [&Color_Cyan]70%[-], reduces [&Common_Word_Skill_TurnGauge] by [&Color_Cyan]([V3:390304]%)[-] at a [&Color_Cyan][R:390304]%[-] chance.",
+   "description": "Throws a spear imbued with the character's abilities, attacking the enemy 1 time.\nInflicts [&Color_Cyan]([V3:390302]%)[-] [&BurnDmg] on the target at a [&Color_Cyan][R:390302]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:390302] turn(s)\nIf the target's [&HP] is [&Color_Cyan]70%[-] or more, performs a [&Color_Cyan]([V3:390303]%)[-] [&Common_Word_Skill_DefPenetrate] attack.\nIf the target is afflicted with [&Burn], increases the duration of [V3:390304] [&Common_Word_Skill_Random] [&DeBuff](s) the target has by [V2:390304] turn(s).",
    "description_key": "Tbl_UnitSkill_Desc_3903",
-   "description_readable": "Throws a spear imbued with the character's abilities, attacking the enemy 1 time.\nInflicts (3.5%) Burn to the target at a 80% chance.\nDuration: 3 turn(s)\nIf the target's HP is 70% or more, performs a (90%) DEF Penetrate attack.\nIf the target's HP is less than 70%, reduces Turn Gauge by (15%) at a 85% chance.",
+   "description_readable": "Throws a spear imbued with the character's abilities, attacking the enemy 1 time.\nInflicts (50%) Vulnerable to Burn on the target at a 99% chance.\nDuration: 2 turn(s)\nIf the target's HP is 70% or more, performs a (90%) DEF Penetrate attack.\nIf the target is afflicted with Burn, increases the duration of 1 Random Debuff(s) the target has by 1 turn(s).",
    "type_description": "[Ultimate Skill]",
    "type_description_readable": "[Ultimate Skill]",
    "icon": "3903",
    "cooldown": 5,
    "hit_count": 1,
    "additional_hits": 0,
-   "damage_scaling": "[ATK]",
+   "damage_scaling": "[ATK]/[DEF]",
    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-   "multiplier": 782.8,
+   "multiplier": 587.9,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 782.8
+      "pct": 587.9
+     },
+     {
+      "stat": "DEF",
+      "pct": 391
      }
     ],
     "hits": [
      {
-      "pct": 782.8,
+      "pct": 587.9,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": 782.8
+    "total": null
    },
    "effects": [],
    "battle_options": "390301/390302/390303/390304",
@@ -609,9 +613,9 @@
    "name": "[&Color_Cyan]Sister Power![-]",
    "name_key": "Tbl_UnitSkill_Name_3904",
    "name_readable": "Sister Power!",
-   "description": "When an ally heals themselves directly, increases restoration by [&Color_Cyan][V3:390401]%[-].",
+   "description": "If the target's [&HP] is [&Color_Cyan]70%[-] or more, increases the damage of [&Burn] on the target by [&Color_Cyan][V3:390401]%[-].",
    "description_key": "Tbl_UnitSkill_Desc_3904",
-   "description_readable": "When an ally heals themselves directly, increases restoration by 25%.",
+   "description_readable": "If the target's HP is 70% or more, increases the damage of Burn on the target by 20%.",
    "type_description": "[Passive Skill]",
    "type_description_readable": "[Passive Skill]",
    "icon": "3904",
@@ -643,7 +647,7 @@
    "icon": "Weapon_3901.png",
    "rarity": 4,
    "weapon_type": 39,
-   "opt_type": 9,
+   "opt_type": 8,
    "opt_value": 20,
    "skill_slot": 3901,
    "skill_id": 3911,
@@ -652,32 +656,32 @@
     "name": "<[&Tbl_UnitWeapon_Name_3901]> [&Tbl_UnitSkill_Name_3901]",
     "name_key": "Tbl_UnitSkill_Name_3911",
     "name_readable": "<Spring Breeze> Taimanin Art: Spear",
-    "description": "Using the character's abilities and spear, attacks the enemy a total of 3 times.\n[&Provocation]s the target hit at a [&Color_Cyan][R:391102]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:391102] turn(s)\n[&Common_Word_Skill_ATKCOSTHP]",
+    "description": "Using the character's abilities and spear, attacks the enemy a total of 3 times.\nDamage increases in proportion to the character's [&Common_Word_Skill_Damage].\nInflicts [&Color_Cyan]([V3:391102]%)[-] [&Burn] on the target hit at a [&Color_Cyan][R:391102]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:391102] turn(s)\nPerforms a [&Color_Cyan]([V3:391103]%)[-] [&Burn] [&Common_Word_Skill_DotBuffBurst] attack on the [&Common_Word_Skill_ActionLast].",
     "description_key": "Tbl_UnitSkill_Desc_3911",
-    "description_readable": "Using the character's abilities and spear, attacks the enemy a total of 3 times.\nTaunts the target hit at a 5% chance.\nDuration: 2 turn(s)\nDamage increases in proportion to HP lost.",
+    "description_readable": "Using the character's abilities and spear, attacks the enemy a total of 3 times.\nDamage increases in proportion to the character's DMG.\nInflicts (3.5%) Burn on the target hit at a 5% chance.\nDuration: 3 turn(s)\nPerforms a (30%) Burn Debuff Resonance attack on the Last Attack.",
     "type_description": "[Normal Attack]",
     "type_description_readable": "[Normal Attack]",
     "icon": "3911",
     "cooldown": 0,
     "hit_count": 3,
     "additional_hits": 0,
-    "damage_scaling": "[ATK]/[CostHP]",
+    "damage_scaling": "[ATK]/[DEF]",
     "skill_level_scaling": "[D:10]/[P:10]/[D:10]/[P:10]/[D:10]",
-    "multiplier": 134.0,
+    "multiplier": 119.6,
     "damage": {
      "scaling": [
       {
        "stat": "ATK",
-       "pct": 134.0
+       "pct": 119.6
       },
       {
-       "stat": "Lost HP",
-       "pct": 6
+       "stat": "DEF",
+       "pct": 78
       }
      ],
      "hits": [
       {
-       "pct": 134.0,
+       "pct": 119.6,
        "count": 3,
        "tar": ""
       }
@@ -685,10 +689,11 @@
      "total": null
     },
     "effects": [],
-    "battle_options": "391101/391102",
+    "battle_options": "391101/391102/391103",
     "battle_option_ids": [
      391101,
-     391102
+     391102,
+     391103
     ],
     "evolution_level_required": 0,
     "trigger_keyword": "",
@@ -705,7 +710,7 @@
    "icon": "Weapon_3902.png",
    "rarity": 4,
    "weapon_type": 39,
-   "opt_type": 10,
+   "opt_type": 11,
    "opt_value": 47,
    "skill_slot": 3902,
    "skill_id": 3912,
@@ -714,9 +719,9 @@
     "name": "<[&Tbl_UnitWeapon_Name_3902]> [&Tbl_UnitSkill_Name_3902]",
     "name_key": "Tbl_UnitSkill_Name_3912",
     "name_readable": "<Haruhara> Reorganize",
-    "description": "Assumes a battle ready stance and gains an [&Common_Word_Skill_AddTurn], restoring [&Color_Cyan][V3:391201]%[-] of Max. [&HP].",
+    "description": "Assumes a battle-ready stance and gains [&Color_Cyan]([V3:391201]%)[-] [&AccUp] and [&Color_Cyan]([V3:391202]%)[-] [&AtkUp].\n[&Common_Word_Skill_ValueTurn]: [V2:391202] turn(s)",
     "description_key": "Tbl_UnitSkill_Desc_3912",
-    "description_readable": "Assumes a battle ready stance and gains an Extra Turn, restoring 18% of Max. HP.",
+    "description_readable": "Assumes a battle-ready stance and gains (25%) ACC UP and (40%) ATK UP.\nDuration: 2 turn(s)",
     "type_description": "[Support Skill]",
     "type_description_readable": "[Support Skill]",
     "icon": "3912",

@@ -18,7 +18,7 @@
  "book_index": 7,
  "acquisition_id": 10002,
  "btl_power": 8950,
- "btl_rate": 313831,
+ "btl_rate": 304228,
  "names": {
   "key": "Tbl_Unit_Name_32",
   "english": "Uehara Rin",
@@ -35,9 +35,9 @@
   "spanish": "Taimanin. Profesora sustituta de la Academia Gosha. Imparte clases de entrenamiento de campo cuando no está en misiones y prepara a sus estudiantes para combates reales durante las prácticas. Respeta a cada estudiante como Taimanin, incluso si aún son aprendices, y los entrena a fondo día y noche.\n\nEs una poderosa Artista del Rayo, incluso más que Mizuki Yukikaze. Es conocida como “Taimanin Voltio” porque parece brillar con electricidad cuando el Arte del Rayo fluye por su cuerpo.\n\nSu Arte del Rayo puede aplicarse en muchas situaciones, como conjurar una espada de electricidad o formar un escudo hecho de electrones en el aire para protegerse de los ataques enemigos. Generalmente es asignada a misiones de aniquilación o incursión, y ha ganado la confianza absoluta de sus superiores, incluida Asagi, gracias a sus logros en esas operaciones."
  },
  "base_stats": {
-  "HP": 22196,
-  "ATK": 1360,
-  "DEF": 1109,
+  "HP": 21480,
+  "ATK": 1503,
+  "DEF": 1002,
   "SPD": 90,
   "CRATE": 50,
   "CDMG": 575,
@@ -46,9 +46,9 @@
   "EVD": 0
  },
  "stats": {
-  "HP": 40206,
-  "ATK": 2481,
-  "DEF": 1998,
+  "HP": 38915,
+  "ATK": 2739,
+  "DEF": 1806,
   "SPD": 90,
   "CRATE": 75,
   "CDMG": 650,
@@ -199,9 +199,9 @@
    "grade": 1,
    "max_level": 10,
    "stats": {
-    "HP": 24912,
-    "ATK": 1526,
-    "DEF": 1244,
+    "HP": 24109,
+    "ATK": 1686,
+    "DEF": 1124,
     "SPD": 90,
     "CRATE": 50,
     "CDMG": 575,
@@ -225,9 +225,9 @@
    "grade": 2,
    "max_level": 20,
    "stats": {
-    "HP": 27931,
-    "ATK": 1711,
-    "DEF": 1395,
+    "HP": 27030,
+    "ATK": 1891,
+    "DEF": 1260,
     "SPD": 90,
     "CRATE": 50,
     "CDMG": 575,
@@ -251,9 +251,9 @@
    "grade": 3,
    "max_level": 30,
    "stats": {
-    "HP": 30950,
-    "ATK": 1896,
-    "DEF": 1546,
+    "HP": 29951,
+    "ATK": 2095,
+    "DEF": 1397,
     "SPD": 90,
     "CRATE": 50,
     "CDMG": 575,
@@ -277,9 +277,9 @@
    "grade": 4,
    "max_level": 40,
    "stats": {
-    "HP": 33968,
-    "ATK": 2081,
-    "DEF": 1697,
+    "HP": 32872,
+    "ATK": 2300,
+    "DEF": 1533,
     "SPD": 90,
     "CRATE": 50,
     "CDMG": 575,
@@ -303,9 +303,9 @@
    "grade": 5,
    "max_level": 50,
    "stats": {
-    "HP": 36987,
-    "ATK": 2266,
-    "DEF": 1848,
+    "HP": 35794,
+    "ATK": 2504,
+    "DEF": 1669,
     "SPD": 90,
     "CRATE": 50,
     "CDMG": 575,
@@ -329,9 +329,9 @@
    "grade": 6,
    "max_level": 60,
    "stats": {
-    "HP": 40006,
-    "ATK": 2451,
-    "DEF": 1998,
+    "HP": 38715,
+    "ATK": 2709,
+    "DEF": 1806,
     "SPD": 90,
     "CRATE": 50,
     "CDMG": 575,
@@ -357,9 +357,9 @@
    "level": 10,
    "grade_required": 1,
    "stats": {
-    "HP": 24912,
-    "ATK": 1526,
-    "DEF": 1244,
+    "HP": 24109,
+    "ATK": 1686,
+    "DEF": 1124,
     "SPD": 90,
     "CRATE": 50,
     "CDMG": 575,
@@ -372,9 +372,9 @@
    "level": 20,
    "grade_required": 2,
    "stats": {
-    "HP": 27931,
-    "ATK": 1711,
-    "DEF": 1395,
+    "HP": 27030,
+    "ATK": 1891,
+    "DEF": 1260,
     "SPD": 90,
     "CRATE": 50,
     "CDMG": 575,
@@ -387,9 +387,9 @@
    "level": 30,
    "grade_required": 3,
    "stats": {
-    "HP": 30950,
-    "ATK": 1896,
-    "DEF": 1546,
+    "HP": 29951,
+    "ATK": 2095,
+    "DEF": 1397,
     "SPD": 90,
     "CRATE": 50,
     "CDMG": 575,
@@ -402,9 +402,9 @@
    "level": 40,
    "grade_required": 4,
    "stats": {
-    "HP": 33968,
-    "ATK": 2081,
-    "DEF": 1697,
+    "HP": 32872,
+    "ATK": 2300,
+    "DEF": 1533,
     "SPD": 90,
     "CRATE": 50,
     "CDMG": 575,
@@ -417,9 +417,9 @@
    "level": 50,
    "grade_required": 5,
    "stats": {
-    "HP": 36987,
-    "ATK": 2266,
-    "DEF": 1848,
+    "HP": 35794,
+    "ATK": 2504,
+    "DEF": 1669,
     "SPD": 90,
     "CRATE": 50,
     "CDMG": 575,
@@ -432,9 +432,9 @@
    "level": 60,
    "grade_required": 6,
    "stats": {
-    "HP": 40006,
-    "ATK": 2451,
-    "DEF": 1998,
+    "HP": 38715,
+    "ATK": 2709,
+    "DEF": 1806,
     "SPD": 90,
     "CRATE": 50,
     "CDMG": 575,
@@ -532,9 +532,9 @@
    "name": "[&Color_Cyan]Volt Rush[-]",
    "name_key": "Tbl_UnitSkill_Name_3202",
    "name_readable": "Volt Rush",
-   "description": "Spins around and slashes [&Common_Word_Skill_EnemyAll] with blades attached to the back [A:3202] times.\nIf the target is inflicted with [&ElecShock], additionally inflicts them with [&Stun] at a [&Color_Cyan][R:320202]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:320202] turn(s)\nOn [&Common_Word_Skill_ActionLast], if the target is inflicted with [&Stun], reduces the [&Common_Word_Skill_TurnGauge] by [&Color_Cyan]([V3:320203]%)[-] at a [&Color_Cyan][R:320203]%[-] chance.",
+   "description": "Spins around and slashes [&Common_Word_Skill_EnemyAll] with blades attached on the back [A:3202] time(s).\nEach attack inflicts [&ElecShock] at a [&Color_Cyan][R:320202]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:320202] turn(s)\nIf the target is not afflicted with [&ElecShock], inflicts [&Color_Cyan]([V3:320203]%)[-] [&EvdDown] at a [&Color_Cyan][R:320203]%[-] chance on the [&Common_Word_Skill_ActionLast].\n[&Common_Word_Skill_ValueTurn]: [V2:320203] turn(s)",
    "description_key": "Tbl_UnitSkill_Desc_3202",
-   "description_readable": "Spins around and slashes ALL enemies with blades attached to the back 5 times.\nIf the target is inflicted with Electrocute, additionally inflicts them with Faint at a 5% chance.\nDuration: 1 turn(s)\nOn Last Attack, if the target is inflicted with Faint, reduces the Turn Gauge by (15%) at a 50% chance.",
+   "description_readable": "Spins around and slashes ALL enemies with blades attached on the back 5 time(s).\nEach attack inflicts Electrocute at a 10% chance.\nDuration: 2 turn(s)\nIf the target is not afflicted with Electrocute, inflicts (-19.5%) EVD DOWN at a 90% chance on the Last Attack.\nDuration: 2 turn(s)",
    "type_description": "[Attack Skill]",
    "type_description_readable": "[Attack Skill]",
    "icon": "3202",
@@ -579,9 +579,9 @@
    "name": "[&Color_Cyan]Lightning Art: Chain Volt[-]",
    "name_key": "Tbl_UnitSkill_Name_3203",
    "name_readable": "Lightning Art: Chain Volt",
-   "description": "Overcharges both swords with electricity and slashes at the enemy.\nRemoves [V3:320302] [&Common_Word_Skill_Random] [&Buff]s from the target and inflicts [&ElecShock] at a [&Color_Cyan][R:320304]%[-] chance on the [&Common_Word_Skill_ActionLast].\n[&Common_Word_Skill_ValueTurn]: [V2:320304] turn(s)\nIf the character performs [&Common_Word_Skill_CriticalAttack], absorbs [&Color_Cyan]([V3:320303]%)[-] of the [&Common_Word_Skill_TurnGauge] at a [&Color_Cyan][R:320303]%[-] chance.\nIf the character has [&OverCharge], increases [&Common_Word_Skill_CriticalRate] by [&Color_Cyan]([V3:320305]%)[-].",
+   "description": "Overcharges both swords with electricity and slashes the enemy.\nIf the target is not afflicted with [&ElecShock], inflicts [&ElecShock] at a [&Color_Cyan][R:320302]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:320302] turn(s)\nIf the target is afflicted with [&ElecShock], increases [&Common_Word_Skill_Damage] by [&Color_Cyan]([V3:320303]%)[-].\nIf the character has [&OverCharge], increases [&Common_Word_Skill_Damage] by [&Color_Cyan]([V3:320304]%)[-].",
    "description_key": "Tbl_UnitSkill_Desc_3203",
-   "description_readable": "Overcharges both swords with electricity and slashes at the enemy.\nRemoves 1 Random Buffs from the target and inflicts Electrocute at a 30% chance on the Last Attack.\nDuration: 2 turn(s)\nIf the character performs CRIT ATK, absorbs (12.5%) of the Turn Gauge at a 60% chance.\nIf the character has Overclock, increases CRIT Rate by (37.5%).",
+   "description_readable": "Overcharges both swords with electricity and slashes the enemy.\nIf the target is not afflicted with Electrocute, inflicts Electrocute at a 35% chance.\nDuration: 2 turn(s)\nIf the target is afflicted with Electrocute, increases DMG by (45%).\nIf the character has Overclock, increases DMG by (45%).",
    "type_description": "[Ultimate Skill]",
    "type_description_readable": "[Ultimate Skill]",
    "icon": "3203",
@@ -590,31 +590,30 @@
    "additional_hits": 0,
    "damage_scaling": "[ATK]",
    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-   "multiplier": 835.9,
+   "multiplier": 900.2,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 835.9
+      "pct": 900.2
      }
     ],
     "hits": [
      {
-      "pct": 835.9,
+      "pct": 900.2,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": 835.9
+    "total": 900.2
    },
    "effects": [],
-   "battle_options": "320301/320302/320303/320304/320305",
+   "battle_options": "320301/320302/320303/320304",
    "battle_option_ids": [
     320301,
     320302,
     320303,
-    320304,
-    320305
+    320304
    ],
    "evolution_level_required": 1,
    "trigger_keyword": "",
@@ -628,9 +627,9 @@
    "name": "[&Color_Cyan]Volt Taimanin[-]",
    "name_key": "Tbl_UnitSkill_Name_3204",
    "name_readable": "Volt Taimanin",
-   "description": "When using a basic attack on a target with [&ElecShock], fills the character's [&Common_Word_Skill_TurnGauge] by [&Color_Cyan]([V3:320401]%)[-].\nWhen using a basic attack on a target with [&Stun], absorbs [&Color_Cyan]([V3:321303]%)[-] of the [&Common_Word_Skill_TurnGauge].\nAt the [&Common_Word_Skill_TurnStart], gains [&Color_Cyan]([V3:320403]%)[-] [&OverCharge] if the character has [&AtkUp].\nIf the character already has [&OverCharge], this does not refresh its duration.\n[&Common_Word_Skill_ValueTurn]: [V2:320403] turn(s)\nInflicts [&ElecShock] on 2 [&Common_Word_Skill_Random] enemies upon death. This effect ignores [&DeBuffBlock].\n[&Common_Word_Skill_ValueTurn]: [V2:320404] turn(s)",
+   "description": "On [&Common_Word_Skill_TurnStart], if the character has [&AtkUp], gains [&Color_Cyan]([V3:320402]%)[-] [&OverCharge].\nIf the character already has [&OverCharge], this does not reset the [&OverCharge] [&Buff] duration.\n[&Common_Word_Skill_ValueTurn]: [V2:320402] turn(s)\nIf the character is defeated, inflicts [&ElecShock] on 2 [&Common_Word_Skill_Random] enemies.\nThis effect ignores [&DeBuffBlock].\n[&Common_Word_Skill_ValueTurn]: [V2:320403] turn(s)\nIf the character has [&OverCharge], increases [&Common_Word_Skill_CriticalRate] by [&Color_Cyan]([V3:320401]%)[-] on the [&Common_Word_Skill_ActionLast].",
    "description_key": "Tbl_UnitSkill_Desc_3204",
-   "description_readable": "When using a basic attack on a target with Electrocute, fills the character's Turn Gauge by (20%).\nWhen using a basic attack on a target with Faint, absorbs (12.5%) of the Turn Gauge.\nAt the Turn Start, gains (30%) Overclock if the character has ATK UP.\nIf the character already has Overclock, this does not refresh its duration.\nDuration: 2 turn(s)\nInflicts Electrocute on 2 Random enemies upon death. This effect ignores Debuff Block.\nDuration: 2 turn(s)",
+   "description_readable": "On Turn Start, if the character has ATK UP, gains (30%) Overclock.\nIf the character already has Overclock, this does not reset the Overclock Buff duration.\nDuration: 2 turn(s)\nIf the character is defeated, inflicts Electrocute on 2 Random enemies.\nThis effect ignores Debuff Block.\nDuration: 2 turn(s)\nIf the character has Overclock, increases CRIT Rate by (10%) on the Last Attack.",
    "type_description": "[Passive Skill]",
    "type_description_readable": "[Passive Skill]",
    "icon": "3204",
@@ -642,12 +641,11 @@
    "multiplier": null,
    "damage": null,
    "effects": [],
-   "battle_options": "320401/320402/320403/320404",
+   "battle_options": "320401/320402/320403",
    "battle_option_ids": [
     320401,
     320402,
-    320403,
-    320404
+    320403
    ],
    "evolution_level_required": 2,
    "trigger_keyword": "",
@@ -665,8 +663,8 @@
    "icon": "Weapon_3201.png",
    "rarity": 5,
    "weapon_type": 32,
-   "opt_type": 8,
-   "opt_value": 20,
+   "opt_type": 5,
+   "opt_value": 35,
    "skill_slot": 3203,
    "skill_id": 3213,
    "skill_data": {
@@ -674,9 +672,9 @@
     "name": "<[&Tbl_UnitWeapon_Name_3201]> [&Tbl_UnitSkill_Name_3203]",
     "name_key": "Tbl_UnitSkill_Name_3213",
     "name_readable": "<Lightning Saber II Raizin> Lightning Art: Chain Volt",
-    "description": "Overcharges both swords with electricity and slashes at the enemy.\nRemoves the target's [V3:320302] [&Common_Word_Skill_Random] [&Buff]s and inflicts [&Stun] at a [&Color_Cyan][R:321304]%[-] chance on the [&Common_Word_Skill_ActionLast].\n[&Common_Word_Skill_ValueTurn]: [V2:321304] turn(s)\nIf the character performs [&Common_Word_Skill_CriticalAttack], absorbs [&Color_Cyan]([V3:321303]%)[-] of the [&Common_Word_Skill_TurnGauge] at a [&Color_Cyan][R:321303]%[-] chance.\nIf the character has [&OverCharge], increases [&Common_Word_Skill_CriticalRate] by [&Color_Cyan]([V3:321305]%)[-].",
+    "description": "Overcharges both swords with electricity and slashes the enemy.\nIf the target is not afflicted with [&ElecShock], inflicts [&ElecShock] at a [&Color_Cyan][R:321302]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:321302] turn(s)\nIf the target is afflicted with [&ElecShock], increases [&Common_Word_Skill_CriticalDamage] by [&Color_Cyan]([V3:321303]%)[-].\nIf the character has [&OverCharge], increases [&Common_Word_Skill_Damage] by [&Color_Cyan]([V3:321304]%)[-].",
     "description_key": "Tbl_UnitSkill_Desc_3213",
-    "description_readable": "Overcharges both swords with electricity and slashes at the enemy.\nRemoves the target's 1 Random Buffs and inflicts Faint at a 20% chance on the Last Attack.\nDuration: 1 turn(s)\nIf the character performs CRIT ATK, absorbs (12.5%) of the Turn Gauge at a 60% chance.\nIf the character has Overclock, increases CRIT Rate by (37.5%).",
+    "description_readable": "Overcharges both swords with electricity and slashes the enemy.\nIf the target is not afflicted with Electrocute, inflicts Electrocute at a 35% chance.\nDuration: 2 turn(s)\nIf the target is afflicted with Electrocute, increases CRIT DMG by (65%).\nIf the character has Overclock, increases DMG by (45%).",
     "type_description": "[Ultimate Skill]",
     "type_description_readable": "[Ultimate Skill]",
     "icon": "3213",
@@ -685,31 +683,30 @@
     "additional_hits": 0,
     "damage_scaling": "[ATK]",
     "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-    "multiplier": 835.9,
+    "multiplier": 900.2,
     "damage": {
      "scaling": [
       {
        "stat": "ATK",
-       "pct": 835.9
+       "pct": 900.2
       }
      ],
      "hits": [
       {
-       "pct": 835.9,
+       "pct": 900.2,
        "count": 1,
        "tar": ""
       }
      ],
-     "total": 835.9
+     "total": 900.2
     },
     "effects": [],
-    "battle_options": "321301/321302/321303/321304/321305",
+    "battle_options": "321301/321302/321303/321304",
     "battle_option_ids": [
      321301,
      321302,
      321303,
-     321304,
-     321305
+     321304
     ],
     "evolution_level_required": 1,
     "trigger_keyword": "",
@@ -726,7 +723,7 @@
    "icon": "Weapon_3202.png",
    "rarity": 5,
    "weapon_type": 32,
-   "opt_type": 9,
+   "opt_type": 8,
    "opt_value": 20,
    "skill_slot": 3204,
    "skill_id": 3214,
@@ -735,9 +732,9 @@
     "name": "<[&Tbl_UnitWeapon_Name_3202]> [&Tbl_UnitSkill_Name_3204]",
     "name_key": "Tbl_UnitSkill_Name_3214",
     "name_readable": "<Mist Grave> Volt Taimanin",
-    "description": "If the target is inflicted with [&ElecShock], [&Common_Word_Skill_Damage] increases by [&Color_Cyan]([V3:321401]%)[-].\nIf the target is inflicted with [&Stun], [&Common_Word_Skill_CriticalRate] increases by [&Color_Cyan]([V3:321402]%)[-].\nOn [&Common_Word_Skill_TurnStart], gains [&Color_Cyan]([V3:321403]%)[-] [&OverCharge] if the character has [&AtkUp].\n[&Common_Word_Skill_ValueTurn]: [V2:321403] turn(s)\nInflicts [&ElecShock] on 2 [&Common_Word_Skill_Random] enemies upon death. This effect ignores [&DeBuffBlock].\n[&Common_Word_Skill_ValueTurn]: [V2:321404] turn(s)",
+    "description": "On [&Common_Word_Skill_TurnStart], if the character has [&AtkUp], gains [&Color_Cyan]([V3:321402]%)[-] [&OverCharge].\nIf the character already has [&OverCharge], this does not reset [&OverCharge] [&Buff] duration.\n[&Common_Word_Skill_ValueTurn]: [V2:321402] turn(s)\nIf the character is defeated, inflicts [&ElecShock] on 2 [&Common_Word_Skill_Random] enemies.\nThis effect ignores [&DeBuffBlock].\n[&Common_Word_Skill_ValueTurn]: [V2:321403] turn(s)\nIf the character has [&OverCharge], fills the [&Common_Word_Skill_TurnGauge] by [&Color_Cyan]([V3:321401]%)[-] on the [&Common_Word_Skill_ActionLast].",
     "description_key": "Tbl_UnitSkill_Desc_3214",
-    "description_readable": "If the target is inflicted with Electrocute, DMG increases by (7.5%).\nIf the target is inflicted with Faint, CRIT Rate increases by (7.5%).\nOn Turn Start, gains (30%) Overclock if the character has ATK UP.\nDuration: 2 turn(s)\nInflicts Electrocute on 2 Random enemies upon death. This effect ignores Debuff Block.\nDuration: 2 turn(s)",
+    "description_readable": "On Turn Start, if the character has ATK UP, gains (30%) Overclock.\nIf the character already has Overclock, this does not reset Overclock Buff duration.\nDuration: 2 turn(s)\nIf the character is defeated, inflicts Electrocute on 2 Random enemies.\nThis effect ignores Debuff Block.\nDuration: 2 turn(s)\nIf the character has Overclock, fills the Turn Gauge by (20%) on the Last Attack.",
     "type_description": "[Passive Skill]",
     "type_description_readable": "[Passive Skill]",
     "icon": "3214",
@@ -749,12 +746,11 @@
     "multiplier": null,
     "damage": null,
     "effects": [],
-    "battle_options": "321401/321402/321403/321404",
+    "battle_options": "321401/321402/321403",
     "battle_option_ids": [
      321401,
      321402,
-     321403,
-     321404
+     321403
     ],
     "evolution_level_required": 2,
     "trigger_keyword": "",

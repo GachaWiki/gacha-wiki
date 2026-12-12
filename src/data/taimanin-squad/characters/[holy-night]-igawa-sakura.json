@@ -15,7 +15,7 @@
  "icon": "263_Sakura",
  "model": "263_Sakura/Unit/prf_263",
  "animation_event": "263_sakura",
- "book_index": 0,
+ "book_index": 23,
  "acquisition_id": 10002,
  "btl_power": 8950,
  "btl_rate": 432532,
@@ -27,12 +27,12 @@
  },
  "lore": {
   "key": "Tbl_Unit_Desc_263",
-  "english": "Igawa Sakura [Christmas]",
-  "japanese": "対魔忍。五車学園の生徒。アサギの妹であり、いつも明るく陽気で人懐っこい印象を受ける美少女。姉同様、かなり希少な異能系の忍法“影遁の術”を操るくノ一。姉のように正義のために戦いたいとアサギの反対を押し切って対魔忍となる。その後、姉を助けるため数多くの任務をこなしつつ、目立たないが優秀な対魔忍として、その名を連ねるまでに。\n\n異能系忍法「影遁の術」の使い手。人やものの影に潜んだり影から影へ瞬時に移動できる。また、影を鮫や熊などの動物の形や、刃物の形に変えて、影そのものを武器として活用する攻撃を得意としている。得物は忍者小太刀の二刀流。\n\n성야를 맞아 사쿠라가 야심 차게 준비한 서프라이즈 이벤트. 성야에도 묵묵히 서류와 씨름하던 아사기와 무라사키를 기습해, 각각 산타와 트리 복장으로 갈아입힌 그녀는 특유의 활기찬 발걸음으로 오차 곳곳을 누비기 시작한다. \n\n성야임에도 불구하고 소임을 다하며 바쁘게 일하는 이들을 격려하기 위해, 영둔(影遁)의 술을 사용해 그림자 속에서 홀연히 나타나 깜짝 놀라게 한 뒤 따스한 진심이 담긴 깜짝 선물을 건넨다.",
+  "english": "Asagi's younger sister. Always bright and friendly. A gorgeous young girl who gives off a cheerful vibe. Born with a rare ninja art just like her sister, she is a ninja who uses \"Shadow Art\". She became a Taimanin much to her sister's objection because she also wanted to fight for justice like her sister, Asagi. Sakura has helped her sister in multiple missions, and although she's not noticeable, she has made a name for herself as an exemplary Taimanin.\n\nUser of the supernatural ninja art, \"Shadow Art\". It gives the user the ability to meld into shadow or teleport between shadows. She is also capable of shaping shadows into animals like sharks or bears, or using the shadow itself as a bladed weapon. She uses dual-wielding ninja daggers as her main weapon.\n\nSakura ambitiously prepared a surprise event for Christmas Eve. Ambushing Asagi and Murasaki while they were silently buried in paperwork, she forced them into Santa and Christmas tree costumes before darting across Gosha with her signature energetic stride.\n\nTo cheer on those still hard at work on the holiday, fulfilling their duties, she uses the Art of Shadow Concealment to emerge without a sound from the dark—startling them first, only to hand over a heartfelt surprise gift.",
+  "japanese": "対魔忍。五車学園の生徒。アサギの妹であり、いつも明るく陽気で人懐っこい印象を受ける美少女。姉同様、かなり希少な異能系の忍法“影遁の術”を操るくノ一。姉のように正義のために戦いたいとアサギの反対を押し切って対魔忍となる。その後、姉を助けるため数多くの任務をこなしつつ、目立たないが優秀な対魔忍として、その名を連ねるまでに。\n\n異能系忍法「影遁の術」の使い手。人やものの影に潜んだり影から影へ瞬時に移動できる。また、影を鮫や熊などの動物の形や、刃物の形に変えて、影そのものを武器として活用する攻撃を得意としている。得物は忍者小太刀の二刀流。\n\nクリスマスを迎え、さくらが意気込んで準備したサプライズイベント。聖夜にもかかわらず黙々と書類を片づけていたアサギと紫を奇襲し、それぞれサンタとツリーの衣装に着替えさせた彼女は、彼女特有の軽快な足取りで五車中を駆け回り始める。\n\n聖夜にも職務を全うして忙しく働く人々を励ますため、影遁の術を使って影の中からふっと現れて驚かせた後、温かい真心が込められたサプライズプレゼントを手渡す。",
   "korean": "아사기의 여동생. 언제나 밝고 상냥하며, 화려하면서도 활발한 인상을 주는 미소녀. 언니와 같이 상당히 희소한 이능계 인법 \"영둔의 술\"을 다루는 쿠노이치. 자신의 언니처럼 정의를 위해 싸우고 싶다는 이유로 아사기의 반대를 무릅쓰고 대마인이 되었다. 그 후 언니를 돕기 위해 수많은 임무를 달성해 왔으며 눈에 띄지는 않으나 우수한 대마인으로 그 이름이 알려지게 되었다.\n \n이능계 인법 \"영둔의 술\"의 구사자. 사람이나 사물의 그림자 속에 숨거나, 그림자 사이를 순식간에 이동할 수 있다. 또한, 그림자를 상어나 곰 등 동물의 형태나 칼날 형태로 만들어, 그림자 그 자체를 활용한 공격을 주특기로 삼는다. 주 무기는 닌자 소태도 이도류.\n\n성야를 맞아 사쿠라가 야심 차게 준비한 서프라이즈 이벤트. 성야에도 묵묵히 서류와 씨름하던 아사기와 무라사키를 기습해, 각각 산타와 트리 복장으로 갈아입힌 그녀는 특유의 활기찬 발걸음으로 오차 곳곳을 누비기 시작한다. \n\n성야임에도 불구하고 소임을 다하며 바쁘게 일하는 이들을 격려하기 위해, 영둔(影遁)의 술을 사용해 그림자 속에서 홀연히 나타나 깜짝 놀라게 한 뒤 따스한 진심이 담긴 깜짝 선물을 건넨다.",
-  "chinese_simplified": "井河樱[圣诞]",
-  "chinese_traditional": "井河櫻[聖誕]",
-  "spanish": "Igawa Sakura [Navidad]"
+  "chinese_simplified": "阿莎姬的妹妹。总是给人一种活泼开朗，和蔼可亲形象的美少女。和阿莎姬相同，天生就带着稀有忍法「影遁之术」。樱也想和姐姐一样为正义而战，因此不顾阿莎姬的反对，成为对魔忍。之后更是帮助姐姐，完成数以万计的任务，即使不显眼，还是以优秀对魔忍身份扬名内外。\n \n异能系忍法「影遁之术」的使用者。可以潜伏在人或物的影子中，或是从影子瞬移到另一个影子。此外，她的特技是将影子做成鲨鱼、熊等动物或是刀刃的形状，活用影子本身进行攻击。主武器是忍者小太刀二刀流。\n\n适逢圣诞夜，樱精心筹划了一场惊喜活动。她突袭了正在默默处理公文的阿莎姬与紫，替两人分别换上圣诞老人与圣诞树造型服装后，踩着元气十足的步伐穿梭于五车各处。\n\n为了激励在圣诞夜仍坚守岗位、忙碌奔波的人们，她发动「影遁之术」自阴影中骤然现身惊吓众人，随后递上一份满怀温情的惊喜赠礼。",
+  "chinese_traditional": "淺蔥的妹妹。總是給人一種活潑開朗，和藹可親形象的美少女。和淺蔥相同，天生就帶著稀有忍法「影遁之術」。櫻也想和姊姊一樣為正義而戰，因此不顧淺蔥反對，成為對魔忍。之後更是幫助姊姊，完成數以萬計的任務，即使不顯眼，還是以優秀對魔忍身分揚名內外。\n \n異能系忍法「影遁之術」的使用者。可以潛伏在人或物的影子中，或是從影子瞬移到另一個影子。此外，她的特技是將影子做成鯊魚、熊等動物或是刀刃的形狀，活用影子本身進行攻擊。主武器是忍者小太刀二刀流。\n\n適逢聖誕夜，櫻精心籌劃了一場驚喜活動。她突襲了正在默默處理公文的淺蔥與紫，替兩人分別換上聖誕老人與聖誕樹造型服裝後，踩著元氣十足的步伐穿梭於五車各處。\n\n為了激勵在聖誕夜仍堅守崗位、忙碌奔波的人們，她發動「影遁之術」自陰影中驟然現身驚嚇眾人，隨後遞上一份滿懷溫情的驚喜贈禮。",
+  "spanish": "La hermana menor de Asagi. Siempre alegre y amistosa, es una joven que irradia tanto encanto como energía. Nacida con un raro arte ninja, al igual que su hermana, domina el Arte de la Sombra. Se convirtió en Taimanin a pesar de la objeción de Asagi, pues también deseaba luchar por la justicia como ella. Sakura ha asistido a su hermana en numerosas misiones y, aunque no siempre recibe el reconocimiento que merece, se ha ganado un nombre como Taimanin ejemplar.\n\nUsuaria del \"Arte de la Sombra\", un arte ninja sobrenatural que le permite fundirse con las sombras o desplazarse entre ellas. También puede dar forma a las sombras para crear animales, como tiburones u osos, o emplearlas como armas cortantes. Su armamento principal son dos dagas ninja que empuña simultáneamente.\n\nUn evento sorpresa que Sakura preparó con gran entusiasmo para Nochebuena. Tras tomar por sorpresa a Asagi y Murasaki, que seguían revisando documentos en silencio incluso esa noche, y hacerlas vestirse de Santa y de árbol de Navidad, respectivamente, comenzó a recorrer cada rincón de Gosha con su energía habitual.\n\nPara animar a quienes seguían ocupados cumpliendo con su deber incluso en Nochebuena, usa el Arte de la Sombra para aparecer de repente entre las sombras y sorprenderlos, antes de entregarles un regalo lleno de cariño y sinceridad."
  },
  "base_stats": {
   "HP": 30788,
@@ -477,45 +477,43 @@
   },
   {
    "id": 26301,
-   "name": "",
+   "name": "[&Color_Cyan]Tree Throw[-]",
    "name_key": "Tbl_UnitSkill_Name_26301",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Tree Throw",
+   "description": "Spins around widely and throws kunai at the enemy.\nIf the target has less than 3 [&DeBuff]s, increases the duration of [V3:2630102] [&Common_Word_Skill_Random] [&DeBuff](s) by [V2:2630102] turn(s) on the [&Common_Word_Skill_ActionLast].\nIf the target has 3 or more [&Buff]s, the duration of 1 [&Common_Word_Skill_Random] [&Buff] reduces by [V3:2630103] turn(s) on the [&Common_Word_Skill_ActionLast].",
    "description_key": "Tbl_UnitSkill_Desc_26301",
-   "description_readable": "",
+   "description_readable": "Spins around widely and throws kunai at the enemy.\nIf the target has less than 3 Debuffs, increases the duration of 1 Random Debuff(s) by 1 turn(s) on the Last Attack.\nIf the target has 3 or more Buffs, the duration of 1 Random Buff reduces by 1 turn(s) on the Last Attack.",
    "type_description": "[Normal Attack]",
    "type_description_readable": "[Normal Attack]",
    "icon": "26301",
    "cooldown": 0,
    "hit_count": 1,
    "additional_hits": 0,
-   "damage_scaling": "[ATK]/[SPD]",
+   "damage_scaling": "[ATK]",
    "skill_level_scaling": "[D:10]/[D:10]/[D:10]/[D:10]/[D:10]",
-   "multiplier": 393.8,
+   "multiplier": 472.5,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 393.8
-     },
-     {
-      "stat": "SPD",
-      "pct": 2231
+      "pct": 472.5
      }
     ],
     "hits": [
      {
-      "pct": 393.8,
+      "pct": 472.5,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": null
+    "total": 472.5
    },
    "effects": [],
-   "battle_options": "2630101",
+   "battle_options": "2630101/2630102/2630103",
    "battle_option_ids": [
-    2630101
+    2630101,
+    2630102,
+    2630103
    ],
    "evolution_level_required": 0,
    "trigger_keyword": "",
@@ -526,12 +524,12 @@
   },
   {
    "id": 26302,
-   "name": "",
+   "name": "[&Color_Cyan]Rudolf Crush[-]",
    "name_key": "Tbl_UnitSkill_Name_26302",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Rudolf Crush",
+   "description": "Summons a shadow deer and sends it toward the enemy.\nRemoves [V3:2630203] [&Common_Word_Skill_Random] [&Buff](s) from the target hit.\nInflicts [&Color_Cyan]([V3:2630202]%)[-] [&EvdDown] on the enemy with the highest ATK at a [&Color_Cyan][R:2630202]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:2630202] turn(s)",
    "description_key": "Tbl_UnitSkill_Desc_26302",
-   "description_readable": "",
+   "description_readable": "Summons a shadow deer and sends it toward the enemy.\nRemoves 1 Random Buff(s) from the target hit.\nInflicts (-28.5%) EVD DOWN on the enemy with the highest ATK at a 99% chance.\nDuration: 2 turn(s)",
    "type_description": "[Attack Skill]",
    "type_description_readable": "[Attack Skill]",
    "icon": "26302",
@@ -573,12 +571,12 @@
   },
   {
    "id": 26303,
-   "name": "",
+   "name": "[&Color_Cyan]Surprise Gift![-]",
    "name_key": "Tbl_UnitSkill_Name_26303",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Surprise Gift!",
+   "description": "Places explosives under the enemy's feet using Shadow Art.\nRemoves all [&Buff]s from the target hit.\nInflicts [&ActiveSkillBlock] on the target.\n[&Common_Word_Skill_ValueTurn]: [V2:2630303] turn(s)",
    "description_key": "Tbl_UnitSkill_Desc_26303",
-   "description_readable": "",
+   "description_readable": "Places explosives under the enemy's feet using Shadow Art.\nRemoves all Buffs from the target hit.\nInflicts Active Skill Disabled on the target.\nDuration: 1 turn(s)",
    "type_description": "[Ultimate Skill]",
    "type_description_readable": "[Ultimate Skill]",
    "icon": "26303",
@@ -620,12 +618,12 @@
   },
   {
    "id": 26304,
-   "name": "",
+   "name": "[&Color_Cyan]Cheeky Santa[-]",
    "name_key": "Tbl_UnitSkill_Name_26304",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Cheeky Santa",
+   "description": "When an enemy inflicts [&DeBuff] on Sakura, inflicts 1 [&Common_Word_Skill_Random] [&DeBuff] the character has to 2 [&Common_Word_Skill_Random] enemies.",
    "description_key": "Tbl_UnitSkill_Desc_26304",
-   "description_readable": "",
+   "description_readable": "When an enemy inflicts Debuff on Sakura, inflicts 1 Random Debuff the character has to 2 Random enemies.",
    "type_description": "[Passive Skill]",
    "type_description_readable": "[Passive Skill]",
    "icon": "26304",
@@ -633,7 +631,7 @@
    "hit_count": 0,
    "additional_hits": 0,
    "damage_scaling": "",
-   "skill_level_scaling": "[P:10]/[P:10]/[P:10]/[P:10]/[P:10]",
+   "skill_level_scaling": "",
    "multiplier": null,
    "damage": null,
    "effects": [],
@@ -652,7 +650,7 @@
  "weapons": [
   {
    "id": 26301,
-   "name": "[&Color_Orange]Gingerman Sugar Edge[-]",
+   "name": "[&Color_Orange]Gingerbread Man Sugar Edge[-]",
    "name_key": "Tbl_UnitWeapon_Name_26301",
    "icon": "Weapon_26301.png",
    "rarity": 5,
@@ -663,12 +661,12 @@
    "skill_id": 26312,
    "skill_data": {
     "id": 26312,
-    "name": "",
+    "name": "<[&Tbl_UnitWeapon_Name_26301]> [&Tbl_UnitSkill_Name_26302]",
     "name_key": "Tbl_UnitSkill_Name_26312",
-    "name_readable": "",
-    "description": "",
+    "name_readable": "<Gingerbread Man Sugar Edge> Rudolf Crush",
+    "description": "Summons a shadow deer and sends it toward the enemy.\nRemoves [V3:2631203] [&Common_Word_Skill_Random] [&Buff](s) from the target hit.\nInflicts [&Restraint] on the enemy with the highest ATK at a [&Color_Cyan][R:2631202]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:2630202] turn(s)",
     "description_key": "Tbl_UnitSkill_Desc_26312",
-    "description_readable": "",
+    "description_readable": "Summons a shadow deer and sends it toward the enemy.\nRemoves 1 Random Buff(s) from the target hit.\nInflicts Immobilize on the enemy with the highest ATK at a 45% chance.\nDuration: 2 turn(s)",
     "type_description": "[Attack Skill]",
     "type_description_readable": "[Attack Skill]",
     "icon": "26312",
@@ -677,28 +675,29 @@
     "additional_hits": 0,
     "damage_scaling": "[ATK]",
     "skill_level_scaling": "[D:10]/[P:10]/[D:10]/[P:10]/[D:10]",
-    "multiplier": 738.4,
+    "multiplier": 692.2,
     "damage": {
      "scaling": [
       {
        "stat": "ATK",
-       "pct": 738.4
+       "pct": 692.2
       }
      ],
      "hits": [
       {
-       "pct": 738.4,
+       "pct": 692.2,
        "count": 1,
        "tar": ""
       }
      ],
-     "total": 738.4
+     "total": 692.2
     },
     "effects": [],
-    "battle_options": "2631201/2631202",
+    "battle_options": "2631201/2631202/2631203",
     "battle_option_ids": [
      2631201,
-     2631202
+     2631202,
+     2631203
     ],
     "evolution_level_required": 0,
     "trigger_keyword": "",
@@ -721,26 +720,28 @@
    "skill_id": 26314,
    "skill_data": {
     "id": 26314,
-    "name": "",
+    "name": "<[&Tbl_UnitWeapon_Name_26302]> [&Tbl_UnitSkill_Name_26304]",
     "name_key": "Tbl_UnitSkill_Name_26314",
-    "name_readable": "",
-    "description": "",
+    "name_readable": "<Snowman Icicle> Cheeky Santa",
+    "description": "On [&Common_Word_Skill_RoundStart], inflicts [&Color_Cyan]([V3:2631401]%)[-] [&EvdDown] on the enemy with the highest SPD.\n[&Common_Word_Skill_ValueTurn]: [V2:2631401] turn(s)\nFills the [&Common_Word_Skill_TurnGauge]s of the character and the ally with the lowest HP by [&Color_Cyan]([V3:2631402]%)[-] [&Common_Word_Skill_ActionAfter].",
     "description_key": "Tbl_UnitSkill_Desc_26314",
-    "description_readable": "",
+    "description_readable": "On Round Start, inflicts (-28.5%) EVD DOWN on the enemy with the highest SPD.\nDuration: 2 turn(s)\nFills the Turn Gauges of the character and the ally with the lowest HP by (20%) after the attack.",
     "type_description": "[Passive Skill]",
     "type_description_readable": "[Passive Skill]",
     "icon": "26314",
-    "cooldown": 3,
+    "cooldown": 0,
     "hit_count": 0,
     "additional_hits": 0,
     "damage_scaling": "",
-    "skill_level_scaling": "[P:10]/[P:10]/[P:10]/[P:10]/[P:10]",
+    "skill_level_scaling": "",
     "multiplier": null,
     "damage": null,
     "effects": [],
-    "battle_options": "2631401",
+    "battle_options": "2631401/2631402/2631403",
     "battle_option_ids": [
-     2631401
+     2631401,
+     2631402,
+     2631403
     ],
     "evolution_level_required": 2,
     "trigger_keyword": "",

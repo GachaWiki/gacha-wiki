@@ -4258,23 +4258,23 @@
    "damage": null
   },
   "3901": {
-   "multiplier": 134.0,
+   "multiplier": 126.0,
    "hit_count": 3,
    "attack_count": 3,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 134.0
+      "pct": 126.0
      },
      {
-      "stat": "Lost HP",
-      "pct": 6
+      "stat": "DEF",
+      "pct": 84
      }
     ],
     "hits": [
      {
-      "pct": 134.0,
+      "pct": 126.0,
       "count": 3,
       "tar": ""
      }
@@ -4289,24 +4289,28 @@
    "damage": null
   },
   "3903": {
-   "multiplier": 782.8,
+   "multiplier": 587.9,
    "hit_count": 1,
    "attack_count": 1,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 782.8
+      "pct": 587.9
+     },
+     {
+      "stat": "DEF",
+      "pct": 391
      }
     ],
     "hits": [
      {
-      "pct": 782.8,
+      "pct": 587.9,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": 782.8
+    "total": null
    }
   },
   "3904": {
@@ -5159,6 +5163,50 @@
    }
   }
  },
+ "230": {
+  "23001": {
+   "multiplier": 87.5,
+   "hit_count": 6,
+   "attack_count": 6,
+   "damage": {
+    "scaling": [
+     {
+      "stat": "ATK",
+      "pct": 87.5
+     }
+    ],
+    "hits": [
+     {
+      "pct": 87.5,
+      "count": 6,
+      "tar": ""
+     }
+    ],
+    "total": 525.0
+   }
+  },
+  "23002": {
+   "multiplier": 738.4,
+   "hit_count": 1,
+   "attack_count": 1,
+   "damage": {
+    "scaling": [
+     {
+      "stat": "ATK",
+      "pct": 738.4
+     }
+    ],
+    "hits": [
+     {
+      "pct": 738.4,
+      "count": 1,
+      "tar": ""
+     }
+    ],
+    "total": 738.4
+   }
+  }
+ },
  "231": {
   "23101": {
    "multiplier": 525.0,
@@ -5204,50 +5252,6 @@
      }
     ],
     "total": null
-   }
-  }
- },
- "230": {
-  "23001": {
-   "multiplier": 87.5,
-   "hit_count": 6,
-   "attack_count": 6,
-   "damage": {
-    "scaling": [
-     {
-      "stat": "ATK",
-      "pct": 87.5
-     }
-    ],
-    "hits": [
-     {
-      "pct": 87.5,
-      "count": 6,
-      "tar": ""
-     }
-    ],
-    "total": 525.0
-   }
-  },
-  "23002": {
-   "multiplier": 738.4,
-   "hit_count": 1,
-   "attack_count": 1,
-   "damage": {
-    "scaling": [
-     {
-      "stat": "ATK",
-      "pct": 738.4
-     }
-    ],
-    "hits": [
-     {
-      "pct": 738.4,
-      "count": 1,
-      "tar": ""
-     }
-    ],
-    "total": 738.4
    }
   }
  },
@@ -11338,24 +11342,24 @@
    }
   },
   "3203": {
-   "multiplier": 835.9,
+   "multiplier": 900.2,
    "hit_count": 1,
    "attack_count": 1,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 835.9
+      "pct": 900.2
      }
     ],
     "hits": [
      {
-      "pct": 835.9,
+      "pct": 900.2,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": 835.9
+    "total": 900.2
    }
   },
   "3204": {
@@ -11910,6 +11914,12 @@
   }
  },
  "213": {
+  "21300": {
+   "multiplier": null,
+   "hit_count": 0,
+   "attack_count": 0,
+   "damage": null
+  },
   "21301": {
    "multiplier": 525.0,
    "hit_count": 1,
@@ -13220,66 +13230,66 @@
    "damage": null
   },
   "26801": {
-   "multiplier": 504.0,
+   "multiplier": 472.5,
    "hit_count": 1,
    "attack_count": 1,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 504.0
+      "pct": 472.5
      }
     ],
     "hits": [
      {
-      "pct": 504.0,
+      "pct": 472.5,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": 504.0
+    "total": 472.5
    }
   },
   "26802": {
-   "multiplier": 692.2,
-   "hit_count": 1,
-   "attack_count": 1,
+   "multiplier": 230.7,
+   "hit_count": 3,
+   "attack_count": 3,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 692.2
+      "pct": 230.7
      }
     ],
     "hits": [
      {
-      "pct": 692.2,
-      "count": 1,
+      "pct": 230.7,
+      "count": 3,
       "tar": ""
      }
     ],
-    "total": 692.2
+    "total": 692.1
    }
   },
   "26803": {
-   "multiplier": 911.9,
+   "multiplier": 729.5,
    "hit_count": 1,
    "attack_count": 1,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 911.9
+      "pct": 729.5
      }
     ],
     "hits": [
      {
-      "pct": 911.9,
+      "pct": 729.5,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": 911.9
+    "total": 729.5
    }
   },
   "26804": {
@@ -14670,20 +14680,20 @@
    "damage": null
   },
   "26201": {
-   "multiplier": 504.0,
-   "hit_count": 1,
-   "attack_count": 1,
+   "multiplier": 168.0,
+   "hit_count": 3,
+   "attack_count": 3,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 504.0
+      "pct": 168.0
      }
     ],
     "hits": [
      {
-      "pct": 504.0,
-      "count": 1,
+      "pct": 168.0,
+      "count": 3,
       "tar": ""
      }
     ],
@@ -14691,24 +14701,24 @@
    }
   },
   "26202": {
-   "multiplier": 692.2,
-   "hit_count": 1,
-   "attack_count": 1,
+   "multiplier": 115.4,
+   "hit_count": 6,
+   "attack_count": 6,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 692.2
+      "pct": 115.4
      }
     ],
     "hits": [
      {
-      "pct": 692.2,
-      "count": 1,
+      "pct": 115.4,
+      "count": 6,
       "tar": ""
      }
     ],
-    "total": 692.2
+    "total": 692.4
    }
   },
   "26203": {
@@ -14732,28 +14742,24 @@
    "damage": null
   },
   "26301": {
-   "multiplier": 393.8,
+   "multiplier": 472.5,
    "hit_count": 1,
    "attack_count": 1,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 393.8
-     },
-     {
-      "stat": "SPD",
-      "pct": 2231
+      "pct": 472.5
      }
     ],
     "hits": [
      {
-      "pct": 393.8,
+      "pct": 472.5,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": null
+    "total": 472.5
    }
   },
   "26302": {
@@ -14813,24 +14819,28 @@
    "damage": null
   },
   "26401": {
-   "multiplier": 504.0,
+   "multiplier": 402.0,
    "hit_count": 1,
    "attack_count": 1,
    "damage": {
     "scaling": [
      {
-      "stat": "ATK",
-      "pct": 504.0
+      "stat": "DEF",
+      "pct": 402.0
+     },
+     {
+      "stat": "Lost HP",
+      "pct": 18
      }
     ],
     "hits": [
      {
-      "pct": 504.0,
+      "pct": 402.0,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": 504.0
+    "total": null
    }
   },
   "26402": {
@@ -14840,7 +14850,7 @@
    "damage": {
     "scaling": [
      {
-      "stat": "ATK",
+      "stat": "DEF",
       "pct": 173.1
      }
     ],
@@ -14855,28 +14865,24 @@
    }
   },
   "26403": {
-   "multiplier": 641.0,
+   "multiplier": 726.9,
    "hit_count": 1,
    "attack_count": 1,
    "damage": {
     "scaling": [
      {
-      "stat": "ATK",
-      "pct": 641.0
-     },
-     {
-      "stat": "Current HP",
-      "pct": 31
+      "stat": "DEF",
+      "pct": 726.9
      }
     ],
     "hits": [
      {
-      "pct": 641.0,
+      "pct": 726.9,
       "count": 1,
       "tar": ""
      }
     ],
-    "total": null
+    "total": 726.9
    }
   },
   "26404": {
@@ -15086,20 +15092,20 @@
  },
  "251": {
   "25101": {
-   "multiplier": 504.0,
-   "hit_count": 1,
-   "attack_count": 1,
+   "multiplier": 100.8,
+   "hit_count": 5,
+   "attack_count": 5,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 504.0
+      "pct": 100.8
      }
     ],
     "hits": [
      {
-      "pct": 504.0,
-      "count": 1,
+      "pct": 100.8,
+      "count": 5,
       "tar": ""
      }
     ],
@@ -15107,31 +15113,31 @@
    }
   },
   "25102": {
-   "multiplier": null,
-   "hit_count": 1,
-   "attack_count": 1,
-   "damage": null
-  },
-  "25103": {
-   "multiplier": 458.5,
+   "multiplier": 769.1,
    "hit_count": 1,
    "attack_count": 1,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 458.5
+      "pct": 769.1
      }
     ],
     "hits": [
      {
-      "pct": 458.5,
+      "pct": 769.1,
       "count": 1,
-      "tar": "all enemies"
+      "tar": ""
      }
     ],
-    "total": 458.5
+    "total": 769.1
    }
+  },
+  "25103": {
+   "multiplier": null,
+   "hit_count": 1,
+   "attack_count": 1,
+   "damage": null
   },
   "25104": {
    "multiplier": null,

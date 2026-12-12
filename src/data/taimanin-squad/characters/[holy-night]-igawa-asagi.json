@@ -15,8 +15,8 @@
  "icon": "262_Asagi",
  "model": "262_Asagi/Unit/prf_262",
  "animation_event": "262_asagi",
- "book_index": 0,
- "acquisition_id": 10002,
+ "book_index": 23,
+ "acquisition_id": 10003,
  "btl_power": 7950,
  "btl_rate": 403030,
  "names": {
@@ -27,12 +27,12 @@
  },
  "lore": {
   "key": "Tbl_Unit_Desc_262",
-  "english": "Igawa Asagi [Christmas]",
-  "japanese": "対魔忍を率いる総隊長にして最強の対魔忍と目されている正義のくノー。政府によって設立された対魔忍養成学校・五車学園の校長を務めている。\n\n天才的な剣術と体術、人知を超える光速のスピードが武器で、とある任務にて忍法“隼の術”の極意を体得している。得物は忍者刀。\n\n異能系忍法「隼の術」の使い手。1秒の間だけ五感五体を強化させ、6秒ほどの時間のように行動できる。アサギには周囲の動きがスローモーションのように見え、周囲の者からはアサギが光のようなスピードで行動しているように見える。隼の術は心身に激しい消耗を伴うため、一度に何度も能力を解放する事はできない。\n\n성야에도 묵묵히 서류와 씨름하던 중, 산타 복장으로 들이닥친 사쿠라의 ‘서프라이즈 이벤트’에 휘말려 반강제로 산타 복장을 입게 되었다.\n\n동생의 기세에 밀려 얼떨결에 동참하게 된 그녀였으나, 성야임에도 쉬지 않고 바쁘게 일하는 이들을 일일이 찾아가 총대장다운 따스한 격려의 말을 건넨다. 평소의 엄격함을 내려놓고 미소 짓는 그녀의 모습은, 고된 일상에 지친 이들에게 그 무엇보다 큰 성야의 선물이 되었다.",
+  "english": "The leader of all Taimanins, a group of ninjas who fight for justice. Serves as the headmistress of Gosha Academy, the educational institute for Taimanins.\n\nUtilizes master swordsmanship and superhuman physical capabilities, in addition to her ninja art that allows her to move at a speed beyond human perception. She has awakened her true power during a certain mission. Her weapon of choice is a ninja katana.\n\nUser of the supernatural ninja art, Hawk Art. The art heightens her senses and physical capabilities for one second, allowing her to move as if six seconds have passed. She perceives the world in slow motion while using her ninja art; others perceive her as moving at the speed of light. Since her ninja art greatly exhausts her, she cannot use it multiple times at once.\n\nEven on Christmas Eve, she was silently buried in paperwork—until Sakura barged in decked out in a Santa suit, dragging her into a \"surprise event\" that ended with her half-forced into a Santa outfit of her own.\n\nThough swept along by her younger sister's spirit, she visits the hardworking individuals who continue to work without rest even on Christmas Eve, offering them warm and encouraging words befitting the leader. As she laid aside her usual strictness to offer a gentle smile, her presence became the greatest Christmas gift of all to those worn out by their exhausting daily routines.",
+  "japanese": "対魔忍を率いる総隊長にして最強の対魔忍と目されている正義のくノー。政府によって設立された対魔忍養成学校・五車学園の校長を務めている。\n\n天才的な剣術と体術、人知を超える光速のスピードが武器で、とある任務にて忍法“隼の術”の極意を体得している。得物は忍者刀。\n\n異能系忍法「隼の術」の使い手。1秒の間だけ五感五体を強化させ、6秒ほどの時間のように行動できる。アサギには周囲の動きがスローモーションのように見え、周囲の者からはアサギが光のようなスピードで行動しているように見える。隼の術は心身に激しい消耗を伴うため、一度に何度も能力を解放する事はできない。\n\n聖夜にも黙々と書類を片づけていた彼女は、サンタ衣装を着て押しかけてきたさくらの「サプライズイベント」に巻き込まれ、半ば強制的にサンタ衣装を着ることになってしまった。\n\n妹の勢いに押され、どさくさ紛れて同参した彼女だったが、聖夜にも休めず忙しく働いている皆に一人ずづ訪問し、総隊長らしい暖かい励ましの言葉を渡したという。普段の厳しさを下ろして微笑む彼女の姿は、辛い日常に疲れた者たちには何よりも大きな聖夜のプレゼントになったらしい。",
   "korean": "대마인을 통솔하는 총대장이자 최강의 대마인으로서 주목받는 정의의 쿠노이치. 정부에 의해 설립된 대마인 양성 학교 '오차 학원'의 교장직을 맡고 있다.\n \n천재적인 검술과 체술, 일반인의 인식을 뛰어넘는  광속의 스피드가 무기이며, 어떠한 임무를 계기로  인법 '매의 술'의 극의를 체득하였다. 주 무장은 닌자도.\n \n이능계 인법 \"매의 술\"의 구사자. 1초 동안 오감과 신체능력을 강화하여, 6초 정도의  시간처럼 행동할 수 있다. 아사기에게는 주변의 움직임이 슬로 모션처럼 보이며, 주변에서는 아사기가 빛처럼 빠르게 움직이는 것처럼 보인다. 매의 술은 심신에 극심한 부담을 주기 때문에, 한 번에 몇 번이고 사용할 수는 없다.\n\n성야에도 묵묵히 서류와 씨름하던 중, 산타 복장으로 들이닥친 사쿠라의 ‘서프라이즈 이벤트’에 휘말려 반강제로 산타 복장을 입게 되었다.\n\n동생의 기세에 밀려 얼떨결에 동참하게 된 그녀였으나, 성야임에도 쉬지 않고 바쁘게 일하는 이들을 일일이 찾아가 총대장다운 따스한 격려의 말을 건넨다. 평소의 엄격함을 내려놓고 미소 짓는 그녀의 모습은, 고된 일상에 지친 이들에게 그 무엇보다 큰 성야의 선물이 되었다.",
-  "chinese_simplified": "井河阿莎姬[圣诞]",
-  "chinese_traditional": "井河淺蔥[聖誕]",
-  "spanish": "Igawa Asagi [Navidad]"
+  "chinese_simplified": "统领对魔忍的总队长、以「最强对魔忍」之名备受瞩目的正义女忍，担任由政府设立的对魔忍培育机构——五车学园的校长。\n\n以天才般的剑术、体术和超越常人的光速作为武器，在某个任务中学会忍法「隼之术」的奥义。主要武器是忍者刀。\n\n异能系忍法「隼之术」的使用者。阿莎姬强化五感五体后，她的1秒就等于正常时间的6秒。对阿莎姬而言，周边的动静看起来都像慢动作一样，而周围的人看阿莎姬则是像以光速一般动作。隼之术伴随着激烈的身心消耗，无法在一次使用时， 多次释放能力。\n\n纵使在圣诞夜，她仍默默与公文苦战，却遭身穿圣诞老人装突袭的樱卷入「惊喜企划」，被迫穿上了圣诞老人装。\n\n虽说是被妹妹的气势压制才半推半就地参与，但她依然一一造访在圣诞夜中坚守岗位的每个人，献上符合总队长风范的温暖鼓舞。卸下平日的严格、露出温柔笑容的她，成了犒赏疲惫人们最棒的圣诞礼物。",
+  "chinese_traditional": "統領對魔忍的總隊長、以「最強對魔忍」之名備受矚目的正義女忍，擔任由政府設立的對魔忍培育機構——五車學園的校長。\n \n以天才般的劍術、體術和超越常人的光速作為武器，在某個任務中學會忍法「隼之術」的奧義。主要武器是忍者刀。\n \n異能系忍法「隼之術」的使用者。淺蔥強化五感五體後，她的1秒就等於正常人的6秒。對淺蔥而言，周邊動靜看起來都像慢動作一樣，而周圍的人看淺蔥則是像以光速一般動作。隼之術伴隨著激烈的身心消耗，無法在一次使用時，多次釋放能力。\n\n縱使在聖誕夜，她仍默默與公文苦戰，卻遭身穿聖誕老人裝突襲的櫻捲入「驚喜企劃」，被迫穿上了聖誕老人裝。\n\n雖說是被妹妹的氣勢壓制才半推半就地參與，但她依然一一造訪在聖誕夜中堅守崗位的每個人，獻上符合總隊長風範的溫暖鼓舞。卸下平日的嚴格、露出溫柔笑容的她，成了犒賞疲憊人們最棒的聖誕禮物。",
+  "spanish": "Es la líder de todas las Taimanin, el grupo de ninjas que luchan por la justicia. También dirige la Academia Gosha, la institución encargada de formar a las futuras Taimanin.\n\nDomina la espada y posee habilidades físicas sobrehumanas, además de un arte ninja que le permite moverse a una velocidad imposible de percibir para el ojo humano. Durante cierta misión, despertó su auténtico poder. Su arma predilecta es una katana ninja.\n\nEs usuaria del \"Arte Halcón\", un arte ninja sobrenatural que incrementa sus sentidos y capacidades físicas durante un segundo, permitiéndole actuar como si hubieran transcurrido seis. Mientras lo activa, percibe el mundo en cámara lenta, y los demás la ven moverse casi a la velocidad de la luz. Debido a lo exigente que es para su cuerpo, no puede utilizar este arte varias vez(ces) de forma consecutiva.\n\nMientras seguía lidiando en silencio con el papeleo incluso en Nochebuena, Sakura irrumpió vestida de Santa y la arrastró a su \"evento sorpresa\", obligándola prácticamente a ponerse también un traje de Santa.\n\nAunque se había sumado casi sin darse cuenta, arrastrada por el entusiasmo de su hermana menor, fue a visitar uno por uno a quienes seguían trabajando sin descanso incluso en Nochebuena, dedicándoles cálidas palabras de ánimo dignas de una comandante en jefe. Su sonrisa, libre de la severidad habitual, se convirtió en el mejor regalo de Nochebuena para quienes estaban agotados por la dura rutina diaria."
  },
  "base_stats": {
   "HP": 25440,
@@ -477,32 +477,32 @@
   },
   {
    "id": 26201,
-   "name": "",
+   "name": "[&Color_Cyan]Sacred Lotus[-]",
    "name_key": "Tbl_UnitSkill_Name_26201",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Sacred Lotus",
+   "description": "Approaches the enemy and attacks the target [A:26201] time(s) with the cane.\nInflicts [&Color_Cyan]([V3:2620102]%)[-] [&AccDown] at a [&Color_Cyan][R:2620102]%[-] chance on the [&Common_Word_Skill_ActionLast].\n[&Common_Word_Skill_ValueTurn]: [V2:2620102] turn(s)",
    "description_key": "Tbl_UnitSkill_Desc_26201",
-   "description_readable": "",
+   "description_readable": "Approaches the enemy and attacks the target 3 time(s) with the cane.\nInflicts (-40%) ACC DOWN at a 30% chance on the Last Attack.\nDuration: 2 turn(s)",
    "type_description": "[Normal Attack]",
    "type_description_readable": "[Normal Attack]",
    "icon": "26201",
    "cooldown": 0,
-   "hit_count": 1,
+   "hit_count": 3,
    "additional_hits": 0,
    "damage_scaling": "[ATK]",
-   "skill_level_scaling": "[B:10]/[D:10]/[B:10]/[B:10]/[B:10]",
-   "multiplier": 504.0,
+   "skill_level_scaling": "[D:10]/[B:10]/[D:10]/[B:10]/[D:10]",
+   "multiplier": 168.0,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 504.0
+      "pct": 168.0
      }
     ],
     "hits": [
      {
-      "pct": 504.0,
-      "count": 1,
+      "pct": 168.0,
+      "count": 3,
       "tar": ""
      }
     ],
@@ -523,36 +523,36 @@
   },
   {
    "id": 26202,
-   "name": "",
+   "name": "[&Color_Cyan]Holy Bloom Barrage[-]",
    "name_key": "Tbl_UnitSkill_Name_26202",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Holy Bloom Barrage",
+   "description": "Lifts the enemy into the air and stabs the target midair [A:26202] time(s).\nInflicts [&Color_Cyan]([V3:2620202]%)[-] [&DefDown] at a [&Color_Cyan][R:2620202]%[-] chance upon landing a hit.\n[&Common_Word_Skill_ValueTurn]: [V2:2620203] turn(s)\nIf the target is afflicted with [&Confuse], the [&DefDown] effect increases by [&Color_Cyan]5%[-] at a [&Color_Cyan][R:2620203]%[-] chance on every attack.",
    "description_key": "Tbl_UnitSkill_Desc_26202",
-   "description_readable": "",
+   "description_readable": "Lifts the enemy into the air and stabs the target midair 6 time(s).\nInflicts (5%) DEF DOWN at a 20% chance upon landing a hit.\nDuration: 2 turn(s)\nIf the target is afflicted with Confusion, the DEF DOWN effect increases by 5% at a 20% chance on every attack.",
    "type_description": "[Attack Skill]",
    "type_description_readable": "[Attack Skill]",
    "icon": "26202",
    "cooldown": 3,
-   "hit_count": 1,
+   "hit_count": 6,
    "additional_hits": 0,
    "damage_scaling": "[ATK]",
    "skill_level_scaling": "[B:10]/[P:10]/[B:10]/[P:10]/[B:10]",
-   "multiplier": 692.2,
+   "multiplier": 115.4,
    "damage": {
     "scaling": [
      {
       "stat": "ATK",
-      "pct": 692.2
+      "pct": 115.4
      }
     ],
     "hits": [
      {
-      "pct": 692.2,
-      "count": 1,
+      "pct": 115.4,
+      "count": 6,
       "tar": ""
      }
     ],
-    "total": 692.2
+    "total": 692.4
    },
    "effects": [],
    "battle_options": "2620201/2620202/2620203",
@@ -570,28 +570,29 @@
   },
   {
    "id": 26203,
-   "name": "",
+   "name": "[&Color_Cyan]Christmas Prayer[-]",
    "name_key": "Tbl_UnitSkill_Name_26203",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Christmas Prayer",
+   "description": "Drops holy light upon the heads of [&Common_Word_Skill_AllyAll] and grants [&Color_Cyan]([V3:2620304]%)[-] [&Strengthen].\nThe buff effect increases by [&Color_Cyan][V3:2620302]%[-] for every defeated ally (up to 3 allies).\n[&Common_Word_Skill_ValueTurn]: [V2:2620302] turn(s)",
    "description_key": "Tbl_UnitSkill_Desc_26203",
-   "description_readable": "",
+   "description_readable": "Drops holy light upon the heads of ALL allies and grants (21%) Power-up.\nThe buff effect increases by 31% for every defeated ally (up to 3 allies).\nDuration: 2 turn(s)",
    "type_description": "[Ultimate Skill]",
    "type_description_readable": "[Ultimate Skill]",
    "icon": "26203",
    "cooldown": 5,
    "hit_count": 1,
    "additional_hits": 0,
-   "damage_scaling": "",
+   "damage_scaling": "[ATK]",
    "skill_level_scaling": "[B:10]/[B:10]/[B:10]/[B:10]/[B:10]",
    "multiplier": null,
    "damage": null,
    "effects": [],
-   "battle_options": "2620301/2620302/2620303",
+   "battle_options": "2620301/2620302/2620303/2620304",
    "battle_option_ids": [
     2620301,
     2620302,
-    2620303
+    2620303,
+    2620304
    ],
    "evolution_level_required": 1,
    "trigger_keyword": "",
@@ -602,12 +603,12 @@
   },
   {
    "id": 26204,
-   "name": "",
+   "name": "[&Color_Cyan]Holy Night Hood[-]",
    "name_key": "Tbl_UnitSkill_Name_26204",
-   "name_readable": "",
-   "description": "",
+   "name_readable": "Holy Night Hood",
+   "description": "When hit, the following effects are inflicted on the attacker if the character has a [&Strengthen].\nIf the attacker is an [&Class_ATK], inflicts [&Confuse] at a [&Color_Cyan][R:2620401]%[-] chance.\nIf the attacker is not an [&Class_ATK], inflicts [&Confuse] at a [&Color_Cyan][R:2620402]%[-] chance.\n[&Common_Word_Skill_ValueTurn]: [V2:2620401] turn(s)",
    "description_key": "Tbl_UnitSkill_Desc_26204",
-   "description_readable": "",
+   "description_readable": "When hit, the following effects are inflicted on the attacker if the character has a Power-up.\nIf the attacker is an Offense Type, inflicts Confusion at a 10% chance.\nIf the attacker is not an Offense Type, inflicts Confusion at a 5% chance.\nDuration: 1 turn(s)",
    "type_description": "[Passive Skill]",
    "type_description_readable": "[Passive Skill]",
    "icon": "26204",
@@ -615,13 +616,14 @@
    "hit_count": 0,
    "additional_hits": 0,
    "damage_scaling": "",
-   "skill_level_scaling": "",
+   "skill_level_scaling": "[P:10]/[P:10]/[P:10]/[P:10]/[P:10]",
    "multiplier": null,
    "damage": null,
    "effects": [],
-   "battle_options": "2620401",
+   "battle_options": "2620401/2620402",
    "battle_option_ids": [
-    2620401
+    2620401,
+    2620402
    ],
    "evolution_level_required": 2,
    "trigger_keyword": "",
@@ -631,5 +633,124 @@
    "cutscene_flag": 0
   }
  ],
- "weapons": []
+ "weapons": [
+  {
+   "id": 26201,
+   "name": "[&Color_Orange]Rudolph Ribbon Staff[-]",
+   "name_key": "Tbl_UnitWeapon_Name_26201",
+   "icon": "Weapon_26201.png",
+   "rarity": 4,
+   "weapon_type": 262,
+   "opt_type": 10,
+   "opt_value": 47,
+   "skill_slot": 26201,
+   "skill_id": 26211,
+   "skill_data": {
+    "id": 26211,
+    "name": "<[&Tbl_UnitWeapon_Name_26201]> [&Tbl_UnitSkill_Name_26201]",
+    "name_key": "Tbl_UnitSkill_Name_26211",
+    "name_readable": "<Rudolph Ribbon Staff> Sacred Lotus",
+    "description": "Approaches the enemy and attacks the target [A:26211] time(s) with the cane.\nInflicts [&Color_Cyan]([V3:2621102]%)[-] [&AccDown] at a [&Color_Cyan][R:2621102]%[-] chance on the [&Common_Word_Skill_ActionLast].\n[&Common_Word_Skill_ValueTurn]: [V2:2621102] turn(s)\nIf the target has [&DeBuff], the [&Common_Word_Skill_TurnGauge] reduces by [&Color_Cyan]([V3:2621103]%)[-] at a [&Color_Cyan][R:2621103]%[-] chance on the [&Common_Word_Skill_ActionLast].",
+    "description_key": "Tbl_UnitSkill_Desc_26211",
+    "description_readable": "Approaches the enemy and attacks the target 3 time(s) with the cane.\nInflicts (-40%) ACC DOWN at a 30% chance on the Last Attack.\nDuration: 2 turn(s)\nIf the target has Debuff, the Turn Gauge reduces by (15%) at a 20% chance on the Last Attack.",
+    "type_description": "[Normal Attack]",
+    "type_description_readable": "[Normal Attack]",
+    "icon": "26211",
+    "cooldown": 0,
+    "hit_count": 3,
+    "additional_hits": 0,
+    "damage_scaling": "[ATK]",
+    "skill_level_scaling": "[D:10]/[B:10]/[D:10]/[B:10]/[D:10]",
+    "multiplier": 157.5,
+    "damage": {
+     "scaling": [
+      {
+       "stat": "ATK",
+       "pct": 157.5
+      }
+     ],
+     "hits": [
+      {
+       "pct": 157.5,
+       "count": 3,
+       "tar": ""
+      }
+     ],
+     "total": 472.5
+    },
+    "effects": [],
+    "battle_options": "2621101/2621102/2621103",
+    "battle_option_ids": [
+     2621101,
+     2621102,
+     2621103
+    ],
+    "evolution_level_required": 0,
+    "trigger_keyword": "",
+    "aura_info": "",
+    "skill_button_type": 0,
+    "camera_type": 0,
+    "cutscene_flag": 0
+   }
+  },
+  {
+   "id": 26202,
+   "name": "[&Color_Orange]Ruby Noel Staff[-]",
+   "name_key": "Tbl_UnitWeapon_Name_26202",
+   "icon": "Weapon_26202.png",
+   "rarity": 4,
+   "weapon_type": 262,
+   "opt_type": 9,
+   "opt_value": 20,
+   "skill_slot": 26202,
+   "skill_id": 26212,
+   "skill_data": {
+    "id": 26212,
+    "name": "<[&Tbl_UnitWeapon_Name_26202]> [&Tbl_UnitSkill_Name_26202]",
+    "name_key": "Tbl_UnitSkill_Name_26212",
+    "name_readable": "<Ruby Noel Staff> Holy Bloom Barrage",
+    "description": "Lifts the enemy into the air and stabs the target midair [A:26212] time(s).\nReduces the [&Common_Word_Skill_TurnGauge] by [&Color_Cyan]([V3:2621202]%)[-] at a [&Color_Cyan][R:2621202]%[-] chance upon landing a hit.\nIf the target is not afflicted with [&Confuse], inflicts [&Color_Cyan]([V3:2621203]%)[-] [&EvdDown] at a [&Color_Cyan][R:2621203]%[-] chance on the [&Common_Word_Skill_ActionLast].\n[&Common_Word_Skill_ValueTurn]: [V2:2621203] turn(s)",
+    "description_key": "Tbl_UnitSkill_Desc_26212",
+    "description_readable": "Lifts the enemy into the air and stabs the target midair 6 time(s).\nReduces the Turn Gauge by (15%) at a 10% chance upon landing a hit.\nIf the target is not afflicted with Confusion, inflicts (-34.5%) EVD DOWN at a 99% chance on the Last Attack.\nDuration: 2 turn(s)",
+    "type_description": "[Attack Skill]",
+    "type_description_readable": "[Attack Skill]",
+    "icon": "26212",
+    "cooldown": 3,
+    "hit_count": 6,
+    "additional_hits": 0,
+    "damage_scaling": "[ATK]",
+    "skill_level_scaling": "[B:10]/[P:10]/[B:10]/[P:10]/[B:10]",
+    "multiplier": 115.4,
+    "damage": {
+     "scaling": [
+      {
+       "stat": "ATK",
+       "pct": 115.4
+      }
+     ],
+     "hits": [
+      {
+       "pct": 115.4,
+       "count": 6,
+       "tar": ""
+      }
+     ],
+     "total": 692.4
+    },
+    "effects": [],
+    "battle_options": "2621201/2621202/2621203",
+    "battle_option_ids": [
+     2621201,
+     2621202,
+     2621203
+    ],
+    "evolution_level_required": 0,
+    "trigger_keyword": "",
+    "aura_info": "",
+    "skill_button_type": 0,
+    "camera_type": 0,
+    "cutscene_flag": 0
+   }
+  }
+ ]
 }

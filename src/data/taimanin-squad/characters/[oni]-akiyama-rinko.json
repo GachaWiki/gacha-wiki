@@ -16,7 +16,7 @@
  "model": "275_Rinko/Unit/prf_275",
  "animation_event": "275_rinko",
  "book_index": 20,
- "acquisition_id": 10004,
+ "acquisition_id": 0,
  "btl_power": 8950,
  "btl_rate": 372340,
  "names": {

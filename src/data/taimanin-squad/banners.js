@@ -57,6 +57,28 @@ const E = (name, icon, rarity = '★4 Epic') => ({ name, icon, rarity });
 
 export const BANNER_HISTORY = [
   {
+    id: 'holy-night-pickup',
+    start: '2026-12-03',
+    end: '2026-12-31',
+    type: 'pickup',
+    legend: L('[Holy Night] Yatsu Murasaki', '264_Murasaki'),
+    epic: E('[Holy Night] Igawa Asagi', '262_Asagi'),
+    notes: 'Murasaki guaranteed on every 100th Pickup Recruit, gauge carries over. Limited units, never added to standard pools. [Holy Night] Igawa Sakura is the No Christmas Under My Watch story event reward, not on this banner.',
+    image: 'https://k2b1c5ab57ed98e51.gachawiki.info/taimanin-squad/news/img021.webp',
+    source: '/information-detail/',
+  },
+  {
+    id: 'astaroth-stepup',
+    start: '2026-11-12',
+    end: '2026-12-10',
+    type: 'stepup',
+    legend: L('Astaroth', '27_Astaroth'),
+    weapon: 'Throne Bracelet',
+    notes: 'Joins Assemble and Weapon Development after February 4, 2027.',
+    image: 'https://k2b1c5ab57ed98e51.gachawiki.info/taimanin-squad/news/img019.webp',
+    source: '/information-detail/',
+  },
+  {
     id: 'halloween-pickup',
     start: '2026-10-29',
     end: '2026-11-26',
@@ -65,6 +87,17 @@ export const BANNER_HISTORY = [
     epic: E('[Halloween] Shinganji Kurenai', '260_Kurenai'),
     notes: 'Kirara guaranteed on every 100th Pickup Recruit, gauge carries over. Limited units, never added to standard pools. Assemble list added Phantasma and Inage Natsu the same day. [Halloween] Aishu Hebiko is the Halloween Heroes story event reward, not on this banner.',
     image: 'https://k2b1c5ab57ed98e51.gachawiki.info/taimanin-squad/news/img018.webp',
+    source: '/information-detail/',
+  },
+  {
+    id: 'oni-rinko-stepup',
+    start: '2026-10-15',
+    end: '2026-11-12',
+    type: 'stepup',
+    legend: L('[Oni] Akiyama Rinko', '275_Rinko'),
+    weapon: 'Neon Dimension',
+    notes: 'Joins Assemble and Weapon Development after December 24, 2026.',
+    image: 'https://k2b1c5ab57ed98e51.gachawiki.info/taimanin-squad/news/img015.webp',
     source: '/information-detail/',
   },
   {

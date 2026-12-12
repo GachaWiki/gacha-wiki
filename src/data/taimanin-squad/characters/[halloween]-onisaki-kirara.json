@@ -16,7 +16,7 @@
  "model": "261_Kirara/Unit/prf_261",
  "animation_event": "261_kirara",
  "book_index": 21,
- "acquisition_id": 10003,
+ "acquisition_id": 0,
  "btl_power": 8950,
  "btl_rate": 404020,
  "names": {
@@ -602,7 +602,7 @@
     "total": 409.8
    },
    "effects": [],
-   "battle_options": "2610301/2610302/2610303/2610304/2610305/2610306/2610307",
+   "battle_options": "2610301/2610302/2610303/2610304/2610305/2610306/2610307/2610308/2610309/2610310",
    "battle_option_ids": [
     2610301,
     2610302,
@@ -610,7 +610,10 @@
     2610304,
     2610305,
     2610306,
-    2610307
+    2610307,
+    2610308,
+    2610309,
+    2610310
    ],
    "evolution_level_required": 1,
    "trigger_keyword": "",

@@ -16,7 +16,7 @@
  "model": "213_Wraith/Unit/prf_213",
  "animation_event": "213_wraith",
  "book_index": 0,
- "acquisition_id": 0,
+ "acquisition_id": 10002,
  "btl_power": 7050,
  "btl_rate": 393031,
  "names": {
@@ -30,8 +30,8 @@
   "english": "A grotesque, otherworldly entity whose veiled face cannot be discerned, floating serenely in midair with no legs beneath the hem of its long coat.\n\nThough possessing the power to command the dead, it takes a spiritual form devoid of physical substance.\n\nOnly the censer-shaped cursed tool in its hand emits an eerie glow, pulsing like a living heart, through which it unleashes powerful Demon Realm magic.",
   "japanese": "ヴェールで顔を隠し、長いコートの下には足もなく浮遊する異形の存在。\n\n死者を操る権能を持つが、物理的な実体は存在しない、霊的な形を取っている。\n\n手に持った香炉型の呪具だけが、まるで生きた心臓が鳴るように奇怪な光を放ち、それを触媒として強力な魔界の魔法を振り回せる。",
   "korean": "베일에 가려진 얼굴은 형체를 분간할 수 없으며, 긴 코트 자락 아래로는 다리도 없이 허공을 유유히 부유하는 이형의 존재.\n\n망자를 조종하는 권능을 지녔으나, 물리적인 실체는 존재하지 않는 영적인 형태를 띠고 있다. \n\n오직 손에 든 향로 형태의 주구만이 살아있는 심장이 고동치듯 기괴한 빛을 내뿜으며, 이 개체는 향로를 촉매 삼아 강력한 마계의 마법을 휘두른다",
-  "chinese_simplified": "异形，脸部被面具遮住，完全无法辨认其形体，长袍下摆处也空空如也，在半空中悠然漂浮。\n\n拥有操控亡者的能力，但无物理层面的实体，形态类似于魂魄。\n\n全身唯有手中拿着的香炉状咒具，如鲜活的心脏般跳动，并散发出诡异光芒。其以香炉为触媒，施展强力的魔界法术。",
-  "chinese_traditional": "異形，臉部被面具遮住，完全無法辨認其形體，長袍下擺處也空空如也，在半空中悠然漂浮。\n\n擁有操控亡者的能力，但無物理層面的實體，形態類似魂魄。\n\n全身唯有手中拿著的香爐狀咒具，如鮮活的心臟般跳動，並散發出詭異光芒。其以香爐為觸媒，施展強力的魔界法術。",
+  "chinese_simplified": "异形，脸被面具遮住，完全无法辨认其形体，长袍下摆处也空空如也，在半空中悠然漂浮。\n\n拥有操控亡者的能力，但无物理层面的实体，形态类似于魂魄。\n\n全身唯有手中拿着的香炉状咒具，如鲜活的心脏般跳动，并散发出诡异光芒。其以香炉为触媒，施展强力的魔界法术。",
+  "chinese_traditional": "異形，臉被面具遮住，完全無法辨認其形體，長袍下擺處也空空如也，在半空中悠然漂浮。\n\n擁有操控亡者的能力，但無物理層面的實體，形態類似魂魄。\n\n全身唯有手中拿著的香爐狀咒具，如鮮活的心臟般跳動，並散發出詭異光芒。其以香爐為觸媒，施展強力的魔界法術。",
   "spanish": "Su rostro, oculto tras un velo, es imposible de distinguir, y bajo el largo abrigo no se ven piernas, como si esta extraña criatura flotara tranquilamente en el aire.\n\nPosee el poder de controlar a los muertos, pero carece de un cuerpo físico y existe en una forma puramente espiritual.\n\nEl único objeto tangible es el artefacto con forma de incensario que sostiene en la mano, el cual emite una luz siniestra que palpita como un corazón vivo. Esta criatura utiliza el incensario como catalizador para desatar poderosos hechizos del Reino Demoníaco."
  },
  "base_stats": {
@@ -446,6 +446,36 @@
  },
  "skills": [
   {
+   "id": 21300,
+   "name": "[&Color_Orange][&ATK] Aura[-]",
+   "name_key": "Tbl_UnitSkill_Name_ATK",
+   "name_readable": "ATK Aura",
+   "description": "Increase {3} of {2} allies by {0} in {1}",
+   "description_key": "Tbl_UnitSkill_Desc_Aura",
+   "description_readable": "Increase ATK of Agility allies by 35% in Extermination",
+   "type_description": "[Aura Skill]",
+   "type_description_readable": "[Aura Skill]",
+   "icon": "leader_atk",
+   "cooldown": 0,
+   "hit_count": 0,
+   "additional_hits": 0,
+   "damage_scaling": "",
+   "skill_level_scaling": "",
+   "multiplier": null,
+   "damage": null,
+   "effects": [],
+   "battle_options": "2130001",
+   "battle_option_ids": [
+    2130001
+   ],
+   "evolution_level_required": 3,
+   "trigger_keyword": "",
+   "aura_info": "35,QUEST_DUNGEON,Agility,AtkRate",
+   "skill_button_type": -2,
+   "camera_type": 0,
+   "cutscene_flag": 0
+  },
+  {
    "id": 21301,
    "name": "[&Color_Cyan]Death Incense[-]",
    "name_key": "Tbl_UnitSkill_Name_21301",
@@ -525,9 +555,9 @@
    "name": "[&Color_Cyan]Playful Dead[-]",
    "name_key": "Tbl_UnitSkill_Name_21303",
    "name_readable": "Playful Dead",
-   "description": "Concentrates and grants [&Common_Word_Skill_AllyAll] a [&Color_Cyan]([V3:2130301]%)[-] [&AtkUp].\nIf the character is the only one remaining, resurrects 1 [&Common_Word_Skill_Random] defeated ally at [&Color_Cyan][V3:2130302]%[-] [&HP].",
+   "description": "Concentrates and grants [&Common_Word_Skill_AllyAll] a [&Color_Cyan]([V3:2130301]%)[-] [&AtkUp].\n[&Common_Word_Skill_ValueTurn]: [V2:2130301] turn(s)\nIf the character is the only one remaining, resurrects 1 [&Common_Word_Skill_Random] defeated ally at [&Color_Cyan][V3:2130302]%[-] [&HP].",
    "description_key": "Tbl_UnitSkill_Desc_21303",
-   "description_readable": "Concentrates and grants ALL allies a (40%) ATK UP.\nIf the character is the only one remaining, resurrects 1 Random defeated ally at 30% HP.",
+   "description_readable": "Concentrates and grants ALL allies a (40%) ATK UP.\nDuration: 2 turn(s)\nIf the character is the only one remaining, resurrects 1 Random defeated ally at 30% HP.",
    "type_description": "[Support Skill]",
    "type_description_readable": "[Support Skill]",
    "icon": "21303",

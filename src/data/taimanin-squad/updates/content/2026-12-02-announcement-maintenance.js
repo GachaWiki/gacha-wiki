@@ -1,0 +1,2 @@
+// Cleaned official news HTML for 2026-12-02 【ANNOUNCEMENT】Maintenance
+export default "Maintenance is scheduled for tomorrow.<br />2026.12. 3. 02:00 ~ 06:00 (UTC)<br /><br />You will not be able to play during the maintenance. We apologize for the inconvenience<br />and thank you for your patience.<br />※ Maintenance schedules are subject to change.";

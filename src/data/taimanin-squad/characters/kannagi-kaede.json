@@ -470,7 +470,7 @@
    ],
    "evolution_level_required": 3,
    "trigger_keyword": "",
-   "aura_info": "30,QUEST_TACTICS_ANALYSIS,Technique,CriRate",
+   "aura_info": "30,QUEST_TACTICS_BOSSINVADE,Technique,CriRate",
    "skill_button_type": -2,
    "camera_type": 0,
    "cutscene_flag": 0
