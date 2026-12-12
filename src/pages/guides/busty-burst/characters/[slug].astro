@@ -68,14 +68,11 @@ const xCards = (BB_X_CARDS[slug] || []).slice().sort((a, b) => (a.lang === b.lan
 const xVideos = BB_X_VIDEO_ART[slug] || [];
 const xGameArt = BB_X_GAME_ART_BY_SLUG[slug] || [];
 
-// In-game body art forms (base NSFW, all-ages Normal, Awakening variants);
-// only forms whose art exists on R2 are listed
+// In-game body art forms; exactly two types are shown (user spec):
+// the Normal full body (base) and the R18 variant, from game-extracted art
 const BODY_FORM_LABELS: Record<string, string> = {
-  base: 'NSFW',
-  normal: 'Normal',
-  awakening: 'Awakening (NSFW)',
-  awakeningNormal: 'Awakening (Normal)',
-  second: 'Second Awakening',
+  base: 'Normal',
+  r18: 'R18',
 };
 const formOrder = Object.keys(BODY_FORM_LABELS);
 const bodyForms = Object.entries(BODY_FORMS[character.characterId] || {})
@@ -1102,13 +1099,12 @@ const description = `${character.displayName || character.name} - ${character.ra
     </section>
   )}
 
-  <!-- Full Body Art Section (every art form the game data ships).
-       Only rendered when there is more than the base form: the header
-       portrait already shows the base art on its own. -->
-  {bodyForms.length > 1 && (
+  <!-- Full Body Art Section: the character's full body image, game-extracted.
+       Shows the base art on its own; the R18 tile joins when that art is
+       extracted from the game bundles. -->
+  {bodyForms.length > 0 && (
     <section class="bb-char-section">
       <h2 class="bb-char-section-title">Full Body Art</h2>
-      <p class="bb-char-xart-note">All art forms from the game data. Not every Paladin has a Normal or Awakening version.</p>
       <div class="bb-char-section-content">
         <div class="bb-char-xart-grid">
           {bodyForms.map((f) => (
@@ -1121,9 +1117,11 @@ const description = `${character.displayName || character.name} - ${character.ra
                 width={300}
                 height={522}
               />
-              <figcaption class="bb-char-xart-caption">
-                <span class="bb-char-xart-date">{f.label}</span>
-              </figcaption>
+              {bodyForms.length > 1 && (
+                <figcaption class="bb-char-xart-caption">
+                  <span class="bb-char-xart-date">{f.label}</span>
+                </figcaption>
+              )}
             </figure>
           ))}
         </div>
