@@ -176,7 +176,7 @@ const MAP_CLEAR_CHARACTERS = {
     'So joo-hee',
     'Samarika',
     'Puppy shooter',
-    'Koblod',
+    'Kobold',
     'Fammene',
     'Marika',
   ],
@@ -237,7 +237,7 @@ const SPECIAL_OPERATIONS_CHARACTERS = {
     'TX - Manticore',
     'Kaul',
     'Puppy stepper',
-    'Koblod',
+    'Kobold',
   ],
   A: [
     'Min Eun-sol',
@@ -317,7 +317,7 @@ const DOPAMIN_CHARACTERS = {
     'delia',
     'TX - Manticore',
     'puppy shooter',
-    'Koblod',
+    'Kobold',
   ],
   A: ['Canisk', 'Gulsni', 'Re_De_Da', 'Gulam', 'Nonoha', 'Wizard legionnaire'],
   B: [

@@ -10,7 +10,7 @@ import { puppyStepperMercenary } from './mercenaries/puppy-stepper.js';
 import { puppyShooterMercenary } from './mercenaries/puppy-shooter.js';
 import { imperialShieldbearerMercenary } from './mercenaries/imperial-shieldbearer.js';
 import { grrikMercenary } from './mercenaries/grrik.js';
-import { koboldMercenary } from './mercenaries/koblod.js';
+import { koboldMercenary } from './mercenaries/kobold.js';
 import { goliathMercenary } from './mercenaries/goliath.js';
 import { swampElfVigilanteMercenary } from './mercenaries/swamp-elf-vigilante.js';
 import { warMercenaryMercenary } from './mercenaries/war-mercenary.js';

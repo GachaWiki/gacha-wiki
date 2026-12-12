@@ -2579,15 +2579,16 @@ export const HW_ZH_INHERITANCE = {
 // EN mercenary name -> official ZH (Monster)
 export const HW_ZH_MERCENARIES = {
   "Goliath": "ゴリアテ",
-  "Grrik": "グリック戦士傭兵",
+  "Grrik": "グリック傭兵",
   "Imperial Shieldbearer": "帝国の盾傭兵",
-  "Koblod": "コボルト戦士傭兵",
-  "Kobold": "コボルト戦士傭兵",
+  "Kobold": "コボルトの傭兵",
   "Puppy Shooter": "パピーシューター",
   "Puppy Stepper": "パピーステッパー",
   "Split Twigs Priest": "分枝の侍祭",
-  "Swamp Elf Vigilante": "沼エルフ自警団員",
-  "War Mercenary": "トルタ傭兵",
+  "Swamp Elf Vigilante": "沼妖精の自警団員",
+  "Torta Warrior": "トルタの戦士",
+  "War Mercenary": "戦争傭兵",
+  "Wizard Legionnaire": "帝国の魔法兵士",
 };
 
 // EN class name -> official ZH (HeroClassType)

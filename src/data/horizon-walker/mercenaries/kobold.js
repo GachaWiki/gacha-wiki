@@ -1,13 +1,13 @@
 /**
- * Koblod - Horizon Walker Mercenary Data
+ * Kobold - Horizon Walker Mercenary Data
  * Stealth mercenary with burrow mechanics and mobility
  */
 
 export const koboldMercenary = {
   // Basic Information
-  id: 'koblod',
-  name: 'Koblod',
-  slug: 'koblod',
+  id: 'kobold',
+  name: 'Kobold',
+  slug: 'kobold',
   rarity: 'B',
   cost: 2,
 
@@ -175,19 +175,19 @@ export const koboldMercenary = {
   ],
 
   // Detail page URL
-  detailUrl: '/guides/horizon-walker/mercenaries/koblod/',
+  detailUrl: '/guides/horizon-walker/mercenaries/kobold/',
 
   // SEO and metadata
   seo: {
-    title: 'Koblod - Horizon Walker Mercenary Guide | B-Rank Stealth Mobility Unit',
+    title: 'Kobold - Horizon Walker Mercenary Guide | B-Rank Stealth Mobility Unit',
     description:
-      'Complete guide for Koblod, a B-rank mercenary in Horizon Walker. Stealth mobility unit with burrow mechanics, high evasion, and general trait farming capabilities.',
+      'Complete guide for Kobold, a B-rank mercenary in Horizon Walker. Stealth mobility unit with burrow mechanics, high evasion, and general trait farming capabilities.',
     keywords: [
-      'horizon walker koblod',
-      'koblod mercenary',
+      'horizon walker kobold',
+      'kobold mercenary',
       'horizon walker stealth unit',
       'horizon walker mobility mercenary',
-      'koblod guide',
+      'kobold guide',
       'horizon walker general traits',
       'mercenary trait farming',
       'horizon walker b rank mercenary',

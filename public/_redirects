@@ -55,3 +55,15 @@
 # Muv-Luv Girls Garden: Game Info page removed, the landing page is the game overview (Dec 2026)
 /guides/muv-luv-girls-garden/info/    /guides/muv-luv-girls-garden/    301
 /guides/muv-luv-girls-garden/info    /guides/muv-luv-girls-garden/    301
+
+# Horizon Walker: Kobold Mercenary page moved from the misspelled /mercenaries/koblod/ (Dec 2026)
+/guides/horizon-walker/mercenaries/koblod/    /guides/horizon-walker/mercenaries/kobold/    301
+/guides/horizon-walker/mercenaries/koblod    /guides/horizon-walker/mercenaries/kobold/    301
+/ja/guides/horizon-walker/mercenaries/koblod/    /ja/guides/horizon-walker/mercenaries/kobold/    301
+/ja/guides/horizon-walker/mercenaries/koblod    /ja/guides/horizon-walker/mercenaries/kobold/    301
+/ko/guides/horizon-walker/mercenaries/koblod/    /ko/guides/horizon-walker/mercenaries/kobold/    301
+/ko/guides/horizon-walker/mercenaries/koblod    /ko/guides/horizon-walker/mercenaries/kobold/    301
+/zh/guides/horizon-walker/mercenaries/koblod/    /zh/guides/horizon-walker/mercenaries/kobold/    301
+/zh/guides/horizon-walker/mercenaries/koblod    /zh/guides/horizon-walker/mercenaries/kobold/    301
+/zh-tw/guides/horizon-walker/mercenaries/koblod/    /zh-tw/guides/horizon-walker/mercenaries/kobold/    301
+/zh-tw/guides/horizon-walker/mercenaries/koblod    /zh-tw/guides/horizon-walker/mercenaries/kobold/    301

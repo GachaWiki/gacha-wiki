@@ -31,8 +31,7 @@ export function getStaticPaths() {
 const { slug } = Astro.props;
 const merc = HORIZON_WALKER_MERCENARIES.find(m => m.slug === slug);
 const nameZh = HW_ZH_MERCENARIES[merc.name] || merc.name;
-// Mercs without an official ZH name (Torta Warrior, Wizard Legionnaire) keep
-// the EN name once instead of showing it twice
+// Every merc has an official name in HW_ZH_MERCENARIES; one without it would keep the EN name once
 const titleName = nameZh === merc.name ? merc.name : `${nameZh}（${merc.name}）`;
 
 // Same image filename mapping as the EN MercenaryPageTemplate
@@ -40,7 +39,6 @@ const mercenaryImageKeyMap = {
   'Puppy Shooter': 'Puppy_Shooter.jpg',
   'Puppy Stepper': 'Puppy_Stepper.jpg',
   'Grrik': 'Grrik_Mercenary.jpg',
-  'Koblod': 'Koblod_Mercenary.jpg',
   'Kobold': 'Koblod_Mercenary.jpg',
   'Goliath': 'Goliath.jpg',
   'Wizard Legionnaire': 'Wizard_Legionnaire.jpg',
@@ -65,7 +63,7 @@ const roleZh = {
   'Puppy Shooter': '通过反应射击提供持续穿刺伤害与团队支援的远程辅助单位。',
   'Imperial Shieldbearer': '专注于队伍保护与治疗的坦克辅助佣兵。',
   'Grrik': '擅长反击与处决能力的近战输出单位。',
-  'Koblod': '擅长游击战术与地下机动的隐蔽机动单位。',
+  'Kobold': '擅长游击战术与地下机动的隐蔽机动单位。',
   'Goliath': '专注于远程攻击与火箭弹幕的重炮输出单位。',
   'Swamp Elf Vigilante': '拥有双职业分支、可应对不同战术的高机动近战刺客。',
   'War Mercenary': '兼具防御能力与团队支援的均衡型战士佣兵。',

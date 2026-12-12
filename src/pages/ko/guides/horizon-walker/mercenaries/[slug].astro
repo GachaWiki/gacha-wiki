@@ -31,8 +31,7 @@ export function getStaticPaths() {
 const { slug } = Astro.props;
 const merc = HORIZON_WALKER_MERCENARIES.find(m => m.slug === slug);
 const nameZh = HW_ZH_MERCENARIES[merc.name] || merc.name;
-// Mercs without an official KO name (Torta Warrior, Wizard Legionnaire) keep
-// the EN name once instead of showing it twice
+// Every merc has an official name in HW_ZH_MERCENARIES; one without it would keep the EN name once
 const titleName = nameZh === merc.name ? merc.name : `${nameZh} (${merc.name})`;
 
 // Same image filename mapping as the EN MercenaryPageTemplate
@@ -40,7 +39,6 @@ const mercenaryImageKeyMap = {
   'Puppy Shooter': 'Puppy_Shooter.jpg',
   'Puppy Stepper': 'Puppy_Stepper.jpg',
   'Grrik': 'Grrik_Mercenary.jpg',
-  'Koblod': 'Koblod_Mercenary.jpg',
   'Kobold': 'Koblod_Mercenary.jpg',
   'Goliath': 'Goliath.jpg',
   'Wizard Legionnaire': 'Wizard_Legionnaire.jpg',
@@ -65,7 +63,7 @@ const roleZh = {
   'Puppy Shooter': '반응 사격으로 지속적인 통격 피해와 팀 지원을 제공하는 원거리 서포터 유닛입니다.',
   'Imperial Shieldbearer': '부대 보호와 치유에 특화된 탱커 겸 서포터 용병입니다.',
   'Grrik': '반격과 처형 능력에 뛰어난 근접 딜러 유닛입니다.',
-  'Koblod': '게릴라 전술과 지하 기동에 능한 은신 기동 유닛입니다.',
+  'Kobold': '게릴라 전술과 지하 기동에 능한 은신 기동 유닛입니다.',
   'Goliath': '원거리 공격과 로켓 탄막에 특화한 중화기 딜러 유닛입니다.',
   'Swamp Elf Vigilante': '이중 직업 분기로 서로 다른 전술에 대응할 수 있는 고기동 근접 암살자입니다.',
   'War Mercenary': '방어 능력과 팀 지원을 겸비한 밸런스형 전사 용병입니다.',

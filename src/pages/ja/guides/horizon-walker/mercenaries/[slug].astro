@@ -31,8 +31,7 @@ export function getStaticPaths() {
 const { slug } = Astro.props;
 const merc = HORIZON_WALKER_MERCENARIES.find(m => m.slug === slug);
 const nameJa = HW_ZH_MERCENARIES[merc.name] || merc.name;
-// Mercs without an official JA name (Torta Warrior, Wizard Legionnaire) keep
-// the EN name once instead of showing it twice
+// Every merc has an official name in HW_ZH_MERCENARIES; one without it would keep the EN name once
 const titleName = nameJa === merc.name ? merc.name : `${nameJa}（${merc.name}）`;
 
 // Same image filename mapping as the EN MercenaryPageTemplate
@@ -40,7 +39,6 @@ const mercenaryImageKeyMap = {
   'Puppy Shooter': 'Puppy_Shooter.jpg',
   'Puppy Stepper': 'Puppy_Stepper.jpg',
   'Grrik': 'Grrik_Mercenary.jpg',
-  'Koblod': 'Koblod_Mercenary.jpg',
   'Kobold': 'Koblod_Mercenary.jpg',
   'Goliath': 'Goliath.jpg',
   'Wizard Legionnaire': 'Wizard_Legionnaire.jpg',
@@ -65,7 +63,7 @@ const roleJa = {
   'Puppy Shooter': '反応射撃で継続的な刺突ダメージとチーム支援を提供する遠距離サポートユニット。',
   'Imperial Shieldbearer': '部隊の保護と回復に特化したタンク・サポート型の傭兵。',
   'Grrik': 'カウンターと処刑能力に長けた近接アタッカー。',
-  'Koblod': 'ゲリラ戦術と地下機動に長けた隠密機動ユニット。',
+  'Kobold': 'ゲリラ戦術と地下機動に長けた隠密機動ユニット。',
   'Goliath': '遠距離攻撃とロケット弾幕に特化した重火力アタッカー。',
   'Swamp Elf Vigilante': '二つのクラス分岐を持ち、さまざまな戦術に対応できる高機動の近接アサシン。',
   'War Mercenary': '防御力とチーム支援を併せ持つバランス型の戦士傭兵。',
