@@ -390,7 +390,9 @@ const placementOf = slug =>
 // (qing-yin, leng-zhen, elena, victoria, connie) were removed from the
 // published roster per user confirmation that artless = unreleased; elena
 // and victoria shipped with the War and Music wave on 2026-11-10 and are
-// back. qing-yin, leng-zhen and connie stay gated until their art lands.
+// back. leng-zhen shipped with the Echoing Melody wave on 2026-12-08 and is
+// back (awaiting a tier verdict, renders in C). qing-yin, leonisse and rien
+// stay gated until their portrait art is pulled from the device.
 const isReleased = c => Boolean(c.icon);
 const isSSR = c => (placementOf(c.slug).rarity || 'SSR') === 'SSR';
 

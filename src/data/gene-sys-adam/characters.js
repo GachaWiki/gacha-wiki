@@ -1,4 +1,4 @@
-// Gene-Sys: Adam character roster (40 profiled characters).
+// Gene-Sys: Adam character roster (45 profiled characters).
 // Source: live game data from BlueStacks (com.neversoft.cr.erolabs), Patch/_settings
 // DES-CBC tables decrypted to pipe-text in D:/GeneSysAdam/output/tables_json.
 // Skill descs resolved from SkillTemplateTextData + EN localization + SkillEffectData
@@ -447,7 +447,7 @@ export const gsaCharacters = [
         "type": "Instant",
         "mainStat": "Healing",
         "gcd": null,
-        "desc": "Grants Regeneration to self, restoring 104% HP over 6s.\nGrant self Block Up 4% (6s).",
+        "desc": "Grants Regen to self, restoring 104% HP over 6s.\nGrant self Block Up 4% (6s).",
         "detail": null,
         "cooldown": "4s",
         "cost": null,
@@ -2491,13 +2491,13 @@ export const gsaCharacters = [
         "type": "Passive",
         "mainStat": null,
         "gcd": null,
-        "desc": "Upon gaining a Shield, grant self the Amplify effect: \"When taking damage, grant 0% (6s) to a random party member\" (6s).\nThe Amplify effect can only trigger once every 6 seconds.",
+        "desc": "Upon gaining a Shield, grant self the Amplify effect: \"When taking damage, grant Attack Up 20% (6s) to a random party member\" (6s).\nThe Amplify effect can only trigger once every 6 seconds.",
         "detail": "Amber's confident attitude means she never flinches, even when injured. Instead, her opponents are affected by this fearless aura, and their efficiency plummets.",
         "cooldown": null,
         "cost": null,
         "statuses": [],
         "awakened": {
-          "desc": "Upon gaining a Shield, grant self the Amplify effect: \"When taking damage, grant 0% (6s) to a random party member\" (6s).\nThe Amplify effect can only trigger once every 6 seconds.\nGrant all party members Healing Received Up 12%.",
+          "desc": "Upon gaining a Shield, grant self the Amplify effect: \"When taking damage, grant Attack Up 20% (6s) to a random party member\" (6s).\nThe Amplify effect can only trigger once every 6 seconds.\nGrant all party members Healing Received Up 12%.",
           "detail": null
         }
       },
@@ -6525,6 +6525,382 @@ export const gsaCharacters = [
     }
   },
   {
+    "id": "133006700",
+    "tierStats": [
+      {"tier": 1, "hp": 3367, "atk": 345},
+      {"tier": 2, "hp": 5034, "atk": 516},
+      {"tier": 3, "hp": 10104, "atk": 1038},
+      {"tier": 4, "hp": 15140, "atk": 1557},
+      {"tier": 5, "hp": 20209, "atk": 2079},
+      {"tier": 6, "hp": 26947, "atk": 2772},
+      {"tier": 7, "hp": 33684, "atk": 3465},
+      {"tier": 8, "hp": 40421, "atk": 4158},
+      {"tier": 9, "hp": 48505, "atk": 4989},
+      {"tier": 10, "hp": 58226, "atk": 5988}
+    ],
+    "growth": {"rate": 2, "hp": [45.75, 91.51, 228.78, 366.04, 503.31, 640.58], "atk": [3.3, 6.6, 16.5, 26.4, 36.3, 46.2]},
+    "affection": [{"label": "Energy RES %", "value": 50}, {"label": "Energy RES %", "value": 50}, {"label": "Energy RES %", "value": 50}, {"label": "Energy RES %", "value": 50}, {"label": "Energy RES %", "value": 50}, {"label": "Energy RES %", "value": 50}, {"label": "Energy RES %", "value": 50}, {"label": "Energy RES %", "value": 50}, {"label": "Energy RES %", "value": 50}, {"label": "Energy RES %", "value": 50}],
+    "gear": [{"slot": "Gloves", "name": "Verdant Rain Bracelet EX", "stats": [{"label": "ATK", "base": 118, "pct": false}, {"label": "Wind ATK", "base": 1000, "pct": true}, {"label": "Energy Boost", "base": 62, "pct": false}, {"label": "ATK Speed", "base": 163, "pct": false}]}, {"slot": "Weapon", "name": "Resonant Wind Flute EX", "stats": [{"label": "ATK", "base": 118, "pct": false}, {"label": "Wind ATK", "base": 1000, "pct": true}, {"label": "Crit", "base": 97, "pct": false}, {"label": "Crit DMG", "base": 217, "pct": false}]}, {"slot": "Shoes", "name": "Breezy Heels EX", "stats": [{"label": "ATK", "base": 118, "pct": false}, {"label": "Wind ATK", "base": 1000, "pct": true}, {"label": "ATK Speed", "base": 182, "pct": false}, {"label": "Evasion", "base": 58, "pct": false}]}, {"slot": "Accessory", "name": "Jade Dew Hairpin", "stats": [{"label": "ATK", "base": 77, "pct": false}]}],
+    "model": "cr067",
+    "slug": "qing-yin",
+    "name": "Qing Yin",
+    "nameZh": "清音",
+    "title": "Siren of a Fallen City",
+    "epithet": "Gentle Thunder, Lingering Soul",
+    "sex": "Female",
+    "inGacha": true,
+    "icon": null,
+    "sortOrder": 67,
+    "rarity": "SSR",
+    "element": {
+      "id": 3,
+      "name": "Wind",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/battleelement_3.webp"
+    },
+    "job": {
+      "id": 3,
+      "name": "Sniper",
+      "color": "#FFC405",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/archer_3.webp"
+    },
+    "attackType": {
+      "id": 2,
+      "name": "Energy",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Attributes_01.webp"
+    },
+    "skills": [
+      {
+        "id": "150006700",
+        "name": "Piercing Staccato",
+        "slot": "Basic Attack",
+        "unlockStar": 0,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": null,
+        "gcd": "10s",
+        "desc": "Prioritizes Electrocuted targets, dealing 75% Energy DMG.",
+        "detail": null,
+        "cooldown": null,
+        "cost": null,
+        "statuses": []
+      },
+      {
+        "id": "150006710",
+        "name": "Cascading Echoes",
+        "slot": "Talent",
+        "unlockStar": 0,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "Prioritizes Electrocuted targets, dealing three hits of 90% Energy DMG.\nOn the first hit, inflict Wind Res Down 12% (6s) on the target.\nOn final hit, if the target has the Electrocute status, trigger an Overload M Pursuit.",
+        "detail": null,
+        "cooldown": "10s",
+        "cost": 1,
+        "statuses": [
+          "Overload"
+        ],
+        "awakened": {
+          "desc": "Prioritizes Electrocuted targets, dealing three hits of 152% Energy DMG.\nOn the first hit, inflict Wind Res Down 12% (10s) on the target.\nOn final hit, if the target has the Electrocute status, trigger an Overload M Pursuit.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150006720",
+        "name": "Echo Binding Array",
+        "slot": "Auto",
+        "unlockStar": 1,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "Prioritizes Electrocuted targets, dealing 110% Energy DMG.\nOn hit, High chance to inflict Stun (3s).",
+        "detail": null,
+        "cooldown": "6s",
+        "cost": null,
+        "statuses": [
+          "Stun"
+        ],
+        "awakened": {
+          "desc": "Prioritizes Electrocuted targets, dealing 176% Energy DMG.\nOn hit, Extremely High chance to inflict Stun (3s).",
+          "detail": null
+        }
+      },
+      {
+        "id": "150006730",
+        "name": "Subtle Chilling Blade",
+        "slot": "Passive 1",
+        "unlockStar": 4,
+        "icon": null,
+        "type": "Passive",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "On hit, if the target is Electrocuted, grant self Wind ATK Up 8% (12s).\nThis effect can stack up to 2 times.",
+        "detail": "Qingyin may seem gentle, but there's a blade hidden behind her smile.",
+        "cooldown": null,
+        "cost": null,
+        "statuses": [],
+        "awakened": {
+          "desc": "On hit, if the target is Electrocuted, grant self Wind ATK Up 9% (12s).\nThis effect can stack up to 2 times.\nGrant all party members Energy DMG Up 6%.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150006750",
+        "name": "Manipulative Melody",
+        "slot": "Passive 2",
+        "unlockStar": 6,
+        "icon": null,
+        "type": "Passive",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "Grant self Crit Chance Up 14%.",
+        "detail": "Qingyin quietly observes every change in others' words and actions, then subtly guides their rhythm through her music.",
+        "cooldown": null,
+        "cost": null,
+        "statuses": [],
+        "awakened": {
+          "desc": "Grant all party members Crit Chance Up 14%.\nIn PVP mode, grant self ATK SPD Up 15%.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150006741",
+        "name": "Symphonic Blast",
+        "slot": "Ultimate",
+        "unlockStar": 2,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "Enter the Awakening state, granting self Attack Up 15% (24s).\nPrioritizes Electrocuted targets, dealing two hits of 405% Energy DMG.\nOn the first hit, grant Wind ATK Up 15% (12s) to self.\nOn the first hit, grant ATK SPD Up 30% (12s) to self.\nOn final hit, if the target has the Electrocute status, trigger an Overload L Pursuit.",
+        "detail": null,
+        "cooldown": "24s",
+        "cost": 3,
+        "statuses": []
+      }
+    ],
+    "profile": {
+      "title": "Siren of a Fallen City",
+      "birthday": "10 / 14",
+      "age": "23",
+      "height": "166",
+      "weight": "55",
+      "interest": "Observing subjects of interest, music",
+      "personality": "Gentle and graceful, cultured and refined. Skilled at steering conversations into a dominant position.",
+      "resumeParas": [
+        "A former musician of the Nine Nether Gang who later defected to the Azure Dragon Triad.. Qingyin served as a musician and sex slave for the Nine Nether Gang, using her bewitching flute music to assist the assassin Leng Zhen during hit operations. However, Leng Zhen was later transformed by the gang's hierarchy into a mindless \"Gu Slave.\" After Qingyin learned of the hopeless fate of Gu Slaves from Banxia, an undercover apothecary from the Azure Dragon Triad, she finally decided to strike back to change her destiny, despite having long submitted to the gang.. Relying on drugs concocted by Banxia and the sound of her own flute to assassinate members of the Nine Nether Gang, she brought Leng Zhen to the Azure Dragon Triad to seek sanctuary."
+      ]
+    },
+    "stats": {
+      "atkRange": "600",
+      "normalAttackGCD": "10000",
+      "critPer": "1000",
+      "critRstPer": "0",
+      "critAmpPer": "5000",
+      "critDmgRdcPer": "0",
+      "hitPer": "9300",
+      "ddgPer": "0",
+      "blkPer": "2500",
+      "blkPenPer": "0",
+      "blkRdcPer": "2000",
+      "healCritPer": "1000",
+      "healCritAmpPer": "5000",
+      "atkHastePer": "0",
+      "cdHastePer": "0",
+      "manaAmpPer": "0",
+      "hpRcvPer": "1000"
+    }
+  },
+  {
+    "id": "133006800",
+    "tierStats": [
+      {"tier": 1, "hp": 4176, "atk": 262},
+      {"tier": 2, "hp": 6242, "atk": 392},
+      {"tier": 3, "hp": 12529, "atk": 788},
+      {"tier": 4, "hp": 18774, "atk": 1183},
+      {"tier": 5, "hp": 25059, "atk": 1580},
+      {"tier": 6, "hp": 33415, "atk": 2106},
+      {"tier": 7, "hp": 41768, "atk": 2633},
+      {"tier": 8, "hp": 50122, "atk": 3160},
+      {"tier": 9, "hp": 60146, "atk": 3791},
+      {"tier": 10, "hp": 72201, "atk": 4550}
+    ],
+    "growth": {"rate": 1.5, "hp": [56.73, 113.47, 283.68, 453.89, 624.11, 794.32], "atk": [2.5, 5.01, 12.54, 20.06, 27.58, 35.11]},
+    "affection": [{"label": "Burn RES %", "value": 100}, {"label": "Burn RES %", "value": 100}, {"label": "Burn RES %", "value": 100}, {"label": "Burn RES %", "value": 100}, {"label": "Burn RES %", "value": 200}, {"label": "Burn RES %", "value": 200}, {"label": "Burn RES %", "value": 200}, {"label": "Burn RES %", "value": 200}, {"label": "Burn RES %", "value": 300}, {"label": "Burn RES %", "value": 500}],
+    "gear": [{"slot": "Gloves", "name": "Sanguine Silk EX", "stats": [{"label": "ATK", "base": 118, "pct": false}, {"label": "Water ATK", "base": 1000, "pct": true}, {"label": "ACC", "base": 58, "pct": false}, {"label": "Energy Boost", "base": 62, "pct": false}]}, {"slot": "Weapon", "name": "Lifebane Needle EX", "stats": [{"label": "ATK", "base": 118, "pct": false}, {"label": "Water ATK", "base": 1000, "pct": true}, {"label": "Skill Boost", "base": 1000, "pct": true}]}, {"slot": "Shoes", "name": "Rimefrost Treads EX", "stats": [{"label": "ATK", "base": 118, "pct": false}, {"label": "Water ATK", "base": 1000, "pct": true}, {"label": "ATK Speed", "base": 182, "pct": false}, {"label": "Evasion", "base": 58, "pct": false}]}, {"slot": "Accessory", "name": "Protection Knot", "stats": [{"label": "ATK", "base": 77, "pct": false}]}],
+    "model": "cr068",
+    "slug": "leng-zhen",
+    "name": "Leng Zhen",
+    "nameZh": "冷鴆",
+    "title": "Soulless Executioner",
+    "epithet": "Chilled Needles, Flowing Essence",
+    "sex": "Female",
+    "inGacha": true,
+    "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/cr068_Icon_Texture.webp",
+    "sortOrder": 68,
+    "rarity": "SSR",
+    "element": {
+      "id": 4,
+      "name": "Water",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/battleelement_4.webp"
+    },
+    "job": {
+      "id": 3,
+      "name": "Sniper",
+      "color": "#FFC405",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/archer_4.webp"
+    },
+    "attackType": {
+      "id": 2,
+      "name": "Energy",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Attributes_01.webp"
+    },
+    "skills": [
+      {
+        "id": "150006800",
+        "name": "Severed Breath",
+        "slot": "Basic Attack",
+        "unlockStar": 0,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": "10s",
+        "desc": "Deal 69% Energy DMG to a Random target.",
+        "detail": null,
+        "cooldown": null,
+        "cost": null,
+        "statuses": []
+      },
+      {
+        "id": "150006810",
+        "name": "Meridian Sever",
+        "slot": "Talent",
+        "unlockStar": 0,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": null,
+        "desc": "Deal three hits of 100% Energy DMG to a Random target.\nOn hit, increase the team's EN by 0.8.",
+        "detail": null,
+        "cooldown": "10s",
+        "cost": 1,
+        "statuses": [
+          "EN Gain Up"
+        ],
+        "awakened": {
+          "desc": "Deal three hits of 144% Energy DMG to a Random target.\nOn hit, increase the team's EN by 1.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150006820",
+        "name": "Seal Acupoint",
+        "slot": "Auto",
+        "unlockStar": 1,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": null,
+        "desc": "Deal 105% Energy DMG to a Random target.\nOn hit, High chance to inflict Freeze M (3s).",
+        "detail": null,
+        "cooldown": "6s",
+        "cost": null,
+        "statuses": [
+          "Frozen"
+        ],
+        "awakened": {
+          "desc": "Deal 145% Energy DMG to a Random target.\nOn hit, inflict Freeze M (3s).",
+          "detail": null
+        }
+      },
+      {
+        "id": "150006830",
+        "name": "Severed Senses",
+        "slot": "Passive 1",
+        "unlockStar": 4,
+        "icon": null,
+        "type": "Passive",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "On hit, if the target is Burning or Frozen, inflict Crit Chance Down 15% (6s).\nThis effect can only trigger once every 6 seconds.",
+        "detail": "Having been reduced to a vessel with no sense of self, she is completely cut off from the interference of emotions like fear and hesitation.",
+        "cooldown": null,
+        "cost": null,
+        "statuses": [],
+        "awakened": {
+          "desc": "On hit, if the target is Burning or Frozen, inflict Crit Chance Down 15% (6s).\nThis effect can only trigger once every 6 seconds.\nGrant all party members Crit Evasion Up 6.5%.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150006850",
+        "name": "Venomous Edict",
+        "slot": "Passive 2",
+        "unlockStar": 6,
+        "icon": null,
+        "type": "Passive",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "Grant self Skill Damage Up 10.5%.",
+        "detail": "A body whose sense of pain is devoured by venom can push itself to the limit, utterly ignoring the price of torn muscles.",
+        "cooldown": null,
+        "cost": null,
+        "statuses": [],
+        "awakened": {
+          "desc": "Grant all party members Skill Damage Up 10.5%.\nIn PVP mode, grant self Basic Damage Up 32%.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150006841",
+        "name": "Burial Order",
+        "slot": "Ultimate",
+        "unlockStar": 2,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": null,
+        "desc": "Enter the Awakening state, granting self Freeze Hit Rate Up 35% (24s).\nDeal nine hits of 100% Energy DMG to a Random target.\nOn final hit, inflict Freeze M (3s).",
+        "detail": null,
+        "cooldown": "24s",
+        "cost": 3,
+        "statuses": []
+      }
+    ],
+    "profile": {
+      "title": "Soulless Executioner",
+      "birthday": "12 / 25",
+      "age": "26",
+      "height": "172",
+      "weight": "53",
+      "interest": "Candies, sweet drinks (due to childlike tendencies)",
+      "personality": "1. Extremely slow to respond to external stimuli. 2. Highly attached to and protective of Qingyin.",
+      "resumeParas": [
+        "Formerly an assassin of the Nine Nether Gang, she later defected to the Azure Dragon Triad alongside Qingyin.. Born in Tobia, she was sold to the Nine Nether Gang at a young age to settle her family's debts. After being trained and groomed by the gang, she became an assassin. Having long been partnered with the musician \"Qingyin,\" their shared chemistry and secret affection deepened with every mission they undertook. She secretly plotted to escape the Nine Nether Gang with Qingyin. However, before they could carry out their plan, the gang's higher-ups turned her into a Gu slave, utilizing her as both a sex slave and an assassin.. She was later brought to the Azure Dragon Triad by Qingyin to seek their aid."
+      ]
+    },
+    "stats": {
+      "atkRange": "600",
+      "normalAttackGCD": "10000",
+      "critPer": "1000",
+      "critRstPer": "0",
+      "critAmpPer": "5000",
+      "critDmgRdcPer": "0",
+      "hitPer": "9300",
+      "ddgPer": "0",
+      "blkPer": "2500",
+      "blkPenPer": "0",
+      "blkRdcPer": "2000",
+      "healCritPer": "1000",
+      "healCritAmpPer": "5000",
+      "atkHastePer": "0",
+      "cdHastePer": "0",
+      "manaAmpPer": "0",
+      "hpRcvPer": "1000"
+    }
+  },
+  {
     "id": "133007000",
     "tierStats": [
       {"tier": 1, "hp": 3928, "atk": 252},
@@ -6893,6 +7269,194 @@ export const gsaCharacters = [
       "ddgPer": "0",
       "blkPer": "2500",
       "blkPenPer": "1500",
+      "blkRdcPer": "2000",
+      "healCritPer": "1000",
+      "healCritAmpPer": "5000",
+      "atkHastePer": "0",
+      "cdHastePer": "0",
+      "manaAmpPer": "0",
+      "hpRcvPer": "1000"
+    }
+  },
+  {
+    "id": "133007200",
+    "tierStats": [
+      {"tier": 1, "hp": 11228, "atk": 126},
+      {"tier": 2, "hp": 16788, "atk": 186},
+      {"tier": 3, "hp": 33684, "atk": 378},
+      {"tier": 4, "hp": 50474, "atk": 564},
+      {"tier": 5, "hp": 67370, "atk": 756},
+      {"tier": 6, "hp": 89826, "atk": 1008},
+      {"tier": 7, "hp": 112284, "atk": 1260},
+      {"tier": 8, "hp": 134740, "atk": 1512},
+      {"tier": 9, "hp": 161688, "atk": 1812},
+      {"tier": 10, "hp": 194091, "atk": 2178}
+    ],
+    "growth": {"rate": 1.25, "hp": [152.52, 305.04, 762.6, 1220.16, 1677.72, 2135.28], "atk": [1.2, 2.4, 6, 9.6, 13.2, 16.8]},
+    "affection": [{"label": "Block %", "value": 50}, {"label": "Block %", "value": 50}, {"label": "Block %", "value": 50}, {"label": "Block %", "value": 50}, {"label": "Block %", "value": 100}, {"label": "Block %", "value": 100}, {"label": "Block %", "value": 100}, {"label": "Block %", "value": 100}, {"label": "Block %", "value": 100}, {"label": "Block %", "value": 300}],
+    "gear": [{"slot": "Gloves", "name": "Marked One EX", "stats": [{"label": "ATK", "base": 44, "pct": false}, {"label": "Wind ATK", "base": 1200, "pct": true}, {"label": "ACC", "base": 42, "pct": false}, {"label": "Judgment Hit Rate", "base": 1500, "pct": true}]}, {"slot": "Weapon", "name": "Maiden's Heart EX", "stats": [{"label": "ATK", "base": 44, "pct": false}, {"label": "Wind ATK", "base": 1200, "pct": true}, {"label": "Crit", "base": 50, "pct": false}, {"label": "Block PEN", "base": 50, "pct": false}]}, {"slot": "Shoes", "name": "Patent Leather High Heels EX", "stats": [{"label": "ATK", "base": 44, "pct": false}, {"label": "Wind ATK", "base": 1200, "pct": true}, {"label": "ATK Speed", "base": 50, "pct": false}, {"label": "Crit Evasion", "base": 50, "pct": false}]}, {"slot": "Accessory", "name": "Window of the Soul", "stats": [{"label": "ATK", "base": 77, "pct": false}]}],
+    "model": "cr072",
+    "slug": "alyna",
+    "name": "Alyna",
+    "nameZh": "艾琳娜",
+    "title": "Loving Enforcer",
+    "epithet": "Virtuous Nurture, Martial Masterclass",
+    "sex": "Female",
+    "inGacha": false,
+    "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/cr072_Icon_Texture.webp",
+    "sortOrder": 72,
+    "rarity": "SSR",
+    "element": {
+      "id": 3,
+      "name": "Wind",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/battleelement_3.webp"
+    },
+    "job": {
+      "id": 1,
+      "name": "Guardian",
+      "color": "#957C7A",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/guard_3.webp"
+    },
+    "attackType": {
+      "id": 1,
+      "name": "Physical",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Attributes_02.webp"
+    },
+    "skills": [
+      {
+        "id": "150007200",
+        "name": "Love's Discipline",
+        "slot": "Basic Attack",
+        "unlockStar": 0,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": "10s",
+        "desc": "Deal two hits of 37.5% Physical DMG to a target.",
+        "detail": null,
+        "cooldown": null,
+        "cost": null,
+        "statuses": []
+      },
+      {
+        "id": "150007210",
+        "name": "Morale Boost",
+        "slot": "Talent",
+        "unlockStar": 0,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "Healing",
+        "gcd": null,
+        "desc": "Restore 790% HP to self.\nGrant self Phy Damage Reflect 15% (6s).",
+        "detail": null,
+        "cooldown": "10s",
+        "cost": 1,
+        "statuses": [
+          "Heal"
+        ],
+        "awakened": {
+          "desc": "Restore 1100% HP to self.\nGrant self Phy Damage Reflect 20% (6s).",
+          "detail": null
+        }
+      },
+      {
+        "id": "150007220",
+        "name": "Lesson in Action",
+        "slot": "Auto",
+        "unlockStar": 1,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": null,
+        "desc": "Deal three hits of 80% Physical DMG to a target.\nOn final hit, inflict Knockdown (1s).",
+        "detail": null,
+        "cooldown": "6s",
+        "cost": null,
+        "statuses": [
+          "Knock Down"
+        ],
+        "awakened": {
+          "desc": "Deal three hits of 125% Physical DMG to a target.\nOn final hit, inflict Knockdown (1s).",
+          "detail": null
+        }
+      },
+      {
+        "id": "150007230",
+        "name": "Bounded Gentleness",
+        "slot": "Passive 1",
+        "unlockStar": 4,
+        "icon": null,
+        "type": "Passive",
+        "mainStat": "ATK",
+        "gcd": null,
+        "desc": "When taking damage, Low chance to restore 85% HP to self.\nThis effect can only trigger once every 6 seconds.",
+        "detail": "Alyna is quite gentle, but if you keep provoking her, she will angry too.",
+        "cooldown": null,
+        "cost": null,
+        "statuses": [],
+        "awakened": {
+          "desc": "When taking damage, Low chance to restore 120% HP to self.\nThis effect can only trigger once every 6 seconds.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150007250",
+        "name": "Survival of the Fittest",
+        "slot": "Passive 2",
+        "unlockStar": 6,
+        "icon": null,
+        "type": "Passive",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "Grant self Earth Res Up 7.5%.",
+        "detail": "After being betrayed, Alyna joins the criminal underworld. In order to survive, she must learn how to manipulate power and strength.",
+        "cooldown": null,
+        "cost": null,
+        "statuses": [],
+        "awakened": {
+          "desc": "Grant all party members Earth Res Up 7.5%.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150007241",
+        "name": "Personal Advancement",
+        "slot": "Ultimate",
+        "unlockStar": 2,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "Healing",
+        "gcd": null,
+        "desc": "Enter the Awakening state, granting self Healing Crit Bonus Up 30% (24s).\nGrants Regen to self, restoring 340% HP over 8s.\nGrant self Skill Damage Taken Decreased 30% (12s).\nGrant self ATK SPD Up 30% (12s).",
+        "detail": null,
+        "cooldown": "24s",
+        "cost": 3,
+        "statuses": []
+      }
+    ],
+    "profile": {
+      "title": "Loving Enforcer",
+      "birthday": "7 / 3",
+      "age": "32",
+      "height": "167",
+      "weight": "64",
+      "interest": "Reading, traveling, documenting daily life",
+      "personality": "Gentle, patient.",
+      "resumeParas": [
+        "She was once a student at one of Tobia's prestigious universities, where she worked alongside her advisor to study social psychology in hopes of helping restore order to Tobia's increasingly chaotic society. However, her advisor suppressed her at every turn, going so far as to steal her research findings and publish them as his own. She attempted to file complaints and lawsuits, but, hindered by a lack of connections, her case was ultimately dismissed. Disillusioned, she abandoned her research. Later, Nikola discovered her and invited her to join the Rosian Brotherhood. It was then that she formally entered the underworld. With Nikola's assistance, she exacted revenge upon her former advisor and began working in the education sector.. Within the Rosian Brotherhood, Alyna is primarily responsible for training recruits, arbitrating disputes, and gathering intelligence. Even while immersed in the Rosian Brotherhood's culture of violent aesthetics, she maintains her characteristic elegance and grace. This has made her quite popular among the Brotherhood's members, many of whom willingly confide their troubles in her. She never hesitates to offer advice, thoroughly relishing the sense of control that comes from having \"the powerful turn to her for guidance and pour out their grievances.\". . Furthermore, most of her students come from the families of political and business elites, giving her easy access to all kinds of information and secrets."
+      ]
+    },
+    "stats": {
+      "atkRange": "180",
+      "normalAttackGCD": "10000",
+      "critPer": "1000",
+      "critRstPer": "0",
+      "critAmpPer": "5000",
+      "critDmgRdcPer": "0",
+      "hitPer": "8500",
+      "ddgPer": "0",
+      "blkPer": "4000",
+      "blkPenPer": "0",
       "blkRdcPer": "2000",
       "healCritPer": "1000",
       "healCritAmpPer": "5000",
@@ -7277,6 +7841,385 @@ export const gsaCharacters = [
       "healCritAmpPer": "5000",
       "atkHastePer": "0",
       "cdHastePer": "0",
+      "manaAmpPer": "0",
+      "hpRcvPer": "1000"
+    }
+  },
+  {
+    "id": "133007900",
+    "tierStats": [
+      {"tier": 1, "hp": 5613, "atk": 315},
+      {"tier": 2, "hp": 8393, "atk": 471},
+      {"tier": 3, "hp": 16841, "atk": 945},
+      {"tier": 4, "hp": 25236, "atk": 1416},
+      {"tier": 5, "hp": 33684, "atk": 1890},
+      {"tier": 6, "hp": 44912, "atk": 2520},
+      {"tier": 7, "hp": 56142, "atk": 3150},
+      {"tier": 8, "hp": 67370, "atk": 3780},
+      {"tier": 9, "hp": 80844, "atk": 4536},
+      {"tier": 10, "hp": 97044, "atk": 5445}
+    ],
+    "growth": {"rate": 2, "hp": [76.26, 152.52, 381.3, 610.08, 838.86, 1067.64], "atk": [3, 6, 15, 24, 33, 42]},
+    "affection": [{"label": "Crit DMG %", "value": 100}, {"label": "Crit DMG %", "value": 100}, {"label": "Crit DMG %", "value": 100}, {"label": "Crit DMG %", "value": 100}, {"label": "Crit DMG %", "value": 100}, {"label": "Crit DMG %", "value": 200}, {"label": "Crit DMG %", "value": 200}, {"label": "Crit DMG %", "value": 300}, {"label": "Crit DMG %", "value": 300}, {"label": "Crit DMG %", "value": 500}],
+    "gear": [{"slot": "Gloves", "name": "-1", "stats": [{"label": "ATK", "base": 44, "pct": false}, {"label": "Wind ATK", "base": 1200, "pct": true}, {"label": "ACC", "base": 42, "pct": false}, {"label": "Judgment Hit Rate", "base": 1500, "pct": true}]}, {"slot": "Weapon", "name": "-1", "stats": [{"label": "ATK", "base": 44, "pct": false}, {"label": "Wind ATK", "base": 1200, "pct": true}, {"label": "Crit", "base": 50, "pct": false}, {"label": "Block PEN", "base": 50, "pct": false}]}, {"slot": "Shoes", "name": "-1", "stats": [{"label": "ATK", "base": 44, "pct": false}, {"label": "Wind ATK", "base": 1200, "pct": true}, {"label": "ATK Speed", "base": 50, "pct": false}, {"label": "Crit Evasion", "base": 50, "pct": false}]}, {"slot": "Accessory", "name": "X(\u4e0d\u7ffb)\u8ffd\u52a0\u89d2\u82724\u88dd\u5099", "stats": [{"label": "ATK", "base": 77, "pct": false}]}],
+    "model": "cr079",
+    "slug": "leonisse",
+    "name": "Leonisse",
+    "nameZh": "莉歐妮絲",
+    "title": "Odysseus",
+    "epithet": "Unyielding Blaze, Bursting Charge",
+    "sex": "Female",
+    "inGacha": true,
+    "icon": null,
+    "sortOrder": 79,
+    "rarity": "SSR",
+    "element": {
+      "id": 1,
+      "name": "Fire",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/battleelement_1.webp"
+    },
+    "job": {
+      "id": 2,
+      "name": "Striker",
+      "color": "#EA3333",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/fighters_1.webp"
+    },
+    "attackType": {
+      "id": 1,
+      "name": "Physical",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Attributes_02.webp"
+    },
+    "skills": [
+      {
+        "id": "150007900",
+        "name": "Point-Blank Shot",
+        "slot": "Basic Attack",
+        "unlockStar": 0,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": "10s",
+        "desc": "Deal three hits of 33% Physical DMG to a target.",
+        "detail": null,
+        "cooldown": null,
+        "cost": null,
+        "statuses": []
+      },
+      {
+        "id": "150007910",
+        "name": "Blinding Penetration",
+        "slot": "Talent",
+        "unlockStar": 0,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": null,
+        "desc": "Deal five hits of 30% Physical DMG to up to 2 targets within the forward area.\nOn the first hit, inflict Crit Chance Down 10% (6s) on the target.\nOn final hit, if the target has the Burn status, trigger an Detonate M Pursuit.",
+        "detail": null,
+        "cooldown": "10s",
+        "cost": 1,
+        "statuses": [
+          "Detonate",
+          "Crit Chance Down"
+        ],
+        "awakened": {
+          "desc": "Deal five hits of 63% Physical DMG to up to 2 targets within the forward area.\nOn the first hit, inflict Crit Chance Down 16% (8s) on the target.\nOn final hit, if the target has the Burn status, trigger an Detonate M Pursuit.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150007920",
+        "name": "Jam Fury",
+        "slot": "Auto",
+        "unlockStar": 1,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": null,
+        "desc": "Deal three hits of 43% Physical DMG to a target.\nOn the first hit, grant Crit Chance Up 15% (10s) to self.\nOn final hit, grant self an Amplify effect: \"Basic attack hits restore 12% HP to self.\" (12s).",
+        "detail": null,
+        "cooldown": "6s",
+        "cost": null,
+        "statuses": [
+          "HP Gain",
+          "Crit Chance Up"
+        ],
+        "awakened": {
+          "desc": "Deal three hits of 62% Physical DMG to a target.\nOn the first hit, grant Crit Chance Up 15% (10s) to self.\nOn final hit, grant self an Amplify effect: \"Basic attack hits restore 20% HP to self.\" (12s).",
+          "detail": null
+        }
+      },
+      {
+        "id": "150007930",
+        "name": "Endless Toil",
+        "slot": "Passive 1",
+        "unlockStar": 4,
+        "icon": null,
+        "type": "Passive",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "When healed, grant self Block Up 10% (8s).\nThis effect can stack up to 2 times.",
+        "detail": "Though she is always complaining about her subordinates' blunders, Leonisse never takes her eyes off them. Every covering shot she fires lets her teammates perform at their full potential.",
+        "cooldown": null,
+        "cost": null,
+        "statuses": [],
+        "awakened": {
+          "desc": "When healed, grant self Block Up 10% (8s).\nThis effect can stack up to 2 times.\nGrant all party members Energy Damage Taken Decreased 6.5%.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150007950",
+        "name": "Immaculate Firearms Maintenance",
+        "slot": "Passive 2",
+        "unlockStar": 6,
+        "icon": null,
+        "type": "Passive",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "Grant self Physical Damage Taken Decreased 11.5%.",
+        "detail": "To make up for her own misfortune, she spends more than three times the time and money of anyone else keeping her rifle tuned to absolute precision.",
+        "cooldown": null,
+        "cost": null,
+        "statuses": [],
+        "awakened": {
+          "desc": "Grant all party members Physical Damage Taken Decreased 11.5%.\nIn PVP mode, grant self Healing Received Up 15.5%.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150007941",
+        "name": "Odysseus Assault",
+        "slot": "Ultimate",
+        "unlockStar": 2,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": null,
+        "desc": "Enter the Awakening state, granting self Physical DMG Up 15% (24s).\nDeal nine hits of 36% Physical DMG to up to 3 targets within the forward area.\nOn hit, restore 16% HP to self.\nOn final hit, if the target has the Burn status, trigger an Detonate L Pursuit.",
+        "detail": null,
+        "cooldown": "24s",
+        "cost": 3,
+        "statuses": []
+      }
+    ],
+    "profile": {
+      "title": "Odysseus",
+      "birthday": "1 / 08",
+      "age": "28",
+      "height": "166",
+      "weight": "54",
+      "interest": "Running",
+      "personality": "Very hands-on and highly responsible. Always nagging and fussing over her subordinates, but ultimately a good leader.",
+      "resumeParas": [
+        "A squad leader of the Hell's Light, specializing in infiltration and intelligence gathering behind enemy lines. Daring and adventurous, she leads from the front with a strong sense of responsibility and exceptional leadership skills. Highly capable in her military duties, she can not only command difficult and eccentric subordinates, but also manage those above her with a well-placed lie when necessary. Although she is highly skilled at making sound judgments based on her expertise, she always seems to have terrible luck, often having to put in far more effort than necessary to complete her missions. Her colleagues jokingly nicknamed her Odysseus because of this, which eventually inspired the moniker for her squad."
+      ]
+    },
+    "stats": {
+      "atkRange": "180",
+      "normalAttackGCD": "10000",
+      "critPer": "1000",
+      "critRstPer": "0",
+      "critAmpPer": "5000",
+      "critDmgRdcPer": "0",
+      "hitPer": "8500",
+      "ddgPer": "0",
+      "blkPer": "2500",
+      "blkPenPer": "1500",
+      "blkRdcPer": "2000",
+      "healCritPer": "1000",
+      "healCritAmpPer": "5000",
+      "atkHastePer": "0",
+      "cdHastePer": "0",
+      "manaAmpPer": "0",
+      "hpRcvPer": "1000"
+    }
+  },
+  {
+    "id": "133008000",
+    "tierStats": [
+      {"tier": 1, "hp": 5613, "atk": 315},
+      {"tier": 2, "hp": 8393, "atk": 471},
+      {"tier": 3, "hp": 16841, "atk": 945},
+      {"tier": 4, "hp": 25236, "atk": 1416},
+      {"tier": 5, "hp": 33684, "atk": 1890},
+      {"tier": 6, "hp": 44912, "atk": 2520},
+      {"tier": 7, "hp": 56142, "atk": 3150},
+      {"tier": 8, "hp": 67370, "atk": 3780},
+      {"tier": 9, "hp": 80844, "atk": 4536},
+      {"tier": 10, "hp": 97044, "atk": 5445}
+    ],
+    "growth": {"rate": 1.5, "hp": [53.38, 106.76, 266.91, 427.05, 587.2, 747.34], "atk": [2.4, 4.8, 12, 19.2, 26.4, 33.6]},
+    "affection": [{"label": "ACC %", "value": 50}, {"label": "ACC %", "value": 50}, {"label": "ACC %", "value": 50}, {"label": "ACC %", "value": 50}, {"label": "ACC %", "value": 50}, {"label": "ACC %", "value": 50}, {"label": "ACC %", "value": 50}, {"label": "ACC %", "value": 50}, {"label": "ACC %", "value": 100}, {"label": "ACC %", "value": 100}],
+    "gear": [{"slot": "Gloves", "name": "-1", "stats": [{"label": "ATK", "base": 118, "pct": false}, {"label": "Dark ATK", "base": 1200, "pct": true}, {"label": "ACC", "base": 42, "pct": false}, {"label": "Judgment Hit Rate", "base": 1500, "pct": true}]}, {"slot": "Weapon", "name": "-1", "stats": [{"label": "ATK", "base": 118, "pct": false}, {"label": "Dark ATK", "base": 1200, "pct": true}, {"label": "Crit", "base": 50, "pct": false}, {"label": "Block PEN", "base": 50, "pct": false}]}, {"slot": "Shoes", "name": "-1", "stats": [{"label": "ATK", "base": 118, "pct": false}, {"label": "Dark ATK", "base": 1200, "pct": true}, {"label": "ATK Speed", "base": 50, "pct": false}, {"label": "Crit Evasion", "base": 50, "pct": false}]}, {"slot": "Accessory", "name": "X(\u4e0d\u7ffb)\u8ffd\u52a0\u89d2\u82725\u88dd\u5099", "stats": [{"label": "ATK", "base": 77, "pct": false}]}],
+    "model": "cr080",
+    "slug": "rien",
+    "name": "Rien",
+    "nameZh": "里恩",
+    "title": "Tanned Little Beast",
+    "epithet": "Hunting Instinct, Volt Arc",
+    "sex": "Female",
+    "inGacha": true,
+    "icon": null,
+    "sortOrder": 80,
+    "rarity": "SSR",
+    "element": {
+      "id": 3,
+      "name": "Wind",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/battleelement_3.webp"
+    },
+    "job": {
+      "id": 5,
+      "name": "Breaker",
+      "color": "#9433EA",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/master_3.webp"
+    },
+    "attackType": {
+      "id": 1,
+      "name": "Physical",
+      "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Attributes_02.webp"
+    },
+    "skills": [
+      {
+        "id": "150008000",
+        "name": "Instinctive Lob",
+        "slot": "Basic Attack",
+        "unlockStar": 0,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": "10s",
+        "desc": "Deal 83% Physical DMG to a target.",
+        "detail": null,
+        "cooldown": null,
+        "cost": null,
+        "statuses": []
+      },
+      {
+        "id": "150008010",
+        "name": "Overload Thunderstorm",
+        "slot": "Talent",
+        "unlockStar": 0,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "Grant self ATK SPD Up 50% (12s).\nGrant self an Amplify effect: \"Basic attack hits deal an extra 10% Physical DMG to the three closest targets.\" (12s).\nGrant self an Amplify effect: \"Basic attack hits have a Low chance to inflict Electrocute M on two Random targets (6s).\" (12s).",
+        "detail": null,
+        "cooldown": "10s",
+        "cost": 1,
+        "statuses": [
+          "ATK SPD Up",
+          "Electrocute"
+        ],
+        "awakened": {
+          "desc": "Grant self ATK SPD Up 50% (12s).\nGrant self an Amplify effect: \"Basic attack hits deal an extra 42% Physical DMG to the three closest targets.\" (12s).\nGrant self an Amplify effect: \"Basic attack hits have a Low chance to inflict Electrocute M on two Random targets (6s).\" (12s).",
+          "detail": null
+        }
+      },
+      {
+        "id": "150008020",
+        "name": "Shocking Bombardment",
+        "slot": "Auto",
+        "unlockStar": 1,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": null,
+        "desc": "Deal 105% Physical DMG to up to 3 targets within the forward area.\nOn hit, Low chance to inflict Stun (3s).",
+        "detail": null,
+        "cooldown": "6s",
+        "cost": null,
+        "statuses": [
+          "Stun"
+        ],
+        "awakened": {
+          "desc": "Deal 145% Physical DMG to up to 3 targets within the forward area.\nOn hit, Medium chance to inflict Stun (3s).",
+          "detail": null
+        }
+      },
+      {
+        "id": "150008030",
+        "name": "Hunting Mark",
+        "slot": "Passive 1",
+        "unlockStar": 4,
+        "icon": null,
+        "type": "Passive",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "On hit, if the target is Electrocuted or Silenced, inflict Wind Res Down 11% (6s).\nThis effect can only trigger once every 6 seconds.",
+        "detail": "Rien carves her enemies into her heart as marks. Once they are so much as grazed by her attacks, that wild aura clings to them stubbornly, marking them as the target of her next hunt.",
+        "cooldown": null,
+        "cost": null,
+        "statuses": [],
+        "awakened": {
+          "desc": "On hit, if the target is Electrocuted or Silenced, inflict Wind Res Down 11% (6s).\nThis effect can only trigger once every 6 seconds.\nGrant all party members Block Penetration Up 6.5%.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150008050",
+        "name": "Praise-Seeking Instinct",
+        "slot": "Passive 2",
+        "unlockStar": 6,
+        "icon": null,
+        "type": "Passive",
+        "mainStat": null,
+        "gcd": null,
+        "desc": "Grant self Wind ATK Up 8.5%.",
+        "detail": "Rien could not care less about mission objectives or world peace; the only thing that drives her to pull the trigger and flatten everything ahead is earning a head-pat and praise from Captain Leonisse afterwards.",
+        "cooldown": null,
+        "cost": null,
+        "statuses": [],
+        "awakened": {
+          "desc": "Grant all party members Wind ATK Up 8.5%.\nIn PVP mode, grant self Electrocute Hit Rate Up 19.5%.",
+          "detail": null
+        }
+      },
+      {
+        "id": "150008041",
+        "name": "Wild Festival",
+        "slot": "Ultimate",
+        "unlockStar": 2,
+        "icon": null,
+        "type": "Instant",
+        "mainStat": "ATK",
+        "gcd": null,
+        "desc": "Enter the Awakening state, granting self ACC Up 9.5% (24s).\nDeal three hits of 100% Physical DMG to all targets.\nOn final hit, Medium chance to inflict Electrocute M (6s).",
+        "detail": null,
+        "cooldown": "24s",
+        "cost": 3,
+        "statuses": []
+      }
+    ],
+    "profile": {
+      "title": "Tanned Little Beast",
+      "birthday": "3 / 28",
+      "age": "21",
+      "height": "165",
+      "weight": "48",
+      "interest": "Hunting, sunbathing",
+      "personality": "Dislikes thinking things through, prefers acting purely on instinct and muscle memory. Highly alert, becomes beastlike and battle-hungry the moment enemy contact is made.",
+      "resumeParas": [
+        "A wild girl hailing from a distant southern island nation. Growing up in a impoverished country with limited access to education, she was conscripted into the military at an early age. After her homeland was defeated in a civil war, she drifted through various nations before eventually joining Lucien's Hell's Light organization. Uneducated and averse to overthinking, she relies purely on instinct and muscle memory in combat. Most of the time, she appears quiet and obedient, but she is highly alert. The moment she encounters an enemy, she becomes as aggressive as a wild beast, acting before she thinks. Her reckless actions often cause no end of trouble for her squad. Only Leonisse can fully keep her in check, and she remains the person she trusts most."
+      ]
+    },
+    "stats": {
+      "atkRange": "480",
+      "normalAttackGCD": "10000",
+      "critPer": "1000",
+      "critRstPer": "0",
+      "critAmpPer": "5000",
+      "critDmgRdcPer": "0",
+      "hitPer": "8000",
+      "ddgPer": "0",
+      "blkPer": "2500",
+      "blkPenPer": "0",
+      "blkRdcPer": "2000",
+      "healCritPer": "1000",
+      "healCritAmpPer": "5000",
+      "atkHastePer": "0",
+      "cdHastePer": "2500",
       "manaAmpPer": "0",
       "hpRcvPer": "1000"
     }

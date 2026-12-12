@@ -3557,6 +3557,276 @@ export const gsaSignatureGear = [
     ]
   },
   {
+    "slug": "qing-yin",
+    "char": "Qing Yin",
+    "cr": 67,
+    "element": "Wind",
+    "weaponClass": "Energy",
+    "slot": "Gloves",
+    "name": "Verdant Rain Bracelet",
+    "nameEx": "Verdant Rain Bracelet EX",
+    "flavor": "A thin gold band inlaid with a emerald-green jade pearl, resting cool upon the wrist like morning rain. A fleeting breath of composure in the middle of chaos.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 118,
+        "max": 151
+      },
+      {
+        "label": "Wind ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "Energy Boost",
+        "pct": false,
+        "base": 62,
+        "max": 74
+      },
+      {
+        "label": "ATK Speed",
+        "pct": false,
+        "base": 163,
+        "max": 169
+      }
+    ]
+  },
+  {
+    "slug": "qing-yin",
+    "char": "Qing Yin",
+    "cr": 67,
+    "element": "Wind",
+    "weaponClass": "Energy",
+    "slot": "Weapon",
+    "name": "Resonant Wind Flute",
+    "nameEx": "Resonant Wind Flute EX",
+    "flavor": "A graceful flute carved from jade, decorated with an emerald tassel and a delicate bell. Its tunes wash over listener like a warm cup of tea offered to a tired traveler.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 118,
+        "max": 151
+      },
+      {
+        "label": "Wind ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "Crit",
+        "pct": false,
+        "base": 97,
+        "max": 140
+      },
+      {
+        "label": "Crit DMG",
+        "pct": false,
+        "base": 217,
+        "max": 244
+      }
+    ]
+  },
+  {
+    "slug": "qing-yin",
+    "char": "Qing Yin",
+    "cr": 67,
+    "element": "Wind",
+    "weaponClass": "Energy",
+    "slot": "Shoes",
+    "name": "Breezy Heels",
+    "nameEx": "Breezy Heels EX",
+    "flavor": "Pointed ankle boots with high heels, accented with gold line details around the ankles. Her steps land as silently as wind skimming across water.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 118,
+        "max": 151
+      },
+      {
+        "label": "Wind ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "ATK Speed",
+        "pct": false,
+        "base": 182,
+        "max": 210
+      },
+      {
+        "label": "Evasion",
+        "pct": false,
+        "base": 58,
+        "max": 60
+      }
+    ]
+  },
+  {
+    "slug": "qing-yin",
+    "char": "Qing Yin",
+    "cr": 67,
+    "element": null,
+    "weaponClass": "Energy",
+    "slot": "Accessory",
+    "name": "Jade Dew Hairpin",
+    "nameEx": "Jade Dew Hairpin EX",
+    "flavor": "A white floral hairpin tucked into a side bun, glowing soft green as if whispering to the wind. The subtle motion of its tassels lingers like an unfinished melody.",
+    "icon": null,
+    "quality": "Gold",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 77,
+        "max": 86
+      }
+    ]
+  },
+  {
+    "slug": "leng-zhen",
+    "char": "Leng Zhen",
+    "cr": 68,
+    "element": "Water",
+    "weaponClass": "Energy",
+    "slot": "Gloves",
+    "name": "Sanguine Silk",
+    "nameEx": "Sanguine Silk EX",
+    "flavor": "Ultra-thin transparent wire that cuts deep into pale flesh. It serves to manually drag deadened wrist joints into motion, as if guiding the hands of a marionette.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 118,
+        "max": 151
+      },
+      {
+        "label": "Water ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "ACC",
+        "pct": false,
+        "base": 58,
+        "max": 70
+      },
+      {
+        "label": "Energy Boost",
+        "pct": false,
+        "base": 62,
+        "max": 74
+      }
+    ]
+  },
+  {
+    "slug": "leng-zhen",
+    "char": "Leng Zhen",
+    "cr": 68,
+    "element": "Water",
+    "weaponClass": "Energy",
+    "slot": "Weapon",
+    "name": "Lifebane Needle",
+    "nameEx": "Lifebane Needle EX",
+    "flavor": "Specially crafted hollow steel needles. When driven into a target, they instantly inject deadly toxins, bringing a swift end to the victim.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 118,
+        "max": 151
+      },
+      {
+        "label": "Water ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "Skill Boost",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      }
+    ]
+  },
+  {
+    "slug": "leng-zhen",
+    "char": "Leng Zhen",
+    "cr": 68,
+    "element": "Water",
+    "weaponClass": "Energy",
+    "slot": "Shoes",
+    "name": "Rimefrost Treads",
+    "nameEx": "Rimefrost Treads EX",
+    "flavor": "When she draws near, the air seems to freeze into frost. Before her enemies can even react, the biting cold has already reached their throats.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 118,
+        "max": 151
+      },
+      {
+        "label": "Water ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "ATK Speed",
+        "pct": false,
+        "base": 182,
+        "max": 210
+      },
+      {
+        "label": "Evasion",
+        "pct": false,
+        "base": 58,
+        "max": 60
+      }
+    ]
+  },
+  {
+    "slug": "leng-zhen",
+    "char": "Leng Zhen",
+    "cr": 68,
+    "element": null,
+    "weaponClass": "Energy",
+    "slot": "Accessory",
+    "name": "Protection Knot",
+    "nameEx": "Protection Knot EX",
+    "flavor": "Qingyin claims this is a protective charm. But to Leng Zhen, it is a thread leading back home, binding together the last remaining piece of her capacity to trust.",
+    "icon": null,
+    "quality": "Gold",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 77,
+        "max": 86
+      }
+    ]
+  },
+  {
     "slug": "elena",
     "char": "Elena",
     "cr": 70,
@@ -3833,6 +4103,144 @@ export const gsaSignatureGear = [
     ]
   },
   {
+    "slug": "alyna",
+    "char": "Alyna",
+    "cr": 72,
+    "element": "Wind",
+    "weaponClass": "Physical",
+    "slot": "Gloves",
+    "name": "Marked One",
+    "nameEx": "Marked One EX",
+    "flavor": "Even after years of writing with chalk, Alyna's hands remain fair and soft, with a faint scent of rose.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 44,
+        "max": 56
+      },
+      {
+        "label": "Wind ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "ACC",
+        "pct": false,
+        "base": 182,
+        "max": 210
+      },
+      {
+        "label": "Judgment Hit Rate",
+        "pct": true,
+        "base": 70,
+        "max": 80
+      }
+    ]
+  },
+  {
+    "slug": "alyna",
+    "char": "Alyna",
+    "cr": 72,
+    "element": "Wind",
+    "weaponClass": "Physical",
+    "slot": "Weapon",
+    "name": "Maiden's Heart",
+    "nameEx": "Maiden's Heart EX",
+    "flavor": "In the Rosian Brotherhood, where power is everything, one still needs a way to protect oneself. And of course, as a lady, it must be pink.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 44,
+        "max": 56
+      },
+      {
+        "label": "Wind ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "Crit",
+        "pct": false,
+        "base": 97,
+        "max": 140
+      },
+      {
+        "label": "Block PEN",
+        "pct": false,
+        "base": 217,
+        "max": 244
+      }
+    ]
+  },
+  {
+    "slug": "alyna",
+    "char": "Alyna",
+    "cr": 72,
+    "element": "Wind",
+    "weaponClass": "Physical",
+    "slot": "Shoes",
+    "name": "Patent Leather High Heels",
+    "nameEx": "Patent Leather High Heels EX",
+    "flavor": "The newest high heels from Elena's favorite women's shoe brand. They perfectly elongate her silhouette and remain comfortable even after being worn for a long time.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 44,
+        "max": 56
+      },
+      {
+        "label": "Wind ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "ATK Speed",
+        "pct": false,
+        "base": 188,
+        "max": 234
+      },
+      {
+        "label": "Crit Evasion",
+        "pct": false,
+        "base": 80,
+        "max": 95
+      }
+    ]
+  },
+  {
+    "slug": "alyna",
+    "char": "Alyna",
+    "cr": 72,
+    "element": null,
+    "weaponClass": "Physical",
+    "slot": "Accessory",
+    "name": "Window of the Soul",
+    "nameEx": "Window of the Soul EX",
+    "flavor": "Although wearing glasses can be a hassle, it's necessary for clear vision.",
+    "icon": null,
+    "quality": "Gold",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 77,
+        "max": 86
+      }
+    ]
+  },
+  {
     "slug": "jessica",
     "char": "Jessica",
     "cr": 74,
@@ -4097,7 +4505,7 @@ export const gsaSignatureGear = [
     "name": "HL Baseball Cap",
     "nameEx": "HL Baseball Cap EX",
     "flavor": "A baseball cap included with the beer vendor uniform, making it easy to identify the wearer as staff. Pulling the brim low reduces the chances of being recognized.",
-    "icon": null,
+    "icon": "Equip_cr078_acc",
     "quality": "Gold",
     "stats": [
       {
@@ -4105,6 +4513,282 @@ export const gsaSignatureGear = [
         "pct": false,
         "base": 400,
         "max": 1100
+      }
+    ]
+  },
+  {
+    "slug": "leonisse",
+    "char": "Leonisse",
+    "cr": 79,
+    "element": "Wind",
+    "weaponClass": "Physical",
+    "slot": "Gloves",
+    "name": "HL Tactical Gloves",
+    "nameEx": "HL Tactical Gloves EX",
+    "flavor": "A full-coverage glove design built to shield the user in hazardous environments while muffling the friction of movement.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 100,
+        "max": 136
+      },
+      {
+        "label": "Wind ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "ACC",
+        "pct": false,
+        "base": 58,
+        "max": 70
+      },
+      {
+        "label": "Judgment Hit Rate",
+        "pct": true,
+        "base": 62,
+        "max": 74
+      }
+    ]
+  },
+  {
+    "slug": "leonisse",
+    "char": "Leonisse",
+    "cr": 79,
+    "element": "Wind",
+    "weaponClass": "Physical",
+    "slot": "Weapon",
+    "name": "HCX556 Assault Rifle",
+    "nameEx": "HCX556 Assault Rifle EX",
+    "flavor": "A modular tactical rifle optimized for close-quarters combat. Lightweight with a high rate of fire, its attached suppressor ensures indoor firing won't alert nearby enemies.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 100,
+        "max": 136
+      },
+      {
+        "label": "Wind ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "Crit",
+        "pct": false,
+        "base": 97,
+        "max": 140
+      },
+      {
+        "label": "Block PEN",
+        "pct": false,
+        "base": 217,
+        "max": 244
+      }
+    ]
+  },
+  {
+    "slug": "leonisse",
+    "char": "Leonisse",
+    "cr": 79,
+    "element": "Wind",
+    "weaponClass": "Physical",
+    "slot": "Shoes",
+    "name": "HL Tactical Boots",
+    "nameEx": "HL Tactical Boots EX",
+    "flavor": "Tactical boots crafted with flexible soles that absorb every sound of her movement.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 100,
+        "max": 136
+      },
+      {
+        "label": "Wind ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "ATK Speed",
+        "pct": false,
+        "base": 182,
+        "max": 210
+      },
+      {
+        "label": "Crit Evasion",
+        "pct": false,
+        "base": 80,
+        "max": 95
+      }
+    ]
+  },
+  {
+    "slug": "leonisse",
+    "char": "Leonisse",
+    "cr": 79,
+    "element": null,
+    "weaponClass": "Physical",
+    "slot": "Accessory",
+    "name": "HL Tactical Wristwatch",
+    "nameEx": "HL Tactical Wristwatch EX",
+    "flavor": "An exclusive tactical accessory for the Odysseus Squad Captain. It monitors vital signs and instantly displays messages from command or between squad members, fulfilling the need for an uninterrupted tactical chain.",
+    "icon": null,
+    "quality": "Gold",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 77,
+        "max": 86
+      }
+    ]
+  },
+  {
+    "slug": "rien",
+    "char": "Rien",
+    "cr": 80,
+    "element": "Dark",
+    "weaponClass": "Physical",
+    "slot": "Gloves",
+    "name": "HL Mobility Gloves",
+    "nameEx": "HL Mobility Gloves EX",
+    "flavor": "Lightweight gloves equipped with protective plating. They effectively protect the hands during weapon operation without hindering dexterity in the slightest.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 88,
+        "max": 112
+      },
+      {
+        "label": "Dark ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "ACC",
+        "pct": false,
+        "base": 1500,
+        "max": 1800
+      },
+      {
+        "label": "Judgment Hit Rate",
+        "pct": true,
+        "base": 62,
+        "max": 74
+      }
+    ]
+  },
+  {
+    "slug": "rien",
+    "char": "Rien",
+    "cr": 80,
+    "element": "Dark",
+    "weaponClass": "Physical",
+    "slot": "Weapon",
+    "name": "AG-6 Rapid Grenade Launcher",
+    "nameEx": "AG-6 Rapid Grenade Launcher EX",
+    "flavor": "Featuring a revolver-style design, it can launch 6 consecutive grenades to bombard enemies at long range.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 88,
+        "max": 112
+      },
+      {
+        "label": "Dark ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "Crit",
+        "pct": false,
+        "base": 97,
+        "max": 140
+      },
+      {
+        "label": "Block PEN",
+        "pct": false,
+        "base": 80,
+        "max": 95
+      }
+    ]
+  },
+  {
+    "slug": "rien",
+    "char": "Rien",
+    "cr": 80,
+    "element": "Dark",
+    "weaponClass": "Physical",
+    "slot": "Shoes",
+    "name": "HL Mobility Boots",
+    "nameEx": "HL Mobility Boots EX",
+    "flavor": "High-tech composite trail runners equipped with aggressive sole lugs, ensuring peak agility even through unpredictable, shifting environments.",
+    "icon": null,
+    "quality": "Blue",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 88,
+        "max": 112
+      },
+      {
+        "label": "Dark ATK",
+        "pct": true,
+        "base": 1000,
+        "max": 1000
+      },
+      {
+        "label": "ATK Speed",
+        "pct": false,
+        "base": 182,
+        "max": 210
+      },
+      {
+        "label": "Crit Evasion",
+        "pct": false,
+        "base": 58,
+        "max": 60
+      }
+    ]
+  },
+  {
+    "slug": "rien",
+    "char": "Rien",
+    "cr": 80,
+    "element": null,
+    "weaponClass": "Physical",
+    "slot": "Accessory",
+    "name": "HL Intelligence Collar",
+    "nameEx": "HL Intelligence Collar EX",
+    "flavor": "Monitors the user's physical condition in real-time. Equipped with multiple sensors, it can continuously relay information about the surrounding environment to the squad leader.",
+    "icon": null,
+    "quality": "Gold",
+    "stats": [
+      {
+        "label": "ATK",
+        "pct": false,
+        "base": 77,
+        "max": 86
       }
     ]
   },

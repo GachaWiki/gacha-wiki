@@ -1,4 +1,4 @@
-// Gene-Sys: Adam item database (1092 items), from decrypted ItemData + EN localization.
+// Gene-Sys: Adam item database (1133 items), from decrypted ItemData + EN localization.
 
 export const gsaItems = [
  {
@@ -67,7 +67,7 @@ export const gsaItems = [
  {
   "id": "200000010",
   "name": "Berserk Badge",
-  "desc": "A reward obtained from the Rampage Experiment. Can be exchanged for items at the Exchange Shop.",
+  "desc": "A reward obtained from the Rampage Experiment. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": null
  },
@@ -144,21 +144,21 @@ export const gsaItems = [
  {
   "id": "200000021",
   "name": "SSR Medallion",
-  "desc": "Business cards obtained from acquiring duplicate SSR characters at max stars. Can be exchanged for items at the Exchange Shop.",
+  "desc": "Business cards obtained from acquiring duplicate SSR characters at max stars. Can be exchanged for items at the Exchange shop.",
   "quality": "70",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200000021.webp"
  },
  {
   "id": "200000022",
   "name": "SR Medallion",
-  "desc": "Business cards obtained from acquiring duplicate SR characters at max stars. Can be exchanged for items at the Exchange Shop.",
+  "desc": "Business cards obtained from acquiring duplicate SR characters at max stars. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200000022.webp"
  },
  {
   "id": "200000023",
   "name": "R Medallion",
-  "desc": "Business cards obtained from acquiring duplicate R characters at max stars. Can be exchanged for items at the Exchange Shop.",
+  "desc": "Business cards obtained from acquiring duplicate R characters at max stars. Can be exchanged for items at the Exchange shop.",
   "quality": "30",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200000023.webp"
  },
@@ -242,98 +242,98 @@ export const gsaItems = [
  {
   "id": "200020002",
   "name": "Honor Medal",
-  "desc": "A medal obtained from the Carducci Arena. Can be exchanged for items at the Exchange Shop.",
+  "desc": "A medal obtained from the Carducci Arena. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020002.webp"
  },
  {
   "id": "200020003",
   "name": "Tournament Token",
-  "desc": "A reward obtained from the Desperate Deathmatch. Can be exchanged for items at the Exchange Shop.",
+  "desc": "A reward obtained from the Desperate Deathmatch. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020003.webp"
  },
  {
   "id": "200020004",
   "name": "Flame Energy Module",
-  "desc": "Obtained from Fire Resonance stages. Can be exchanged for items at the Exchange Shop.",
+  "desc": "Obtained from Fire Resonance stages. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020004.webp"
  },
  {
   "id": "200020005",
   "name": "Cryo Energy Module",
-  "desc": "Obtained from Water Resonance stages. Can be exchanged for items at the Exchange Shop.",
+  "desc": "Obtained from Water Resonance stages. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020005.webp"
  },
  {
   "id": "200020006",
   "name": "Fissure Energy Module",
-  "desc": "Obtained from Earth Resonance stages. Can be exchanged for items at the Exchange Shop.",
+  "desc": "Obtained from Earth Resonance stages. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020006.webp"
  },
  {
   "id": "200020007",
   "name": "Storm Energy Module",
-  "desc": "Obtained from Wind Resonance stages. Can be exchanged for items at the Exchange Shop.",
+  "desc": "Obtained from Wind Resonance stages. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020007.webp"
  },
  {
   "id": "200020008",
   "name": "Shadow Energy Module",
-  "desc": "Obtained from Dark Resonance stages. Can be exchanged for items at the Exchange Shop.",
+  "desc": "Obtained from Dark Resonance stages. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020008.webp"
  },
  {
   "id": "200020009",
   "name": "Radiant Energy Module",
-  "desc": "Obtained from Light Resonance stages. Can be exchanged for items at the Exchange Shop.",
+  "desc": "Obtained from Light Resonance stages. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020009.webp"
  },
  {
   "id": "200020012",
   "name": "Gale Crystal Cluster",
-  "desc": "Obtained from events. Can be exchanged for premium items at the Exchange Shop.",
+  "desc": "Obtained from events. Can be exchanged for premium items at the Exchange shop.",
   "quality": "30",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020012.webp"
  },
  {
   "id": "200020013",
   "name": "Inferno Crystal Cluster",
-  "desc": "Obtained from events. Can be exchanged for premium items at the Exchange Shop.",
+  "desc": "Obtained from events. Can be exchanged for premium items at the Exchange shop.",
   "quality": "30",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020013.webp"
  },
  {
   "id": "200020014",
   "name": "Rockslide Crystal Cluster",
-  "desc": "Obtained from events. Can be exchanged for premium items at the Exchange Shop.",
+  "desc": "Obtained from events. Can be exchanged for premium items at the Exchange shop.",
   "quality": "30",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020014.webp"
  },
  {
   "id": "200020015",
   "name": "Frost Crystal Cluster",
-  "desc": "Obtained from events. Can be exchanged for premium items at the Exchange Shop.",
+  "desc": "Obtained from events. Can be exchanged for premium items at the Exchange shop.",
   "quality": "30",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020015.webp"
  },
  {
   "id": "200020016",
   "name": "Holy Light Crystal Cluster",
-  "desc": "Obtained from events. Can be exchanged for premium items at the Exchange Shop.",
+  "desc": "Obtained from events. Can be exchanged for premium items at the Exchange shop.",
   "quality": "30",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020016.webp"
  },
  {
   "id": "200020017",
   "name": "Umbra Crystal Cluster",
-  "desc": "Obtained from events. Can be exchanged for premium items at the Exchange Shop.",
+  "desc": "Obtained from events. Can be exchanged for premium items at the Exchange shop.",
   "quality": "30",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200020017.webp"
  },
@@ -1005,7 +1005,7 @@ export const gsaItems = [
  {
   "id": "200080037",
   "name": "Gene Fragment",
-  "desc": "A byproduct of a failed experiment. Can be exchanged for items at the Exchange Shop",
+  "desc": "A byproduct of a failed experiment. Can be exchanged for items at the Exchange shop",
   "quality": "50",
   "icon": null
  },
@@ -1494,15 +1494,15 @@ export const gsaItems = [
  },
  {
   "id": "200090032",
-  "name": "\u7aba\u63a2\u6df1\u6df5\u7684\u4ee3\u50f9\u6b66\u88dd\u88dc\u7d66\u7bb1",
-  "desc": "\u96a8\u6a5f\u7372\u5f97\u7aba\u63a2\u6df1\u6df5\u7684\u4ee3\u50f9\u6b66\u88dd\u3002\u5fc5\u5b9a\u7372\u5f97\"\u3010\u7aba\u63a2\u6df1\u6df5\u7684\u4ee3\u50f9\u3011\u6b66\u88dd\u88dc\u7d66\u6191\u8b49x1\"\uff0c\u67094%\u7684\u6a5f\u7387\u53ef\u4ee5\u7372\u5f97\u7279\u5316\u7d1a\u5b8c\u6574\u88dd\u5099\u3002",
+  "name": "[The Toll of the Abyss] Armament Resupply Chest",
+  "desc": "Randomly receive The Toll of the Abyss Armaments. Guaranteed to drop \"[The Toll of the Abyss] Armament Resupply Certificate x1\", with a 4% chance to receive a complete Specialized equipment set.",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200090033",
-  "name": "X(\u4e0d\u7ffb){\u4e3b\u984c\u6d3b\u52d56\u540d\u7a31}\u6b66\u88dd\u88dc\u7d66\u7bb1",
-  "desc": "X(\u4e0d\u7ffb)\u96a8\u6a5f\u7372\u5f97{\u4e3b\u984c\u6d3b\u52d56\u540d\u7a31}\u6b66\u88dd\u3002\u5fc5\u5b9a\u7372\u5f97\"\u3010{\u4e3b\u984c\u6d3b\u52d56\u540d\u7a31}\u3011\u6b66\u88dd\u88dc\u7d66\u6191\u8b49x1\"\uff0c\u67094%\u7684\u6a5f\u7387\u53ef\u4ee5\u7372\u5f97\u7279\u5316\u7d1a\u5b8c\u6574\u88dd\u5099\u3002",
+  "name": "\u3010\u9ede\u71c3\u617e\u671b\u2606\u72c2\u6b61\u4e4b\u591c\u3011\u6b66\u88dd\u88dc\u7d66\u7bb1",
+  "desc": "\u96a8\u6a5f\u7372\u5f97\u9ede\u71c3\u617e\u671b\u2606\u72c2\u6b61\u4e4b\u591c\u6b66\u88dd\u3002\u5fc5\u5b9a\u7372\u5f97\"\u3010\u9ede\u71c3\u617e\u671b\u2606\u72c2\u6b61\u4e4b\u591c\u3011\u6b66\u88dd\u88dc\u7d66\u6191\u8b49x1\"\uff0c\u67094%\u7684\u6a5f\u7387\u53ef\u4ee5\u7372\u5f97\u7279\u5316\u7d1a\u5b8c\u6574\u88dd\u5099\u3002",
   "quality": "50",
   "icon": null
  },
@@ -1524,6 +1524,13 @@ export const gsaItems = [
   "id": "200090036",
   "name": "Gift from the Dev Team",
   "desc": "A gift from the Dev Team, packed with rich rewards!",
+  "quality": "70",
+  "icon": null
+ },
+ {
+  "id": "200090037",
+  "name": "\u79d8\u5bc6\u6703\u9928\u7279\u5225\u8d08\u79ae",
+  "desc": "\u3010\u5a1b\u6a02\u6703\u9928\u3011\u958b\u555f\u5f8c\u53ef\u7372\u5f97\u7279\u6b8a\u7684\u8d08\u79ae\u3002",
   "quality": "70",
   "icon": null
  },
@@ -1658,14 +1665,14 @@ export const gsaItems = [
   "name": "<color=#F7AFFD>Specialized</color> Physical Armor Choice Resupply Chest",
   "desc": "Choose one piece of <color=#F7AFFD>Specialized</color> Physical-Type Armor.",
   "quality": "50",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200100023.webp"
  },
  {
   "id": "200100024",
   "name": "<color=#F7AFFD>Specialized</color> Energy Armor Choice Resupply Chest",
   "desc": "Choose one piece of <color=#F7AFFD>Specialized</color> Energy-Type Armor.",
   "quality": "50",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200100024.webp"
  },
  {
   "id": "200100025",
@@ -2173,8 +2180,8 @@ export const gsaItems = [
  },
  {
   "id": "200110075",
-  "name": "\u5929\u91ce \u6faa\u83ef\u5347\u661f\u6649\u5347\u5361",
-  "desc": "\u4e00\u5f35\u7531\u9ad8\u968e\u6838\u767c\u7684\u6649\u5347\u8b49\u66f8\uff0c\u50c5\u6388\u4e88\u9054\u6210\u5353\u8d8a\u8868\u73fe\u7684\u6210\u54e1\uff0c\u8b49\u660e\u6301\u6709\u8005\u5177\u5099\u6649\u5347\u81f3\u66f4\u9ad8\u968e\u7d1a\u7684\u8cc7\u683c\u8207\u6b0a\u9650\u3002\u53ef\u4ee5\u8b93<color=#e88418>SSR\u5929\u91ce \u6faa\u83ef</color>\u63d0\u5347\u661f\u7b49\u3002",
+  "name": "Amano Reika Promotion Certificate",
+  "desc": "A promotion certificate issued by senior authorities, awarded only to members who have demonstrated outstanding performance. It serves as official verification that the holder is authorized to advance to a higher rank. Can be used to rank up <color=#e88418>SSR Amano Reika</color>.",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
  },
@@ -2186,9 +2193,86 @@ export const gsaItems = [
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
  },
  {
+  "id": "200110079",
+  "name": "\u8389\u6b50\u59ae\u7d72\u5347\u661f\u6649\u5347\u5361",
+  "desc": "\u4e00\u5f35\u7531\u9ad8\u968e\u6838\u767c\u7684\u6649\u5347\u8b49\u66f8\uff0c\u50c5\u6388\u4e88\u9054\u6210\u5353\u8d8a\u8868\u73fe\u7684\u6210\u54e1\uff0c\u8b49\u660e\u6301\u6709\u8005\u5177\u5099\u6649\u5347\u81f3\u66f4\u9ad8\u968e\u7d1a\u7684\u8cc7\u683c\u8207\u6b0a\u9650\u3002\u53ef\u4ee5\u8b93<color=#e88418>SSR\u8389\u6b50\u59ae\u7d72</color>\u63d0\u5347\u661f\u7b49\u3002",
+  "quality": "50",
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
+ },
+ {
+  "id": "200110080",
+  "name": "\u91cc\u6069\u5347\u661f\u6649\u5347\u5361",
+  "desc": "\u4e00\u5f35\u7531\u9ad8\u968e\u6838\u767c\u7684\u6649\u5347\u8b49\u66f8\uff0c\u50c5\u6388\u4e88\u9054\u6210\u5353\u8d8a\u8868\u73fe\u7684\u6210\u54e1\uff0c\u8b49\u660e\u6301\u6709\u8005\u5177\u5099\u6649\u5347\u81f3\u66f4\u9ad8\u968e\u7d1a\u7684\u8cc7\u683c\u8207\u6b0a\u9650\u3002\u53ef\u4ee5\u8b93<color=#e88418>SSR\u91cc\u6069</color>\u63d0\u5347\u661f\u7b49\u3002",
+  "quality": "50",
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
+ },
+ {
+  "id": "200110081",
+  "name": "\u8299\u6d1b\u7df9\u5347\u661f\u6649\u5347\u5361",
+  "desc": "\u4e00\u5f35\u7531\u9ad8\u968e\u6838\u767c\u7684\u6649\u5347\u8b49\u66f8\uff0c\u50c5\u6388\u4e88\u9054\u6210\u5353\u8d8a\u8868\u73fe\u7684\u6210\u54e1\uff0c\u8b49\u660e\u6301\u6709\u8005\u5177\u5099\u6649\u5347\u81f3\u66f4\u9ad8\u968e\u7d1a\u7684\u8cc7\u683c\u8207\u6b0a\u9650\u3002\u53ef\u4ee5\u8b93<color=#e88418>SSR\u8299\u6d1b\u7df9</color>\u63d0\u5347\u661f\u7b49\u3002",
+  "quality": "50",
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
+ },
+ {
   "id": "200110082",
   "name": "Rookie Maid - Sugimoto Arina Promotion Certificate",
   "desc": "A promotion certificate issued by senior authorities, awarded only to members who have demonstrated outstanding performance. It serves as official verification that the holder is authorized to advance to a higher rank. Can be used to rank up <color=#e88418>SSR Rookie Maid - Sugimoto Arina</color>.",
+  "quality": "50",
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
+ },
+ {
+  "id": "200110083",
+  "name": "\u591c\u7fbd\u5347\u661f\u6649\u5347\u5361",
+  "desc": "\u4e00\u5f35\u7531\u9ad8\u968e\u6838\u767c\u7684\u6649\u5347\u8b49\u66f8\uff0c\u50c5\u6388\u4e88\u9054\u6210\u5353\u8d8a\u8868\u73fe\u7684\u6210\u54e1\uff0c\u8b49\u660e\u6301\u6709\u8005\u5177\u5099\u6649\u5347\u81f3\u66f4\u9ad8\u968e\u7d1a\u7684\u8cc7\u683c\u8207\u6b0a\u9650\u3002\u53ef\u4ee5\u8b93<color=#e88418>SSR\u591c\u7fbd</color>\u63d0\u5347\u661f\u7b49\u3002",
+  "quality": "50",
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
+ },
+ {
+  "id": "200110084",
+  "name": "\u4e9e\u8389\u73ca\u5353\u5347\u661f\u6649\u5347\u5361",
+  "desc": "\u4e00\u5f35\u7531\u9ad8\u968e\u6838\u767c\u7684\u6649\u5347\u8b49\u66f8\uff0c\u50c5\u6388\u4e88\u9054\u6210\u5353\u8d8a\u8868\u73fe\u7684\u6210\u54e1\uff0c\u8b49\u660e\u6301\u6709\u8005\u5177\u5099\u6649\u5347\u81f3\u66f4\u9ad8\u968e\u7d1a\u7684\u8cc7\u683c\u8207\u6b0a\u9650\u3002\u53ef\u4ee5\u8b93<color=#e88418>SSR\u4e9e\u8389\u73ca\u5353</color>\u63d0\u5347\u661f\u7b49\u3002",
+  "quality": "50",
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
+ },
+ {
+  "id": "200110085",
+  "name": "\u514b\u7433\u5a1c\u5347\u661f\u6649\u5347\u5361",
+  "desc": "\u4e00\u5f35\u7531\u9ad8\u968e\u6838\u767c\u7684\u6649\u5347\u8b49\u66f8\uff0c\u50c5\u6388\u4e88\u9054\u6210\u5353\u8d8a\u8868\u73fe\u7684\u6210\u54e1\uff0c\u8b49\u660e\u6301\u6709\u8005\u5177\u5099\u6649\u5347\u81f3\u66f4\u9ad8\u968e\u7d1a\u7684\u8cc7\u683c\u8207\u6b0a\u9650\u3002\u53ef\u4ee5\u8b93<color=#e88418>SSR\u514b\u7433\u5a1c</color>\u63d0\u5347\u661f\u7b49\u3002",
+  "quality": "50",
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
+ },
+ {
+  "id": "200110086",
+  "name": "\u871c\u96c5\u5347\u661f\u6649\u5347\u5361",
+  "desc": "\u4e00\u5f35\u7531\u9ad8\u968e\u6838\u767c\u7684\u6649\u5347\u8b49\u66f8\uff0c\u50c5\u6388\u4e88\u9054\u6210\u5353\u8d8a\u8868\u73fe\u7684\u6210\u54e1\uff0c\u8b49\u660e\u6301\u6709\u8005\u5177\u5099\u6649\u5347\u81f3\u66f4\u9ad8\u968e\u7d1a\u7684\u8cc7\u683c\u8207\u6b0a\u9650\u3002\u53ef\u4ee5\u8b93<color=#e88418>SSR\u871c\u96c5</color>\u63d0\u5347\u661f\u7b49\u3002",
+  "quality": "50",
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
+ },
+ {
+  "id": "200110088",
+  "name": "\u9edb\u6bd4\u5347\u661f\u6649\u5347\u5361",
+  "desc": "\u4e00\u5f35\u7531\u9ad8\u968e\u6838\u767c\u7684\u6649\u5347\u8b49\u66f8\uff0c\u50c5\u6388\u4e88\u9054\u6210\u5353\u8d8a\u8868\u73fe\u7684\u6210\u54e1\uff0c\u8b49\u660e\u6301\u6709\u8005\u5177\u5099\u6649\u5347\u81f3\u66f4\u9ad8\u968e\u7d1a\u7684\u8cc7\u683c\u8207\u6b0a\u9650\u3002\u53ef\u4ee5\u8b93<color=#e88418>SSR\u9edb\u6bd4</color>\u63d0\u5347\u661f\u7b49\u3002",
+  "quality": "50",
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
+ },
+ {
+  "id": "200110093",
+  "name": "DJ JOY\u5347\u661f\u6649\u5347\u5361",
+  "desc": "\u4e00\u5f35\u7531\u9ad8\u968e\u6838\u767c\u7684\u6649\u5347\u8b49\u66f8\uff0c\u50c5\u6388\u4e88\u9054\u6210\u5353\u8d8a\u8868\u73fe\u7684\u6210\u54e1\uff0c\u8b49\u660e\u6301\u6709\u8005\u5177\u5099\u6649\u5347\u81f3\u66f4\u9ad8\u968e\u7d1a\u7684\u8cc7\u683c\u8207\u6b0a\u9650\u3002\u53ef\u4ee5\u8b93<color=#e88418>SSR DJ JOY</color>\u63d0\u5347\u661f\u7b49\u3002",
+  "quality": "50",
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
+ },
+ {
+  "id": "200110094",
+  "name": "\u57c3\u9ed8\u7433\u5347\u661f\u6649\u5347\u5361",
+  "desc": "\u4e00\u5f35\u7531\u9ad8\u968e\u6838\u767c\u7684\u6649\u5347\u8b49\u66f8\uff0c\u50c5\u6388\u4e88\u9054\u6210\u5353\u8d8a\u8868\u73fe\u7684\u6210\u54e1\uff0c\u8b49\u660e\u6301\u6709\u8005\u5177\u5099\u6649\u5347\u81f3\u66f4\u9ad8\u968e\u7d1a\u7684\u8cc7\u683c\u8207\u6b0a\u9650\u3002\u53ef\u4ee5\u8b93<color=#e88418>SSR\u57c3\u9ed8\u7433</color>\u63d0\u5347\u661f\u7b49\u3002",
+  "quality": "50",
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
+ },
+ {
+  "id": "200110100",
+  "name": "\u863f\u62c9\uff0e\u5361\u8fea\u4e45\u5347\u661f\u6649\u5347\u5361",
+  "desc": "\u4e00\u5f35\u7531\u9ad8\u968e\u6838\u767c\u7684\u6649\u5347\u8b49\u66f8\uff0c\u50c5\u6388\u4e88\u9054\u6210\u5353\u8d8a\u8868\u73fe\u7684\u6210\u54e1\uff0c\u8b49\u660e\u6301\u6709\u8005\u5177\u5099\u6649\u5347\u81f3\u66f4\u9ad8\u968e\u7d1a\u7684\u8cc7\u683c\u8207\u6b0a\u9650\u3002\u53ef\u4ee5\u8b93<color=#e88418>SSR\u863f\u62c9\uff0e\u5361\u8fea\u4e45</color>\u63d0\u5347\u661f\u7b49\u3002",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200110001.webp"
  },
@@ -2288,14 +2372,14 @@ export const gsaItems = [
   "name": "[War & Music] Limited Summon Ticket",
   "desc": "Limited Character Summon Ticket. Can be used for 1 Summon. (This item will be reclaimed after the current event ends.)",
   "quality": "70",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200120014.webp"
  },
  {
   "id": "200120015",
   "name": "[War & Music] Limited Summon 10-Pull Ticket",
   "desc": "Limited Character Summon Ticket. Can be used for 10 Summons. (This item will be reclaimed after the current event ends.)",
   "quality": "70",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200120015.webp"
  },
  {
   "id": "200120016",
@@ -2579,49 +2663,49 @@ export const gsaItems = [
  },
  {
   "id": "200120057",
-  "name": "[Origin of Chaos] Limited Summon 10-Pull Ticket (ECoin)",
+  "name": "\u3010\u6df7\u6c8c\u4e4b\u6e90\u3011\u9650\u5b9a\u53ec\u52df\u5341\u62bd\u5361(ECoin)",
   "desc": "Limited Character Summon Ticket. Can be used for 10 Summons. (This item will be reclaimed after the current event ends.)",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200120058",
-  "name": "\u3010\u7aba\u63a2\u6df1\u6df5\u7684\u4ee3\u50f9\u3011\u9650\u5b9a\u53ec\u52df\u5361",
+  "name": "[The Toll of the Abyss] Limited Summon Ticket",
   "desc": "Limited Character Summon Ticket. Can be used for 1 Summon. (This item will be reclaimed after the current event ends.)",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200120059",
-  "name": "\u3010\u7aba\u63a2\u6df1\u6df5\u7684\u4ee3\u50f9\u3011\u9650\u5b9a\u53ec\u52df\u5341\u62bd\u5361",
+  "name": "[The Toll of the Abyss] Limited Summon 10-Pull Ticket",
   "desc": "Limited Character Summon Ticket. Can be used for 10 Summons. (This item will be reclaimed after the current event ends.)",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200120060",
-  "name": "\u3010\u7aba\u63a2\u6df1\u6df5\u7684\u4ee3\u50f9\u3011\u9650\u5b9a\u53ec\u52df\u5341\u62bd\u5361(Ecoin)",
+  "name": "[The Toll of the Abyss] Limited Summon 10-Pull Ticket (ECoin)",
   "desc": "Limited Character Summon Ticket. Can be used for 10 Summons. (This item will be reclaimed after the current event ends.)",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200120061",
-  "name": "X(\u4e0d\u7ffb)\u3010{\u4e3b\u984c\u6d3b\u52d56\u540d\u7a31}\u3011\u9650\u5b9a\u53ec\u52df\u5361",
+  "name": "\u3010\u9ede\u71c3\u617e\u671b\u2606\u72c2\u6b61\u4e4b\u591c\u3011\u9650\u5b9a\u53ec\u52df\u5361",
   "desc": "Limited Character Summon Ticket. Can be used for 1 Summon. (This item will be reclaimed after the current event ends.)",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200120062",
-  "name": "X(\u4e0d\u7ffb)\u3010{\u4e3b\u984c\u6d3b\u52d56\u540d\u7a31}\u3011\u9650\u5b9a\u53ec\u52df\u5341\u62bd\u5361",
+  "name": "\u3010\u9ede\u71c3\u617e\u671b\u2606\u72c2\u6b61\u4e4b\u591c\u3011\u9650\u5b9a\u53ec\u52df\u5341\u62bd\u5361",
   "desc": "Limited Character Summon Ticket. Can be used for 10 Summons. (This item will be reclaimed after the current event ends.)",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200120063",
-  "name": "X(\u4e0d\u7ffb)\u3010{\u4e3b\u984c\u6d3b\u52d56\u540d\u7a31}\u3011\u9650\u5b9a\u53ec\u52df\u5341\u62bd\u5361(Ecoin)",
+  "name": "\u3010\u9ede\u71c3\u617e\u671b\u2606\u72c2\u6b61\u4e4b\u591c\u3011\u9650\u5b9a\u53ec\u52df\u5341\u62bd\u5361(ECoin)",
   "desc": "Limited Character Summon Ticket. Can be used for 10 Summons. (This item will be reclaimed after the current event ends.)",
   "quality": "70",
   "icon": null
@@ -2629,14 +2713,14 @@ export const gsaItems = [
  {
   "id": "200130001",
   "name": "Moonflower Crest",
-  "desc": "A Lunar Splendor Crest. Carrying this emblem in Moonflower territory can help you avoid some trouble. Obtained through events, it can be exchanged for items at the Exchange Shop. (This item will be reclaimed after the current event ends.)",
+  "desc": "A Lunar Splendor Crest. Carrying this emblem in Moonflower territory can help you avoid some trouble. Obtained through events, it can be exchanged for items at the Exchange shop. (This item will be reclaimed after the current event ends.)",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200130001.webp"
  },
  {
   "id": "200130002",
   "name": "Hanafuda Badge",
-  "desc": "A badge from a traditional card game popular in the territory of the Moonflower Clan. Obtained through event stage, it can be exchanged for items at the Exchange Shop. (This item will be reclaimed after the current event ends.)",
+  "desc": "A badge from a traditional card game popular in the territory of the Moonflower Clan. Obtained through event stage, it can be exchanged for items at the Exchange shop. (This item will be reclaimed after the current event ends.)",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200130002.webp"
  },
@@ -2649,15 +2733,15 @@ export const gsaItems = [
  },
  {
   "id": "200130005",
-  "name": "Phantom Emblem",
-  "desc": "The loneliness of tragedy is the most timeless love. Obtainable from the event; can be used to exchange for items at the Exchange Shop. (This item will be reclaimed after the current event ends.)",
+  "name": "Phantom Crest",
+  "desc": "The loneliness of tragedy is the most timeless love. Obtainable from the event; can be used to exchange for items at the Exchange shop. (This item will be reclaimed after the current event ends.)",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200130006",
   "name": "Witch Badge",
-  "desc": "The suffocating, oppressive love of a witch. Obtainable from the event; can be used to exchange for items at the Exchange Shop. (This item will be reclaimed after the current event ends.)",
+  "desc": "The suffocating, oppressive love of a witch. Obtainable from the event; can be used to exchange for items at the Exchange shop. (This item will be reclaimed after the current event ends.)",
   "quality": "50",
   "icon": null
  },
@@ -2670,24 +2754,24 @@ export const gsaItems = [
  },
  {
   "id": "200130008",
-  "name": "Gagaku Emblem",
-  "desc": "The sound spreads, vast and ethereal; the curse binds, deep in a dark prison. Obtainable from the event; can be used to exchange for items at the Exchange Shop. (This item will be reclaimed after the current event ends.)",
+  "name": "Gagaku Crest",
+  "desc": "The sound spreads, vast and ethereal; the curse binds, deep in a dark prison. Obtainable from the event; can be used to exchange for items at the Exchange shop. (This item will be reclaimed after the current event ends.)",
   "quality": "50",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200130008.webp"
  },
  {
   "id": "200130009",
   "name": "Parasite Slave Badge",
-  "desc": "All living things are but materials; souls scattered and spirits broken into servitude. Obtainable from the event; can be used to exchange for items at the Exchange Shop. (This item will be reclaimed after the current event ends.)",
+  "desc": "All living things are but materials; souls scattered and spirits broken into servitude. Obtainable from the event; can be used to exchange for items at the Exchange shop. (This item will be reclaimed after the current event ends.)",
   "quality": "50",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200130009.webp"
  },
  {
   "id": "200130010",
   "name": "[Echoing Melody] Armament Resupply Certificate",
   "desc": "Obtained through Packs and the [Echoing Melody] Armament Resupply Chest. (This item will be reclaimed after the current event ends.)",
   "quality": "50",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200130010.webp"
  },
  {
   "id": "200130011",
@@ -2827,7 +2911,7 @@ export const gsaItems = [
   "name": "[Annabelle] Targeted Certificate",
   "desc": "Obtained by performing the [Annabelle Targeted Summon]. (This item will be reclaimed after the current event ends.)",
   "quality": "50",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200130030.webp"
  },
  {
   "id": "200130031",
@@ -2839,42 +2923,42 @@ export const gsaItems = [
  {
   "id": "200130032",
   "name": "Zanshin's Sigil",
-  "desc": "Maintain focus and vigilance. Meet both triumph and disaster with humility and calm. Obtained from Investigation Stages. Can be exchanged for items at the Exchange Shop.",
+  "desc": "Maintain focus and vigilance. Meet both triumph and disaster with humility and calm. Obtained from Investigation Stages. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200130032.webp"
  },
  {
   "id": "200130033",
   "name": "Whip's Sigil",
-  "desc": "An education in love, built upon unforgettable lessons that leave a lasting impression. Obtained from Investigation Stages. Can be exchanged for items at the Exchange Shop.",
+  "desc": "An education in love, built upon unforgettable lessons that leave a lasting impression. Obtained from Investigation Stages. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200130033.webp"
  },
  {
   "id": "200130034",
-  "name": "Herbal Infusion Sigil",
-  "desc": "A heart of benevolence, healing the world with miraculous skills. Obtained from Investigation Stages. Can be exchanged for items at the Exchange Shop.",
+  "name": "Herbal Sigil",
+  "desc": "A heart of benevolence, healing the world with miraculous skills. Obtained from Investigation Stages. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200130035",
   "name": "Fan's Sigil",
-  "desc": "Regardless of status or wealth, anyone who receives the mark becomes a fan. Obtained from Investigation Stages. Can be exchanged for items at the Exchange Shop.",
+  "desc": "Regardless of status or wealth, anyone who receives the mark becomes a fan. Obtained from Investigation Stages. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200130036",
-  "name": "Chaos Emblem",
-  "desc": "Within the towering white structure that harbors filth and corruption lie horrific, blood-soaked lies. Obtained from Events. Can be exchanged for items at the Exchange Shop. (This item will be removed after the event ends.)",
+  "name": "Chaos Crest",
+  "desc": "Within the towering white structure that harbors filth and corruption lie horrific, blood-soaked lies. Obtained from Events. Can be exchanged for items at the Exchange shop. (This item will be removed after the event ends.)",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200130037",
-  "name": "Kindred Medal",
-  "desc": "Sacrifice your own health and lifespan to those deemed more worthy. Obtained from Event Stages. Can be exchanged for items at the Exchange Shop. (This item will be removed after the event ends.)",
+  "name": "Kindred Badge",
+  "desc": "Sacrifice your own health and lifespan to those deemed more worthy. Obtained from Event Stages. Can be exchanged for items at the Exchange shop. (This item will be removed after the event ends.)",
   "quality": "50",
   "icon": null
  },
@@ -2888,63 +2972,63 @@ export const gsaItems = [
  {
   "id": "200130039",
   "name": "Yandere Sigil",
-  "desc": "In Hell, killing openly and without fear of punishment is permitted. Obtained from Investigation Stages. Can be exchanged for items at the Exchange Shop.",
+  "desc": "In Hell, killing openly and without fear of punishment is permitted. Obtained from Investigation Stages. Can be exchanged for items at the Exchange shop.",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200130040",
-  "name": "\u6df1\u6df5\u5fbd\u8a18",
-  "desc": "\u7576\u4f60\u9577\u4e45\u5730\u51dd\u8996\u6df1\u6df5\uff0c\u6df1\u6df5\u4e5f\u6703\u51dd\u8996\u8457\u4f60\u3002\u900f\u904e\u6d3b\u52d5\u53d6\u5f97\uff0c\u53ef\u65bc\u4ea4\u6613\u6240\u514c\u63db\u5546\u54c1\u3002(\u6b64\u7269\u54c1\u5c07\u65bc\u672c\u671f\u6d3b\u52d5\u7d50\u675f\u5f8c\u56de\u6536)",
+  "name": "Abyss Emblem",
+  "desc": "If you gaze into the abyss too long, the abyss gazes back. Obtained from Events. Can be exchanged for items at the Exchange Shop. (This item will be removed after the event ends.)",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200130041",
-  "name": "\u89ba\u9192\u52f3\u7ae0",
-  "desc": "\u6c89\u6eba\u5728\u6deb\u9761\u58ae\u843d\u7684\u526f\u4f5c\u7528\u4e4b\u4e0b\u3002\u900f\u904e\u6d3b\u52d5\u95dc\u5361\u53d6\u5f97\uff0c\u53ef\u65bc\u4ea4\u6613\u6240\u514c\u63db\u5546\u54c1\u3002(\u6b64\u7269\u54c1\u5c07\u65bc\u672c\u671f\u6d3b\u52d5\u7d50\u675f\u5f8c\u56de\u6536)",
+  "name": "Awakening Badge",
+  "desc": "Succumbing to the intoxicating effects of decadent indulgence. Obtained from Event Stages. Can be exchanged for items at the Exchange Shop. (This item will be removed after the event ends.)",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200130042",
-  "name": "\u3010\u7aba\u63a2\u6df1\u6df5\u7684\u4ee3\u50f9\u3011\u6b66\u88dd\u88dc\u7d66\u6191\u8b49",
-  "desc": "\u900f\u904e\u79ae\u5305\u8207\u3010\u7aba\u63a2\u6df1\u6df5\u7684\u4ee3\u50f9\u3011\u6b66\u88dd\u88dc\u7d66\u7bb1\u53d6\u5f97\u3002(\u6b64\u7269\u54c1\u5c07\u65bc\u672c\u671f\u6d3b\u52d5\u7d50\u675f\u5f8c\u56de\u6536)",
+  "name": "[The Toll of the Abyss] Armament Resupply Certificate",
+  "desc": "Obtained via Packs and the [The Toll of the Abyss] Armament Resupply Chest. (This item will be removed after the event ends.)",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200130043",
-  "name": "\u5075\u67e5\u523b\u5370",
-  "desc": "\u5373\u4f7f\u4e0d\u5e78\u5e38\u5728\uff0c\u4fdd\u6301\u6b63\u9762\u8207\u6a02\u89c0\uff0c\u7e3d\u80fd\u627e\u5230\u51fa\u8def\u3002\u900f\u904e\u8abf\u67e5\u95dc\u5361\u53d6\u5f97\uff0c\u53ef\u65bc\u4ea4\u6613\u6240\u514c\u63db\u5546\u54c1\u3002",
+  "name": "Scout's Sigil",
+  "desc": "Even when misfortune casts a long shadow, a positive and optimistic heart will always find a path forward. Obtained from Investigation Stages. Can be exchanged for items at the Exchange Shop.",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200130044",
-  "name": "X(\u4e0d\u7ffb){\u6d3b\u52d56}\u5fbd\u8a18",
-  "desc": "X(\u4e0d\u7ffb){\u63cf\u8ff0}\u3002\u900f\u904e\u6d3b\u52d5\u53d6\u5f97\uff0c\u53ef\u65bc\u4ea4\u6613\u6240\u514c\u63db\u5546\u54c1\u3002(\u6b64\u7269\u54c1\u5c07\u65bc\u672c\u671f\u6d3b\u52d5\u7d50\u675f\u5f8c\u56de\u6536)",
+  "name": "\u72c2\u6b61\u5fbd\u8a18",
+  "desc": "\u76e1\u60c5\u4eab\u53d7\u653e\u7e31\u617e\u671b\u7684\u6642\u523b\uff0c\u9019\u500b\u591c\u665a\u53ea\u6709\u6b61\u9a30\u7684\u559c\u6085\u3002\u900f\u904e\u6d3b\u52d5\u53d6\u5f97\uff0c\u53ef\u65bc\u4ea4\u6613\u6240\u514c\u63db\u5546\u54c1\u3002(\u6b64\u7269\u54c1\u5c07\u65bc\u672c\u671f\u6d3b\u52d5\u7d50\u675f\u5f8c\u56de\u6536)",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200130045",
-  "name": "X(\u4e0d\u7ffb){\u6d3b\u52d56}\u52f3\u7ae0",
-  "desc": "X(\u4e0d\u7ffb){\u63cf\u8ff0}\u3002\u900f\u904e\u6d3b\u52d5\u95dc\u5361\u53d6\u5f97\uff0c\u53ef\u65bc\u4ea4\u6613\u6240\u514c\u63db\u5546\u54c1\u3002(\u6b64\u7269\u54c1\u5c07\u65bc\u672c\u671f\u6d3b\u52d5\u7d50\u675f\u5f8c\u56de\u6536)",
+  "name": "\u97f3\u6d6a\u52f3\u7ae0",
+  "desc": "\u96a8\u8457\u97f3\u7b26\u9707\u76ea\u6416\u6643\uff0c\u7a7f\u68ad\u5728\u81ea\u7531\u5954\u653e\u7684\u7bc0\u594f\u4e4b\u4e2d\u3002\u900f\u904e\u6d3b\u52d5\u95dc\u5361\u53d6\u5f97\uff0c\u53ef\u65bc\u4ea4\u6613\u6240\u514c\u63db\u5546\u54c1\u3002(\u6b64\u7269\u54c1\u5c07\u65bc\u672c\u671f\u6d3b\u52d5\u7d50\u675f\u5f8c\u56de\u6536)",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200130046",
-  "name": "X(\u4e0d\u7ffb)\u3010{\u4e3b\u984c\u6d3b\u52d56\u540d\u7a31}\u3011\u6b66\u88dd\u88dc\u7d66\u6191\u8b49",
-  "desc": "X(\u4e0d\u7ffb)\u900f\u904e\u79ae\u5305\u8207\u3010\u4e3b\u984c\u6d3b\u52d56\u540d\u7a31\u3011\u6b66\u88dd\u88dc\u7d66\u7bb1\u53d6\u5f97\u3002(\u6b64\u7269\u54c1\u5c07\u65bc\u672c\u671f\u6d3b\u52d5\u7d50\u675f\u5f8c\u56de\u6536)",
+  "name": "\u3010\u9ede\u71c3\u617e\u671b\u2606\u72c2\u6b61\u4e4b\u591c\u3011\u6b66\u88dd\u88dc\u7d66\u6191\u8b49",
+  "desc": "\u900f\u904e\u79ae\u5305\u8207\u3010\u9ede\u71c3\u617e\u671b\u2606\u72c2\u6b61\u4e4b\u591c\u3011\u6b66\u88dd\u88dc\u7d66\u7bb1\u53d6\u5f97\u3002(\u6b64\u7269\u54c1\u5c07\u65bc\u672c\u671f\u6d3b\u52d5\u7d50\u675f\u5f8c\u56de\u6536)",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200130047",
-  "name": "X(\u4e0d\u7ffb){\u6d3b\u52d56}\u523b\u5370",
-  "desc": "X(\u4e0d\u7ffb){\u63cf\u8ff0}\u3002\u900f\u904e\u8abf\u67e5\u95dc\u5361\u53d6\u5f97\uff0c\u53ef\u65bc\u4ea4\u6613\u6240\u514c\u63db\u5546\u54c1\u3002",
+  "name": "\u7279\u8abf\u523b\u5370",
+  "desc": "\u9019\u676f\u9152\u6240\u54c1\u5617\u7684\u662f\u6df1\u85cf\u5728\u98a8\u5473\u8207\u5c3e\u97fb\u88e1\u7684\u6545\u4e8b\u3002\u900f\u904e\u8abf\u67e5\u95dc\u5361\u53d6\u5f97\uff0c\u53ef\u65bc\u4ea4\u6613\u6240\u514c\u63db\u5546\u54c1\u3002",
   "quality": "50",
   "icon": null
  },
@@ -2957,8 +3041,8 @@ export const gsaItems = [
  },
  {
   "id": "200130049",
-  "name": "\u602a\u76dc\u523b\u5370",
-  "desc": "\u795e\u51fa\u9b3c\u6c92\u7684\u602a\u76dc\uff0c\u662f\u5bcc\u4eba\u7684\u773c\u4e2d\u91d8\uff0c\u7aae\u4eba\u7684\u53ca\u6642\u96e8\u3002\u900f\u904e\u8abf\u67e5\u95dc\u5361\u53d6\u5f97\uff0c\u53ef\u65bc\u4ea4\u6613\u6240\u514c\u63db\u5546\u54c1\u3002",
+  "name": "Thief's Sigil",
+  "desc": "A mysterious phantom thief who appears and disappears without a trace, a thorn in the side of the wealthy and a godsend to the poor. Obtained from Investigation Stages. Can be exchanged for items at the Exchange Shop.",
   "quality": "50",
   "icon": null
  },
@@ -2967,7 +3051,7 @@ export const gsaItems = [
   "name": "[1.5M Downloads] Celebration Certificate",
   "desc": "Obtained by performing the [1.5M Downloads Celebration Summon]. (This item will be reclaimed after the current event ends.)",
   "quality": "50",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200130050.webp"
  },
  {
   "id": "200150031",
@@ -3279,8 +3363,8 @@ export const gsaItems = [
  },
  {
   "id": "200150075",
-  "name": "\u5929\u91ce \u6faa\u83ef\u53ec\u52df\u4fe1",
-  "desc": "\u4f7f\u7528\u5f8c\u53ef\u53ec\u52dfSSR\u89d2\u8272\uff1a\u300e\u5929\u91ce \u6faa\u83ef\u300f\u3002",
+  "name": "Amano Reika Summon Letter",
+  "desc": "Use to summon the SSR character: Amano Reika",
   "quality": "70",
   "icon": null
  },
@@ -3328,8 +3412,8 @@ export const gsaItems = [
  },
  {
   "id": "200150083",
-  "name": "Yoruha Summon Letter",
-  "desc": "Use to summon the SSR character: Yoruha",
+  "name": "Nightplume Summon Letter",
+  "desc": "Use to summon the SSR character: Nightplume",
   "quality": "70",
   "icon": null
  },
@@ -3342,8 +3426,8 @@ export const gsaItems = [
  },
  {
   "id": "200150085",
-  "name": "Karina Summon Letter",
-  "desc": "Use to summon the SSR character: Karina",
+  "name": "Kurina Summon Letter",
+  "desc": "Use to summon the SSR character: Kurina",
   "quality": "70",
   "icon": null
  },
@@ -3363,8 +3447,8 @@ export const gsaItems = [
  },
  {
   "id": "200150094",
-  "name": "\u57c3\u9ed8\u7433\u53ec\u52df\u4fe1",
-  "desc": "\u4f7f\u7528\u5f8c\u53ef\u53ec\u52dfSSR\u89d2\u8272\uff1a\u300e\u57c3\u9ed8\u7433\u300f\u3002",
+  "name": "Emmeline Summon Letter",
+  "desc": "Use to summon the SSR character: Emmeline",
   "quality": "70",
   "icon": null
  },
@@ -3666,7 +3750,7 @@ export const gsaItems = [
   "id": "200160037",
   "name": "[Origin of Chaos] Summon Letter",
   "desc": "Use to randomly summon one SSR character: Leonisse or Rien.",
-  "quality": "50",
+  "quality": "70",
   "icon": null
  },
  {
@@ -3678,22 +3762,22 @@ export const gsaItems = [
  },
  {
   "id": "200160039",
-  "name": "\u3010\u7aba\u63a2\u6df1\u6df5\u7684\u4ee3\u50f9\u3011\u53ec\u52df\u4fe1",
-  "desc": "Use to randomly summon one SSR character: Alexandra or Karina.",
-  "quality": "50",
+  "name": "[The Toll of the Abyss] Summon Letter",
+  "desc": "Use to randomly summon one SSR character: Alexandra or Kurina.",
+  "quality": "70",
   "icon": null
  },
  {
   "id": "200160040",
-  "name": "X(\u4e0d\u7ffb)\u3010{\u4e3b\u984c\u6d3b\u52d56\u540d\u7a31}\u3011\u53ec\u52df\u4fe1",
+  "name": "\u3010\u9ede\u71c3\u617e\u671b\u2606\u72c2\u6b61\u4e4b\u591c\u3011\u53ec\u52df\u4fe1",
   "desc": "Use to randomly summon one SSR character: Lola Carducci or DJ JOY.",
-  "quality": "50",
+  "quality": "70",
   "icon": null
  },
  {
   "id": "200160041",
-  "name": "\u3010\u5929\u5802\u4e4b\u9580 - \u5929\u91ce \u6faa\u83ef\u3011\u53ec\u52df\u4fe1",
-  "desc": "\u4f7f\u7528\u5f8c\u53ef\u53ec\u52dfSSR\u89d2\u8272\uff1a\u300e\u5929\u91ce \u6faa\u83ef\u300f\u3002",
+  "name": "[Heaven's Door - Amano Reika] Summon Letter",
+  "desc": "Use to summon the SSR character: Amano Reika",
   "quality": "50",
   "icon": null
  },
@@ -4434,21 +4518,63 @@ export const gsaItems = [
  },
  {
   "id": "200170754",
-  "name": "X(\u4e0d\u7ffb)-1\u7684\u96f6\u4ef6",
+  "name": "\u7a7a\u59d0\u624b\u5957",
   "desc": "Collect {0} to combine into {1}.",
   "quality": "55",
   "icon": null
  },
  {
   "id": "200170755",
-  "name": "X(\u4e0d\u7ffb)-1\u7684\u96f6\u4ef6",
+  "name": "\u6eab\u67d4\u96d9\u624b",
   "desc": "Collect {0} to combine into {1}.",
   "quality": "55",
   "icon": null
  },
  {
   "id": "200170756",
-  "name": "X(\u4e0d\u7ffb)-1\u7684\u96f6\u4ef6",
+  "name": "\u7a7a\u59d0\u9ad8\u8ddf\u978b",
+  "desc": "Collect {0} to combine into {1}.",
+  "quality": "55",
+  "icon": null
+ },
+ {
+  "id": "200170794",
+  "name": "HL\u6230\u8853\u624b\u5957\u7684\u96f6\u4ef6",
+  "desc": "Collect {0} to combine into {1}.",
+  "quality": "55",
+  "icon": null
+ },
+ {
+  "id": "200170795",
+  "name": "HCX556\u6b65\u69cd\u7684\u96f6\u4ef6",
+  "desc": "Collect {0} to combine into {1}.",
+  "quality": "55",
+  "icon": null
+ },
+ {
+  "id": "200170796",
+  "name": "HL\u6230\u8853\u9577\u9774\u7684\u96f6\u4ef6",
+  "desc": "Collect {0} to combine into {1}.",
+  "quality": "55",
+  "icon": null
+ },
+ {
+  "id": "200170804",
+  "name": "HL\u884c\u52d5\u624b\u5957\u7684\u96f6\u4ef6",
+  "desc": "Collect {0} to combine into {1}.",
+  "quality": "55",
+  "icon": null
+ },
+ {
+  "id": "200170805",
+  "name": "AG-6 \u9023\u5c04\u69b4\u5f48\u7684\u96f6\u4ef6",
+  "desc": "Collect {0} to combine into {1}.",
+  "quality": "55",
+  "icon": null
+ },
+ {
+  "id": "200170806",
+  "name": "HL\u884c\u52d5\u77ed\u9774\u7684\u96f6\u4ef6",
   "desc": "Collect {0} to combine into {1}.",
   "quality": "55",
   "icon": null
@@ -5046,7 +5172,7 @@ export const gsaItems = [
   "name": "Opera VIP Invitation Ticket",
   "desc": "Fewer people go to the opera these days, and to some young people, it might even seem old-fashioned. But this form of artistic expression is still beloved by many. (Elena's Affection +1000)",
   "quality": "30",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200200070.webp"
  },
  {
   "id": "200200071",
@@ -5078,8 +5204,8 @@ export const gsaItems = [
  },
  {
   "id": "200200075",
-  "name": "\u57ce\u5e02\u5496\u5561\u676f",
-  "desc": "\u9650\u5730\u767c\u552e\u7684\u57ce\u5e02\u5496\u5561\u676f\uff0c\u676f\u8eab\u5370\u8a72\u57ce\u5e02\u7684\u5730\u6a19\u5716\u6a23\uff0c\u9644\u539f\u5ee0\u7d19\u76d2\u8207\u624b\u5beb\u57ce\u5e02\u540d\u540a\u724c\u3002\u5c07\u65b0\u6536\u5230\u7684\u676f\u5b50\u89aa\u624b\u758a\u4e0a\u6ac3\u5b50\uff0c\u770b\u8457\u8490\u85cf\u6162\u6162\u589e\u52a0\uff0c\u5c31\u662f\u5979\u4eab\u53d7\u4eba\u751f\uff0c\u8d70\u904d\u5404\u5730\u7684\u8b49\u660e\u3002\uff08\u5929\u91ce \u6faa\u83ef\u597d\u611f\u5ea6+1000\uff09",
+  "name": "City Coffee Mug",
+  "desc": "A limited-edition coffee mug featuring illustrations of iconic landmarks, complete with its original box and a handwritten name tag. Carefully placing each newly acquired cup on the shelf herself and watching her collection grow is her way of savoring life and celebrating all the places she's traveled. (Amano Reika's Affection +1000)",
   "quality": "30",
   "icon": null
  },
@@ -5128,7 +5254,7 @@ export const gsaItems = [
  {
   "id": "200200083",
   "name": "Gold-Foil Cardstock",
-  "desc": "Specially crafted cardstock featuring an elegant embossed pattern and a luxurious gold-foil finish. Yoruha loves using it to cut out and create calling cards for her Phantom Thief announcements, boldly taunting the police. (Yoruha's Affection +1000)",
+  "desc": "Specially crafted cardstock featuring an elegant embossed pattern and a luxurious gold-foil finish. Nightplume loves using it to cut out and create calling cards for her Phantom Thief announcements, boldly taunting the police. (Nightplume's Affection +1000)",
   "quality": "30",
   "icon": null
  },
@@ -5142,35 +5268,35 @@ export const gsaItems = [
  {
   "id": "200200085",
   "name": "Ecological Terrarium",
-  "desc": "A miniature terrarium made of highly transparent glass and natural plants, with soft moss and smooth pebbles lining the interior. A beautiful little world for her beloved pets. (Karina's Affection +1000)",
+  "desc": "A miniature terrarium made of highly transparent glass and natural plants, with soft moss and smooth pebbles lining the interior. A beautiful little world for her beloved pets. (Kurina's Affection +1000)",
   "quality": "30",
   "icon": null
  },
  {
   "id": "200200086",
-  "name": "\u5e78\u904b\u5c0f\u5225\u91dd",
-  "desc": "\u9020\u578b\u50cf\u56db\u8449\u8349\u7684\u5e78\u904b\u5225\u91dd\uff0c\u96d6\u7136\u5979\u77e5\u9053\u5e78\u904b\u4e0d\u80fd\u53ea\u9760\u5b83\uff0c\u4ecd\u6703\u5728\u51fa\u52e4\u524d\u5e36\u4e0a\u5e7e\u500b\u3002\u4e5f\u6703\u8f49\u8d08\u7d66\u9700\u8981\u597d\u904b\u7684\u4eba\uff08\u871c\u96c5\u597d\u611f\u5ea6+1000\uff09",
+  "name": "Lucky Clover Pin",
+  "desc": "A lucky pin shaped like a four-leaf clover. Though she knows luck can't be relied on alone, she still clips a few on before heading out on duty. She also passes them along to those in need of good fortune. (Mia's Affection +1000)",
   "quality": "30",
   "icon": null
  },
  {
   "id": "200200093",
-  "name": "\u96f6\u98df\u79ae\u76d2\u5305",
-  "desc": "\u900f\u660e\u5305\u88dd\u7684\u7d9c\u5408\u96f6\u98df\uff0cDJ JOY\u6700\u559c\u6b61\u5728\u5bb6\u4f11\u606f\u6642\uff0c\u62b1\u8457\u96f6\u98df\uff0c\u8eba\u5728\u6c99\u767c\u4e0a\u5927\u5feb\u6735\u9824\u3002\uff08DJ JOY\u597d\u611f\u5ea6+1000\uff09",
+  "name": "Assorted Snack Pack",
+  "desc": "An assortment of snacks in clear packaging. DJ JOY loves nothing more than curling up on the sofa with a bag of snacks during her downtime at home. (DJ JOY's Affection +1000)",
   "quality": "30",
   "icon": null
  },
  {
   "id": "200200094",
-  "name": "\u96d5\u82b1\u9435\u76d2\u8b77\u624b\u971c",
-  "desc": "\u5929\u7136\u8349\u672c\u8b77\u624b\u971c\u5957\u7d44\uff0c\u8cea\u5730\u8c50\u6f64\u4e14\u4f34\u6709\u6a59\u82b1\u8207\u8309\u8389\u7684\u512a\u96c5\u9999\u6c23\u3002\u80fd\u5b8c\u7f8e\u6ecb\u6f64\u5979\u56e0\u9577\u6642\u9593\u8abf\u9152\u3001\u63a5\u89f8\u51b0\u584a\u800c\u4e7e\u88c2\u7684\u96d9\u624b\uff0c\u6eab\u548c\u7684\u690d\u8403\u82ac\u82b3\u6df1\u5f97\u5979\u7684\u559c\u611b\u3002(\u57c3\u9ed8\u7433\u597d\u611f\u5ea6+1000)",
+  "name": "Engraved Hand Cream Tin",
+  "desc": "A natural herbal hand cream set with a rich, nourishing texture and an elegant orange blossom and jasmine fragrance. It deeply moisturizes her hands, which have grown dry and cracked from long hours of mixing drinks and handling ice. She adores its gentle, botanical scent. (Emmeline's Affection +1000)",
   "quality": "30",
   "icon": null
  },
  {
   "id": "200200100",
-  "name": "\u6d41\u884c\u54c1\u724c\u9650\u5b9a\u9999\u6c34",
-  "desc": "\u5c0d\u65bc\u71b1\u611b\u6642\u5c1a\u8207\u9999\u6c34\u5316\u599d\u54c1\u7684\u863f\u62c9\u800c\u8a00\uff0c\u540d\u5a9b\u5708\u5167\u8a71\u984c\u5ea6\u9ad8\u7684\u9999\u6c34\uff0c\u90fd\u662f\u76f8\u7576\u9069\u5408\u5979\u7684\u79ae\u7269\u3002\uff08\u863f\u62c9\uff0e\u5361\u8fea\u4e45\u597d\u611f\u5ea6+1000\uff09",
+  "name": "Designer Perfume",
+  "desc": "For Lola, who adores fashion, perfume, and cosmetics, a fragrance that's all the rage among high-society circles makes an ideal gift. (Lola Carducci's Affection +1000)",
   "quality": "30",
   "icon": null
  },
@@ -5382,7 +5508,7 @@ export const gsaItems = [
   "name": "[Chat Portrait] Elena",
   "desc": "Obtained by owning 5\u2605 [Rebellious Thorn - Elena].",
   "quality": "50",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/cr070_h1_Icon_Texture.webp"
  },
  {
   "id": "200210071",
@@ -5414,8 +5540,8 @@ export const gsaItems = [
  },
  {
   "id": "200210075",
-  "name": "\u3010\u901a\u8a0a\u982d\u50cf\u3011\u5929\u91ce \u6faa\u83ef",
-  "desc": "X(\u4e0d\u7ffb)\u300cXXX-\u5929\u91ce \u6faa\u83ef\u300d5\u661f\u5165\u624b\u3002",
+  "name": "[Chat Portrait] Amano Reika",
+  "desc": "\u300c\u738b\u724c\u7a7a\u59d0-\u5929\u91ce \u6faa\u83ef\u300d5\u661f\u5165\u624b\u3002",
   "quality": "50",
   "icon": null
  },
@@ -5424,7 +5550,7 @@ export const gsaItems = [
   "name": "[Chat Portrait] Awana",
   "desc": "Obtained by owning 5\u2605 [Spicy Beer Babe - Awana].",
   "quality": "50",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/cr078_h1_Icon_Texture.webp"
  },
  {
   "id": "200210079",
@@ -5456,8 +5582,8 @@ export const gsaItems = [
  },
  {
   "id": "200210083",
-  "name": "[Chat Portrait] Yoruha",
-  "desc": "Obtained by owning 5\u2605 [Phantom Thief Nightplume - Yoruha].",
+  "name": "[Chat Portrait] Nightplume",
+  "desc": "\u300c\u4fe0\u5f71\u602a\u76dc-\u591c\u7fbd\u300d5\u661f\u5165\u624b\u3002",
   "quality": "50",
   "icon": null
  },
@@ -5470,8 +5596,8 @@ export const gsaItems = [
  },
  {
   "id": "200210085",
-  "name": "[Chat Portrait] Karina",
-  "desc": "\u300c\u9ed1\u5929\u9d5d-\u514b\u7433\u5a1c\u300d5\u661f\u5165\u624b\u3002",
+  "name": "[Chat Portrait] Kurina",
+  "desc": "Obtained by owning 5\u2605 [Black Swan - Kurina].",
   "quality": "50",
   "icon": null
  },
@@ -5485,14 +5611,14 @@ export const gsaItems = [
  {
   "id": "200210093",
   "name": "[Chat Portrait] DJ JOY",
-  "desc": "\u300c\u5feb\u6a02\u5929\u4f7f-DJ JOY\u300d5\u661f\u5165\u624b\u3002",
+  "desc": "Obtained by owning 5\u2605 [Joyful Angel - DJ JOY].",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200210094",
-  "name": "\u3010\u901a\u8a0a\u982d\u50cf\u3011\u57c3\u9ed8\u7433",
-  "desc": "X(\u4e0d\u7ffb)\u300c{\u7a31\u865f}-{cr094}\u300d5\u661f\u5165\u624b\u3002",
+  "name": "[Chat Portrait] Emmeline",
+  "desc": "\u300c\u6df1\u591c\u646f\u53cb-\u57c3\u9ed8\u7433\u300d5\u661f\u5165\u624b\u3002",
   "quality": "50",
   "icon": null
  },
@@ -5778,8 +5904,8 @@ export const gsaItems = [
  },
  {
   "id": "200220075",
-  "name": "\u3010\u7d04\u6703\u982d\u50cf\u3011\u5929\u91ce \u6faa\u83ef",
-  "desc": "X(\u4e0d\u7ffb)\u5b8c\u6210\u5929\u91ce \u6faa\u83ef\u901a\u8a0a\u6545\u4e8b\u3008\u3009\u5165\u624b\u3002",
+  "name": "[Date Portrait] Amano Reika",
+  "desc": "\u5b8c\u6210\u5929\u91ce \u6faa\u83ef\u901a\u8a0a\u6545\u4e8b\u3008\u671f\u5f85\u7684\u7a7a\u4e2d\u91cd\u9022\u3009\u5165\u624b\u3002",
   "quality": "70",
   "icon": null
  },
@@ -5788,7 +5914,7 @@ export const gsaItems = [
   "name": "[Date Portrait] Awana",
   "desc": "Complete Awana's Message Log, \"A Relaxing Invitation\" to obtain.",
   "quality": "70",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/cr078_h2_Icon_Texture.webp"
  },
  {
   "id": "200220079",
@@ -5807,63 +5933,63 @@ export const gsaItems = [
  {
   "id": "200220081",
   "name": "[Date Portrait] Florette",
-  "desc": "\u5b8c\u6210\u8299\u6d1b\u7df9\u901a\u8a0a\u6545\u4e8b\u3008\u512a\u96c5\u4e14\u8aa0\u646f\u7684\u8b1d\u7f6a\u3009\u5165\u624b\u3002",
+  "desc": "Complete Florette's Message Log, \"An Elegant and Sincere Apology\" to obtain.",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200220082",
   "name": "[Date Portrait] Rookie Maid - Sugimoto Arina",
-  "desc": "\u5b8c\u6210\u65b0\u624b\u5973\u50d5-\u6749\u672c \u6709\u83dc\u901a\u8a0a\u6545\u4e8b\u3008\u7955\u5bc6\u5c08\u5c6c\u670d\u52d9\u3009\u5165\u624b\u3002",
+  "desc": "Complete Rookie Maid - Sugimoto Arina's Message Log, \"A Secret Personal Service\" to obtain.",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200220083",
-  "name": "[Date Portrait] Yoruha",
-  "desc": "\u5b8c\u6210\u591c\u7fbd\u901a\u8a0a\u6545\u4e8b\u3008\u7b49\u5f85\u82f1\u96c4\u7684\u7279\u7b49\u5e2d\u3009\u5165\u624b\u3002",
+  "name": "[Date Portrait] Nightplume",
+  "desc": "Complete Nightplume's Message Log, \"The Hero's Reserved Seat\" to obtain.",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200220084",
   "name": "[Date Portrait] Alexandra",
-  "desc": "\u5b8c\u6210\u4e9e\u8389\u73ca\u5353\u901a\u8a0a\u6545\u4e8b\u3008\u8ca0\u8d77\u8cac\u4efb\u7684\u65b9\u6cd5\u3009\u5165\u624b\u3002",
+  "desc": "Complete Alexandra's Message Log, \"How to Make Amends\" to obtain.",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200220085",
-  "name": "[Date Portrait] Karina",
-  "desc": "X(\u4e0d\u7ffb)",
+  "name": "[Date Portrait] Kurina",
+  "desc": "\u5b8c\u6210\u514b\u7433\u5a1c\u901a\u8a0a\u6545\u4e8b\u3008\u7121\u9808\u6182\u616e\u3009\u5165\u624b\u3002",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200220086",
   "name": "[Date Portrait] Mia",
-  "desc": "X(\u4e0d\u7ffb)",
+  "desc": "\u5b8c\u6210\u871c\u96c5\u901a\u8a0a\u6545\u4e8b\u3008\u82f1\u96c4\u7684\u6d6a\u6f2b\u3009\u5165\u624b\u3002",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200220093",
   "name": "[Date Portrait] DJ JOY",
-  "desc": "X(\u4e0d\u7ffb)",
+  "desc": "\u5b8c\u6210DJ JOY\u901a\u8a0a\u6545\u4e8b\u3008\u9304\u97f3\u5ba4\u5167\u7684\u523a\u6fc0\u3009\u5165\u624b\u3002",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200220094",
-  "name": "\u3010\u7d04\u6703\u982d\u50cf\u3011\u57c3\u9ed8\u7433",
-  "desc": "X(\u4e0d\u7ffb)",
+  "name": "[Date Portrait] Emmeline",
+  "desc": "\u5b8c\u6210\u57c3\u9ed8\u7433\u901a\u8a0a\u6545\u4e8b\u3008\u627f\u8afe\u514c\u73fe\u7684\u79c1\u5bc6\u6642\u6a5f\u3009\u5165\u624b\u3002",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200220100",
   "name": "[Date Portrait] Lola Carducci",
-  "desc": "X(\u4e0d\u7ffb)",
+  "desc": "\u5b8c\u6210\u863f\u62c9\uff0e\u5361\u8fea\u4e45\u901a\u8a0a\u6545\u4e8b\u3008\u91cd\u65b0\u958b\u5f35\uff01\u3009\u5165\u624b\u3002",
   "quality": "70",
   "icon": null
  },
@@ -5974,22 +6100,22 @@ export const gsaItems = [
  },
  {
   "id": "200240011",
-  "name": "[Portrait Frame] 50-Day Login",
-  "desc": "50-Day Cumulative Login Reward.",
+  "name": "[Portrait Frame] 60-Day Login",
+  "desc": "60-Day Cumulative Login Reward.",
   "quality": "10",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200240011.webp"
  },
  {
   "id": "200240012",
-  "name": "[Portrait Frame] 70-Day Login",
-  "desc": "70-Day Cumulative Login Reward.",
+  "name": "[Portrait Frame] 100-Day Login",
+  "desc": "100-Day Cumulative Login Reward.",
   "quality": "30",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200240012.webp"
  },
  {
   "id": "200240013",
-  "name": "[Portrait Frame] 100-Day Login",
-  "desc": "100-Day Cumulative Login Reward.",
+  "name": "[Portrait Frame] 180-Day Login",
+  "desc": "180-Day Cumulative Login Reward.",
   "quality": "50",
   "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200240013.webp"
  },
@@ -6075,7 +6201,7 @@ export const gsaItems = [
   "name": "[Portrait Frame] War & Music",
   "desc": "War & Music Limited Profile Frame.",
   "quality": "70",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200245008.webp"
  },
  {
   "id": "200245009",
@@ -6093,15 +6219,15 @@ export const gsaItems = [
  },
  {
   "id": "200245011",
-  "name": "\u3010\u982d\u50cf\u6846\u3011\u7aba\u63a2\u6df1\u6df5\u7684\u4ee3\u50f9",
-  "desc": "\u300e\u7aba\u63a2\u6df1\u6df5\u7684\u4ee3\u50f9\u300f\u9650\u5b9a\u982d\u50cf\u6846\u3002",
+  "name": "[Portrait Frame] The Toll of the Abyss",
+  "desc": "The Toll of the Abyss: Limited Portrait Frame.",
   "quality": "70",
   "icon": null
  },
  {
   "id": "200245012",
-  "name": "X(\u4e0d\u7ffb)\u3010\u982d\u50cf\u6846\u3011{\u4e3b\u984c\u6d3b\u52d56\u540d\u7a31}",
-  "desc": "X(\u4e0d\u7ffb)\u300e{\u4e3b\u984c\u6d3b\u52d56\u540d\u7a31}\u300f\u9650\u5b9a\u982d\u50cf\u6846\u3002",
+  "name": "\u3010\u982d\u50cf\u6846\u3011\u9ede\u71c3\u617e\u671b\u2606\u72c2\u6b61\u4e4b\u591c",
+  "desc": "\u300e\u9ede\u71c3\u617e\u671b\u2606\u72c2\u6b61\u4e4b\u591c\u300f\u9650\u5b9a\u982d\u50cf\u6846\u3002",
   "quality": "70",
   "icon": null
  },
@@ -6484,6 +6610,69 @@ export const gsaItems = [
   "icon": null
  },
  {
+  "id": "200255053",
+  "name": "\u3010\u80cc\u666f\u3011\u9ad8\u7d1a\u98ef\u5e97\u623f\u9593",
+  "desc": "\u4e94\u661f\u7d1a\u7684\u5e8a\u92ea\u67d4\u8edf\u5f97\u8b93\u4eba\u60f3\u8eba\u4e00\u6574\u5929\u3002",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200255054",
+  "name": "\u3010\u80cc\u666f\u3011\u98ef\u5e97\u9910\u5ef3",
+  "desc": "\u5ea6\u5047\u6642\u5149\u7576\u7136\u8981\u914d\u4e0a\u7f8e\u9152\u7f8e\u98df\u3002",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200255055",
+  "name": "\u3010\u80cc\u666f\u3011\u7d14\u6de8\u6e90\u8d70\u5eca",
+  "desc": "\u9019\u88e1\u6709\u8457\u4eba\u985e\u6587\u660e\u7684\u6700\u9ad8\u79d1\u6280\u3002",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200255056",
+  "name": "\u3010\u80cc\u666f\u3011\u8b66\u5bdf\u5c40",
+  "desc": "\u8b66\u6212\u3001\u548c\u5e73\u3001\u6548\u7387\u3002",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200255057",
+  "name": "\u3010\u80cc\u666f\u3011\u591c\u5e97\u821e\u5ef3",
+  "desc": "\u628a\u7169\u60f1\u7559\u5728\u9580\u5916\uff0c\u628a\u7bc0\u594f\u5e36\u5165\u821e\u6c60\u3002",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200255058",
+  "name": "\u3010\u80cc\u666f\u3011\u591c\u5e97\u4eba\u7fa4",
+  "desc": "\u5982\u679c\u4eca\u5929\u4e0d\u72c2\u6b61\uff0c\u660e\u5929\u600e\u9ebc\u8ddf\u4f60\u8aaa\u665a\u5b89\uff1f",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200255059",
+  "name": "\u3010\u80cc\u666f\u3011\u5be1\u982d\u8607\u59ae\u5854\u7684\u623f\u9593",
+  "desc": "\u4e00\u5343\u96f6\u4e00\u591c\uff0c\u8aaa\u7684\u662f\u8ab0\u7684\u6545\u4e8b\uff1f",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200255060",
+  "name": "\u3010\u80cc\u666f\u3011\u5be1\u982d\u7dad\u514b\u591a\u7684\u623f\u9593",
+  "desc": "Less is more.",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200255061",
+  "name": "\u3010\u80cc\u666f\u3011\u9752\u9f8d\u5e6b\u672c\u90e8",
+  "desc": "\u9752\u6df5\u9f8d\u562f\u3002",
+  "quality": "50",
+  "icon": null
+ },
+ {
   "id": "200260001",
   "name": "[CG] A Heavy Blow",
   "desc": "Beat it.",
@@ -6604,8 +6793,8 @@ export const gsaItems = [
  },
  {
   "id": "200260018",
-  "name": "X(\u4e0d\u7ffb)\u3010CG\u3011",
-  "desc": "X(\u4e0d\u7ffb)\u4e9e\u8389\u5a1c\u819d\u6795",
+  "name": "\u3010CG\u3011\u5915\u967d\u4e4b\u4e0b",
+  "desc": "\u300c\u6211\u60f3\u6210\u70ba\u4f60\u7684\u5bb6\u4eba\uff0c\u4f60\u6700\u5805\u5be6\u7684\u5f8c\u76fe\uff0c\u7d55\u5c0d\u4e0d\u6703\u80cc\u53db\u4f60\u7684\u4eba\u2026\u2026\u6211\u559c\u6b61\u4f60\u3002\u300d",
   "quality": "50",
   "icon": null
  },
@@ -6653,8 +6842,8 @@ export const gsaItems = [
  },
  {
   "id": "200260025",
-  "name": "X(\u4e0d\u7ffb)\u3010CG\u3011",
-  "desc": "X(\u4e0d\u7ffb)\u6e05\u6668\u4e9e\u8389\u5a1c\u966a\u7761",
+  "name": "\u3010CG\u3011\u6e05\u6668\u7684\u966a\u4f34",
+  "desc": "\u300c\u65e9\u5b89\uff0c\u6211\u89aa\u611b\u7684\u7761\u7f8e\u4eba\u3002\u300d",
   "quality": "50",
   "icon": null
  },
@@ -6667,22 +6856,57 @@ export const gsaItems = [
  },
  {
   "id": "200260027",
-  "name": "X(\u4e0d\u7ffb)\u3010CG\u3011",
-  "desc": "X(\u4e0d\u7ffb)\u5c3c\u53e4\u62c9\u6cf3\u88dd\u5403\u65e9\u9910",
+  "name": "\u3010CG\u3011\u5371\u96aa\u7684\u5973\u4eba",
+  "desc": "\u300c\u9577\u76f8\u4e0d\u932f\uff0c\u9ad4\u683c\u935b\u934a\u5f97\u4e5f\u5f88\u597d\u2026\u2026\u770b\u8d77\u4f86\u5f88\u53ef\u53e3\uff0c\u53ef\u4ee5\u5403\u55ce\uff1f\u300d",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200260028",
-  "name": "X(\u4e0d\u7ffb)\u3010CG\u3011",
-  "desc": "X(\u4e0d\u7ffb)\u4e39\u59ae\u7d72\u8207\u9632\u66ec\u6cb9",
+  "name": "\u3010CG\u3011\u7dca\u6025\u4efb\u52d9",
+  "desc": "\u300c\u8acb\u5354\u52a9\u6211\u5b8c\u6210\u5168\u8eab\u9632\u66ec\u7dca\u6025\u4efb\u52d9\u3002\u300d",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200260029",
-  "name": "X(\u4e0d\u7ffb)\u3010CG\u3011",
-  "desc": "X(\u4e0d\u7ffb)\u4e9e\u8389\u5a1c\u62b1\u7dca\u897f\u5967\u591a",
+  "name": "\u3010CG\u3011\u5730\u7344\u76f8\u4f34",
+  "desc": "\u300c\u5373\u4fbf\u90a3\u88e1\u662f\u5730\u7344\uff0c\u6211\u4e5f\u6703\u4e00\u76f4\u8ddf\u4f60\u5728\u4e00\u8d77\u2026\u2026\u300d",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200260030",
+  "name": "\u3010CG\u3011\u6551\u63f4\u884c\u52d5",
+  "desc": "\u300c\u8001\u5927\uff0c\u6211\u5011\u4f86\u6551\u59b3\u4e86\u3002\u300d",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200260031",
+  "name": "\u3010CG\u3011\u706b\u529b\u5c0d\u6c7a",
+  "desc": "\u300c\u9019\u96e3\u7e8f\u7684\u72d7\u2026\u2026\u9019\u4e0b\u8a72\u6b7b\u4e86\u5427\uff1f\u300d",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200260032",
+  "name": "\u3010CG\u3011\u72c2\u6b61\u4e4b\u591c",
+  "desc": "\u300c\u554a\uff5e\uff5e\u9019\u500b\u611f\u89ba\u771f\u662f\u592a\u68d2\u4e86\uff01\u300d",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200260033",
+  "name": "\u3010CG\u3011\u968e\u4e0b\u56da",
+  "desc": "\u300c\u770b\u4f86\u9f0e\u9f0e\u5927\u540d\u7684\u6708\u83ef\u7d44\u591c\u63a2\u4e5f\u6c92\u4ec0\u9ebc\u4e86\u4e0d\u8d77\u561b\u3002\u300d",
+  "quality": "50",
+  "icon": null
+ },
+ {
+  "id": "200260034",
+  "name": "\u3010CG\u3011\u7a4d\u58d3\u5df2\u4e45\u7684\u544a\u767d",
+  "desc": "\u300c\u5373\u4fbf\u5982\u6b64\uff0c\u6211\u4e5f\u60f3\u8b93\u4f60\u77e5\u9053\u6211\u7684\u9019\u4efd\u60c5\u611f\uff01\u300d",
   "quality": "50",
   "icon": null
  },
@@ -6964,14 +7188,14 @@ export const gsaItems = [
   "name": "[HCG] Musical Sex Party",
   "desc": "Immerse yourself completely in a rapturous celebration of sex and music.",
   "quality": "70",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200270040.webp"
  },
  {
   "id": "200270041",
   "name": "[HCG] After-School Tutoring",
   "desc": "No cumming without the teacher's permission.",
   "quality": "70",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200270041.webp"
  },
  {
   "id": "200270042",
@@ -6984,6 +7208,69 @@ export const gsaItems = [
   "id": "200270043",
   "name": "[HCG] Backlash of the Gu-Poison",
   "desc": "Gu-poison... honestly doesn't seem all that bad.",
+  "quality": "70",
+  "icon": null
+ },
+ {
+  "id": "200270044",
+  "name": "\u3010HCG\u3011\u6975\u9650\u9ad8\u6f6e\u7684\u8eab\u9ad4\u6aa2\u67e5",
+  "desc": "\u6df1\u5ea6\u3001\u983b\u7387\u3001\u9ad8\u6f6e\u6b21\u6578\uff0cCheck",
+  "quality": "70",
+  "icon": null
+ },
+ {
+  "id": "200270045",
+  "name": "\u3010HCG\u3011\u4e0d\u5bb9\u62d2\u7d55\u7684\u547d\u4ee4",
+  "desc": "\u4eca\u665a\uff0c\u4f60\u5fc5\u9808\u7d55\u5c0d\u670d\u5f9e\u3002",
+  "quality": "70",
+  "icon": null
+ },
+ {
+  "id": "200270046",
+  "name": "\u3010HCG\u3011\u65b0\u5e97\u843d\u6210\u7684\u72c2\u6b61",
+  "desc": "\u6d3e\u5c0d\u72c2\u6b61\u7684\u91cd\u982d\u597d\u6232\uff0c\u7576\u7136\u5c31\u662f\u505a\u611b\u5230\u9ad8\u6f6e\u3002",
+  "quality": "70",
+  "icon": null
+ },
+ {
+  "id": "200270047",
+  "name": "\u3010HCG\u3011\u6700\u5fe0\u5be6\u7684\u5974\u50d5",
+  "desc": "\u5931\u6557\u7684\u4eba\u5c31\u5f97\u4e56\u4e56\u53d7\u7f70\uff0c\u9019\u6a23\u624d\u662f\u597d\u5b69\u5b50\u3002",
+  "quality": "70",
+  "icon": null
+ },
+ {
+  "id": "200270048",
+  "name": "\u3010HCG\u3011\u91cd\u9022",
+  "desc": "\u9019\u6b21\u7d55\u5c0d\u7d55\u5c0d\uff0c\u4e0d\u6703\u518d\u653e\u958b\u4f60\u3002",
+  "quality": "70",
+  "icon": null
+ },
+ {
+  "id": "200270049",
+  "name": "\u3010HCG\u3011\u5929\u570b\u4e4b\u821e",
+  "desc": "\u6d41\u6dcc\u5728\u623f\u5167\u7684\uff0c\u662f\u5929\u570b\u6975\u6a02\u7684\u9761\u9761\u4e4b\u97f3\u3002",
+  "quality": "70",
+  "icon": null
+ },
+ {
+  "id": "200270050",
+  "name": "\u3010HCG\u3011\u7d2b\u5bb5\u7684\u6697\u591c\u8a98\u60d1",
+  "desc": "\u9867\u554f\u7684\u808c\u8089\u7df4\u597d\u5065\u58ef\uff0c\u82b1\u4e86\u4e0d\u5c11\u6642\u9593\u935b\u934a\u5427\uff1f",
+  "quality": "70",
+  "icon": null
+ },
+ {
+  "id": "200270051",
+  "name": "\u3010HCG\u3011\u5e7d\u983b\u7684\u5145\u96fb\u6642\u5149",
+  "desc": "\u9019\u6a23\u7aba\u4f3a\u597d\u523a\u6fc0\u554a\u2026\u2026\u611f\u89ba\u90fd\u71b1\u8d77\u4f86\u4e86\uff01",
+  "quality": "70",
+  "icon": null
+ },
+ {
+  "id": "200270052",
+  "name": "\u3010HCG\u3011\u7b49\u4e0d\u5230\u7684\u652f\u63f4\u8b66\u529b",
+  "desc": "\u9019\u6a23\u8a98\u4eba\u7684\u65b9\u6848\uff0c\u8ab0\u80fd\u62d2\u7d55\uff1f",
   "quality": "70",
   "icon": null
  },
@@ -7027,7 +7314,7 @@ export const gsaItems = [
   "name": "Lingering Echoes",
   "desc": "[Title] The flute's melody pierces through endless mist; in a blink, one stands before the Azure Dragon.",
   "quality": "50",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200285005.webp"
  },
  {
   "id": "200285006",
@@ -7053,21 +7340,21 @@ export const gsaItems = [
  {
   "id": "200285009",
   "name": "Origin of Chaos",
-  "desc": "\u3010\u7a31\u865f\u3011\u5167\u5728\u6108\u662f\u90aa\u60e1\uff0c\u5916\u8868\u5c31\u6108\u5149\u660e\u5584\u826f\u3002",
+  "desc": "[Title] The more wicked one is within, the more radiant and benevolent one appears on the outside.",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200285010",
-  "name": "\u7aba\u63a2\u6df1\u6df5\u7684\u4ee3\u50f9",
-  "desc": "\u3010\u7a31\u865f\u3011\u7aba\u63a2\u6df1\u6df5\u4e4b\u524d\uff0c\u5c31\u8981\u60f3\u6e05\u695a\u5c07\u8981\u4ed8\u4e0a\u7684\u4ee3\u50f9\u3002",
+  "name": "The Toll of the Abyss",
+  "desc": "[Title] Before gazing into the abyss, consider carefully the price you may have to pay.",
   "quality": "50",
   "icon": null
  },
  {
   "id": "200285011",
-  "name": "X(\u4e0d\u7ffb){\u4e3b\u984c\u6d3b\u52d56\u540d\u7a31}",
-  "desc": "X(\u4e0d\u7ffb)\u3010\u7a31\u865f\u3011{\u63cf\u8ff0}",
+  "name": "Sparking Passion \u2606 Night of Revelry",
+  "desc": "\u3010\u7a31\u865f\u3011\u591c\u88e1\u7684\u97f3\u6a02\u6d41\u52d5\u6210\u4e00\u5834\u6b61\u6109\u3002",
   "quality": "50",
   "icon": null
  },
@@ -7097,7 +7384,7 @@ export const gsaItems = [
   "name": "Spicy Beer Babe",
   "desc": "[Title] Proof of becoming a star.",
   "quality": "50",
-  "icon": null
+  "icon": "https://k2b1c5ab57ed98e51.gachawiki.info/gene-sys-adam/Icon_200285015.webp"
  },
  {
   "id": "200285016",

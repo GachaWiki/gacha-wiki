@@ -476,6 +476,74 @@ export const GSA_PURSUIT_ROLES = {
     "riders": [],
     "synergy": []
   },
+  "qing-yin": {
+    "role": "trigger",
+    "triggers": [
+      {
+        "element": "Wind",
+        "status": "Electrocute",
+        "statusZh": "觸電",
+        "pursuit": "Overload",
+        "pursuitZh": "超載",
+        "grades": [
+          "M",
+          "L"
+        ],
+        "skills": [
+          "Talent",
+          "Ultimate"
+        ],
+        "skillsZh": [
+          "天賦",
+          "奧義技"
+        ]
+      }
+    ],
+    "applies": [],
+    "riders": [],
+    "synergy": [
+      {
+        "en": "Bonus kit lines that only work against Electrocuted targets",
+        "zh": "部分效果僅對觸電狀態目標生效"
+      }
+    ]
+  },
+  "leng-zhen": {
+    "role": "enabler",
+    "triggers": [],
+    "applies": [
+      {
+        "element": "Water",
+        "status": "Freeze",
+        "statusZh": "冰凍",
+        "grades": [
+          "M"
+        ],
+        "chance": "High",
+        "via": null,
+        "skills": [
+          "Auto",
+          "Ultimate"
+        ],
+        "skillsZh": [
+          "自動",
+          "奧義技"
+        ]
+      }
+    ],
+    "riders": [
+      {
+        "en": "Grants Freeze Hit Rate Up",
+        "zh": "賦予冰凍命中率提升"
+      }
+    ],
+    "synergy": [
+      {
+        "en": "Bonus kit lines that only work against Burning or Frozen targets",
+        "zh": "部分效果僅對燃燒或冰凍狀態目標生效"
+      }
+    ]
+  },
   "elena": {
     "role": "enabler",
     "triggers": [],
@@ -559,6 +627,64 @@ export const GSA_PURSUIT_ROLES = {
       }
     ],
     "riders": [],
+    "synergy": []
+  },
+  "leonisse": {
+    "role": "trigger",
+    "triggers": [
+      {
+        "element": "Fire",
+        "status": "Burn",
+        "statusZh": "燃燒",
+        "pursuit": "Detonate",
+        "pursuitZh": "引爆",
+        "grades": [
+          "M",
+          "L"
+        ],
+        "skills": [
+          "Talent",
+          "Ultimate"
+        ],
+        "skillsZh": [
+          "天賦",
+          "奧義技"
+        ]
+      }
+    ],
+    "applies": [],
+    "riders": [],
+    "synergy": []
+  },
+  "rien": {
+    "role": "enabler",
+    "triggers": [],
+    "applies": [
+      {
+        "element": "Wind",
+        "status": "Electrocute",
+        "statusZh": "觸電",
+        "grades": [
+          "M"
+        ],
+        "chance": "Low",
+        "via": "passive",
+        "skills": [
+          "Talent",
+          "Ultimate"
+        ],
+        "skillsZh": [
+          "天賦",
+          "奧義技"
+        ]
+      }
+    ],
+    "riders": [
+      {
+        "en": "Grants Electrocute Hit Rate Up",
+        "zh": "賦予觸電命中率提升"
+      }
+    ],
     "synergy": []
   },
   "belle-clumsy-cowgirl": {
