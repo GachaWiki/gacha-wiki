@@ -1,0 +1,129 @@
+---
+// Zone Nova stat stacking guide: which defensive/offensive stats to prioritize,
+// built on the layer math from the Core Damage Formulas and the Combat Modifier
+// System pages. Examples use the game's real buff values.
+import DamageMechanicsPageLayout from '../../../../layouts/zone-nova/DamageMechanicsPageLayout.astro';
+
+export const prerender = true;
+
+const K = 972.95;
+const defAtK = (K / (K + K)) * 100; // 50.0
+const defAt12K = (K / (1.2 * K + K)) * 100; // 45.5
+const defAt3K = (K / (3 * K + K)) * 100; // 25.0
+const defAt36K = (K / (3.6 * K + K)) * 100; // 21.3
+const cutAtK = (1 - defAt12K / defAtK) * 100; // ~9.1
+const cutAt3K = (1 - defAt36K / defAt3K) * 100; // ~13.0
+---
+
+<DamageMechanicsPageLayout
+  title="Zone Nova Stat Stacking Guide - Defense vs Resistance, ATK vs Element DMG - GachaWiki"
+  description="Which stats to stack in Zone Nova: why element layers beat point-for-point Defense, why element DMG beats ATK once buffs saturate the ATK bucket, and the multiplicative layer rule."
+  gameTitle="Stat Stacking Guide"
+>
+  <div class="gaia-mechanics-main-container">
+    <section class="zn-cf-content-section">
+      <h2>The One Rule</h2>
+      <p>
+        Zone Nova's damage pipeline is a chain of <strong>separate multiplicative layers</strong>:
+        the Defense step, the element layer, damage reduction, the attacker's ATK bucket, element
+        DMG, and category DMG (see the
+        <a href="/guides/zone-nova/damage-mechanics/modifier-system/">Combat Modifier System</a>
+        page for the full layer list). Multiple percent sources of the same stat
+        <strong>add within their own bucket</strong> and the buckets multiply each other. So the
+        next percent is always worth most in the <strong>smallest or least-saturated bucket</strong>,
+        and survivability grows fastest by <strong>spreading reduction across different layers</strong>
+        instead of dumping everything into one.
+      </p>
+    </section>
+
+    <section class="zn-cf-content-section">
+      <h2>Defense vs Element Resistance</h2>
+      <p>
+        <strong>Point for point, the element layer is stronger. But it only works against one
+        element, while Defense works against everything.</strong>
+      </p>
+      <p>
+        Defense has built-in diminishing returns from the core formula
+        (Final Damage = (Attack x K) / (Defense + K), K = {K}, see the
+        <a href="/guides/zone-nova/damage-mechanics/core-formulas/">Core Damage Formulas</a> page):
+      </p>
+      <div class="zn-cf-calculation-box">
+        <pre>Defense = K                          -> you take {defAtK.toFixed(1)}% of the attack
+Defense = 1.2 x K  (+20% DEF at K)    -> you take {defAt12K.toFixed(1)}%  ({cutAtK.toFixed(1)}% relative cut)
+Defense = 3 x K                       -> you take {defAt3K.toFixed(1)}%
+Defense = 3.6 x K  (same +20% at 3K)  -> you take {defAt36K.toFixed(1)}%  ({cutAt3K.toFixed(1)}% relative cut)</pre>
+      </div>
+      <p>
+        A +20% Defense buff at DEF = K only cuts incoming damage by about 9% relative; even at 3x K
+        it is about 13%. A 20% "Frost Attribute Damage Taken" style modifier is a clean 20% relative
+        cut with no diminishing returns inside its own layer, because it multiplies whatever damage
+        is left after Defense.
+      </p>
+      <p>
+        <strong>Practical rule:</strong> in Rifts and boss fights, where the enemy damage is one
+        telegraphed element, stack the element that matches that rift (each rift's weakness and
+        element is listed on our Rift Teams pages). For general content and PvP, Defense, HP, and
+        generic damage reduction apply to everything. The tankiest build combines layers: moderate
+        Defense + the matching element reduction + a damage reduction buff, because each multiplies
+        what remains.
+      </p>
+    </section>
+
+    <section class="zn-cf-content-section">
+      <h2>ATK vs Element DMG Increase</h2>
+      <p>
+        <strong>Element DMG usually wins per point, because the ATK bucket is almost always
+        saturated by buffs.</strong> Both stats are percent buckets: all your ATK percent sources
+        (runes, talents, team buffs) add up into one bucket inside total ATK, and element DMG is a
+        separate bucket multiplying on top. The next +1% in a bucket gains 1 / (1 + bucket total),
+        so the smaller bucket is worth more.
+      </p>
+      <p>
+        And in Zone Nova the ATK bucket gets very fat in real fights: Sharin's [Invigorate] alone
+        is +61.1% Attack per stack with up to 4 stacks, on top of team ATK buffs, talents, and
+        runes, all adding into the same bucket.
+      </p>
+      <div class="zn-cf-calculation-box">
+        <pre>Say buffs put you at +150% ATK total and +15% Holy DMG:
+
+another +10% ATK:      2.60 / 2.50 = +4.0% damage
+another +10% Holy DMG: 1.25 / 1.15 = +8.7% damage</pre>
+      </div>
+      <p>
+        More than double the value, and the gap widens the more ATK buffs you run. The same logic
+        applies to the rare category buckets (Ultimate DMG, Pursue DMG, Continuous DMG): few
+        sources exist, so each percent there multiplies a nearly untouched bucket.
+      </p>
+      <p>
+        Two exceptions to keep in mind:
+      </p>
+      <p>
+        <strong>ATK double-dips on converter kits.</strong> Nephthys's Combo Skill turns every 500
+        of her ATK into +2% damage taken for the entire enemy team, so ATK raises her own damage
+        AND the team amplification. For characters like her, value ATK higher than the bucket math
+        alone suggests.
+      </p>
+      <p>
+        <strong>Element DMG is dead off-element.</strong> It only applies to that element's hits,
+        same logic as element defense: match the content. Since each character attacks with a single
+        element, this is a non-issue for their own runes, but do not put Holy DMG on a Fire
+        character.
+      </p>
+    </section>
+
+    <section class="zn-cf-content-section">
+      <h2>Quick Reference</h2>
+      <p><strong>Defense stacking:</strong> good everywhere, diminishing returns, never your only layer.</p>
+      <p><strong>Element resist / damage taken:</strong> strongest per point, one element only. Stack it for the rift you are farming.</p>
+      <p><strong>ATK percent:</strong> saturated by buffs; still first priority on converter kits like Nephthys.</p>
+      <p><strong>Element DMG:</strong> usually the best offensive percent in practice. Keep it on-element.</p>
+      <p><strong>Category DMG (Ultimate / Pursue / Continuous):</strong> rare and multiplicative, worth a lot on the right kit.</p>
+      <p><strong>Flat vs percent:</strong> percent wins as the base stat grows, which is also why the rune rule of thumb says always pick the percent option.</p>
+      <p class="zn-cf-note">
+        Note: the K coefficient and the core formula come from community research (GameKee), the
+        layer structure comes from the game code. Element multiplier values on enemies are
+        server-side and not yet verified from the client.
+      </p>
+    </section>
+  </div>
+</DamageMechanicsPageLayout>
