@@ -90,12 +90,12 @@ const portrait = `${R2}/portraits2/HalfLength_Role_${String(c.id).padStart(4, '0
         <p class="sl-skill-desc">{c.skillDescription || '-'}</p>
       </div>
     )}
-    {c.passiveName && (
+    {c.passives.map(p => (
       <div class="sl-skill-block">
-        <p class="sl-skill-name">{c.passiveName}</p>
+        <p class="sl-skill-name">{p.name}</p>
         <p class="sl-skill-type">Passive</p>
-        <p class="sl-skill-desc">{c.passiveDescription || '-'}</p>
+        <p class="sl-skill-desc">{p.description || '-'}</p>
       </div>
-    )}
+    ))}
   </section>
 </StarLustsLayout>
