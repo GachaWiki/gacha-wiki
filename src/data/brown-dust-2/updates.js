@@ -4,6 +4,18 @@
 // manual edits to this file will be overwritten.
 export const BD2_UPDATES = [
   {
+    "slug": "2026-12-08-events-after-the-december-10-utc-update",
+    "date": "2026-12-08",
+    "dateDisplay": "December 8, 2026",
+    "title": "Events after the December 10 (UTC) Update",
+    "tag": "Update",
+    "summary": "Weekly event schedule: [Limited][Rerun] The Masquerade Bunny Celia Pickup Event Mission.",
+    "officialUrl": "https://www.browndust2.com/en-us/news/view?id=01M99MGTEGYHWDTVD4AAPC3V1D",
+    "firstImage": null,
+    "imageCount": 0,
+    "contentHtml": "<p>Full Burst RPG: BrownDust2.</p><p>We would like to inform you about the events following the December 10 update.</p><p>Please refer to the details below.</p><p><strong>■ Event Update</strong></p><h3><strong>1. Pickup Event Mission</strong></h3><p>- [Limited][Rerun] The Masquerade Bunny Celia Pickup Event Mission will be held.</p><p>Event Period: December 10, 12:00 AM (UTC) - before the December 16 maintenance</p><p>- For Rerun Pickups, the event will proceed with the missions already completed based on the enhancements that have been made. Rewards for missions that have already been completed cannot be claimed again.</p><p><strong>Mission List</strong></p><div class=\"bd2-update-table\"><table><tr><th class=\"is-center\">Mission</th><th class=\"is-center\">Details</th><th class=\"is-center\">Reward</th></tr><tr><td class=\"is-center\">1</td><td class=\"is-center\">Pickup Draw 1 time</td><td class=\"is-center\">Draw Ticket x1</td></tr><tr><td class=\"is-center\">2</td><td class=\"is-center\">Acquire Pickup Costume</td><td class=\"is-center\">Draw Ticket x10</td></tr><tr><td class=\"is-center\">3</td><td class=\"is-center\">Enhance Pickup Costume +1</td><td class=\"is-center\">Draw Ticket x10</td></tr><tr><td class=\"is-center\">4</td><td class=\"is-center\">Enhance Pickup Costume +2</td><td class=\"is-center\">Draw Ticket x10</td></tr><tr><td class=\"is-center\">5</td><td class=\"is-center\">Enhance Pickup Costume +3</td><td class=\"is-center\">Draw Ticket x10</td></tr><tr><td class=\"is-center\">6</td><td class=\"is-center\">Enhance Pickup Costume +4</td><td class=\"is-center\">Draw Ticket x10</td></tr><tr><td class=\"is-center\">7</td><td class=\"is-center\">Enhance Pickup Costume +5</td><td class=\"is-center\">Ancient Crystal x20</td></tr></table></div><h3><strong>2. GNR-GH01 (Darkness) Boosting Mission Event</strong></h3><p>- Challenge yourself to hunt GNR-GH01 (Darkness) to earn various rewards.</p><p>Event Period: December 10, 12:00 AM (UTC) - before the December 16 maintenance</p><p><strong>Mission List</strong></p><div class=\"bd2-update-table\"><table><tr><th class=\"is-center\">Mission</th><th class=\"is-center\">Mission Count</th><th class=\"is-center\">Reward</th><th class=\"is-center\">Quantity</th></tr><tr><td rowspan=\"7\" class=\"is-center\">Battle against GNR-GH01</td><td rowspan=\"7\" class=\"is-center\">1</td><td class=\"is-center\">My Room Exclusive Trophy</td><td class=\"is-center\">1</td></tr><tr><td class=\"is-center\">Gold</td><td class=\"is-center\">100,000</td></tr><tr><td class=\"is-center\">Cooked Rice</td><td class=\"is-center\">40</td></tr><tr><td class=\"is-center\">Gear Material Chest</td><td class=\"is-center\">50</td></tr><tr><td class=\"is-center\">Refining Powder</td><td class=\"is-center\">1,000</td></tr><tr><td class=\"is-center\">Draw Ticket</td><td class=\"is-center\">2</td></tr><tr><td class=\"is-center\">★4 Rank-up Star</td><td class=\"is-center\">2</td></tr></table></div><p>* Mission counts are cumulative.</p><p>Thank you.</p>"
+  },
+  {
     "slug": "2026-12-01-events-after-the-december-2-utc-update",
     "date": "2026-12-01",
     "dateDisplay": "December 1, 2026",
